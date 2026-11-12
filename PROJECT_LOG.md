@@ -6,7 +6,7 @@ machine. For *how the stroke animations work*, read
 `README.md`. This file is the history and the to-do list.
 
 **Live:** http://gerardlam.free.fr/kie/ · entry point `home.html`
-**Last session:** 15 August 2026
+**Last session:** 23 August 2026 (log caught up from git history on 12 November 2026)
 
 ---
 
@@ -25,7 +25,8 @@ machine. For *how the stroke animations work*, read
 3. Sanity check after copying:
 
    ```bash
-   python check_links.py          # expect: 22 pages, 286 refs, all resolve
+   python check_links.py          # expect: 30 pages, 705 refs, all resolve (12 Nov 2026)
+   # was: 22 pages, 286 refs (9 Aug 2026)
    ```
 4. Open `index.html` (root) — it redirects to `kie/home.html`.
 
@@ -44,7 +45,9 @@ are excluded by `.gitignore` and must not be uploaded.
 
 | Area | State |
 |---|---|
-| 16 lesson pages | Done. Each links back to `lessons.html` and deep-links into the quiz filtered to itself. |
+| 17 lesson pages | Done. Each links back to `lessons.html` and deep-links into the quiz filtered to itself. Lesson 17 *Telling the Time* added 23 Aug. |
+| Language twins (EN / FR) | Paired by the flag pill (`th-lang-*`): glyph/graphie, months/mois, body/corps, feelings/emotions, market/marche, places/lieux, hours/heures, plus the alphabet game. |
+| Home button | Thai-house icon fixed top-left on every page, links to `home.html`. |
 | Vocabulary quiz (`kie/index.html`) | ~598 items, 7 modes. Uses speech synthesis. |
 | Consonants | 44 letters: stroke animation, tracing canvas, **recorded** pronunciation. |
 | Numerals ๐–๙ | 10 numerals: stroke animation from hand-traced paths. Synthesised audio. |
@@ -85,6 +88,73 @@ breaks it.
 ---
 
 ## History
+
+Sessions 4–7 were written up afterwards from the git log and commit messages;
+the commit bodies hold the full detail.
+
+### Session 7 — 23 August 2026
+
+**Time lesson.** `heures.html` (Antoine's French draft) restyled to the site
+skin, with home button, flag pill and standard footer. `hours.html` added as its
+English twin. `lessons.html` gained card 17 *Telling the Time*; footer count
+16 → 17. The text is kept **exactly as in Antoine's paper notes**, including
+entries that look wrong (24 h as สี่สิบนาฬิกา, 13 h as มื้อบ่าย, สีทุ่ม without its
+tone mark, the tcháo column). Do not correct them unless asked; both twins must
+change together. Tables are static HTML; speaker injection is guarded so
+`onvoiceschanged` cannot add a second button per row.
+
+### Session 6 — 22 August 2026
+
+**Bilingual pages split into EN / FR twins**, paired by the flag pill:
+- Months → `months.html` + new `mois.html`
+- Lesson 11 → `body.html` (EN) + `corps.html` (FR)
+- Emotions → `feelings.html` (EN) + `emotions.html` (FR)
+- Lesson 2 → `market.html` (EN) + `marche.html` (FR)
+- Lesson 5 → `places.html` (EN) + `lieux.html` (FR)
+
+Glosses were split by hand, not by regex on "/": several entries have a slash
+inside one language. Gloss classes renamed `col-fr` → `col-trans` (likewise
+`row-`, `ex-`).
+
+**Double-render bug fixed** on every page touched: `init()` ran once directly
+and again from `synth.onvoiceschanged`, so every row appeared twice. The tbody
+is now cleared first and static speaker injection is flag-guarded. The
+`onvoiceschanged` hook stays — removing it breaks speakers on browsers that load
+voices late. Other JS-rendered lesson pages may still carry this bug.
+
+**Lesson 11 worksheet plate.** The scanned body-parts worksheet is on both
+`corps.html` and `body.html`, cleaned and blended into the page. Answer boxes
+became speaker buttons (`.th-hot`, positioned in % of the plate); the Thai
+words are live text, not pixels. On the English plate the Thai sits in a
+widened margin. Untouched scans kept in `kie/pics/original/`.
+
+### Session 5 — 19–20 August 2026
+
+**Home button** — Thai house (Antoine's drawing) in a Thai-flag-blue circle,
+fixed top-left on every page, linking to `home.html`. Self-contained
+`th-home-*` snippet; four pages needed a small nudge for overlap.
+
+**Favicon / app icons** regenerated from `elephant1.png` (circular mask, cream
+`#fdf6ec` background). File names unchanged.
+
+**Alphabet game, Draw mode polish** — Reveal appears when the stroke ends;
+the answer, spoken-name chip and feedback all go inside the tile; ink is wiped
+after grading, then the stroke animation plays in the writing area; ghost
+letterform centred on the glyph's ink and the same size for every letter. Next
+button spans the full width. Desktop: keyboard shortcuts moved under the glyph
+card (desktop block gated on `pointer:fine`). French mode names reworded
+(Thai → Phonème, Thai → Signification).
+
+### Session 4 — 15–18 August 2026
+
+**French twin of the practice page** — `graphie.html` mirrors `glyph.html`,
+linked by a flag in the top bar. Replay control moved above the glyph.
+
+**Alphabet game**
+- New **Draw it** mode (French: *Écriture*); Peek button dropped; Next moved
+  above the canvas.
+- Plays the full recited consonant name from the real MP3s, not synthesis.
+- Split into an English and a French version; French labels reworded.
 
 ### Session 3 — 15 August 2026
 
@@ -256,6 +326,25 @@ slower than the consonants, and have no red pen dot. All three are set in
 ---
 
 ## Open items
+
+**Lesson 11 plate buttons are silent on Antoine's PC.** They use speech
+synthesis and the PC has no Thai voice. Fix: generate 19 word MP3s and point the
+buttons at them, as the consonants and vowels already do.
+
+**Knock-on edits left from the EN / FR splits** (deliberately not done, one page
+at a time):
+- `lessons.html` still describes Market as having French notes and links only
+  to the English file; same question for the other new FR twins.
+- `kie/index.html` quiz: Market items still tagged `lang:'fr'`; French Months
+  entries not yet added.
+
+**Time lesson corrections** — on hold by Antoine's choice (see Session 7). If he
+asks, the doubtful entries are the worklist; change `heures.html` and
+`hours.html` together.
+
+**GitHub Pages audio folders** (from Session 3) — resolved. Checked 12 Nov
+2026: the repo tracks 44 clips in `consonants/` and 18 in `vowels/`, no loose
+MP3s are left in `kie/glyph/audio/`, and every commit has been pushed.
 
 **Quiz audio is still synthesised.** Now that the consonants have recordings, the
 same could be done for the ~640 vocabulary items — a far bigger recording
