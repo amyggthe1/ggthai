@@ -1,0 +1,48 @@
+{
+  "_help": "Researched full-fiscal-year revenue that SEC/Yahoo lack. Each entry: years = [[fiscal year end, revenue]], in the company's reporting currency, unit M = millions. A researched year fills a gap or replaces the same year from SEC/Yahoo (the stock page notes replacements that differ by >5%). Add years from annual reports; keep the sources.",
+  "_researched": "2026-11-30",
+  "BZAI": {
+    "currency": "USD", "unit": "M",
+    "_notes": "Legacy Blaize, Inc. before the BurTech SPAC merger (closed 2025-01-13). SEC data showed 2023 as 0: the filings say 3.856M. 2021 not disclosed (audited statements start in 2022).",
+    "sources": ["https://www.sec.gov/Archives/edgar/data/1871638/000110465924124682/tm2418197-27_424b3.htm",
+                "https://www.sec.gov/Archives/edgar/data/1871638/000095017025053870/bzai-20241231.htm",
+                "https://stockanalysis.com/stocks/bzai/financials/"],
+    "years": [["2022-12-31", 3.841], ["2023-12-31", 3.856], ["2024-12-31", 1.554]]
+  },
+  "KRKNF": {
+    "currency": "CAD", "unit": "M",
+    "_notes": "2020 is 12.3 as rounded in the FY2021 results release (audited PDFs no longer online). 2021 is 25.63 as restated in the FY2022 release (first reported 25.7).",
+    "sources": ["https://www.krakenrobotics.com/news-releases/kraken-reports-record-2021-financial-results/",
+                "https://www.krakenrobotics.com/?p=14166",
+                "https://stockanalysis.com/quote/tsxv/PNG/financials/"],
+    "years": [["2020-12-31", 12.3], ["2021-12-31", 25.63]]
+  },
+  "BESIY": {
+    "currency": "EUR", "unit": "M",
+    "_notes": "Besi annual results releases.",
+    "sources": ["https://www.besi.com/investor-relations/press-releases/2021/details/be-semiconductor-industries-nv-announces-q4-20-and-full-year-2020-results/",
+                "https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q4-21-and-full-year-2021-results/",
+                "https://stockanalysis.com/quote/ams/BESI/financials/"],
+    "years": [["2020-12-31", 433.6], ["2021-12-31", 749.3]]
+  },
+  "TEM": {
+    "currency": "USD", "unit": "M",
+    "_notes": "From the 2022 DRS/A. 2020-2021 include COVID-19 PCR testing (~94.8M of 2021 revenue), so 2021-2022 growth understates the core business.",
+    "sources": ["https://www.sec.gov/Archives/edgar/data/1717115/000095012322004256/filename1.htm",
+                "https://stockanalysis.com/stocks/tem/financials/"],
+    "years": [["2020-12-31", 188.004], ["2021-12-31", 257.853]]
+  },
+  "DGXX": {
+    "currency": "USD", "unit": "M",
+    "_notes": "Mining began Feb 2020 (2019 nil): 2020 is a partial ramp-up year, so 2021 growth (+602%) is not organic.",
+    "sources": ["https://www.sec.gov/Archives/edgar/data/1854368/000121390021033364/ea140792ex99-110_digihost.htm",
+                "https://www.globenewswire.com/news-release/2021/05/03/2221221/0/en/Digihost-Announces-Audited-Year-End-2020-Financial-Results.html"],
+    "years": [["2020-12-31", 3.553]]
+  },
+  "_not_available": {
+    "NTSK": "FY2022 and FY2023 (Jan 31) not disclosed: the S-1 covers FY2024 onward.",
+    "VOYG": "2021 and 2022 not disclosed: the IPO prospectus covers 2023 onward.",
+    "RDW": "2020 exists only as a successor stub (2020-02-10 to 12-31, $40.8M) plus a predecessor period; not comparable with a full year, so left out.",
+    "BZAI": "2021 not disclosed."
+  }
+}

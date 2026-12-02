@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body class="locked" data-portfolio="dx">
+<!-- Portfolio page. Every portfolio page is this same file with a different data-portfolio
+     (dx.html, di.html…); the data comes from data/<id>.js. -->
+<header class="top">
+  <div class="brand">
+    <a class="home" href="index.html" title="Home" aria-label="Home"><img src="assets/img/home.png" alt="" width="44" height="44"></a>
+    <div>
+      <h1 id="pf-name"></h1>
+      <nav id="pf-tabs" class="pf-tabs" aria-label="Portfolios"></nav>
+    </div>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Time in New York and Paris"></div>
+    <a class="topbtn" href="channel.html" title="Regression channel graph for any ticker">📈 Regression channel</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main>
+  <div id="banner" class="banner" hidden></div>
+
+  <section class="legend" aria-label="Tier legend">
+    <span class="tier-badge t4">T4 · &lt; 0.3 · Extremely promising*</span>
+    <span class="tier-badge t3">T3 · 0.3–0.5 · Great</span>
+    <span class="tier-badge t2">T2 · 0.5–1.0 · Good</span>
+    <span class="tier-badge t1">T1 · &gt; 1.0 · Caution</span>
+    <span class="muted small">*conditional on sustainable growth</span>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Watchlist <span class="muted small">sorted by GARP Q, lowest first · click a row to open the stock in a new tab</span></h2>
+      <button type="button" id="add-toggle" class="topbtn" aria-expanded="false" aria-controls="manage">＋ Add stock</button>
+    </div>
+    <div id="manage" class="manage" hidden></div>
+    <div id="manage-status" class="banner" hidden></div>
+    <div class="table-wrap"><table id="watch" class="grid"></table></div>
+  </section>
+
+  <div class="two">
+    <section class="card">
+      <h2>Where each name sits</h2>
+      <p class="muted small">P/S against TTM growth. Shaded bands are the tiers: the further right and lower, the cheaper per unit of growth. Outliers beyond the axis sit on the right edge (›). Hover any dot for its name.</p>
+      <div id="scatter" class="chart"></div>
+    </section>
+    <section class="card">
+      <h2>GARP Quotient by ticker</h2>
+      <p class="muted small">Dashed lines mark tier boundaries at 0.3, 0.5 and 1.0.</p>
+      <div id="bars" class="chart"></div>
+    </section>
+  </div>
+
+  <section class="card" id="unscorable-card">
+    <h2>Not scorable</h2>
+    <div class="table-wrap"><table id="unscorable" class="grid"></table></div>
+  </section>
+
+  <section class="card limits">
+    <h2>Known limits</h2>
+    <ul>
+      <li>PEG's "under 1.0 is cheap" intuition does not transfer: P/S multiples are smaller than P/E multiples, so Quotients cluster low by construction. Compare names against each other.</li>
+      <li>The Quotient is blind to margins, cash burn, balance sheet, customer concentration and revenue quality.</li>
+      <li>A score several times better than the rest of the list usually means a broken input, not a mispriced asset (one past example scored 0.014, then collapsed on a revenue miss, guidance cuts and subpoenas).</li>
+      <li>Not checked automatically: acquisition-driven growth and revenue pulled forward. Read the filings and record it in your notes.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  Data: Yahoo Finance (prices, estimates) and SEC EDGAR (revenue history) via <code>scripts/update_data.py</code>. Data may be delayed or wrong; cross-check before acting. Not financial advice.
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/password.js" onerror="void 0"></script>
+<script src="assets/github-token.js" onerror="void 0"></script>
+<script src="assets/gate.js" data-scripts="data/portfolios.js data/{p}.js assets/common.js assets/search.js assets/manage.js assets/app.js"></script>
+</body>
+</html>

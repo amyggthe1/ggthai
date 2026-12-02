@@ -1,0 +1,67 @@
+{
+  "_help": "Researched quarterly revenue for filers without SEC quarterly XBRL. update_data.py uses these quarters (TTM revenue, TTM growth, P/S) whenever they are at least as recent as SEC/Yahoo, and flags when a newer quarter appears. Add the new quarter here after each earnings release. scripts/ttm_from_quarters.py prints a quick check.",
+  "_researched": "2026-11-29",
+  "NVMI": {
+    "currency": "USD", "unit": "M",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001109345/000117891326005034/zk2636340.htm",
+      "https://www.novami.com/investors/press-releases/nova-reports-fourth-quarter-and-record-full-year-2025-results/",
+      "https://stockanalysis.com/stocks/nvmi/financials/?p=quarterly"
+    ],
+    "quarters": [
+      ["2024-12-31", 194.766], ["2025-03-31", 213.356], ["2025-06-30", 219.989], ["2025-09-30", 224.608],
+      ["2025-12-31", 222.624], ["2026-03-31", 235.308], ["2026-06-30", 254.958], ["2026-09-30", 287.841]
+    ]
+  },
+  "CAMT": {
+    "currency": "USD", "unit": "M",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/0001109138/000117891326005000/zk2636329.htm",
+      "https://www.prnewswire.com/news-releases/camtek-announces-record-results-for-the--fourth-quarter--full-year-2025-302691416.html",
+      "https://stockanalysis.com/stocks/camt/financials/?p=quarterly"
+    ],
+    "quarters": [
+      ["2024-12-31", 117.293], ["2025-03-31", 118.638], ["2025-06-30", 123.317], ["2025-09-30", 125.993],
+      ["2025-12-31", 128.124], ["2026-03-31", 121.659], ["2026-06-30", 133.243], ["2026-09-30", 161.294]
+    ]
+  },
+  "BESIY": {
+    "currency": "EUR", "unit": "M",
+    "_notes": "BESI reports in EUR. Q3-2025 (132.7) was a cyclical trough, flattering trailing growth. Organic: no acquisitions.",
+    "sources": [
+      "https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q3-2026-results/",
+      "https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q4-24-and-full-year-2024-results/",
+      "https://stockanalysis.com/quote/ams/BESI/financials/?p=quarterly"
+    ],
+    "quarters": [
+      ["2024-12-31", 153.4], ["2025-03-31", 144.1], ["2025-06-30", 148.1], ["2025-09-30", 132.7],
+      ["2025-12-31", 166.4], ["2026-03-31", 184.9], ["2026-06-30", 249.9], ["2026-09-30", 283.4]
+    ]
+  },
+  "KRKNF": {
+    "currency": "CAD", "unit": "M",
+    "_notes": "Q3-2026 is the first quarter consolidating Covelya Group (closed 2026-07-02): TTM growth is mostly acquisition-driven. Q4-2024 from stockanalysis only (no standalone primary figure). FY2026 guidance cut on 2026-11-24 to CAD 250-260M.",
+    "sources": [
+      "https://www.krakenrobotics.com/news-releases/kraken-robotics-q3-2026-financial-results/",
+      "https://www.globenewswire.com/news-release/2025/11/24/3193329/0/en/Kraken-Robotics-Reports-Record-Q3-2025-Financial-Results.html",
+      "https://stockanalysis.com/quote/tsxv/PNG/financials/?p=quarterly"
+    ],
+    "quarters": [
+      ["2024-12-31", 28.11], ["2025-03-31", 16.13], ["2025-06-30", 26.39], ["2025-09-30", 31.30],
+      ["2025-12-31", 28.39], ["2026-03-31", 21.71], ["2026-06-30", 27.32], ["2026-09-30", 102.19]
+    ]
+  },
+  "DGXX": {
+    "currency": "USD", "unit": "M",
+    "_notes": "Q4-2024 = FY2024 37.003 - 9M-2024 31.364723 (company never reported Q4 standalone); matches S&P 5.64. Q1-2026 uses company/SEC 6.8, not stockanalysis 7.97.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1854368/000121390024098694/ea022140301ex99-1_digihost.htm",
+      "https://finviz.com/news/422654/digi-power-x-reports-85-quarterly-revenue-growth-to-1225-million-as-ai-revenue-exceeds-56-million",
+      "https://stockanalysis.com/stocks/dgxx/financials/?p=quarterly"
+    ],
+    "quarters": [
+      ["2024-12-31", 5.638277], ["2025-03-31", 9.28], ["2025-06-30", 8.11], ["2025-09-30", 8.15],
+      ["2025-12-31", 8.65], ["2026-03-31", 6.8], ["2026-06-30", 6.63], ["2026-09-30", 12.25]
+    ]
+  }
+}

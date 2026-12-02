@@ -1,0 +1,7 @@
+# Your SEC contact (name + email): never commit
+config/sec_user_agent.txt
+
+__pycache__/
+*.pyc
+.venv/
+.claude/settings.local.json

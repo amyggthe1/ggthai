@@ -1,0 +1,27 @@
+{
+  "name": "DX Watchlist",
+  "order": 1,
+  "_help": "One file per portfolio; the file name is its id and page (dx.json -> dx.html). status: active | removed. removed_reason is required for removed names. growth_override (whole number, e.g. 25 for 25%) replaces the computed TTM growth when a data source is wrong. notes are your own sustainability notes; the update script never overwrites them. chart_symbol (optional) draws the regression channel graph from another listing with a longer history, e.g. PNG.V for KRKNF. kind (optional): crypto (with yahoo, e.g. ETH-USD) or option (no download): both are listed as Not scorable. lei (optional): the company's LEI, if the automatic search for its European ESEF annual reports fails. tw_monthly (optional): Taiwan stock code (TSMC = 2330) to use monthly revenue for a true TTM.",
+  "tickers": [
+    { "ticker": "NTSK", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "AIP", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "AEVA", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "OUST", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "BZAI", "status": "active", "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.", "growth_override": null },
+    { "ticker": "KRKNF", "status": "active", "notes": "TTM growth is mostly ACQUISITION-driven: Covelya Group consolidated from 2026-07-02 (Q3-26 revenue CAD 102.2M vs 31.3M a year earlier). Q3-26 missed consensus (~115.6M); FY26 guidance cut to CAD 250-260M from 290-320M on 2026-11-24. Quarters researched 2026-11-29.", "growth_override": null, "chart_symbol": "PNG.V" },
+    { "ticker": "ONTO", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "NVMI", "status": "active", "notes": "Sentronics acquisition (~$60M, closed 2025-02-03) is small vs ~$1B revenue. Q4-26 guidance $305-315M vs Q3-26 $287.8M. Quarters researched 2026-11-29.", "growth_override": null },
+    { "ticker": "CAMT", "status": "active", "notes": "Organic: Visual Layer acquisition (2026) immaterial. Guidance: Q4-26 ~$180M, FY26 ~$595M, 2027 >$800M (35%+). Quarters researched 2026-11-29.", "growth_override": null },
+    { "ticker": "BESIY", "status": "active", "notes": "Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29.", "growth_override": null },
+    { "ticker": "AMSC", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "VOYG", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "EVLV", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "TEM", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "SITM", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "DGXX", "status": "active", "notes": "Business-model shift, not like-for-like growth: legacy bitcoin mining/colocation winding down, new AI/GPU revenue (Q3-26 AI-related $5.7M of $12.25M). Q3-26 missed consensus ($14.6M). Q3-26 net income helped by crypto revaluation and warrant gains: P/E unreliable. Quarters researched 2026-11-29.", "growth_override": null },
+    { "ticker": "INOD", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "SYM", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "RDW", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "CRDO", "status": "active", "notes": "", "growth_override": null }
+  ]
+}

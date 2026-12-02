@@ -37,9 +37,27 @@ kie/                    the site (~18 MB)
     audio/consonants/           44 recorded consonant names (mp3)
     audio/vowels/               18 recorded vowel sounds (mp3)
 
+Bourse/                 stock watchlist dashboard — GitHub Pages only (see below)
+.github/workflows/      update.yml: refreshes Bourse/data/ every weekday
+
 glyph_project/          build source for the stroke artwork — NOT published
 graphie/                separate, unfinished project — NOT published
 ```
+
+### Bourse/
+
+A separate, password-screened dashboard (formerly the "RH Valuation" folder),
+reached from the small **GG** link in the footer of `kie/home.html`. Its own
+documentation is `Bourse/README.md`.
+
+- It lives on **GitHub Pages only**: https://amyggthe1.github.io/ggthai/Bourse/.
+  **Do not upload it to free.fr** — the password screen needs HTTPS and the data
+  refresh needs the GitHub Action. On free.fr the GG link jumps to the Pages
+  address.
+- The *Update data* workflow commits to `Bourse/data/` and `Bourse/watchlist.md`
+  every weekday, so **Pull in GitHub Desktop before you push**.
+- `Bourse/method/` and `Bourse/config/sec_user_agent.txt` are git-ignored and
+  must stay local.
 
 `glyph_project/` and `graphie/` are excluded by `.gitignore`. **Only `kie/`
 should reach the web host** — see "Publishing" below for why the root

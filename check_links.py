@@ -15,6 +15,9 @@ import os, re, sys, unicodedata, urllib.parse
 ROOT    = os.path.dirname(os.path.abspath(__file__))
 SKIP    = {'glyph_project', 'graphie', '.git'}
 EXTERNAL = ('http://', 'https://', '//', 'mailto:', 'tel:', 'data:', '#')
+# Loaded with onerror="void 0": the Bourse dashboard only creates this file once
+# "Set up saving" has been done from the page, so its absence is not an error.
+OPTIONAL = {'assets/github-token.js'}
 
 # href/src, CSS url('...'), and "glyph/thai_stroke_order/..." inside JSON.
 PATTERNS = [
@@ -52,7 +55,7 @@ def main():
 
         for ref in sorted(refs):
             # Skip external links and unresolved JS template placeholders.
-            if ref.startswith(EXTERNAL) or '${' in ref:
+            if ref.startswith(EXTERNAL) or '${' in ref or ref in OPTIONAL:
                 continue
             target = urllib.parse.unquote(ref.split('?')[0].split('#')[0])
             if not target:

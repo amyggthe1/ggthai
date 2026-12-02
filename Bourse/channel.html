@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body class="locked">
+<header class="top">
+  <div>
+    <p class="crumbs"><a class="home" href="index.html" title="Home" aria-label="Home"><img src="assets/img/home.png" alt="" width="44" height="44"></a></p>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Time in New York and Paris"></div>
+    <a class="topbtn on" href="channel.html" title="Regression channel graph for any ticker">📈 Regression channel</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <form id="lookup" class="lookup" autocomplete="off">
+      <label for="tk" class="small muted">Ticker or company</label>
+      <div class="ac">
+        <input id="tk" name="t" placeholder="e.g. NVMI, Microsoft, Nova" spellcheck="false" autocomplete="off"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest" required>
+        <ul id="suggest" class="suggest" role="listbox" hidden></ul>
+      </div>
+      <button type="submit">Show graph</button>
+    </form>
+    <p class="muted small" id="lookup-help">Type a ticker or part of a company name and pick a suggestion. Watchlist names use the data from the last update. Any other stock is fetched live from Twelve Data (free API key needed, see below).</p>
+    <details id="keybox" class="keybox">
+      <summary class="small">Twelve Data API key <span id="key-state" class="muted"></span></summary>
+      <div class="keyrow">
+        <input id="key" type="password" placeholder="Paste your API key" autocomplete="off" spellcheck="false">
+        <button type="button" id="key-save">Save</button>
+        <button type="button" id="key-clear" class="ghost">Remove</button>
+      </div>
+      <p class="muted small">Get a free key at <a href="https://twelvedata.com/pricing" target="_blank" rel="noopener">twelvedata.com</a> (Basic plan: 800 requests a day, mainly US-listed stocks). The key is kept only in this browser and sent only to api.twelvedata.com, never to the repository.</p>
+    </details>
+  </section>
+
+  <div id="status" class="banner" hidden></div>
+  <div id="channel-host"></div>
+</main>
+
+<footer>
+  Prices: precomputed from Yahoo Finance for watchlist names, Twelve Data for other tickers (weekly closes, split-adjusted, without dividends). Data may be delayed or wrong. Not financial advice.
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/password.js" onerror="void 0"></script>
+<script src="assets/gate.js" data-title="Regression channel" data-scripts="data/portfolios.js data/{all}.js assets/common.js assets/search.js assets/channel.js assets/channel-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "DI Watchlist",
+  "order": 2,
+  "_help": "One file per portfolio; the file name is its id and page (dx.json -> dx.html). status: active | removed. removed_reason is required for removed names. growth_override (whole number, e.g. 25 for 25%) replaces the computed TTM growth when a data source is wrong. notes are your own sustainability notes; the update script never overwrites them. chart_symbol (optional) draws the regression channel graph from another listing with a longer history, e.g. PNG.V for KRKNF. kind (optional): crypto (with yahoo, e.g. ETH-USD) or option (no download): both are listed as Not scorable. lei (optional): the company's LEI, if the automatic search for its European ESEF annual reports fails. tw_monthly (optional): Taiwan stock code (TSMC = 2330) to use monthly revenue for a true TTM.",
+  "tickers": [
+    { "ticker": "AVGO", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "LITE", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "QQQ261231P00550000", "status": "active", "notes": "", "growth_override": null, "kind": "option", "name": "QQQ put, $550 strike, expires 2026-12-31" },
+    { "ticker": "ALAB", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "KLAC", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "TER", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "ATEYY", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "FORM", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "MU", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "ANET", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "VRT", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "MIR", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "ZS", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "PANW", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "CRWD", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "TSLA", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "ETH", "status": "active", "notes": "", "growth_override": null, "kind": "crypto", "yahoo": "ETH-USD" },
+    { "ticker": "TSM", "status": "active", "notes": "", "growth_override": null, "tw_monthly": "2330" },
+    { "ticker": "ROK", "status": "active", "notes": "", "growth_override": null }
+  ]
+}

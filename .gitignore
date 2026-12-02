@@ -8,6 +8,15 @@ glyph_project/
 # Separate, unfinished project — not part of the Thai lesson site.
 graphie/
 
+# --- Bourse/ (stock dashboard, GitHub Pages only) ----------------------------
+# SEC contact (name + email): never commit.
+Bourse/config/sec_user_agent.txt
+# Photos of book pages: copyrighted, keep local.
+Bourse/method/
+__pycache__/
+*.pyc
+.venv/
+
 # --- Junk ---------------------------------------------------------------------
 Thumbs.db
 desktop.ini

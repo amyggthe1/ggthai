@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body class="locked">
+<header class="top">
+  <div>
+    <p class="crumbs"><a class="home" href="index.html" title="Home" aria-label="Home"><img src="assets/img/home.png" alt="" width="44" height="44"></a> <span id="pf-link" class="pf-link"></span> <span id="pager" class="pager"></span></p>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Time in New York and Paris"></div>
+    <a class="topbtn" id="channel-link" href="channel.html" title="Regression channel graph for any ticker">📈 Regression channel</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main id="page"></main>
+
+<footer>
+  Data: Yahoo Finance (prices, estimates), SEC EDGAR (revenue history) and researched filings (<code>config/manual_*.json</code>). Data may be delayed or wrong; cross-check before acting. Not financial advice.
+</footer>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<script src="assets/password.js" onerror="void 0"></script>
+<script src="assets/gate.js" data-title="Stock" data-scripts="data/portfolios.js data/{p}.js assets/common.js assets/channel.js assets/stock.js"></script>
+</body>
+</html>

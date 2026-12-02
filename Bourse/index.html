@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+</head>
+<body class="locked">
+<header class="top">
+  <div class="brand">
+    <a class="home" href="index.html" title="Home" aria-label="Home"><img src="assets/img/home.png" alt="" width="44" height="44"></a>
+    <div>
+      <h1>Portfolios</h1>
+    </div>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Time in New York and Paris"></div>
+    <a class="topbtn" href="channel.html" title="Regression channel graph for any ticker">📈 Regression channel</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">◐</button>
+  </div>
+</header>
+
+<main>
+  <div id="pf-grid" class="pf-grid"></div>
+</main>
+
+<footer>
+  Data: Yahoo Finance and SEC EDGAR via <code>scripts/update_data.py</code>. Data may be delayed or wrong; cross-check before acting. Not financial advice.
+</footer>
+
+<script src="assets/password.js" onerror="void 0"></script>
+<script src="assets/gate.js" data-title="Portfolios" data-scripts="data/portfolios.js assets/common.js assets/home.js"></script>
+</body>
+</html>

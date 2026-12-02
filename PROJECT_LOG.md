@@ -92,6 +92,29 @@ breaks it.
 Sessions 4–7 were written up afterwards from the git log and commit messages;
 the commit bodies hold the full detail.
 
+### Session 8 — 2 December 2026
+
+**Stock dashboard merged in as `Bourse/`.** The "RH Valuation" folder (GARP
+Quotient watchlists, never published before) was renamed `Bourse/` and made part
+of this repository.
+- Its workflow moved to the repo root, `.github/workflows/update.yml`, with every
+  path prefixed `Bourse/`. The Python scripts needed no change: they find their
+  files relative to their own location.
+- `Bourse/assets/manage.js`: the two repository paths (portfolio file, encrypted
+  token file) gained a `REPO_DIR = "Bourse/"` prefix, so "Add stock" commits to
+  the right place.
+- `kie/home.html`: a **GG** link in the footer, relative (`../Bourse/index.html`);
+  a two-line script sends it to the GitHub Pages address when on free.fr.
+- `.gitignore`: `Bourse/config/sec_user_agent.txt`, `Bourse/method/`
+  (copyrighted book photos), Python caches.
+
+Still to do on github.com after the first push — see "One-time GitHub setup" in
+`Bourse/README.md`: `SEC_USER_AGENT` secret, read/write workflow permissions,
+first workflow run, "Set up saving" token.
+
+From now on the bot commits to this repo every weekday: **Pull before pushing.**
+`Bourse/data/` is ~11 MB rewritten daily, so watch the repository size.
+
 ### Session 7 — 23 August 2026
 
 **Time lesson.** `heures.html` (Antoine's French draft) restyled to the site
