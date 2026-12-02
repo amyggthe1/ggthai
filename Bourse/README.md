@@ -64,6 +64,26 @@ For a stock quoted on a secondary listing with a short history, set `"chart_symb
 
 All arithmetic happens in the Python script. The page only displays it.
 
+## Gave metrics and Régime Gave (tabs on the home page)
+
+The home page has three tabs: **Portfolios**, **Gave metrics** and **Régime Gave**. The last two are separate pages behind the same password screen, each in its own folder. Both draw their charts with Chart.js (`assets/lib/chart.umd.min.js`, bundled).
+
+**Gave metrics** (`gave-metrics/`, in English): S&P 500, gold, oil and "dividend in gold" over seven time windows.
+- Refreshed by hand once a month. The procedure is in [`gave-metrics/CLAUDE.md`](gave-metrics/CLAUDE.md).
+- Data and chart code are in `gave-metrics/metrics.js`; headings, stamp and note are in `gave-metrics/index.html`.
+
+**Régime Gave** (`gave-regime/`, in French): Charles Gave's four regime-change signals (US yield curve, manufacturing PMIs, core inflation, gold ÷ long bonds).
+- The source is the workbook `gave-regime/Tableau de bord changement de regime.xlsx`. Once a month, fill the new row in its *Saisie* sheet, save, commit and push. The *Update data* workflow then rebuilds the page's data.
+- `scripts/build_gave_regime.py` reads only the typed-in figures and recomputes everything else with the workbook's own rules, then writes `data/gave-regime.js`. To rebuild locally:
+
+```powershell
+python scripts/build_gave_regime.py
+```
+
+- The script must stay in step with the workbook: if you change a formula in the *Tableau de bord* sheet, change the script too. Thresholds in the *Paramètres* sheet are read from the workbook and need no code change.
+- `Regime change dashboard.xlsx` is the English copy of the workbook. The site doesn't use it.
+- The Word file in that folder is the text of the article and is git-ignored: it is copyrighted, so keep it out of the public repo.
+
 ## Password
 
 Both pages open on a bare password screen: just a password field, and the tab is titled "Password", so nothing says what the site is. Search engines are asked not to index it. Set or change the password with:

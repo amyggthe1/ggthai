@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+</head>
+<body class="locked">
+<!-- Régime Gave : tableau de bord des quatre signaux de changement de régime.
+     Tout le contenu vient de ../data/gave-regime.js, généré par scripts/build_gave_regime.py
+     à partir du classeur « Tableau de bord changement de regime.xlsx » de ce dossier. -->
+<header class="top">
+  <div class="brand">
+    <a class="home" href="../index.html" title="Accueil" aria-label="Accueil"><img src="../assets/img/home.png" alt="" width="44" height="44"></a>
+    <div>
+      <h1>R&eacute;gime Gave</h1>
+      <nav class="pf-tabs" aria-label="Rubriques">
+        <a href="../index.html">Portfolios</a>
+        <a href="../gave-metrics/index.html">Gave metrics</a>
+        <a class="on" href="index.html">R&eacute;gime Gave</a>
+      </nav>
+    </div>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Heure à New York et à Paris"></div>
+    <a class="topbtn" href="../channel.html" title="Regression channel graph for any ticker">&#128200; Regression channel</a>
+    <button id="theme" type="button" aria-label="Mode sombre">&#9680;</button>
+  </div>
+</header>
+
+<main class="rg">
+  <p class="sub" id="rg-sub"></p>
+
+  <section class="card rg-verdict" id="rg-verdict"></section>
+
+  <section class="card">
+    <h2>Frise des signaux</h2>
+    <p class="cs" id="rg-frise-cs"></p>
+    <div class="rg-legend">
+      <span><i class="h"></i>Hausse</span><span><i class="b"></i>Baisse</span><span><i class="m"></i>Mixte</span>
+      <span><i class="na"></i>Pas de tendance (donnée ou historique manquant)</span><span><i class="conf"></i>Changement de régime confirmé</span>
+    </div>
+    <div class="table-wrap"><div class="rg-frise" id="rg-frise"></div></div>
+  </section>
+
+  <div class="rg-signals" id="rg-signals"></div>
+
+  <div class="two">
+    <section class="card"><h2>Signal 1 · Taux US 2 ans et 10 ans</h2><p class="cs">Moyennes mensuelles, en %</p><canvas id="c1" height="170"></canvas></section>
+    <section class="card"><h2>Signal 2 · PMI manufacturiers</h2><p class="cs">50 = seuil entre expansion et contraction</p><canvas id="c2" height="170"></canvas></section>
+    <section class="card"><h2>Signal 3 · Inflation sous-jacente US</h2><p class="cs">Glissement sur 1 an, en % · zone de pause entre les deux seuils</p><canvas id="c3" height="170"></canvas></section>
+    <section class="card"><h2>Signal 4 · Ratio or / TLT</h2><p class="cs" id="c4-cs">Ratio mensuel et moyenne mobile 7 ans</p><canvas id="c4" height="170"></canvas></section>
+  </div>
+
+  <section class="card">
+    <h2>Historique mensuel</h2>
+    <p class="cs">Chaque valeur est comparée au mois précédent et à la moyenne des 12 mois précédents. Mois le plus récent en premier.</p>
+    <div class="table-wrap"><table class="grid" id="rg-table"></table></div>
+  </section>
+
+  <section class="card">
+    <details>
+      <summary><b>Données saisies</b> <span class="muted small">(onglet Saisie du classeur)</span></summary>
+      <div class="table-wrap"><table class="grid" id="rg-inputs"></table></div>
+      <div id="rg-notes"></div>
+    </details>
+  </section>
+
+  <div id="rg-guide"></div>
+</main>
+
+<footer>
+  Outil de suivi personnel, pas un conseil en investissement. Données saisies à la main une fois par mois ; vérifiez les chiffres avant de décider.
+</footer>
+
+<script src="../assets/password.js" onerror="void 0"></script>
+<script src="../assets/gate.js" data-title="Régime Gave" data-scripts="../data/gave-regime.js ../assets/common.js ../assets/lib/chart.umd.min.js regime.js"></script>
+</body>
+</html>

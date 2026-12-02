@@ -13,6 +13,10 @@ graphie/
 Bourse/config/sec_user_agent.txt
 # Photos of book pages: copyrighted, keep local.
 Bourse/method/
+# Full text of the article the regime dashboard is based on: copyrighted, keep local.
+Bourse/gave-regime/*.docx
+# Excel lock files left while a workbook is open.
+~$*
 __pycache__/
 *.pyc
 .venv/

@@ -8,6 +8,7 @@ on:
     paths:
       - "Bourse/config/portfolios/**"   # refresh right after you edit a portfolio (from the page or by hand)
       - "Bourse/config/manual_*.json"   # or the researched revenue figures
+      - "Bourse/gave-regime/*.xlsx"     # or the regime-change workbook (Régime Gave page)
 
 permissions:
   contents: write
@@ -35,6 +36,12 @@ jobs:
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python Bourse/scripts/update_data.py
+
+      # Régime Gave page: rebuild Bourse/data/gave-regime.js from the workbook.
+      # Never blocks the stock refresh above: a failure here is only reported.
+      - name: Rebuild regime dashboard data
+        continue-on-error: true
+        run: python Bourse/scripts/build_gave_regime.py
 
       - name: Commit changes
         run: |

@@ -115,6 +115,24 @@ first workflow run, "Set up saving" token.
 From now on the bot commits to this repo every weekday: **Pull before pushing.**
 `Bourse/data/` is ~11 MB rewritten daily, so watch the repository size.
 
+Published the same day; "Set up saving" done (fine-grained token on `ggthai`,
+Contents: read and write).
+
+**Two tabs added to the Bourse home page** (same day): *Gave metrics* and
+*Régime Gave*, next to *Portfolios*.
+- `Bourse/gave-metrics/` — the existing S&P 500 / gold / oil chart page, split
+  into `index.html` (Bourse header, password screen, headings and note) and
+  `metrics.js` (data and chart code, moved verbatim) so nothing loads before the
+  password. Colours follow the light/dark theme. Monthly refresh unchanged; its
+  guide is `Bourse/gave-metrics/CLAUDE.md`.
+- `Bourse/gave-regime/` — new French page for Charles Gave's four regime-change
+  signals. `Bourse/scripts/build_gave_regime.py` reads the typed-in figures of
+  the French workbook and recomputes the rest; checked against the 900 values
+  Excel had saved, no difference. The workflow rebuilds it when an `.xlsx` in
+  that folder is pushed (non-blocking step).
+- Chart.js moved to `Bourse/assets/lib/`, shared by both pages.
+- The Word file with the article text is git-ignored (copyright).
+
 ### Session 7 — 23 August 2026
 
 **Time lesson.** `heures.html` (Antoine's French draft) restyled to the site

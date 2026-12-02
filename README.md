@@ -56,8 +56,12 @@ documentation is `Bourse/README.md`.
   address.
 - The *Update data* workflow commits to `Bourse/data/` and `Bourse/watchlist.md`
   every weekday, so **Pull in GitHub Desktop before you push**.
-- `Bourse/method/` and `Bourse/config/sec_user_agent.txt` are git-ignored and
-  must stay local.
+- `Bourse/method/`, `Bourse/config/sec_user_agent.txt` and the Word file in
+  `Bourse/gave-regime/` are git-ignored and must stay local.
+- Its home page has three tabs: Portfolios, **Gave metrics**
+  (`Bourse/gave-metrics/`, refreshed by hand each month) and **Régime Gave**
+  (`Bourse/gave-regime/`, in French, rebuilt by the workflow from the Excel
+  workbook in that folder).
 
 `glyph_project/` and `graphie/` are excluded by `.gitignore`. **Only `kie/`
 should reach the web host** — see "Publishing" below for why the root
