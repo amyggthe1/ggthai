@@ -1,0 +1,166 @@
+{
+  "title": "Mode d'emploi — tableau de bord des changements de régime",
+  "subtitle": "D'après « Gave changement de régime » (Charles Gave). Cinq minutes par mois, le premier samedi.",
+  "sections": [
+    {
+      "title": "La routine mensuelle (premier samedi)",
+      "rows": [
+        [
+          "1. Collecte automatique",
+          "Taux US 2 et 10 ans, inflation sous-jacente, or et TLT sont relevés automatiquement chaque jour ouvré et inscrits dans le fichier saisie.csv.",
+          "Inflation sous-jacente : publiée vers le 10–15 du mois suivant. La case reste vide jusque-là et le signal est « en attente »."
+        ],
+        [
+          "2. Saisir les PMI",
+          "Les trois PMI manufacturiers n'ont pas de source automatique : les inscrire dans saisie.csv (colonnes pmi_ism_us, pmi_zone_euro, pmi_chine).",
+          "Une valeur déjà inscrite n'est jamais écrasée par la collecte automatique : on peut toujours corriger un chiffre à la main."
+        ],
+        [
+          "3. Lire",
+          "Le bloc du haut de cette page résume le dernier mois analysé.",
+          "Chaque signal est comparé au mois précédent et à la moyenne des 12 mois précédents."
+        ],
+        [
+          "4. Décider",
+          "Ne rien faire tant qu'aucune confirmation n'apparaît.",
+          "Confirmation = au moins 3 des 4 signaux dans le même sens pendant 2 à 3 mois consécutifs."
+        ],
+        [
+          "5. Ajuster",
+          "En cas de confirmation : ajuster légèrement l'allocation, pas tout refaire.",
+          "« La discipline mensuelle remplace l'angoisse quotidienne. »"
+        ]
+      ]
+    },
+    {
+      "title": "Les quatre signaux et où trouver les chiffres",
+      "rows": [
+        [
+          "Signal 1 · Courbe 2 ans / 10 ans US",
+          "Écart = taux 10 ans − taux 2 ans. Négatif = courbe inversée (précède 90 % des récessions US, délai 12–18 mois).",
+          "FRED : séries GS2 et GS10 (moyennes mensuelles) — fred.stlouisfed.org"
+        ],
+        [
+          "Signal 2 · PMI manufacturier",
+          "Moyenne des PMI US, zone euro et Chine. > 50 expansion, < 50 contraction. ISM US < 50 trois mois de suite = ralentissement confirmé.",
+          "ISM (ismworld.org) · HCOB / S&P Global (pmi.spglobal.com) · NBS Chine (stats.gov.cn/english)"
+        ],
+        [
+          "Signal 3 · Inflation sous-jacente",
+          "Hors énergie et alimentation, glissement sur 1 an. 2,5–3 % = pause des banques centrales ; > 3 % durable = durcissement.",
+          "BLS, « CPI less food and energy » (bls.gov) ou FRED CPILFESL. Pour la France : INSEE."
+        ],
+        [
+          "Signal 4 · Ratio or / obligations longues",
+          "Prix de l'once d'or ÷ cours de l'ETF TLT, comparé à sa moyenne mobile sur 7 ans. Au-dessus : l'or prime ; en dessous : les obligations.",
+          "Cours de clôture du dernier jour du mois : Yahoo Finance (GC=F et TLT) ou tout site boursier."
+        ]
+      ]
+    },
+    {
+      "title": "Comment lire les tendances",
+      "rows": [
+        [
+          "Hausse",
+          "Valeur au-dessus de sa moyenne 12 mois et en progression (ou stable) sur le mois.",
+          null
+        ],
+        [
+          "Baisse",
+          "Valeur sous sa moyenne 12 mois et en recul (ou stable) sur le mois.",
+          null
+        ],
+        [
+          "Mixte",
+          "Les deux comparaisons se contredisent : pas de tendance nette.",
+          null
+        ],
+        [
+          "Orientation commune",
+          "« Hausse » ou « Baisse » si au moins 3 signaux pointent dans ce sens ce mois-ci ; sinon « Aucune ».",
+          "Hausse commune ≈ pentification, accélération industrielle, inflation et or en hausse (reflation). Baisse commune ≈ l'inverse (désinflation, ralentissement)."
+        ],
+        [
+          "Mois consécutifs / Verdict",
+          "1 mois = bascule naissante ; 2–3 mois = changement de régime confirmé ; au-delà = régime installé.",
+          "Les seuils sont réglables dans le fichier parametres.json."
+        ]
+      ]
+    },
+    {
+      "title": "Les quatre régimes (croissance × inflation)",
+      "rows": [
+        [
+          "Croissance, inflation faible",
+          "Régime favorable aux actions, en particulier de croissance.",
+          "Lecture usuelle du cadre Gave — à adapter à votre situation."
+        ],
+        [
+          "Croissance, inflation forte",
+          "Actifs réels, matières premières, actions cycliques et énergie.",
+          null
+        ],
+        [
+          "Ralentissement avec inflation",
+          "Or et actifs réels ; prudence sur obligations longues et actions chères.",
+          null
+        ],
+        [
+          "Ralentissement sans inflation",
+          "Obligations d'État longues et liquidités.",
+          null
+        ]
+      ]
+    },
+    {
+      "title": "Origine des données",
+      "rows": [
+        [
+          "Jusqu'à oct. 2026",
+          "Chiffres saisis à la main dans un classeur Excel, à partir des sources ci-dessous (consultées le 5 nov. 2026).",
+          null
+        ],
+        [
+          "Taux 2 et 10 ans",
+          "FRED, séries GS2 et GS10.",
+          "fred.stlouisfed.org/data/GS2.txt · /GS10.txt"
+        ],
+        [
+          "PMI ISM US",
+          "Rapport ISM d'octobre 2026 (tableau des 12 derniers mois) ; mois antérieurs tels que publiés à l'époque.",
+          "ismworld.org"
+        ],
+        [
+          "PMI zone euro",
+          "Valeurs finales HCOB / S&P Global relayées par la presse (Reuters, Trading Economics, investingLive).",
+          "pmi.spglobal.com"
+        ],
+        [
+          "PMI Chine",
+          "Communiqués NBS de juin et septembre 2026 (tableaux mensuels) et d'octobre 2026.",
+          "stats.gov.cn/english"
+        ],
+        [
+          "Inflation sous-jacente",
+          "Calculée depuis l'indice FRED CPILFESL (oct. 2025 non publié). Oct. 2026 : aucun taux sur 1 an publié par le BLS (communiqué du 10/11/2026) ; valeur saisie manuellement (voir la note du mois sous le tableau des données).",
+          "fred.stlouisfed.org/data/CPILFESL.txt"
+        ],
+        [
+          "Or et TLT",
+          "Yahoo Finance, clôtures mensuelles GC=F et TLT. Quelques mois d'or manquants dans l'historique (laissés vides).",
+          "finance.yahoo.com"
+        ],
+        [
+          "À partir de nov. 2026",
+          "Collecte automatique : FRED (séries GS2, GS10, CPILFESL) et Yahoo Finance (GC=F et TLT, clôture du dernier jour de cotation du mois). PMI saisis à la main.",
+          "scripts/fetch_gave_regime.py"
+        ],
+        [
+          "Avertissement",
+          "Outil de suivi personnel, pas un conseil en investissement. Vérifiez les chiffres saisis avant de décider.",
+          null
+        ]
+      ]
+    }
+  ]
+}

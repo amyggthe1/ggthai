@@ -13,7 +13,9 @@
 <body class="locked">
 <!-- Régime Gave : tableau de bord des quatre signaux de changement de régime.
      Tout le contenu vient de ../data/gave-regime.js, généré par scripts/build_gave_regime.py
-     à partir du classeur « Tableau de bord changement de regime.xlsx » de ce dossier. -->
+     à partir des fichiers de ce dossier (saisie.csv, historique_or_tlt.csv, parametres.json,
+     mode_emploi.json). saisie.csv est rempli chaque jour ouvré par scripts/fetch_gave_regime.py,
+     sauf les trois PMI, saisis à la main. -->
 <header class="top">
   <div class="brand">
     <a class="home" href="../index.html" title="Accueil" aria-label="Accueil"><img src="../assets/img/home.png" alt="" width="44" height="44"></a>
@@ -65,7 +67,7 @@
 
   <section class="card">
     <details>
-      <summary><b>Données saisies</b> <span class="muted small">(onglet Saisie du classeur)</span></summary>
+      <summary><b>Données du mois</b> <span class="muted small">(fichier saisie.csv : collecte automatique, PMI saisis à la main)</span></summary>
       <div class="table-wrap"><table class="grid" id="rg-inputs"></table></div>
       <div id="rg-notes"></div>
     </details>
@@ -75,7 +77,7 @@
 </main>
 
 <footer>
-  Outil de suivi personnel, pas un conseil en investissement. Données saisies à la main une fois par mois ; vérifiez les chiffres avant de décider.
+  Outil de suivi personnel, pas un conseil en investissement. Taux, inflation, or et TLT : collecte automatique (FRED, Yahoo Finance) ; PMI saisis à la main. Vérifiez les chiffres avant de décider.
 </footer>
 
 <script src="../assets/password.js" onerror="void 0"></script>

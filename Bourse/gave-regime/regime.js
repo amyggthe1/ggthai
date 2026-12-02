@@ -48,6 +48,21 @@
     $("#rg-verdict").innerHTML = '<p class="muted">Pas encore assez de mois saisis pour une analyse.</p>';
   }
 
+  // ---------- mois en attente ----------
+  // Months after the last analysed one: say which figures are still missing (typically the PMIs,
+  // entered by hand, and core inflation, published mid-month).
+  (function pending() {
+    const names = [["t2", "taux 2 ans"], ["t10", "taux 10 ans"], ["ism", "PMI ISM US"], ["ez", "PMI zone euro"], ["cn", "PMI Chine"], ["core", "inflation sous-jacente"], ["gold", "or"], ["tlt", "TLT"]];
+    const val = (m, k) => (k === "core" ? m.s3.v : m[k]);
+    const late = D.months.slice(D.last == null ? 0 : D.last + 1)
+      .map((m) => ({ m, missing: names.filter(([k]) => !isNum(val(m, k))).map(([, n]) => n) }))
+      .filter((x) => x.missing.length);
+    if (!late.length) return;
+    $("#rg-verdict").insertAdjacentHTML("afterend", `<div class="banner">${late.map((x) =>
+      `<b>${esc(moisLong(x.m.m))}</b> : en attente de ${esc(x.missing.join(", "))}.`).join("<br>")}
+      <span class="small">Les PMI se saisissent dans <code>gave-regime/saisie.csv</code> ; le reste est relevé automatiquement.</span></div>`);
+  })();
+
   // ---------- frise des signaux ----------
   // Une ligne par signal, une case par mois, puis la ligne de synthèse. Un changement de régime
   // se lit comme une colonne où au moins `need` cases ont la même couleur, `confirm` mois de suite.
@@ -134,7 +149,7 @@
     </section>`).join("") + `<section class="card">
       <h2>Paramètres des règles</h2>
       <dl>${D.params_table.map(([a, b, c]) => `<dt>${esc(a)}</dt><dd><b>${esc(fmt(b, Number.isInteger(b) ? 0 : 1))}</b>${c ? `<span class="src">${esc(c)}</span>` : ""}</dd>`).join("")}</dl>
-      <p class="muted small" style="margin:12px 0 0">Réglables dans l'onglet Paramètres du classeur.</p>
+      <p class="muted small" style="margin:12px 0 0">Réglables dans le fichier <code>gave-regime/parametres.json</code>.</p>
     </section>`;
 
   // ---------- graphiques ----------

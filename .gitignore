@@ -15,6 +15,9 @@ Bourse/config/sec_user_agent.txt
 Bourse/method/
 # Full text of the article the regime dashboard is based on: copyrighted, keep local.
 Bourse/gave-regime/*.docx
+# The Excel workbooks the regime dashboard started from. Since 2 Dec 2026 the figures live in
+# Bourse/gave-regime/saisie.csv; the workbooks are a local archive and would only go stale online.
+Bourse/gave-regime/*.xlsx
 # Excel lock files left while a workbook is open.
 ~$*
 __pycache__/

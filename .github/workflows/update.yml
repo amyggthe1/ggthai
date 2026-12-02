@@ -8,7 +8,8 @@ on:
     paths:
       - "Bourse/config/portfolios/**"   # refresh right after you edit a portfolio (from the page or by hand)
       - "Bourse/config/manual_*.json"   # or the researched revenue figures
-      - "Bourse/gave-regime/*.xlsx"     # or the regime-change workbook (Régime Gave page)
+      - "Bourse/gave-regime/*.csv"      # or the regime-change figures (Régime Gave page)
+      - "Bourse/gave-regime/*.json"     # or its thresholds and texts
 
 permissions:
   contents: write
@@ -37,8 +38,14 @@ jobs:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python Bourse/scripts/update_data.py
 
-      # Régime Gave page: rebuild Bourse/data/gave-regime.js from the workbook.
-      # Never blocks the stock refresh above: a failure here is only reported.
+      # Régime Gave page. First fill Bourse/gave-regime/saisie.csv with the monthly figures that
+      # have a public source (yields, core inflation, gold, TLT; never the PMIs, and never over a
+      # figure that is already there), then rebuild Bourse/data/gave-regime.js from it.
+      # Neither step can block the stock refresh above: a failure here is only reported.
+      - name: Fetch regime dashboard figures
+        continue-on-error: true
+        run: python Bourse/scripts/fetch_gave_regime.py
+
       - name: Rebuild regime dashboard data
         continue-on-error: true
         run: python Bourse/scripts/build_gave_regime.py
@@ -47,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Bourse/data/ Bourse/watchlist.md
+          git add Bourse/data/ Bourse/watchlist.md Bourse/gave-regime/saisie.csv
           if git diff --cached --quiet; then
             echo "No changes."
           else

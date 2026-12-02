@@ -1,14 +1,20 @@
-"""Build data/gave-regime.js from the French regime-change workbook.
+"""Build data/gave-regime.js from the regime-change input files.
 
     python scripts/build_gave_regime.py
 
-Source: gave-regime/Tableau de bord changement de regime.xlsx. Only what is typed by hand is
-read (sheets "Saisie", "Paramètres", the fixed part of "Historique or-TLT", and the texts of
-"Mode d'emploi"); every derived figure is recomputed here with the same rules as the
-workbook's formulas, so the result does not depend on Excel having recalculated the file.
-The page (gave-regime/index.html) only displays what this script writes.
+Inputs, all in gave-regime/ (plain text, editable by hand or on github.com):
+  saisie.csv             one row per month: the eight monthly figures and a note
+  historique_or_tlt.csv  gold and TLT month-end closes before the first month of saisie.csv
+  parametres.json        the thresholds of the rules
+  mode_emploi.json       the explanatory texts shown at the bottom of the page
 
-The rules, as in the sheet "Tableau de bord":
+Until 2 Dec 2026 these lived in an Excel workbook ("Tableau de bord changement de regime.xlsx");
+the files above are an export of what was typed into it, and the rules below are the workbook's
+formulas, checked value for value against it. scripts/fetch_gave_regime.py fills saisie.csv
+automatically for everything except the PMIs. The page (gave-regime/index.html) only displays
+what this script writes.
+
+The rules:
   signal 1  10-year minus 2-year US yield
   signal 2  mean of the three manufacturing PMIs (US ISM, euro zone, China)
   signal 3  US core inflation, year on year
@@ -17,16 +23,23 @@ The rules, as in the sheet "Tableau de bord":
                trend Hausse / Baisse / Mixte
   synthesis: common direction when enough signals agree, consecutive months, verdict
 """
+import csv
 import datetime as dt
 import json
 import sys
 from pathlib import Path
 
-import openpyxl
-
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "gave-regime" / "Tableau de bord changement de regime.xlsx"
+SRC_DIR = ROOT / "gave-regime"
+SAISIE = SRC_DIR / "saisie.csv"
+HISTORIQUE = SRC_DIR / "historique_or_tlt.csv"
+PARAMETRES = SRC_DIR / "parametres.json"
+MODE_EMPLOI = SRC_DIR / "mode_emploi.json"
 OUT = ROOT / "data" / "gave-regime.js"
+
+# saisie.csv columns -> names used below
+COLUMNS = {"taux_2ans": "t2", "taux_10ans": "t10", "pmi_ism_us": "ism", "pmi_zone_euro": "ez",
+           "pmi_chine": "cn", "inflation_sj": "core", "or": "gold", "tlt": "tlt"}
 
 MA_MONTHS = 84          # 7 years
 AVG_MONTHS = 12
@@ -37,8 +50,16 @@ PENDING_READ = "Donnée du mois pas encore publiée : à saisir au prochain rele
 
 
 def num(v):
-    """A typed-in number, or None (empty cells, text and formulas all count as empty)."""
-    return float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+    """A figure from a CSV cell, or None when the cell is empty. A decimal comma is accepted."""
+    v = (v or "").strip().replace(" ", "").replace(" ", "").replace(",", ".")
+    if not v:
+        return None
+    return float(v)          # anything else that is not a number is a typing error: fail loudly
+
+
+def month_date(s):
+    y, m = s.strip()[:7].split("-")
+    return dt.date(int(y), int(m), 1)
 
 
 def month_key(d):
@@ -79,52 +100,46 @@ def series_stats(vals, min_avg):
     return out
 
 
-def read_workbook(path):
-    wb = openpyxl.load_workbook(path)      # formulas as text, typed-in values as values
+def read_csv(path):
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        sample = f.readline(); f.seek(0)
+        return list(csv.DictReader(f, delimiter=";" if sample.count(";") > sample.count(",") else ","))
 
-    ws = wb["Paramètres"]
-    p = {"pmi": num(ws["B5"].value), "infl_hi": num(ws["B6"].value), "infl_lo": num(ws["B7"].value),
-         "need": int(num(ws["B8"].value)), "min_avg": int(num(ws["B9"].value)), "confirm": int(num(ws["B10"].value))}
-    params_table = [[ws.cell(r, 1).value, ws.cell(r, 2).value, ws.cell(r, 3).value]
-                    for r in range(5, ws.max_row + 1) if ws.cell(r, 1).value]
 
-    ws = wb["Saisie"]
+def read_inputs():
+    params_rows = json.loads(PARAMETRES.read_text(encoding="utf-8"))
+    by_key = {r["cle"]: r["valeur"] for r in params_rows}
+    p = {"pmi": float(by_key["pmi"]), "infl_hi": float(by_key["infl_hi"]), "infl_lo": float(by_key["infl_lo"]),
+         "need": int(by_key["need"]), "min_avg": int(by_key["min_avg"]), "confirm": int(by_key["confirm"])}
+    params_table = [[r["libelle"], r["valeur"], r.get("origine")] for r in params_rows]
+
     rows = []
-    for r in range(5, ws.max_row + 1):
-        a = ws.cell(r, 1).value
-        if not isinstance(a, (dt.datetime, dt.date)):
+    for r in read_csv(SAISIE):
+        if not (r.get("mois") or "").strip():
             continue
-        vals = [num(ws.cell(r, c).value) for c in range(3, 11)]
-        note = ws.cell(r, 11).value
-        rows.append({"date": dt.date(a.year, a.month, 1), "t2": vals[0], "t10": vals[1], "ism": vals[2], "ez": vals[3],
-                     "cn": vals[4], "core": vals[5], "gold": vals[6], "tlt": vals[7],
-                     "note": note.strip() if isinstance(note, str) and note.strip() else None})
-    # keep up to the last month where something was typed
-    filled = [i for i, r in enumerate(rows) if any(r[k] is not None for k in ("t2", "t10", "ism", "ez", "cn", "core", "gold", "tlt"))]
+        row = {"date": month_date(r["mois"]), "note": (r.get("note") or "").strip() or None}
+        row.update({name: num(r.get(col)) for col, name in COLUMNS.items()})
+        rows.append(row)
+    rows.sort(key=lambda r: r["date"])
+    for prev, cur in zip(rows, rows[1:]):      # the rules compare each month with the one before
+        nxt = dt.date(prev["date"].year + (prev["date"].month == 12), prev["date"].month % 12 + 1, 1)
+        if cur["date"] != nxt:
+            sys.exit(f"saisie.csv: {month_key(cur['date'])} does not follow {month_key(prev['date'])} (a month is missing or repeated)")
+    # keep up to the last month where a figure was entered
+    filled = [i for i, r in enumerate(rows) if any(r[k] is not None for k in COLUMNS.values())]
     rows = rows[:filled[-1] + 1] if filled else []
 
-    ws = wb["Historique or-TLT"]
     first = rows[0]["date"] if rows else dt.date.max
-    hist = []
-    for r in range(5, ws.max_row + 1):
-        a = ws.cell(r, 1).value
-        if not isinstance(a, (dt.datetime, dt.date)) or dt.date(a.year, a.month, 1) >= first:
-            continue                       # from the first "Saisie" month on, prices come from "Saisie"
-        hist.append({"date": dt.date(a.year, a.month, 1), "gold": num(ws.cell(r, 2).value), "tlt": num(ws.cell(r, 3).value)})
+    hist = [{"date": month_date(r["mois"]), "gold": num(r.get("or")), "tlt": num(r.get("tlt"))}
+            for r in read_csv(HISTORIQUE) if (r.get("mois") or "").strip()]
+    hist = sorted((h for h in hist if h["date"] < first), key=lambda h: h["date"])   # later months come from saisie.csv
 
-    ws = wb["Mode d'emploi"]
-    guide = {"title": ws["A1"].value, "subtitle": ws["A2"].value, "sections": []}
-    for r in range(4, ws.max_row + 1):
-        a, b, c = (ws.cell(r, k).value for k in (1, 2, 3))
-        if a and not b and not c:
-            guide["sections"].append({"title": a, "rows": []})
-        elif a and guide["sections"]:
-            guide["sections"][-1]["rows"].append([a, b, c])
+    guide = json.loads(MODE_EMPLOI.read_text(encoding="utf-8"))
     return p, params_table, rows, hist, guide
 
 
-def build(path=SRC):
-    p, params_table, rows, hist, guide = read_workbook(path)
+def build():
+    p, params_table, rows, hist, guide = read_inputs()
     n = len(rows)
 
     # ---- signal 4: gold / TLT over the whole history, and its 84-month mean
@@ -205,7 +220,7 @@ def build(path=SRC):
                    "signals": [{"trend": m[k]["trend"] or PENDING_TREND, "lect": m[k]["lect"] or PENDING_READ}
                                for k in ("s1", "s2", "s3", "s4")]}
 
-    return {"source": SRC.name, "params": p, "params_table": params_table, "summary": summary, "last": last,
+    return {"source": "gave-regime/" + SAISIE.name, "params": p, "params_table": params_table, "summary": summary, "last": last,
             "months": months,
             "ratio_hist": [{"m": month_key(x["date"]), "ratio": ratio[k], "ma7": ma7[k]} for k, x in enumerate(prices)],
             "guide": guide}
@@ -222,11 +237,12 @@ def rounded(o):
 
 
 def main():
-    if not SRC.exists():
-        sys.exit(f"Workbook not found: {SRC}")
+    for f in (SAISIE, HISTORIQUE, PARAMETRES, MODE_EMPLOI):
+        if not f.exists():
+            sys.exit(f"Input file not found: {f}")
     data = rounded(build())
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text("/* Generated by scripts/build_gave_regime.py from gave-regime/" + SRC.name + ". Do not edit. */\n"
+    OUT.write_text("/* Generated by scripts/build_gave_regime.py from the files in gave-regime/. Do not edit. */\n"
                    "window.GAVE_REGIME = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
                    encoding="utf-8", newline="\n")
     s = data["summary"]

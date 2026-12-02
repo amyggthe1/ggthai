@@ -73,16 +73,23 @@ The home page has three tabs: **Portfolios**, **Gave metrics** and **Régime Gav
 - Data and chart code are in `gave-metrics/metrics.js`; headings, stamp and note are in `gave-metrics/index.html`.
 
 **Régime Gave** (`gave-regime/`, in French): Charles Gave's four regime-change signals (US yield curve, manufacturing PMIs, core inflation, gold ÷ long bonds).
-- The source is the workbook `gave-regime/Tableau de bord changement de regime.xlsx`. Once a month, fill the new row in its *Saisie* sheet, save, commit and push. The *Update data* workflow then rebuilds the page's data.
-- `scripts/build_gave_regime.py` reads only the typed-in figures and recomputes everything else with the workbook's own rules, then writes `data/gave-regime.js`. To rebuild locally:
+- The monthly figures are in `gave-regime/saisie.csv`, one row per month. The *Update data* workflow fills it every weekday:
+  - `scripts/fetch_gave_regime.py` adds a row for each completed month and fetches the 2-year and 10-year US yields and core inflation from FRED (series GS2, GS10, CPILFESL), and the gold and TLT month-end closes from Yahoo Finance.
+  - `scripts/build_gave_regime.py` then computes the trends, readings and verdict and writes `data/gave-regime.js`.
+- **The three PMIs are yours to enter**: they have no free data feed. Each month, open `gave-regime/saisie.csv` on GitHub (pencil icon), type the three values in the new row (`pmi_ism_us`, `pmi_zone_euro`, `pmi_chine`) and commit. The page shows a banner naming the figures it is still waiting for.
+- The fetch only writes into empty cells of the last six months. A figure already in the file is never changed, so you can correct any value by hand; empty a cell to have it fetched again. Core inflation appears around the 10th–15th of the following month.
+- Other files in the folder: `historique_or_tlt.csv` (gold and TLT before November 2024, for the 7-year average), `parametres.json` (thresholds of the rules), `mode_emploi.json` (the explanatory texts at the bottom of the page). Editing any of them rebuilds the page.
+- To run both steps locally:
+
+```powershell
+python scripts/fetch_gave_regime.py
+```
 
 ```powershell
 python scripts/build_gave_regime.py
 ```
 
-- The script must stay in step with the workbook: if you change a formula in the *Tableau de bord* sheet, change the script too. Thresholds in the *Paramètres* sheet are read from the workbook and need no code change.
-- `Regime change dashboard.xlsx` is the English copy of the workbook. The site doesn't use it.
-- The Word file in that folder is the text of the article and is git-ignored: it is copyrighted, so keep it out of the public repo.
+- History: until 2 December 2026 the figures were typed into an Excel workbook. The CSV files are an export of it, and the rules in the build script are its formulas, checked value for value. The two workbooks and the Word file with the article text stay in the folder locally but are git-ignored (the article is copyrighted; the workbooks would only go stale).
 
 ## Password
 

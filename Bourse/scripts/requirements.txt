@@ -1,4 +1,3 @@
 yfinance==1.8.0
 pandas==3.0.2
 certifi
-openpyxl==3.1.5

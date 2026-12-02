@@ -1,0 +1,38 @@
+[
+  {
+    "cle": "pmi",
+    "libelle": "Seuil PMI expansion / contraction",
+    "valeur": 50,
+    "origine": "Au-dessus = expansion, en dessous = contraction (document, signal 2)"
+  },
+  {
+    "cle": "infl_hi",
+    "libelle": "Inflation sous-jacente : seuil haut (%)",
+    "valeur": 3,
+    "origine": "Au-delà, durcissement monétaire probable (document, signal 3)"
+  },
+  {
+    "cle": "infl_lo",
+    "libelle": "Inflation sous-jacente : seuil bas de la zone de pause (%)",
+    "valeur": 2.5,
+    "origine": "Zone 2,5–3 % = pause / détente des banques centrales"
+  },
+  {
+    "cle": "need",
+    "libelle": "Nombre de signaux devant basculer dans le même sens",
+    "valeur": 3,
+    "origine": "« Trois des quatre signaux » (document)"
+  },
+  {
+    "cle": "min_avg",
+    "libelle": "Nombre minimal de mois pour calculer une moyenne 12 mois",
+    "valeur": 3,
+    "origine": "Évite une moyenne sur 1–2 points en début d'historique"
+  },
+  {
+    "cle": "confirm",
+    "libelle": "Mois consécutifs pour une confirmation",
+    "valeur": 2,
+    "origine": "« Pendant deux à trois mois consécutifs » (document)"
+  }
+]

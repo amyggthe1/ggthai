@@ -60,8 +60,8 @@ documentation is `Bourse/README.md`.
   `Bourse/gave-regime/` are git-ignored and must stay local.
 - Its home page has three tabs: Portfolios, **Gave metrics**
   (`Bourse/gave-metrics/`, refreshed by hand each month) and **Régime Gave**
-  (`Bourse/gave-regime/`, in French, rebuilt by the workflow from the Excel
-  workbook in that folder).
+  (`Bourse/gave-regime/`, in French, filled and rebuilt by the workflow from
+  `saisie.csv` in that folder; only the three PMIs are entered by hand).
 
 `glyph_project/` and `graphie/` are excluded by `.gitignore`. **Only `kie/`
 should reach the web host** — see "Publishing" below for why the root

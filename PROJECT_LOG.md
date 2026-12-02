@@ -128,8 +128,17 @@ Contents: read and write).
 - `Bourse/gave-regime/` — new French page for Charles Gave's four regime-change
   signals. `Bourse/scripts/build_gave_regime.py` reads the typed-in figures of
   the French workbook and recomputes the rest; checked against the 900 values
-  Excel had saved, no difference. The workflow rebuilds it when an `.xlsx` in
-  that folder is pushed (non-blocking step).
+  Excel had saved, no difference. The workflow rebuilds it (non-blocking step).
+- Later the same day the Excel workbook was retired: its typed-in figures were
+  exported to `Bourse/gave-regime/saisie.csv` (+ `historique_or_tlt.csv`,
+  `parametres.json`, `mode_emploi.json`) and the build script reads those; output
+  identical to the workbook-based build. New `Bourse/scripts/fetch_gave_regime.py`
+  fills the CSV each weekday from FRED (GS2, GS10, CPILFESL) and Yahoo (GC=F,
+  TLT), empty cells only. Back-test: 118 of the 119 figures already entered
+  match the sources exactly; the exception is Oct 2026 inflation, entered by
+  hand because the source has none. **The three PMIs stay manual.**
+- A "Frise des signaux" (one row per signal, one cell per month) was added to
+  the page. A left-hand menu was tried and reverted.
 - Chart.js moved to `Bourse/assets/lib/`, shared by both pages.
 - The Word file with the article text is git-ignored (copyright).
 
