@@ -1,6 +1,6 @@
 # GARP Quotient watchlist
 
-_Generated 2026-12-02 04:29 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
+_Generated 2026-12-02 04:57 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
 
 ## DX Watchlist
 
@@ -46,7 +46,7 @@ _Generated 2026-12-02 04:29 UTC by `scripts/update_data.py`. Do not edit by hand
 | VRT | Vertiv Holdings Co | 5.95 | 27.7% | 0.215 | 4 Extremely promising | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 61.2%. Check the latest filings and set growth_override. | 2026-12-02 |
 | ALAB | Astera Labs, Inc. | 25.42 | 115.1% | 0.221 | 4 Extremely promising | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 153.7%. Check the latest filings and set growth_override. Consensus implies deceleration: next-FY growth 69.5% vs TTM 115.1%. Forward P/S 11.51 far below trailing 25.42: consensus assumes a lot. | 2026-12-02 |
 | TSM | Taiwan Semiconductor Manufacturing Company Limited | 12.52 | 40.2% | 0.312 | 3 Great | TTM growth 40.2% is >1.5x the 3-yr CAGR (18.9%): possible one-year spike. | 2026-12-02 |
-| ATEYY | Advantest Corporation | 14.49 | 44.8% | 0.324 | 3 Great | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 81.7%. Check the latest filings and set growth_override. TTM growth 44.7% is >1.5x the 3-yr CAGR (26.3%): possible one-year spike. Forward P/S 8.29 far below trailing 14.49: consensus assumes a lot. | 2026-12-02 |
+| ATEYY | Advantest Corporation | 14.47 | 44.8% | 0.323 | 3 Great | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 81.7%. Check the latest filings and set growth_override. TTM growth 44.7% is >1.5x the 3-yr CAGR (26.3%): possible one-year spike. Forward P/S 8.28 far below trailing 14.47: consensus assumes a lot. | 2026-12-02 |
 | ZS | Zscaler, Inc. | 12.62 | 25.4% | 0.497 | 3 Great | Consensus implies deceleration: next-FY growth 16.5% vs TTM 25.4%. | 2026-12-02 |
 | MIR | Mirion Technologies, Inc. | 4.28 | 7.5% | 0.570 | 2 Good | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 24.5%. Check the latest filings and set growth_override. | 2026-12-02 |
 | ROK | Rockwell Automation, Inc. | 4.98 | 7.8% | 0.642 | 2 Good |  | 2026-12-02 |
