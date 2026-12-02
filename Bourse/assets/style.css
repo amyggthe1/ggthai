@@ -307,21 +307,6 @@ table.fund td:first-child { color: var(--ink-2); }
 .limits ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 13.5px; }
 footer { color: var(--muted); font-size: 12.5px; padding-bottom: 32px; }
 
-/* Left-hand section menu (home, Gave metrics, Régime Gave): Portfolios / Gave metrics / Régime Gave,
-   stacked top to bottom. The menu is the first child of <main class="with-side">; everything else
-   in <main> goes in the second column. On a narrow screen it becomes a row above the content. */
-main.with-side { display: grid; grid-template-columns: 170px minmax(0, 1fr); column-gap: 20px; align-items: start; }
-main.with-side > * { grid-column: 2; }
-main.with-side > .side-nav { grid-column: 1; grid-row: 1 / span 40; position: sticky; top: 16px; display: flex; flex-direction: column; gap: 6px; }
-.side-nav a { display: block; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface);
-  color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: 14px; }
-.side-nav a:hover { color: var(--accent); border-color: var(--accent); }
-.side-nav a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-@media (max-width: 860px) {
-  main.with-side { display: block; }
-  main.with-side > .side-nav { position: static; flex-direction: row; flex-wrap: wrap; margin-bottom: 14px; }
-}
-
 /* Gave metrics page (gave-metrics/) */
 .gm-title { font-size: 18px; margin: 0 0 4px; }
 .gm .sub { max-width: none; font-size: 14px; margin-bottom: 8px; }
