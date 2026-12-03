@@ -1,5 +1,5 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-02 04:57 UTC",
+ "generated_at": "2026-12-03 21:43 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -7,8 +7,8 @@ window.GARP_INDEX = {
    "count": 20,
    "tiers": {
     "4": 9,
-    "3": 7,
-    "2": 3,
+    "3": 6,
+    "2": 4,
     "1": 1
    },
    "not_scorable": 0,
@@ -16,8 +16,8 @@ window.GARP_INDEX = {
     "BZAI",
     "CRDO",
     "INOD",
-    "TEM",
-    "KRKNF"
+    "KRKNF",
+    "TEM"
    ]
   },
   {
@@ -26,16 +26,16 @@ window.GARP_INDEX = {
    "count": 19,
    "tiers": {
     "4": 4,
-    "3": 3,
-    "2": 5,
+    "3": 2,
+    "2": 6,
     "1": 4
    },
    "not_scorable": 3,
    "top": [
     "MU",
     "LITE",
-    "VRT",
     "ALAB",
+    "VRT",
     "TSM"
    ]
   }
