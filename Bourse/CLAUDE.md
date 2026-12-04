@@ -69,6 +69,7 @@ End with a brief, non-advisory read, source links, and a short "not financial ad
 - Its right-hand panel shows diluted EPS, dividends per share, operating cash flow, free cash flow and free cash flow per share by fiscal year (up to 10 years, plus TTM).
 - Below it, "About the company" describes the business (Yahoo Finance business summary; Twelve Data profile for tickers outside the portfolios).
 - It is on each stock page of the dashboard, computed by `scripts/update_data.py`.
+- The regression channel tool (`channel.html`) charts any ticker. Sources, in order: watchlist data; then Yahoo Finance via `data/lookup/<SYMBOL>.json` (written by `scripts/lookup.py` in the Lookup workflow, requested from the page through `config/lookups.json`); then Twelve Data with the viewer's own key when Yahoo isn't available.
 
 ## Watchlist
 

@@ -50,15 +50,18 @@ On each stock page: weekly closes on a log scale (split-adjusted, dividends not 
 
 **Right-hand panel:** diluted EPS, dividends per share (by ex-date), operating cash flow, free cash flow and **FCF per share**, by fiscal year plus TTM. FCF per share is free cash flow ÷ diluted average shares of the same year (TTM: TTM FCF ÷ the latest quarter's diluted shares), per listed unit (per ADR for ADRs, like Yahoo's EPS). If the statements' share count differs by more than 25% from market cap ÷ price, as with several share classes (e.g. SYM), the share counts are rescaled to the market-cap basis and the panel says so. The graph's own readings (trend growth, 1σ, distance from the line) sit on one line under the graph.
 - Watchlist names: Yahoo covers the last ~4 years. SEC filings add older years for US filers, up to 10, but only when SEC agrees with Yahoo on the years both cover; it doesn't after a SPAC merger, or for EPS based on a pre-IPO share count. Old SEC EPS is restated for later stock splits.
-- Other tickers: Twelve Data, cached for a week in the browser. The free plan may not include the income statement and cash flow; the panel then says so.
+- Other tickers: from the Yahoo look-up when there is one (same as watchlist names). Otherwise Twelve Data, cached for a week in the browser. The free plan may not include the income statement and cash flow; the panel then says so.
 
 **About the company:** under the graph, a description of the company's business, with headquarters, employee count and website. Portfolio stocks use Yahoo Finance's business summary, saved by the update script. Other tickers use Twelve Data's company profile, cached for a month in the browser. Long descriptions start folded, with *Show more*.
 
 **Any ticker:** the "📈 Regression channel" button (top right of every page) opens `channel.html`. Type a ticker and press *Show graph*.
 - Watchlist names use the precomputed data, which is based on daily closes.
-- Any other ticker is fetched live from [Twelve Data](https://twelvedata.com/pricing): weekly closes, split-adjusted, without dividends. The graph is computed in the browser and matches the Python figures within about 1%.
-- That needs a free Twelve Data API key. Paste it once under "Twelve Data API key" on that page. It is stored only in that browser and never in the repository.
-- The free plan mainly covers US-listed stocks.
+- **Any other ticker: Yahoo Finance when it's available, otherwise Twelve Data.**
+  1. **Already looked up:** `data/lookup/<SYMBOL>.json` exists, so the graph opens at once, from Yahoo, identical to a watchlist page (same code, plus SEC years for US filers). After 7 days the page suggests *Refresh from Yahoo*.
+  2. **Not looked up yet:** the page asks for the site password, once per visit, and adds the symbol to `config/lookups.json` on GitHub, using the saved GitHub token (set up once under **＋ Add stock** on a portfolio page). That commit starts the **Lookup** workflow (`.github/workflows/lookup.yml` → `scripts/lookup.py`), which writes `data/lookup/<SYMBOL>.json` in about 1–2 minutes. The page waits for it and draws the graph. From then on, the ticker opens instantly for everyone. With a Twelve Data key saved, the Twelve Data graph shows meanwhile and is replaced when the Yahoo data arrives.
+  3. **Yahoo not available:** Yahoo has no data for the symbol, the listing has no Yahoo equivalent, saving isn't set up, the password is cancelled, or there's no result after 4 minutes. The page then uses [Twelve Data](https://twelvedata.com/pricing) live (weekly closes, split-adjusted, computed in the browser, within about 1% of the Python figures) and says why Yahoo wasn't used.
+- A Twelve Data key is free. Paste it once under "Twelve Data API key" on that page. It is stored only in that browser and never in the repository. The free plan mainly covers US-listed stocks.
+- Looked-up tickers are stored in the public repository, like the watchlist. To look one up by hand: `python scripts/lookup.py MSFT MC.PA`, or **Actions → Lookup → Run workflow**.
 
 For a stock quoted on a secondary listing with a short history, set `"chart_symbol"` in `config/portfolios/<portfolio>.json` to the home listing (KRKNF uses `PNG.V`).
 

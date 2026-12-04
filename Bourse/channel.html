@@ -33,9 +33,9 @@
       </div>
       <button type="submit">Show graph</button>
     </form>
-    <p class="muted small" id="lookup-help">Type a ticker or part of a company name and pick a suggestion. Watchlist names use the data from the last update. Any other stock is fetched live from Twelve Data (free API key needed, see below).</p>
+    <p class="muted small" id="lookup-help">Type a ticker or part of a company name and pick a suggestion. Watchlist names use the data from the last update. Any other stock uses Yahoo Finance data when it's available: the first time, GitHub fetches it in about 2 minutes (asks the site password), then it opens instantly. Otherwise it comes from Twelve Data (free API key, see below).</p>
     <details id="keybox" class="keybox">
-      <summary class="small">Twelve Data API key <span id="key-state" class="muted"></span></summary>
+      <summary class="small">Twelve Data API key: used when Yahoo isn't available, and while Yahoo data is on its way <span id="key-state" class="muted"></span></summary>
       <div class="keyrow">
         <input id="key" type="password" placeholder="Paste your API key" autocomplete="off" spellcheck="false">
         <button type="button" id="key-save">Save</button>
@@ -50,11 +50,11 @@
 </main>
 
 <footer>
-  Prices: precomputed from Yahoo Finance for watchlist names, Twelve Data for other tickers (weekly closes, split-adjusted, without dividends). Data may be delayed or wrong. Not financial advice.
+  Prices: Yahoo Finance (watchlist names and looked-up tickers, daily closes), else Twelve Data (weekly closes, split-adjusted). Data may be delayed or wrong. Not financial advice.
 </footer>
 
 <div id="tip" class="tip" role="tooltip" hidden></div>
 <script src="assets/password.js" onerror="void 0"></script>
-<script src="assets/gate.js" data-title="Regression channel" data-scripts="data/portfolios.js data/{all}.js assets/common.js assets/search.js assets/channel.js assets/channel-page.js"></script>
+<script src="assets/gate.js" data-title="Regression channel" data-scripts="data/portfolios.js data/{all}.js assets/common.js assets/search.js assets/channel.js assets/github-token.js assets/vault.js assets/channel-page.js"></script>
 </body>
 </html>
