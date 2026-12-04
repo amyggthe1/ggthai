@@ -1,3 +1,4 @@
+// NOT DISPLAYED since 4 Dec 2026 (replaced by the custom N-year card) — data kept for history.
 // ---------- daily panel: one month, 22 trading sessions, 12 Oct – 10 Nov 2026 ----------
 // Refreshed 11 Nov 2026 — rebuilt to the last complete session (Tue 10 Nov). The 11 Nov rows
 // on the gold/WTI tables were live/unfinished and are deliberately excluded.
@@ -280,12 +281,57 @@ function daily(cid, sid, labels, sp, div, gold, oil, tag){
   ]);
 }
 
+// ---------- custom panel: N years, chosen on the page ----------
+// Added 4 Dec 2026, in place of the 1-month daily card. Same chart as the fixed annual panels,
+// over the last N years of ANN (N+1 rows, like "7 years — 2019 to 2026"). N comes from the number
+// box / slider on the card and is remembered in the browser. Nothing to edit on a refresh: the
+// heading, caption and the slider's maximum all follow ANN.
+const CUSTOM_DEFAULT = 10, CUSTOM_LOG_AT = 40, CUSTOM_KEY = 'gaveMetricsYears';
+let customYears = null, customWired = false;
+const clampYears = n => Math.min(ANN.length - 1, Math.max(1, Math.round(n) || CUSTOM_DEFAULT));
+
+function setCustomYears(v){
+  customYears = clampYears(+v);
+  try { localStorage.setItem(CUSTOM_KEY, customYears); } catch (e) {}
+  custom();
+}
+
+function custom(){
+  const el = id => document.getElementById(id);
+  if (customYears == null) {
+    let saved = 0;
+    try { saved = +localStorage.getItem(CUSTOM_KEY); } catch (e) {}
+    customYears = clampYears(saved);
+  }
+  const n = customYears, rows = ANN.slice(-(n + 1)), log = n >= CUSTOM_LOG_AT;
+  const from = rows[0][0], to = rows[rows.length - 1][0];
+
+  const old = typeof Chart.getChart === 'function' && Chart.getChart(el('cC'));
+  if (old) old.destroy();
+  annual('cC', 'sC', rows, n + ' yr', log);
+
+  el('hC').innerHTML = n + (n === 1 ? ' year' : ' years') + ' &mdash; ' + from + ' to ' + to;
+  el('csC').innerHTML = 'Annual &middot; indexed to 100 at year-end ' + from +
+    (log ? ' &middot; log scale (used from ' + CUSTOM_LOG_AT + ' years up)' : '');
+
+  const num = el('nC'), rng = el('rC');
+  [num, rng].forEach(i => { if (i) { i.max = ANN.length - 1; i.value = n; } });
+  if (!customWired && num && typeof num.addEventListener === 'function') {
+    customWired = true;
+    num.addEventListener('change', () => setCustomYears(num.value));
+    rng.addEventListener('input',  () => setCustomYears(rng.value));
+  }
+}
+
 // ================= build =================
 // Wrapped in buildAll() on 2 Dec 2026 so the Bourse page can redraw the panels when the
 // light/dark theme changes. The calls themselves are unchanged.
 function buildAll(){
 ma30('cMA','sMA','hMA','csMA', ANN, MA_WIN, MA_YEARS);
-daily('cD','sD', D_labels, D_sp, D_div, D_gold, D_oil, '1 mo');
+// 4 Dec 2026: the 1-month daily card was replaced by the custom N-year card. daily() and the
+// D_* arrays are kept above, unused; to bring the daily card back, restore its markup and this call:
+// daily('cD','sD', D_labels, D_sp, D_div, D_gold, D_oil, '1 mo');
+custom();
 monthly('c18','s18', M18_labels, M18_sp, M18_div, M18_gold, M18_oil, '18 mo');
 annual('c7','s7',   ANN.filter(r=>r[0]>=2019), '7 yr',  false);
 annual('c15','s15', ANN.filter(r=>r[0]>=2011), '15 yr', false);

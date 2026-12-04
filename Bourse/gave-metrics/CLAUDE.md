@@ -31,8 +31,8 @@ In dark mode the "black" oil line is drawn in the page's text colour so it stays
 
 ## Panels
 
-Seven, in this order: **30 years** (annual, 7-year moving average), **1 month** (daily),
-**18 months** (monthly), then **7 / 15 / 25 / 50 years** (annual). Each rebases its lines
+Seven, in this order: **30 years** (annual, 7-year moving average), **custom window** (annual,
+N years chosen on the page), **18 months** (monthly), then **7 / 15 / 25 / 50 years** (annual). Each rebases its lines
 to 100 at the start of its own window. Gold bars on the right axis are grams of gold per
 dividend. The 50-year panel uses a log scale.
 
@@ -68,6 +68,26 @@ January — rolls it forward on its own, heading and caption included. Leave it 
 - It inherits `ANN`'s caveats: 2025 gold (~$4,800) is approximate and 2026 is a part-year
   figure. The 7-year window damps their pull on the last two points but does not remove it.
   The dividend placeholder does not matter here — this panel carries no dividend bars.
+
+### The custom-window panel (second) — no monthly maintenance
+
+Added 4 Dec 2026 at Antoine's request, **in place of the 1-month daily card**. The card has a
+number box and a slider (`nC`, `rC`) for the number of years, 1 to `ANN.length - 1` (50 today).
+`custom()` in `metrics.js` draws the last N+1 rows of `ANN` with the same `annual()` function as
+the fixed panels, and writes the heading (`hC`) and caption (`csC`) itself.
+
+- Default 10 years (`CUSTOM_DEFAULT`); the choice is kept in the browser's `localStorage`
+  under `gaveMetricsYears`.
+- Log scale from 40 years up (`CUSTOM_LOG_AT`), linear below.
+- Nothing to edit on a refresh, January included: it follows `ANN`.
+
+### The 1-month daily panel — retired 4 Dec 2026
+
+No longer on the page. `daily()` and the `D_*` arrays are still in `metrics.js`, unused, with the
+12 Oct – 10 Nov 2026 data. **Skip step a0 of the refresh procedure** and every mention of the
+daily panel in the stamp and note, unless the card is brought back (restore its markup in
+`index.html` and the commented `daily(...)` call in `buildAll()`). The notes below are kept for
+that case.
 
 The 1-month panel runs on **trading sessions**, not calendar days: weekends are skipped
 outright rather than plotted, so the lines stay unbroken. It holds ~22 points — a calendar
@@ -185,7 +205,8 @@ Search the web for each; do not rely on model knowledge, these change constantly
 
 ### 2. Edit `metrics.js` (data) and `index.html` (headings, stamp, note)
 
-**a0) The 1-month daily panel.** Five arrays at the very top of `metrics.js`:
+**a0) The 1-month daily panel — RETIRED 4 Dec 2026, skip this step** (see "Panels").
+Kept for reference: five arrays at the very top of `metrics.js`:
 `D_labels`, `D_sp`, `D_div`, `D_gold`, `D_oil`. This panel is **rebuilt, not rolled** —
 pull the last month of trading sessions ending on the last complete close and replace all
 five arrays outright. Rules:
@@ -247,7 +268,7 @@ for(const k in charts){const d=charts[k],n=d.data.labels.length;
 for(const k in stat) console.log(k,stat[k]);
 ```
 
-Expect 7 panels: `cMA` (30), `cD` (n≈22, whatever the month holds), `c18` (18), `c7` (8),
+Expect 7 panels: `cMA` (30), `cC` (11 = the default 10 years; the stub has no saved choice), `c18` (18), `c7` (8),
 `c15` (16), `c25` (26), `c50` (51) — the annual counts each grow by one in January, but
 `cMA` stays at 30 because it is a rolling 30-year window. No `MISMATCH`, no `NaN!`.
 The stub also prints `hMA` and `csMA`, the moving-average panel's generated heading and
