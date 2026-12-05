@@ -42,13 +42,13 @@ window.GAVE_REGIME = {
   ]
  ],
  "summary": {
-  "m": "2026-10",
+  "m": "2026-11",
   "orient": "Aucune",
   "consec": 0,
   "verdict": "Pas de bascule commune : ne rien changer",
   "signals": [
    {
-    "trend": "Mixte",
+    "trend": "Baisse",
     "lect": "Normale (non inversée)"
    },
    {
@@ -56,8 +56,8 @@ window.GAVE_REGIME = {
     "lect": "Expansion (≥ 50)"
    },
    {
-    "trend": "Hausse",
-    "lect": "> 3 % : durcissement, défavorable aux obligations"
+    "trend": "en attente",
+    "lect": "Donnée du mois pas encore publiée : à saisir au prochain relevé"
    },
    {
     "trend": "Baisse",
@@ -65,7 +65,7 @@ window.GAVE_REGIME = {
    }
   ]
  },
- "last": 23,
+ "last": 24,
  "months": [
   {
    "m": "2024-11",
@@ -1200,9 +1200,9 @@ window.GAVE_REGIME = {
    "releve": "2026-12-05",
    "t2": 4.68,
    "t10": 4.97,
-   "ism": null,
-   "ez": null,
-   "cn": null,
+   "ism": 55.4,
+   "ez": 53.0,
+   "cn": 49.4,
    "gold": 3665.8,
    "tlt": 81.51,
    "note": null,
@@ -1214,11 +1214,11 @@ window.GAVE_REGIME = {
     "lect": "Normale (non inversée)"
    },
    "s2": {
-    "v": null,
-    "d": null,
-    "avg": null,
-    "trend": null,
-    "lect": null
+    "v": 52.6,
+    "d": 0.1,
+    "avg": 51.291667,
+    "trend": "Hausse",
+    "lect": "Expansion (≥ 50)"
    },
    "s3": {
     "v": null,
@@ -1235,12 +1235,12 @@ window.GAVE_REGIME = {
     "ma7": 25.591001,
     "lect": "Au-dessus de la MM 7 ans : l'or prime sur les obligations"
    },
-   "dispo": 2,
-   "up": 0,
+   "dispo": 3,
+   "up": 1,
    "down": 2,
-   "orient": null,
-   "consec": null,
-   "verdict": null
+   "orient": "Aucune",
+   "consec": 0,
+   "verdict": "Pas de bascule commune : ne rien changer"
   }
  ],
  "ratio_hist": [
