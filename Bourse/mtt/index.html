@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="mtt.css">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+</head>
+<body class="locked">
+<!-- MTT metrics: charts and tables redrawn from a "Le Podcast de la Bourse" video (10:27-10:58 and
+     34:45-41:50). The numbers are in mtt-data.js, the chart code in mtt.js. See README.md. -->
+<header class="top">
+  <div class="brand">
+    <a class="home" href="../index.html" title="Home" aria-label="Home"><img src="../assets/img/home.png" alt="" width="44" height="44"></a>
+    <div>
+      <h1>MTT metrics</h1>
+      <nav class="pf-tabs" aria-label="Sections">
+        <a href="../index.html">Portfolios</a>
+        <a href="../gave-metrics/index.html">Gave metrics</a>
+        <a href="../gave-regime/index.html">R&eacute;gime Gave</a>
+        <a class="on" href="index.html">MTT metrics</a>
+      </nav>
+    </div>
+  </div>
+  <div class="meta">
+    <div id="clocks" class="clocks" aria-label="Time in New York and Paris"></div>
+    <a class="topbtn" href="../channel.html" title="Regression channel graph for any ticker">&#128200; Regression channel</a>
+    <button id="theme" type="button" aria-label="Toggle dark mode">&#9680;</button>
+  </div>
+</header>
+
+<main class="gm mtt">
+  <h2 class="gm-title">Year-end seasonality, tech valuations and positioning, and the mid-term election year</h2>
+  <p class="sub">Thirteen charts and tables shown in the video, redrawn here. The lines are traced from the video frames, so read them as close approximations of the originals; the tables and bar labels are copied as printed.</p>
+  <div class="stamp">Video of early December 2026 &middot; sources dated 18 Nov to 2 Dec 2026</div>
+
+  <h3 class="mtt-h">Seasonality &mdash; average path of the year</h3>
+  <div class="mtt-3">
+    <div class="card"><h2>Nasdaq</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cNas" height="230"></canvas></div>
+    <div class="card"><h2>Dax</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cDax" height="230"></canvas></div>
+    <div class="card"><h2>CAC 40</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cCac" height="230"></canvas></div>
+  </div>
+
+  <h3 class="mtt-h">Tech: valuation, breadth and positioning</h3>
+  <div class="card"><h2>US tech stock valuations hit lowest since pandemic</h2><p class="cs">S&amp;P 500 Info Tech Index price-earnings ratio, based on earnings estimates for the next 12 months &middot; Bloomberg</p><canvas id="cPE" height="140"></canvas></div>
+  <div class="card"><h2>$S5FD &mdash; S&amp;P 500 stocks above their 5-day average</h2><p class="cs">Percent, daily, log scale &middot; last value 10.33 &middot; Barchart</p><canvas id="cBr" height="140"></canvas></div>
+  <div class="card"><h2>FMS investors slash tech allocation by most since Jun'06</h2><p class="cs">Net % overweight tech, month-on-month change in percentage points &middot; BofA Global Fund Manager Survey</p><canvas id="cFms" height="140"></canvas></div>
+
+  <h3 class="mtt-h">What history says after this kind of autumn</h3>
+  <div class="card"><h2>First close below the 200-day after a long run</h2><p class="cs">S&amp;P 500 forward returns after 150+ days above the 200-day (1950 &ndash; current)</p>
+    <div class="table-wrap"><table class="grid mtt-t" id="t200"></table></div>
+    <p class="cs mtt-src">Signal = first close below the 200-day SMA after consecutive closes above. Max drawdown = lowest close in the next 3/6/12 months vs. the signal; capped at 0%. Source: Carson Investment Research, Yahoo Finance, 18 Nov 2026 (@ryandetrick).</p></div>
+  <div class="card"><h2>December has been higher every time after a down September, October and November</h2><p class="cs">S&amp;P 500 monthly price returns when September, October and November were all down (since 1950)</p>
+    <div class="table-wrap"><table class="grid mtt-t" id="tDec"></table></div>
+    <p class="cs mtt-src">Source: Carson Investment Research, Yahoo Finance, 30 Nov 2026 (@ryandetrick).</p></div>
+
+  <div class="two">
+    <div class="card"><h2>The Nasdaq 100 typically gains the most from Santa Claus rallies</h2><p class="cs">Average total return by index for Santa Claus rallies, 2000 to 2025 &middot; Arbor Data Science, Bloomberg</p><canvas id="cSanta" height="230"></canvas></div>
+    <div class="card"><h2>Median 2-week S&amp;P 500 returns since 1950</h2><p class="cs">Half-months sorted from best to worst; first half of December in red &middot; Goldman Sachs</p><canvas id="cGs" height="230"></canvas></div>
+  </div>
+
+  <h3 class="mtt-h">The mid-term election year</h3>
+  <div class="card"><h2>US equities have typically traded sideways ahead of midterm elections</h2><p class="cs">S&amp;P 500 returns around midterm elections since 1974, relative to Election Day &middot; band = 10th to 90th percentile &middot; Goldman Sachs Global Investment Research</p><canvas id="cMid" height="150"></canvas></div>
+  <div class="card"><h2>S&amp;P 500 % change since the 1st and 2nd Trump inaugurations</h2><p class="cs">Both terms aligned on inauguration day; the axis carries the first term's dates &middot; Bespoke</p><canvas id="cTr" height="150"></canvas></div>
+  <div class="card"><h2>SPX annualized 1-month volatility &mdash; seasonal composite, 4-year election cycle</h2><p class="cs">Data period = 125 years (whole history) &middot; composite on the left axis, actual 2024&ndash;25 in red on the right axis &middot; 2026 boxed as in the video &middot; Nautilus Investment Research, FactSet, 21 Aug 2025</p><canvas id="cVol" height="150"></canvas></div>
+
+  <p class="note">How to read this page: every line was traced from 1080p video frames and converted back to values with the chart's own axis labels, so a point can be off by roughly the thickness of the original line (about 0.1 index point on the seasonality charts, 0.2 P/E point, 1 percentage point on the survey bars). Where the video hid part of a chart, the gap is filled from what the chart itself prints: the last $S5FD value (10.33), the 2nd-term figure in the Bespoke legend (+22.5%), and the bar labels "1H Jun" and "1H Feb", which sat under the presenter's red box and are the only two half-months left. "U.S. Treasuries" was cut off on screen after "U.S. Treas". The seasonality charts do not state which Nasdaq index or how many years they average. Not financial advice.</p>
+</main>
+
+<footer>
+  Charts redrawn from a Le Podcast de la Bourse video; original sources named on each card. Figures are approximate; cross-check before acting. Not financial advice.
+</footer>
+
+<script src="../assets/password.js" onerror="void 0"></script>
+<script src="../assets/gate.js" data-title="MTT metrics" data-scripts="../assets/common.js ../assets/lib/chart.umd.min.js mtt-data.js mtt.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* MTT metrics page. Everything else comes from ../assets/style.css (classes under .gm). */
+.mtt-h { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 22px 0 10px; }
+.mtt-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 980px) { .mtt-3 { grid-template-columns: 1fr; } }
+
+.mtt-t { font-size: 12.5px; min-width: 640px; }
+.mtt-t th, .mtt-t td { padding: 3px 8px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+.mtt-t thead th { font-weight: 600; color: var(--ink-2); vertical-align: bottom; }
+.mtt-t thead .grp { border-bottom: 1px solid var(--axis); }
+.mtt-t td.l, .mtt-t th.l { text-align: left; }
+.mtt-t tr.sec td { text-align: left; font-weight: 600; padding-top: 10px; border-bottom: 1px solid var(--axis); }
+.mtt-t tr.sum td { color: var(--ink-2); }
+.mtt-t tr.hl td { background: var(--warn-bg); color: var(--warn-ink); font-weight: 600; }
+.mtt-t td.sep, .mtt-t th.sep { border-left: 2px solid var(--axis); }
+.mtt-t .pos { color: #15803d; } .mtt-t .neg { color: #b91c1c; }
+:root[data-theme="dark"] .mtt-t .pos { color: #4ade80; } :root[data-theme="dark"] .mtt-t .neg { color: #f87171; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mtt-t .pos { color: #4ade80; } :root:not([data-theme="light"]) .mtt-t .neg { color: #f87171; } }
+.mtt .mtt-src { margin: 10px 0 0; }

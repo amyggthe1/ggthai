@@ -5,3 +5,6 @@ __pycache__/
 *.pyc
 .venv/
 .claude/settings.local.json
+
+# MTT metrics: reference frames taken from the video (third-party material), not published
+mtt/captures/
