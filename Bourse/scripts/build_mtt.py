@@ -199,6 +199,20 @@ def midterm(close, before=88, after=80):
 
 
 # --------------------------------------------------------------------------- #
+# Monthly price returns of the S&P 500 (month-end close against the previous month-end), complete
+# months only, from the first month Yahoo has (January 1928). The page counts the share of up
+# months per calendar month over the periods the reader picks. ret[i] is the month y0-m0 + i.
+# --------------------------------------------------------------------------- #
+def monthly_returns(close):
+    month_end = close.groupby([close.index.year, close.index.month]).last()
+    ret = ((month_end / month_end.shift(1) - 1) * 100).dropna()
+    last = close.index[-1]
+    ret = ret[[(y, m) < (last.year, last.month) for y, m in ret.index]]
+    (y0, m0) = ret.index[0]
+    return {"y0": int(y0), "m0": int(m0), "ret": [r(v) for v in ret]}
+
+
+# --------------------------------------------------------------------------- #
 # Group B: files kept in mtt/
 # --------------------------------------------------------------------------- #
 def read_csv_points(path, col, keep_days=None):
@@ -249,6 +263,16 @@ def check(out):
         if s:
             print("Seasonality", k, {n: round(float(np.mean([p[-1] for p in s["paths"][-n:] if p])), 2) for n in (10, 20, 30, len(s["paths"]))},
                   "video year-end:", {"NDX": ref["nasdaq"][-1], "GDAXI": ref["dax"][-1], "FCHI": ref["cac"][-1]}[k])
+    mo = out.get("monthly")
+    if mo:
+        def share(a, b):
+            res = []
+            for m in range(12):
+                v = [x for i, x in enumerate(mo["ret"]) if (mo["m0"] - 1 + i) % 12 == m and a <= mo["y0"] + (mo["m0"] - 1 + i) // 12 <= b]
+                res.append(round(100 * sum(x > 0 for x in v) / len(v)))
+            return res
+        print("Up months before 1950 computed:", share(1928, 1949), "book: [68, 45, 50, 50, 55, 64, 64, 68, 45, 59, 36, 70]")
+        print("Up months after 1950 computed: ", share(1950, 2100), "book: [61, 55, 63, 72, 59, 54, 58, 55, 46, 60, 69, 74]")
     mt = out["midterm"]
     print("Midterm end of window: median", mt["median"][-1], "average", mt["average"][-1], "p90", mt["upper"][-1], "p10", mt["lower"][-1],
           "| video:", ref["midterm"]["median"][-1], ref["midterm"]["average"][-1], ref["midterm"]["upper"][-1], ref["midterm"]["lower"][-1])
@@ -274,6 +298,7 @@ def main():
         part("t200", lambda: table_200d(sp))
         part("dec", lambda: table_december(sp))
         part("spx", lambda: spx_series(sp))
+        part("monthly", lambda: monthly_returns(sp))
         part("midterm", lambda: midterm(sp))
     seas = {}
     for name, label in (("NDX", "Nasdaq 100"), ("IXIC", "Nasdaq Composite"), ("GDAXI", "Dax"), ("FCHI", "CAC 40"), ("GSPC", "S&P 500"), ("DJI", "Dow Jones")):

@@ -25,3 +25,7 @@
 .mtt .mtt-reset { border: 1px solid var(--border); border-radius: 8px; }
 .mtt .gm-ctl select { font: inherit; padding: 4px 8px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }
 .mtt .gm-ctl input[type=date] { font: inherit; padding: 4px 8px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }
+.mtt .mtt-two { grid-template-columns: 1fr 1fr; gap: 10px 28px; margin: 4px 0 14px; align-items: end; }
+.mtt .mtt-two .mtt-rng { display: grid; gap: 6px; }
+@media (max-width: 760px) { .mtt .mtt-two { grid-template-columns: 1fr; } }
+#tUp { margin-top: 12px; }

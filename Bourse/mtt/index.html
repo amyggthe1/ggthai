@@ -51,6 +51,12 @@
     <div class="card"><h2>Nasdaq 100</h2><p class="cs" id="cNdxS"></p><canvas id="cNdx" height="230"></canvas></div>
   </div>
 
+  <div class="card"><h2>S&amp;P 500 seasonality: share of up months, two periods compared</h2><p class="cs" id="csUp"></p>
+    <div class="period mtt-two" id="upPeriods"></div>
+    <canvas id="cUp" height="130"></canvas>
+    <div class="table-wrap"><table class="grid mtt-t" id="tUp"></table></div>
+    <p class="cs mtt-src">After the figure "Saisonnalit&eacute; du S&amp;P 500 avant et apr&egrave;s 1950" (source: Valentin Aufrand). Computed here from Yahoo Finance month-end closes, which start in 1928; a month counts as up when its close is above the previous month's close. Hover a bar or a cell for the number of years.</p></div>
+
   <h3 class="mtt-h">Breadth and positioning</h3>
   <div class="card"><h2>S&amp;P 500 stocks above their 5-day average</h2><p class="cs" id="csBr"></p><canvas id="cBr" height="140"></canvas></div>
   <div class="card"><h2>Fund managers' tech allocation, monthly change</h2><p class="cs" id="csFms"></p><canvas id="cFms" height="140"></canvas></div>

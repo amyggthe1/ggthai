@@ -32,6 +32,7 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
 | Graph | Data | Computation | Original |
 |---|---|---|---|
 | Seasonality (Nasdaq Composite, Dax, CAC 40, S&P 500, Dow Jones, Nasdaq 100) | `^IXIC ^GDAXI ^FCHI ^GSPC ^DJI ^NDX` | Each complete year rebased to 100 on the last close of the previous year; plain average by calendar day over the years picked on the page (preset buttons or the two-handle slider; one point every 5 days is stored per year); current year on top | Seasonax |
+| Share of up months, two periods | `^GSPC` monthly since 1928 (`MTT.monthly`) | For each calendar month, share of years with a positive month, over two periods picked with two-handle sliders (default: before 1950 and from 1950) | Book figure, source Valentin Aufrand |
 | Stocks above their 5-day average | ~500 current S&P 500 members | Share of members closing above their own 5-day average | Barchart `$S5FD` |
 | Fund managers' tech allocation | `fms_tech.csv` | As typed | BofA FMS |
 | First close below the 200-day | `^GSPC` since 1950 | First close under the 200-day average after 150+ closes above; returns at 5/21/63/126/252 sessions; worst drawdown over 63/126/252 | Carson |

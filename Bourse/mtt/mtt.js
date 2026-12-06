@@ -91,10 +91,10 @@
       if (!fmt) return;
       const ctx = c.ctx; ctx.save();
       ctx.fillStyle = T.ink2; ctx.font = "11px system-ui, sans-serif"; ctx.textAlign = "center";
-      c.getDatasetMeta(0).data.forEach((b, i) => {
-        const v = c.data.datasets[0].data[i];
-        ctx.fillText(fmt(v), b.x, v >= 0 ? b.y - 5 : b.y + 13);
-      });
+      c.data.datasets.forEach((d, k) => c.getDatasetMeta(k).data.forEach((b, i) => {
+        const v = d.data[i];
+        if (v != null) ctx.fillText(fmt(v), b.x, v >= 0 ? b.y - 5 : b.y + 13);
+      }));
       ctx.restore();
     },
   });
@@ -467,9 +467,100 @@
     marks();
   }
 
+  // ---------- share of up months, two periods ----------
+  // For each calendar month, the share of years in which the S&P 500 rose, over two periods chosen
+  // with two two-handle sliders. Defaults: before 1950 and from 1950, as in the book figure.
+  const MO = D.monthly && D.monthly.ret && D.monthly.ret.length ? D.monthly : null;
+  const UP_MIN = MO ? MO.y0 : 0, UP_MAX = MO ? MO.y0 + Math.floor((MO.m0 - 1 + MO.ret.length - 1) / 12) : 0;
+  const up = { a0: UP_MIN, a1: 1949, b0: 1950, b1: UP_MAX };
+  try {
+    const sv = JSON.parse(localStorage.getItem("mttUpMonths") || "null");
+    if (sv) ["a0", "a1", "b0", "b1"].forEach((k) => { if (sv[k] >= UP_MIN && sv[k] <= UP_MAX) up[k] = sv[k]; });
+    if (up.a0 > up.a1) up.a0 = up.a1;
+    if (up.b0 > up.b1) up.b0 = up.b1;
+  } catch (e) {}
+  function upShare(y0, y1) {          // [{pct, up, n}] for the 12 months
+    const out = MONTHS.map(() => ({ up: 0, n: 0 }));
+    MO.ret.forEach((v, i) => {
+      const k = MO.m0 - 1 + i, y = MO.y0 + Math.floor(k / 12);
+      if (y < y0 || y > y1 || v == null) return;
+      const o = out[k % 12]; o.n++; if (v > 0) o.up++;
+    });
+    out.forEach((o) => { o.pct = o.n ? (100 * o.up) / o.n : null; });
+    return out;
+  }
+  function hatch(color) {
+    const c = document.createElement("canvas"); c.width = c.height = 8;
+    const x = c.getContext("2d");
+    x.strokeStyle = color; x.lineWidth = 1.6;
+    [[-2, 2, 2, -2], [0, 8, 8, 0], [6, 10, 10, 6]].forEach((l) => { x.beginPath(); x.moveTo(l[0], l[1]); x.lineTo(l[2], l[3]); x.stroke(); });
+    return x.createPattern(c, "repeat");
+  }
+  function upMonths() {
+    if (!MO || !$("cUp")) return;
+    const A = upShare(up.a0, up.a1), Bp = upShare(up.b0, up.b1);
+    const nm = (a, b) => (a === b ? String(a) : a + "–" + b);
+    const la = nm(up.a0, up.a1), lb = nm(up.b0, up.b1);
+    const best = (s) => s.reduce((m, o, i) => (o.pct != null && (m < 0 || o.pct > s[m].pct) ? i : m), -1), worst = (s) => s.reduce((m, o, i) => (o.pct != null && (m < 0 || o.pct < s[m].pct) ? i : m), -1);
+    const say = (s, l) => (best(s) < 0 ? `${l}: no complete month` : `${l}: best ${MONTHS[best(s)]} (${s[best(s)].pct.toFixed(0)}%), worst ${MONTHS[worst(s)]} (${s[worst(s)].pct.toFixed(0)}%)`);
+    set("csUp", `Share of years in which the S&amp;P 500 ended the month higher than it started (price return, complete months only) &middot; ${say(A, la)} &middot; ${say(Bp, lb)}`);
+    NOTES.cUp = [{ type: "hline", y: 50, color: T.ink2 }];   // 50% reference
+    LABELS.cUp = (v) => v.toFixed(0) + "%";
+    const prev = Chart.getChart($("cUp")); if (prev) prev.destroy();
+    new Chart($("cUp"), {
+      type: "bar",
+      data: { labels: MONTHS, datasets: [
+        { label: la, data: A.map((o) => o.pct), backgroundColor: T.ink, borderColor: T.ink, borderWidth: 1, categoryPercentage: 0.62, barPercentage: 0.92 },
+        { label: lb, data: Bp.map((o) => o.pct), backgroundColor: hatch(T.ink2), borderColor: T.ink2, borderWidth: 1, categoryPercentage: 0.62, barPercentage: 0.92 },
+      ] },
+      options: opts({
+        interaction: { mode: "index", intersect: false },
+        plugins: { legend: legend({ boxHeight: 10 }), tooltip: { callbacks: { label: (i) => { const o = (i.datasetIndex ? Bp : A)[i.dataIndex]; return `${i.dataset.label}: ${o.pct == null ? "no data" : o.pct.toFixed(0) + "% (" + o.up + " of " + o.n + " years)"}`; } } } },
+        scales: { x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, font: { size: 10 } } },
+          y: { min: 0, max: 100, ticks: { stepSize: 10, callback: (v) => v + "%" }, title: { display: true, text: "Share of up months" } } },
+      }),
+    });
+    const cell = (o) => `<td class="${o.pct == null ? "" : o.pct > 50 ? "pos" : o.pct < 50 ? "neg" : ""}" title="${o.up} of ${o.n} years">${o.pct == null ? "–" : o.pct.toFixed(0) + "%"}</td>`;
+    const yrs = (s) => Math.max(...s.map((o) => o.n));
+    $("tUp").innerHTML = `<thead><tr><th class="l">Period</th>${MONTHS.map((m) => `<th>${m.slice(0, 3)}</th>`).join("")}</tr></thead><tbody>` +
+      `<tr><td class="l">${la} (${yrs(A)} years)</td>${A.map(cell).join("")}</tr><tr><td class="l">${lb} (${yrs(Bp)} years)</td>${Bp.map(cell).join("")}</tr></tbody>`;
+  }
+  function upControls() {
+    const host = $("upPeriods");
+    if (!MO || !host) return;
+    const one = (id, title) => `<div class="mtt-rng" data-id="${id}"><div class="small">${title}: <b class="plabel"></b> <span class="muted pyears"></span></div>
+      <div class="range"><div class="rtrack"><div class="rfill"></div></div>
+        <input type="range" class="r0" min="${UP_MIN}" max="${UP_MAX}" step="1" aria-label="${title}, first year">
+        <input type="range" class="r1" min="${UP_MIN}" max="${UP_MAX}" step="1" aria-label="${title}, last year"></div>
+      <div class="rends small muted"><span>${UP_MIN}</span><span>${UP_MAX}</span></div></div>`;
+    host.innerHTML = one("a", "Period 1 (solid bars)") + one("b", "Period 2 (hatched bars)") +
+      `<div><button type="button" class="seg mtt-reset" data-reset="1">Before and after 1950</button></div>`;
+    const syncs = [];
+    host.querySelectorAll(".mtt-rng").forEach((box) => {
+      const k = box.dataset.id, r0 = box.querySelector(".r0"), r1 = box.querySelector(".r1"), fill = box.querySelector(".rfill");
+      const sync = () => {
+        const y0 = up[k + "0"], y1 = up[k + "1"], pc = (y) => ((y - UP_MIN) / Math.max(1, UP_MAX - UP_MIN)) * 100;
+        r0.value = y0; r1.value = y1;
+        r0.style.zIndex = y0 > (UP_MIN + UP_MAX) / 2 ? 2 : 1; r1.style.zIndex = 3 - r0.style.zIndex;
+        fill.style.left = pc(y0) + "%"; fill.style.width = (pc(y1) - pc(y0)) + "%";
+        box.querySelector(".plabel").textContent = y0 === y1 ? y0 : y0 + " – " + y1;
+        box.querySelector(".pyears").textContent = "(" + (y1 - y0 + 1) + " year" + (y1 > y0 ? "s" : "") + ")";
+      };
+      const apply = () => { try { localStorage.setItem("mttUpMonths", JSON.stringify(up)); } catch (e) {} sync(); upMonths(); };
+      r0.addEventListener("input", () => { up[k + "0"] = Math.min(+r0.value, up[k + "1"]); apply(); });
+      r1.addEventListener("input", () => { up[k + "1"] = Math.max(+r1.value, up[k + "0"]); apply(); });
+      syncs.push(sync); sync();
+    });
+    host.querySelector("[data-reset]").addEventListener("click", () => {
+      Object.assign(up, { a0: UP_MIN, a1: 1949, b0: 1950, b1: UP_MAX });
+      try { localStorage.setItem("mttUpMonths", JSON.stringify(up)); } catch (e) {}
+      syncs.forEach((f) => f()); upMonths();
+    });
+  }
+
   function build() {
     SEAS.forEach(([id, key]) => seasonal(id, key));
-    breadth(); fms(); midterm();
+    upMonths(); breadth(); fms(); midterm();
   }
   function rebuild() {
     document.querySelectorAll("canvas").forEach((c) => { const ch = Chart.getChart(c); if (ch) ch.destroy(); });
@@ -515,7 +606,7 @@
     r1.addEventListener("input", () => { period.y1 = Math.max(+r1.value, period.y0); period.preset = null; apply(); });
     sync();
   }
-  tableControls(); table200(); tableDec(); eventControls();
+  tableControls(); table200(); tableDec(); eventControls(); upControls();
   initTheme(rebuild);   // first: it applies the saved light/dark choice, which the chart colours are read from
   theme(); build();
 })();
