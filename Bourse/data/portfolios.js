@@ -1,5 +1,5 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-05 03:44 UTC",
+ "generated_at": "2026-12-05 15:07 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -7,8 +7,8 @@ window.GARP_INDEX = {
    "count": 20,
    "tiers": {
     "4": 9,
-    "3": 6,
-    "2": 4,
+    "3": 5,
+    "2": 5,
     "1": 1
    },
    "not_scorable": 0,
