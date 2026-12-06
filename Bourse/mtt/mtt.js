@@ -308,34 +308,6 @@
     h.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(ev, EV_DEF, { date: evDefaultDate() }); eventControls(); redraw(); });
   }
 
-  // ---------- volatility cycle ----------
-  function vol() {
-    const v = D.vol;
-    if (!v) return;
-    const kinds = ["Election year", "Post election year", "Mid election year", "Pre election year"];
-    const when = (x) => MON[Math.min(11, Math.floor((x % 1) * 12))] + " " + Math.floor(x);
-    const last = v.actual[v.actual.length - 1], year = Math.floor(last[0]);
-    const avgNow = v.composite.reduce((a, p) => (Math.abs(p[0] - last[0]) < Math.abs(a[0] - last[0]) ? p : a));
-    set("csVol", `S&amp;P 500 realized volatility over 21 sessions, annualized, in % &middot; composite = average of ${v.first_year}&ndash;${v.start - 1} by position in the 4-year cycle &middot; latest ${last[1].toFixed(1)}% against ${avgNow[1].toFixed(1)}% for this point of the cycle &middot; ${year} boxed`);
-    NOTES.cVol = [{ type: "box", under: false, x0: year, x1: year + 1, stroke: T.hl }];
-    for (let k = 1; k < 4; k++) NOTES.cVol.push({ type: "vline", x: v.start + k, color: T.grid });
-    const tk = [0, 1, 2, 3].map((k) => v.start + k + 0.5);
-    new Chart($("cVol"), {
-      type: "line",
-      data: { datasets: [
-        line(xy(v.composite), T.ink, { label: `Seasonal composite (${v.years} years)`, borderWidth: 1.8 }),
-        line(xy(v.actual), T.hl, { label: `Actual ${v.start}–${year}`, borderWidth: 1.4 }),
-      ] },
-      options: opts({
-        plugins: { legend: legend(), tooltip: tip(when, (y) => y.toFixed(1) + "%") },
-        scales: {
-          x: { type: "linear", min: v.start, max: v.start + 4, grid: { display: false }, afterBuildTicks: fixed(tk), ticks: { callback: (x) => Math.floor(x) + " · " + kinds[Math.floor(x) - v.start], autoSkip: false, maxRotation: 0 } },
-          y: { min: 0, ticks: { callback: (y) => y + "%" } },
-        },
-      }),
-    });
-  }
-
   // ---------- tables ----------
   const heat = (v, scale) => {
     if (v == null || v === 0) return "";
@@ -497,7 +469,7 @@
 
   function build() {
     SEAS.forEach(([id, key]) => seasonal(id, key));
-    breadth(); fms(); midterm(); vol();
+    breadth(); fms(); midterm();
   }
   function rebuild() {
     document.querySelectorAll("canvas").forEach((c) => { const ch = Chart.getChart(c); if (ch) ch.destroy(); });

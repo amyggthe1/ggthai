@@ -199,35 +199,6 @@ def midterm(close, before=88, after=80):
 
 
 # --------------------------------------------------------------------------- #
-# A8. Realized volatility (21 sessions, annualized, %) averaged by position in the 4-year
-# election cycle, all years available; the current cycle on top.
-# --------------------------------------------------------------------------- #
-def vol_cycle(close):
-    vol = (np.log(close).diff().rolling(21, min_periods=21).std() * np.sqrt(252) * 100).dropna()
-    last_year = vol.index[-1].year
-    start = last_year - last_year % 4                    # the election year that opens the current cycle
-    slots = 250
-    grid = np.linspace(0, 1, slots, endpoint=False)
-
-    def year_curve(y):
-        v = vol[vol.index.year == y]
-        if len(v) < 200:
-            return None
-        pos = (v.index.dayofyear.to_numpy() - 1) / 365.25
-        return np.interp(grid, pos, v.to_numpy())
-
-    composite = []
-    first_year = int(vol.index.year.min()) + 1
-    for phase in range(4):
-        curves = [c for c in (year_curve(y) for y in range(first_year, start) if y % 4 == phase) if c is not None]
-        composite += list(np.mean(curves, axis=0))
-    cur = vol[vol.index.year >= start]
-    actual = [[r(start + (d.year - start) + (d.dayofyear - 1) / 365.25, 4), r(v, 1)] for d, v in cur.items()]
-    return {"start": int(start), "first_year": first_year, "years": int(start - first_year),
-            "composite": [[r(start + k / slots, 4), r(v, 2)] for k, v in enumerate(composite)], "actual": actual}
-
-
-# --------------------------------------------------------------------------- #
 # Group B: files kept in mtt/
 # --------------------------------------------------------------------------- #
 def read_csv_points(path, col, keep_days=None):
@@ -304,7 +275,6 @@ def main():
         part("dec", lambda: table_december(sp))
         part("spx", lambda: spx_series(sp))
         part("midterm", lambda: midterm(sp))
-        part("vol", lambda: vol_cycle(sp))
     seas = {}
     for name, label in (("NDX", "Nasdaq 100"), ("IXIC", "Nasdaq Composite"), ("GDAXI", "Dax"), ("FCHI", "CAC 40"), ("GSPC", "S&P 500"), ("DJI", "Dow Jones")):
         try:
@@ -324,7 +294,7 @@ def main():
     except Exception:
         previous = {}
     # Graphs taken off the page: never carried over from an older data file.
-    removed = ("gs2w", "santa", "forward_pe", "terms")
+    removed = ("gs2w", "santa", "forward_pe", "terms", "vol")
     stale = [k for k in previous if k not in out and k not in ("generated_at", "stale") + removed]
     for k in stale:
         out[k] = previous[k]

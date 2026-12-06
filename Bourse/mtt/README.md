@@ -37,7 +37,6 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
 | First close below the 200-day | `^GSPC` since 1950 | First close under the 200-day average after 150+ closes above; returns at 5/21/63/126/252 sessions; worst drawdown over 63/126/252 | Carson |
 | December after a down Sep, Oct, Nov | `^GSPC` monthly | Years where the three months all fell | Carson |
 | Around midterm elections | `^GSPC`, midterm years since 1974 | % against the Election Day close, 88 sessions before to 80 after; median, average, 10th-90th percentile; current cycle on top | Goldman Sachs |
-| Volatility through the election cycle | `^GSPC` since 1929 | 21-session realized volatility, annualized; average by position in the 4-year cycle; current cycle on top | Nautilus |
 
 ## Settings on the page
 
@@ -61,12 +60,11 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
 | December table | identical, all-years statistics included |
 | Midterm paths | close (median +4.8% against +4.6% at the end of the window) |
 | Seasonality | same shape, not the same decimals (Seasonax's look-back and method are not published) |
-| Volatility composite | 95 years of S&P 500 instead of Nautilus's 125-year series |
 
 Known limit: breadth history uses today's members (past months ignore index changes).
 
 Removed from the page on 6 Dec 2026, at the owner's request: tech forward P/E, Santa Claus rally by index, median
-half-month returns, S&P 500 since the Trump inaugurations. Their code and data were taken out of the scripts; `tools/traced.json` still holds the traced originals.
+half-month returns, S&P 500 since the Trump inaugurations, 1-month volatility. Their code and data were taken out of the scripts; `tools/traced.json` still holds the traced originals.
 
 ## Files
 
