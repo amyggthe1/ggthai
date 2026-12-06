@@ -36,47 +36,53 @@
 
 <main class="gm mtt">
   <h2 class="gm-title">Year-end seasonality, tech valuations and positioning, and the mid-term election year</h2>
-  <p class="sub">Thirteen charts and tables shown in the video, redrawn here. The lines are traced from the video frames, so read them as close approximations of the originals; the tables and bar labels are copied as printed.</p>
-  <div class="stamp">Video of early December 2026 &middot; sources dated 18 Nov to 2 Dec 2026</div>
+  <p class="sub">The graphs of a Le Podcast de la Bourse video, rebuilt from their underlying data and recomputed on every data refresh (weekdays, after the US close). Orange lines show where the current year or cycle stands.</p>
+  <div class="stamp" id="stamp"></div>
 
   <h3 class="mtt-h">Seasonality &mdash; average path of the year</h3>
+  <div class="card period mtt-period" id="seasPeriod"></div>
+  <p class="muted small mtt-src">Index, 100 at the previous year-end &middot; teal = average of the selected years, orange = this year &middot; each index uses the selected years it has</p>
   <div class="mtt-3">
-    <div class="card"><h2>Nasdaq</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cNas" height="230"></canvas></div>
-    <div class="card"><h2>Dax</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cDax" height="230"></canvas></div>
-    <div class="card"><h2>CAC 40</h2><p class="cs">Index, 100 on 1 January &middot; Seasonax</p><canvas id="cCac" height="230"></canvas></div>
+    <div class="card"><h2>Nasdaq Composite</h2><p class="cs" id="cNasS"></p><canvas id="cNas" height="230"></canvas></div>
+    <div class="card"><h2>Dax</h2><p class="cs" id="cDaxS"></p><canvas id="cDax" height="230"></canvas></div>
+    <div class="card"><h2>CAC 40</h2><p class="cs" id="cCacS"></p><canvas id="cCac" height="230"></canvas></div>
+    <div class="card"><h2>S&amp;P 500</h2><p class="cs" id="cSpxS"></p><canvas id="cSpx" height="230"></canvas></div>
+    <div class="card"><h2>Dow Jones</h2><p class="cs" id="cDowS"></p><canvas id="cDow" height="230"></canvas></div>
+    <div class="card"><h2>Nasdaq 100</h2><p class="cs" id="cNdxS"></p><canvas id="cNdx" height="230"></canvas></div>
   </div>
 
   <h3 class="mtt-h">Tech: valuation, breadth and positioning</h3>
-  <div class="card"><h2>US tech stock valuations hit lowest since pandemic</h2><p class="cs">S&amp;P 500 Info Tech Index price-earnings ratio, based on earnings estimates for the next 12 months &middot; Bloomberg</p><canvas id="cPE" height="140"></canvas></div>
-  <div class="card"><h2>$S5FD &mdash; S&amp;P 500 stocks above their 5-day average</h2><p class="cs">Percent, daily, log scale &middot; last value 10.33 &middot; Barchart</p><canvas id="cBr" height="140"></canvas></div>
-  <div class="card"><h2>FMS investors slash tech allocation by most since Jun'06</h2><p class="cs">Net % overweight tech, month-on-month change in percentage points &middot; BofA Global Fund Manager Survey</p><canvas id="cFms" height="140"></canvas></div>
+  <div class="card"><h2>US tech forward price-earnings ratio</h2><p class="cs" id="csPE">S&amp;P 500 Info Tech Index price-earnings ratio, based on earnings estimates for the next 12 months</p><canvas id="cPE" height="140"></canvas></div>
+  <div class="card"><h2>S&amp;P 500 stocks above their 5-day average</h2><p class="cs" id="csBr"></p><canvas id="cBr" height="140"></canvas></div>
+  <div class="card"><h2>Fund managers' tech allocation, monthly change</h2><p class="cs" id="csFms"></p><canvas id="cFms" height="140"></canvas></div>
 
-  <h3 class="mtt-h">What history says after this kind of autumn</h3>
-  <div class="card"><h2>First close below the 200-day after a long run</h2><p class="cs">S&amp;P 500 forward returns after 150+ days above the 200-day (1950 &ndash; current)</p>
+  <h3 class="mtt-h">What history says after a setup like this one</h3>
+  <div class="card"><h2 id="h200">First close below the 200-day after a long run</h2><p class="cs" id="cs200"></p>
+    <div class="gm-ctl mtt-ctl" id="ctl200"></div>
     <div class="table-wrap"><table class="grid mtt-t" id="t200"></table></div>
-    <p class="cs mtt-src">Signal = first close below the 200-day SMA after consecutive closes above. Max drawdown = lowest close in the next 3/6/12 months vs. the signal; capped at 0%. Source: Carson Investment Research, Yahoo Finance, 18 Nov 2026 (@ryandetrick).</p></div>
-  <div class="card"><h2>December has been higher every time after a down September, October and November</h2><p class="cs">S&amp;P 500 monthly price returns when September, October and November were all down (since 1950)</p>
+    <p class="cs mtt-src" id="src200"></p></div>
+  <div class="card"><h2 id="hDec">December after a down September, October and November</h2><p class="cs" id="csDec">S&amp;P 500 monthly price returns in the years when September, October and November were all down (since 1950)</p>
+    <div class="gm-ctl mtt-ctl" id="ctlDec"></div>
     <div class="table-wrap"><table class="grid mtt-t" id="tDec"></table></div>
-    <p class="cs mtt-src">Source: Carson Investment Research, Yahoo Finance, 30 Nov 2026 (@ryandetrick).</p></div>
+    <p class="cs mtt-src">Table designed by Carson Investment Research (@ryandetrick), whose version is December after a down September, October and November; computed here from Yahoo Finance month-end closes. A month still in progress shows "?". The starting year is the one set in the table above.</p></div>
 
   <div class="two">
-    <div class="card"><h2>The Nasdaq 100 typically gains the most from Santa Claus rallies</h2><p class="cs">Average total return by index for Santa Claus rallies, 2000 to 2025 &middot; Arbor Data Science, Bloomberg</p><canvas id="cSanta" height="230"></canvas></div>
-    <div class="card"><h2>Median 2-week S&amp;P 500 returns since 1950</h2><p class="cs">Half-months sorted from best to worst; first half of December in red &middot; Goldman Sachs</p><canvas id="cGs" height="230"></canvas></div>
+    <div class="card"><h2>Santa Claus rally by index</h2><p class="cs" id="csSanta"></p><canvas id="cSanta" height="230"></canvas></div>
+    <div class="card"><h2>Median half-month S&amp;P 500 returns</h2><p class="cs" id="csGs"></p><canvas id="cGs" height="230"></canvas></div>
   </div>
 
   <h3 class="mtt-h">The mid-term election year</h3>
-  <div class="card"><h2>US equities have typically traded sideways ahead of midterm elections</h2><p class="cs">S&amp;P 500 returns around midterm elections since 1974, relative to Election Day &middot; band = 10th to 90th percentile &middot; Goldman Sachs Global Investment Research</p><canvas id="cMid" height="150"></canvas></div>
-  <div class="card"><h2>S&amp;P 500 % change since the 1st and 2nd Trump inaugurations</h2><p class="cs">Both terms aligned on inauguration day; the axis carries the first term's dates &middot; Bespoke</p><canvas id="cTr" height="150"></canvas></div>
-  <div class="card"><h2>SPX annualized 1-month volatility &mdash; seasonal composite, 4-year election cycle</h2><p class="cs">Data period = 125 years (whole history) &middot; composite on the left axis, actual 2024&ndash;25 in red on the right axis &middot; 2026 boxed as in the video &middot; Nautilus Investment Research, FactSet, 21 Aug 2025</p><canvas id="cVol" height="150"></canvas></div>
+  <div class="card"><h2>S&amp;P 500 around midterm elections</h2><p class="cs" id="csMid"></p><canvas id="cMid" height="150"></canvas></div>
+  <div class="card"><h2>S&amp;P 500 % change since the 1st and 2nd Trump inaugurations</h2><p class="cs">Both terms aligned on inauguration day (close of 20-01-2017; last close before 20-01-2025); the axis carries the first term's dates</p><canvas id="cTr" height="150"></canvas></div>
+  <div class="card"><h2>S&amp;P 500 volatility through the 4-year election cycle</h2><p class="cs" id="csVol"></p><canvas id="cVol" height="150"></canvas></div>
 
-  <p class="note">How to read this page: every line was traced from 1080p video frames and converted back to values with the chart's own axis labels, so a point can be off by roughly the thickness of the original line (about 0.1 index point on the seasonality charts, 0.2 P/E point, 1 percentage point on the survey bars). Where the video hid part of a chart, the gap is filled from what the chart itself prints: the last $S5FD value (10.33), the 2nd-term figure in the Bespoke legend (+22.5%), and the bar labels "1H Jun" and "1H Feb", which sat under the presenter's red box and are the only two half-months left. "U.S. Treasuries" was cut off on screen after "U.S. Treas". The seasonality charts do not state which Nasdaq index or how many years they average. Not financial advice.</p>
+  <p class="note">Where the numbers come from: daily closes from Yahoo Finance (S&amp;P 500 since 1927, Nasdaq Composite since 1971, Nasdaq 100 since 1985, Dax since 1987, CAC 40 since 1990, Dow Jones since 1992 on Yahoo, Russell 2000 since 1987, bond ETFs since 2002&ndash;03), fetched and recomputed by the site's data refresh. Checked against the video: the 200-day table reproduces Carson's 36 signals and every printed figure, the December table is identical, and the two Trump-term figures match Bespoke's (+21.5% and +22.5% on 30 November). Known differences: the seasonality averages are a plain average of each year's path and do not match Seasonax to the decimal (its look-back is not stated); the half-month medians follow Goldman Sachs's ranking closely but include the latest years; the Santa Claus bars use price indices and bond ETFs instead of Bloomberg total-return indices; the volatility composite uses 95 years of S&amp;P 500 instead of Nautilus's 125-year series, in plain volatility points. Three graphs have no free source for the original series: the 5-day breadth is recomputed from today's S&amp;P 500 members (so past months ignore index changes), the tech forward P/E is aggregated from the members' own forward P/E on Yahoo, and the fund manager survey is typed in by hand once a month. Not financial advice.</p>
 </main>
 
 <footer>
-  Charts redrawn from a Le Podcast de la Bourse video; original sources named on each card. Figures are approximate; cross-check before acting. Not financial advice.
+  Graphs after a Le Podcast de la Bourse video (Seasonax, Bloomberg, Barchart, BofA, Carson, Arbor, Goldman Sachs, Bespoke, Nautilus), recomputed from public price data. Figures may be approximate or wrong; cross-check before acting. Not financial advice.
 </footer>
-
 <script src="../assets/password.js" onerror="void 0"></script>
-<script src="../assets/gate.js" data-title="MTT metrics" data-scripts="../assets/common.js ../assets/lib/chart.umd.min.js mtt-data.js mtt.js"></script>
+<script src="../assets/gate.js" data-title="MTT metrics" data-scripts="../data/mtt.js ../assets/common.js ../assets/lib/chart.umd.min.js mtt-data.js mtt.js"></script>
 </body>
 </html>

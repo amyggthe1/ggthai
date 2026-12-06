@@ -8,3 +8,4 @@ __pycache__/
 
 # MTT metrics: reference frames taken from the video (third-party material), not published
 mtt/captures/
+mtt/cache/

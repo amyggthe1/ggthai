@@ -15,4 +15,12 @@
 .mtt-t .pos { color: #15803d; } .mtt-t .neg { color: #b91c1c; }
 :root[data-theme="dark"] .mtt-t .pos { color: #4ade80; } :root[data-theme="dark"] .mtt-t .neg { color: #f87171; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mtt-t .pos { color: #4ade80; } :root:not([data-theme="light"]) .mtt-t .neg { color: #f87171; } }
+.mtt .mtt-period { margin: 0 0 8px; }
+.mtt .mtt-period .controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.mtt .mtt-period + .mtt-src { margin: 0 0 12px; }
 .mtt .mtt-src { margin: 10px 0 0; }
+.mtt .mtt-ctl { margin: 4px 0 12px; }
+.mtt .mtt-ctl:empty { display: none; }
+.mtt .mtt-ctl label { display: inline-flex; align-items: center; gap: 6px; }
+.mtt .mtt-reset { border: 1px solid var(--border); border-radius: 8px; }
+.mtt .gm-ctl select { font: inherit; padding: 4px 8px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }

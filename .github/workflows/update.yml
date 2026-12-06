@@ -10,6 +10,7 @@ on:
       - "Bourse/config/manual_*.json"   # or the researched revenue figures
       - "Bourse/gave-regime/*.csv"      # or the regime-change figures (Régime Gave page)
       - "Bourse/gave-regime/*.json"     # or its thresholds and texts
+      - "Bourse/mtt/fms_tech.csv"       # or the monthly fund manager survey figure (MTT metrics page)
 
 permissions:
   contents: write
@@ -50,11 +51,21 @@ jobs:
         continue-on-error: true
         run: python Bourse/scripts/build_gave_regime.py
 
+      # MTT metrics page. Fetch index history, the S&P 500 breadth and the tech forward P/E, then
+      # rebuild Bourse/data/mtt.js. Same rule: a failure here is only reported.
+      - name: Fetch MTT metrics data
+        continue-on-error: true
+        run: python Bourse/scripts/fetch_mtt.py
+
+      - name: Rebuild MTT metrics data
+        continue-on-error: true
+        run: python Bourse/scripts/build_mtt.py
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Bourse/data/ Bourse/watchlist.md Bourse/gave-regime/saisie.csv
+          git add Bourse/data/ Bourse/watchlist.md Bourse/gave-regime/saisie.csv Bourse/mtt/breadth.csv Bourse/mtt/forward_pe.csv
           if git diff --cached --quiet; then
             echo "No changes."
           else

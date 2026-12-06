@@ -33,10 +33,13 @@ d['dec'] = {'rows': [[1951,-0.1,-1.4,-0.3,3.9],[1971,-0.7,-4.2,-0.3,8.6],[1984,-
                      [2000,-5.3,-0.5,-8.0,0.4],[2008,-9.1,-16.9,-7.5,0.8],[2026,-0.5,-0.9,-3.1,N]],
             'stats': [['Average',-2.6,-6.5,-4.2,3.9],['Median',-0.7,-1.4,-3.1,3.1],['% Higher',0.0,0.0,0.0,100.0]],
             'all': [['All Years Average',-0.6,0.9,1.8,1.4],['All Years Median',-0.3,0.9,1.9,1.4],['All Years % Higher',44.2,58.4,68.8,72.4]]}
+# Everything traced goes to tools/traced.json: the reference scripts/build_mtt.py --check compares against.
+# The page itself only keeps the Bloomberg forward P/E curve, as a backdrop (no free source for its history).
+json.dump(d, open(OUT + '\\tools\\traced.json', 'w', encoding='utf-8'), separators=(',', ':'))
 open(OUT + '\\mtt-data.js', 'w', encoding='utf-8').write(
-  '/* MTT metrics data. Traced from video frames (see README.md): values are read off the charts\' pixels,\n'
-  '   so they are approximate. Tables and bar labels were read from the frames as printed. */\n'
-  'window.MTT_DATA = ' + json.dumps(d, separators=(',', ':')) + ';\n')
+  '/* Traced from a video frame (see README.md): the Bloomberg forward P/E curve, read off pixels, approximate.\n'
+  '   Everything else on the page comes from ../data/mtt.js (scripts/build_mtt.py). */\n'
+  'window.MTT_TRACED = ' + json.dumps({'techpe': d['techpe']}, separators=(',', ':')) + ';\n')
 crops = {'nasdaq': (58,40,1700,920), 'dax': (135,40,1725,905), 'cac': (94,40,1737,935), 'techpe': (434,164,1600,915),
          'breadth': (292,198,1628,972), 'bofa': (249,165,1790,973), 't200': (500,45,1416,1065), 'dec': (320,130,1570,1000),
          'santa': (276,105,1672,1022), 'gs2w': (240,108,1568,1005), 'midterm': (362,76,1528,1024), 'trump': (278,202,1642,935),
