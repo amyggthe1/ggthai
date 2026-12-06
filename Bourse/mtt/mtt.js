@@ -1,11 +1,10 @@
 /* MTT metrics: draws the charts and tables from window.MTT (../data/mtt.js, rebuilt on every
-   data refresh by scripts/build_mtt.py). window.MTT_TRACED (mtt-data.js) only carries the traced
-   backdrop of the forward P/E graph. Chart.js v4, no other dependency. Colours follow the site's
+   data refresh by scripts/build_mtt.py). Chart.js v4, no other dependency. Colours follow the site's
    light/dark theme; everything is rebuilt when it changes. */
 (function () {
   "use strict";
   const { initTheme, cssVar } = window.GARP;
-  const D = window.MTT, TR = window.MTT_TRACED || {};
+  const D = window.MTT;
   const $ = (id) => document.getElementById(id);
   if (!D) {
     document.querySelector("main").insertAdjacentHTML("afterbegin", '<div class="banner warn" style="margin:16px 0">No data yet: data/mtt.js is missing. Run scripts/fetch_mtt.py then scripts/build_mtt.py.</div>');
@@ -142,31 +141,6 @@
     });
   }
 
-  // ---------- tech forward P/E ----------
-  function techPE() {
-    const old = TR.techpe || [], live = (D.forward_pe || []).map((p) => { const d = new Date(p[0] * 864e5), y = d.getUTCFullYear(); return [y + (p[0] - Date.UTC(y, 0, 1) / 864e5) / 365.25, p[1]]; });
-    const yr = (x) => MON[Math.min(11, Math.floor((x % 1) * 12))] + " " + Math.floor(x);
-    const last = live[live.length - 1];
-    if (last) set("csPE", `S&amp;P 500 Information Technology members, sum of market caps &divide; sum of forward earnings (Yahoo Finance): <b>${last[1].toFixed(1)}x</b> on ${edate(D.forward_pe[D.forward_pe.length - 1][0])}, one point added per session. The line is the Bloomberg chart of the video (2017 to Nov 2026), traced, as a backdrop; the two are not the same estimate set, so expect a gap in level.`);
-    NOTES.cPE = [{ type: "hline", y: 16.45, label: "Pandemic low (Bloomberg)", below: true }];
-    const maxX = Math.max(2027.3, last ? last[0] + 0.4 : 0);
-    const years = []; for (let y = 2017; y <= Math.floor(maxX); y++) years.push(y);
-    new Chart($("cPE"), {
-      type: "line",
-      data: { datasets: [
-        line(xy(old), T.ink, { label: "Bloomberg, traced from the video", borderWidth: 1.2 }),
-        line(xy(live), T.now, { label: "Computed from members' forward P/E", borderWidth: 2, pointRadius: live.length < 40 ? 2.5 : 0 }),
-      ] },
-      options: opts({
-        plugins: { legend: legend(), tooltip: tip(yr, (v) => v.toFixed(1) + "x") },
-        scales: {
-          x: { type: "linear", min: 2016.8, max: maxX, afterBuildTicks: fixed(years), ticks: { callback: (v) => String(v), autoSkip: false, maxRotation: 0 } },
-          y: { position: "right", min: 10, max: 35, afterBuildTicks: fixed([10, 15, 20, 25, 30, 35]) },
-        },
-      }),
-    });
-  }
-
   // ---------- breadth ----------
   function breadth() {
     const b = D.breadth || [];
@@ -216,96 +190,122 @@
     });
   }
 
-  // ---------- bars ----------
-  function bars(id, lab, vals, colors, fmt, yOpt, xTicks) {
-    LABELS[id] = xTicks ? null : fmt;
-    new Chart($(id), {
-      type: "bar",
-      data: { labels: lab, datasets: [{ data: vals, backgroundColor: colors, categoryPercentage: 0.78, barPercentage: 1 }] },
-      options: opts({
-        interaction: { mode: "index", intersect: false },
-        plugins: { legend: { display: false }, tooltip: { callbacks: { label: (i) => fmt(i.parsed.y) } } },
-        scales: { x: { grid: { display: false }, ticks: Object.assign({ autoSkip: false }, xTicks || { maxRotation: 0, font: { size: 10 } }) }, y: yOpt },
-      }),
-    });
+  // ---------- S&P 500 around a selected date ----------
+  // The reader picks a date; the chart shows the index before and after it, against the same date in
+  // other years (median, average, 10th-90th percentile). When the date is the US Election Day of its
+  // year, the other years are anchored on their own Election Day: with the default date this is the
+  // Goldman Sachs midterm chart of the video. Computed here from D.spx; D.midterm is the fallback.
+  const electionDay = (y) => { const wd = new Date(Date.UTC(y, 10, 1)).getUTCDay(); return 1 + ((8 - wd) % 7) + 1; };   // day of November
+  const isoOf = (e) => new Date(e * 864e5).toISOString().slice(0, 10);
+  const EV_DEF = { date: null, years: "cycle", since: 1974, before: 88, after: 80 };
+  const ev = Object.assign({}, EV_DEF);
+  try { Object.assign(ev, JSON.parse(localStorage.getItem("mttEvent") || "{}")); } catch (e) {}
+  function evDefaultDate() {            // Election Day of the latest midterm year that has started its window
+    const lastY = new Date(SPX.day[SPX.n - 1] * 864e5).getUTCFullYear();
+    let y = lastY; while ((y - 1974) % 4) y--;
+    if (Date.UTC(y, 10, electionDay(y)) / 864e5 > SPX.day[SPX.n - 1]) y -= 4;
+    return y + "-11-" + p2(electionDay(y));
   }
-  function santa() {
-    const s = D.santa;
-    if (!s) return;
-    const top = Math.max(1.2, Math.ceil(Math.max(...s.values) * 10 + 1) / 10);
-    set("csSanta", `Average return over the last 5 sessions of the year and the first 2 of the next, ${s.spans[0][0]} to ${s.spans[0][1]} (${s.spans[0][2]} rallies; bond ETFs from ${Math.min(...s.spans.slice(3).map((x) => x[0]))}&ndash;${Math.max(...s.spans.slice(3).map((x) => x[0]))}) &middot; price return for the indices, total return for the bond ETFs`);
-    bars("cSanta", s.labels.map((l) => l.replace(" (", "|(").split(/\|| (?=Bonds|Bond|Treasuries|7-10y)/)), s.values, T.steel, (v) => v.toFixed(2) + "%",
-      { min: Math.min(0, Math.floor(Math.min(...s.values) * 10) / 10), max: top, ticks: { callback: (v) => v.toFixed(2) + "%" } });
+  function calcEvent() {
+    const { c, day, n } = SPX, B = ev.before, A = ev.after;
+    if (!/^\d{4}-\d\d-\d\d$/.test(ev.date || "")) ev.date = evDefaultDate();
+    const [y0, m0, d0] = ev.date.split("-").map(Number);
+    const election = m0 === 11 && d0 === electionDay(y0);
+    const at = (e) => { let lo = 0, hi = n - 1, k = -1; while (lo <= hi) { const mid = (lo + hi) >> 1; if (day[mid] <= e) { k = mid; lo = mid + 1; } else hi = mid - 1; } return k; };   // last session on or before
+    const anchorDay = (y) => Date.UTC(y, m0 - 1, election ? electionDay(y) : d0) / 864e5;
+    const path = (i) => { const p = []; for (let j = i - B; j <= Math.min(n - 1, i + A); j++) p.push(j < 0 ? null : (c[j] / c[i] - 1) * 100); return p; };
+    const lastY = new Date(day[n - 1] * 864e5).getUTCFullYear();
+    const years = [], paths = [];
+    let ref = -1;
+    for (let y = Math.max(ev.since, 1950); y <= lastY; y++) {
+      if (y === y0 || (ev.years === "cycle" && (((y - y0) % 4) + 4) % 4)) continue;
+      const e = anchorDay(y), i = at(e);
+      if (e > day[n - 1] || i - B < 0 || i + A >= n) continue;        // needs the whole window
+      years.push(y); paths.push(path(i)); ref = i;
+    }
+    const col = (k) => paths.map((p) => p[k]).sort((a, b) => a - b);
+    const q = (s, f) => { const pos = (s.length - 1) * f, lo = Math.floor(pos); return s[lo] + (s[Math.min(s.length - 1, lo + 1)] - s[lo]) * (pos - lo); };
+    const m = { before: B, after: A, years, election, median: [], average: [], upper: [], lower: [],
+      label: election ? "Election Day" : p2(d0) + "-" + p2(m0), full: longDate(ev.date) };
+    if (paths.length) for (let k = 0; k <= B + A; k++) {
+      const s = col(k);
+      m.median.push(q(s, 0.5)); m.average.push(s.reduce((t, v) => t + v, 0) / s.length); m.upper.push(q(s, 0.9)); m.lower.push(q(s, 0.1));
+    }
+    const e0 = anchorDay(y0);
+    if (e0 <= day[n - 1]) { const i = at(e0); if (i >= 0) { m.current = { year: y0, path: path(i).filter((v) => v != null) }; m.shift = Math.max(0, B - i); if (i + A < n || ref < 0) ref = i; } }
+    else m.ahead = true;
+    // month starts as session offsets, read from the selected year (or the latest year compared)
+    m.ticks = [];
+    if (ref >= 0) for (let k = -B + 1; k <= A; k++) {
+      const j = ref + k; if (j < 1 || j >= n) continue;
+      const a = new Date(day[j] * 864e5), b = new Date(day[j - 1] * 864e5);
+      if (a.getUTCMonth() !== b.getUTCMonth()) m.ticks.push([k, MON[a.getUTCMonth()]]);
+    }
+    return m;
   }
-  function halves() {
-    const g = D.gs2w;
-    if (!g) return;
-    const rank = g.labels.indexOf(g.current) + 1;
-    set("csGs", `Since ${g.since}, first half = previous month-end to the 15th, second half = 15th to month-end; sorted from best to worst &middot; the half-month we are in, <b>${g.current}</b>, is in red: median ${sign(g.values[rank - 1], 2)}, rank ${rank} of 24`);
-    const lo = Math.min(-0.5, Math.floor(Math.min(...g.values) * 2) / 2), hi = Math.max(2, Math.ceil(Math.max(...g.values) * 2) / 2);
-    bars("cGs", g.labels, g.values, g.labels.map((l) => (l === g.current ? T.hl : T.navy)), (v) => sign(v, 2),
-      { min: lo, max: hi, ticks: { stepSize: 0.5, callback: (v) => v.toFixed(1) + "%" } }, { maxRotation: 90, minRotation: 90, font: { size: 10 } });
-  }
-
-  // ---------- midterm elections ----------
   function midterm() {
-    const m = D.midterm;
+    let m = D.midterm;
+    if (SPX) m = calcEvent();
+    else if (m) m = Object.assign({ election: true, label: "Election Day", full: "Election Day",
+      ticks: [[-87, "Jul"], [-65, "Aug"], [-44, "Sep"], [-23, "Oct"], [-2, "Nov"], [19, "Dec"], [40, "Jan"], [61, "Feb"]] }, m);
     if (!m) return;
     const x0 = -m.before, pc = (v) => (v < 0 ? "(" + Math.abs(v) + ")%" : v + "%");
-    // month starts as session offsets from Election Day (about 21 sessions a month)
-    const starts = [-87, -65, -44, -23, -2, 19, 40, 61], names = ["Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan", "Feb"];
-    const ds = [
+    const has = m.median.length > 0;
+    const ds = has ? [
       line(seq(m.upper, x0), "transparent", { label: "90th %ile", borderWidth: 0 }),
       line(seq(m.lower, x0), "transparent", { label: "10th %ile", borderWidth: 0, fill: "-1", backgroundColor: T.band }),
       line(seq(m.median, x0), T.navy, { label: "Median", borderWidth: 2 }),
       line(seq(m.average, x0), T.green, { label: "Average", borderWidth: 2 }),
-    ];
+    ] : [];
     let note = "";
     if (m.current) {
       const p = m.current.path, k = p.length - 1 - m.before;
       ds.push(line(seq(p, x0), T.now, { label: String(m.current.year), borderWidth: 2.2 }));
-      note = ` &middot; <b>${m.current.year}: ${sign(p[p.length - 1])}</b> ${k >= 0 ? k + " sessions after" : -k + " sessions before"} Election Day, against a median of ${sign(m.median[p.length - 1])}`;
-    }
-    set("csMid", `S&amp;P 500, % change against the Election Day close, midterm years ${m.years[0]}&ndash;${m.years[m.years.length - 1]} (${m.years.length}) &middot; band = 10th to 90th percentile${note}`);
-    NOTES.cMid = [{ type: "vline", x: 0, label: "Election Day", top: 40 }, { type: "hline", y: 0, color: T.axis }];
+      note = ` &middot; <b>${m.current.year}: ${sign(p[p.length - 1])}</b> ${k >= 0 ? k + " sessions after" : -k + " sessions before"} ${m.election ? "Election Day" : m.full}` +
+        (has && m.median[p.length - 1] != null ? `, against a median of ${sign(m.median[p.length - 1])}` : "");
+    } else if (m.ahead) note = ` &middot; ${m.full} is still ahead: only the other years are shown`;
+    const which = !SPX ? "midterm years" : ev.years === "cycle" ? "same year of the 4-year election cycle" : "every other year";
+    set("csMid", (has
+      ? `S&amp;P 500, % change against the close of ${m.election ? "Election Day" : m.label + " (or the last session before it)"}, ${which} ${m.years[0]}&ndash;${m.years[m.years.length - 1]} (${m.years.length}) &middot; band = 10th to 90th percentile`
+      : `No other year has a complete window with these settings`) + note);
+    NOTES.cMid = [{ type: "vline", x: 0, label: m.label, top: 40 }, { type: "hline", y: 0, color: T.axis }];
     const all = [].concat(m.upper, m.lower, m.current ? m.current.path : []);
+    const tv = m.ticks.map((t) => t[0]);
     new Chart($("cMid"), {
       type: "line",
       data: { datasets: ds },
       options: opts({
         interaction: { mode: "index", intersect: false },
-        plugins: { legend: legend({ filter: (l) => l.datasetIndex > 1 }),
-          tooltip: tip((x) => (x === 0 ? "Election Day" : Math.abs(x) + " sessions " + (x < 0 ? "before" : "after")), (v) => sign(v)) },
+        plugins: { legend: legend({ filter: (l) => !/%ile/.test(l.text) }),
+          tooltip: tip((x) => (x === 0 ? m.label : Math.abs(x) + " sessions " + (x < 0 ? "before" : "after")), (v) => sign(v)) },
         scales: {
-          x: { type: "linear", min: x0, max: m.after, afterBuildTicks: fixed(starts), ticks: { callback: (v) => names[starts.indexOf(v)], autoSkip: false, maxRotation: 0 } },
+          x: { type: "linear", min: x0, max: m.after, afterBuildTicks: fixed(tv), ticks: { callback: (v) => (m.ticks[tv.indexOf(v)] || [0, ""])[1], autoSkip: false, maxRotation: 0 } },
           y: { min: Math.min(-20, 5 * Math.floor(Math.min(...all) / 5)), max: Math.max(20, 5 * Math.ceil(Math.max(...all) / 5)), ticks: { stepSize: 5, callback: pc } },
         },
       }),
     });
   }
-
-  // ---------- Trump terms ----------
-  function trump() {
-    const t = D.terms;
-    if (!t) return;
-    const lab = (mo) => { const k = Math.round(mo); return MON[k % 12] + "-" + String(17 + Math.floor(k / 12)); };
-    const ticks = []; for (let k = 0; k <= 46; k += 2) ticks.push(k);
-    const us = longDate;
-    const all = t.first.points.concat(t.second.points).map((p) => p[1]);
-    new Chart($("cTr"), {
-      type: "line",
-      data: { datasets: [
-        line(xy(t.first.points), T.green, { label: `Trump 1st term (through ${us(t.first.same_point_date)}): ${sign(t.first.same_point)}` }),
-        line(xy(t.second.points), T.blue, { label: `Trump 2nd term (through ${us(t.second.last_date)}): ${sign(t.second.last)}`, borderWidth: 2 }),
-      ] },
-      options: opts({
-        plugins: { legend: legend(), tooltip: tip((x) => "Month " + x.toFixed(1) + " (" + lab(Math.floor(x)) + " in the 1st term)", (v) => sign(v)) },
-        scales: {
-          x: { type: "linear", min: -0.5, max: 48, afterBuildTicks: fixed(ticks), ticks: { callback: lab, autoSkip: false, maxRotation: 90, minRotation: 90, font: { size: 10 } } },
-          y: { min: 10 * Math.floor(Math.min(...all) / 10), max: 10 * Math.ceil(Math.max(...all) / 10), ticks: { stepSize: 10 } },
-        },
-      }),
-    });
+  function eventControls() {
+    const h = $("ctlMid");
+    if (!SPX || !h) return;
+    if (!/^\d{4}-\d\d-\d\d$/.test(ev.date || "")) ev.date = evDefaultDate();
+    const last = SPX.day[SPX.n - 1];
+    h.innerHTML = `<label>Date <input type="date" data-k="date" min="1950-01-01" max="${isoOf(last + 366)}" value="${ev.date}"></label>
+      <label>compared with <select data-k="years"><option value="cycle"${ev.years === "cycle" ? " selected" : ""}>the same year of the 4-year election cycle</option><option value="all"${ev.years === "all" ? " selected" : ""}>every other year</option></select></label>
+      <label>since <input type="number" data-k="since" min="1950" max="2100" step="1" value="${ev.since}"></label>
+      <label>sessions before <input type="number" data-k="before" min="5" max="250" step="1" value="${ev.before}"></label>
+      <label>after <input type="number" data-k="after" min="5" max="250" step="1" value="${ev.after}"></label>
+      <button type="button" class="seg mtt-reset" data-reset="1">Video settings</button>`;
+    const lim = { since: [1950, 2100], before: [5, 250], after: [5, 250] };
+    const redraw = () => { try { localStorage.setItem("mttEvent", JSON.stringify(ev)); } catch (e) {} const ch = Chart.getChart($("cMid")); if (ch) ch.destroy(); midterm(); };
+    h.querySelectorAll("[data-k]").forEach((e) => e.addEventListener("change", () => {
+      const k = e.dataset.k;
+      if (k === "date") { if (!/^\d{4}-\d\d-\d\d$/.test(e.value) || e.value < "1950-01-01") { e.value = ev.date; return; } ev.date = e.value; }
+      else if (k === "years") ev.years = e.value;
+      else { ev[k] = Math.min(lim[k][1], Math.max(lim[k][0], Math.round(Number(e.value)) || lim[k][0])); e.value = ev[k]; }
+      redraw();
+    }));
+    h.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(ev, EV_DEF, { date: evDefaultDate() }); eventControls(); redraw(); });
   }
 
   // ---------- volatility cycle ----------
@@ -497,7 +497,7 @@
 
   function build() {
     SEAS.forEach(([id, key]) => seasonal(id, key));
-    techPE(); breadth(); fms(); santa(); halves(); midterm(); trump(); vol();
+    breadth(); fms(); midterm(); vol();
   }
   function rebuild() {
     document.querySelectorAll("canvas").forEach((c) => { const ch = Chart.getChart(c); if (ch) ch.destroy(); });
@@ -543,7 +543,7 @@
     r1.addEventListener("input", () => { period.y1 = Math.max(+r1.value, period.y0); period.preset = null; apply(); });
     sync();
   }
-  tableControls(); table200(); tableDec();
+  tableControls(); table200(); tableDec(); eventControls();
+  initTheme(rebuild);   // first: it applies the saved light/dark choice, which the chart colours are read from
   theme(); build();
-  initTheme(rebuild);
 })();

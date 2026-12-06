@@ -9,7 +9,7 @@ reverse-engineered: each one is recomputed from its underlying data and refreshe
 
 | Step | Script | Reads | Writes |
 |---|---|---|---|
-| Fetch | `scripts/fetch_mtt.py` | Yahoo Finance (yfinance), Wikipedia S&P 500 member list | `mtt/cache/*.csv` (not committed), `mtt/breadth.csv`, `mtt/forward_pe.csv` |
+| Fetch | `scripts/fetch_mtt.py` | Yahoo Finance (yfinance), Wikipedia S&P 500 member list | `mtt/cache/*.csv` (not committed), `mtt/breadth.csv` |
 | Build | `scripts/build_mtt.py` | the files above + `mtt/fms_tech.csv` | `data/mtt.js` (`window.MTT`) |
 
 Neither step can fail the workflow. A part that cannot be computed keeps its previous values and is listed in `MTT.stale`.
@@ -32,15 +32,11 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
 | Graph | Data | Computation | Original |
 |---|---|---|---|
 | Seasonality (Nasdaq Composite, Dax, CAC 40, S&P 500, Dow Jones, Nasdaq 100) | `^IXIC ^GDAXI ^FCHI ^GSPC ^DJI ^NDX` | Each complete year rebased to 100 on the last close of the previous year; plain average by calendar day over the years picked on the page (preset buttons or the two-handle slider; one point every 5 days is stored per year); current year on top | Seasonax |
-| Tech forward P/E | S&P 500 Information Technology members | Sum of market caps / sum of (market cap / forward P/E), one point per session; traced Bloomberg curve as backdrop | Bloomberg |
 | Stocks above their 5-day average | ~500 current S&P 500 members | Share of members closing above their own 5-day average | Barchart `$S5FD` |
 | Fund managers' tech allocation | `fms_tech.csv` | As typed | BofA FMS |
 | First close below the 200-day | `^GSPC` since 1950 | First close under the 200-day average after 150+ closes above; returns at 5/21/63/126/252 sessions; worst drawdown over 63/126/252 | Carson |
 | December after a down Sep, Oct, Nov | `^GSPC` monthly | Years where the three months all fell | Carson |
-| Santa Claus rally | `^NDX ^GSPC ^RUT`, `LQD AGG IEF` (adjusted) | Last 5 sessions of the year + first 2 of the next, average since 2000 | Arbor Data Science |
-| Median half-month returns | `^GSPC` since 1950 | First half = to the last session on or before the 15th; median by half-month | Goldman Sachs |
 | Around midterm elections | `^GSPC`, midterm years since 1974 | % against the Election Day close, 88 sessions before to 80 after; median, average, 10th-90th percentile; current cycle on top | Goldman Sachs |
-| Since the Trump inaugurations | `^GSPC` | % change since the close of 20 Jan 2017 and the last close before 20 Jan 2025 | Bespoke |
 | Volatility through the election cycle | `^GSPC` since 1929 | 21-session realized volatility, annualized; average by position in the 4-year cycle; current cycle on top | Nautilus |
 
 ## Settings on the page
@@ -51,6 +47,11 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
   Table 1: side of the cross, average length, minimum run, starting year. Table 2: month, number of
   preceding months, all down or all up, with season buttons. "Video settings" restores Carson's.
   The prebuilt `MTT.t200` and `MTT.dec` stay in the data as the reference and as a fallback.
+- "S&P 500 around a selected date" is also computed in the browser from `MTT.spx`: pick a date, the years
+  to compare with (same year of the 4-year election cycle, or every other year), the starting year and the
+  sessions before / after. A date that is the US Election Day of its year is compared with the other years'
+  own Election Day; the default (latest midterm Election Day, since 1974, 88 before, 80 after) is the
+  Goldman Sachs midterm chart, and `MTT.midterm` stays as the reference and fallback.
 
 ## Checked against the video
 
@@ -58,23 +59,22 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
 |---|---|
 | 200-day table | 36 of 36 signal dates, every printed figure identical |
 | December table | identical, all-years statistics included |
-| Trump terms | +21.5% / +22.5% on 30 Nov 2026, as printed |
-| Midterm paths, Santa Claus bars | close; bond bars differ (ETFs since 2002-04 instead of total-return indices) |
+| Midterm paths | close (median +4.8% against +4.6% at the end of the window) |
 | Seasonality | same shape, not the same decimals (Seasonax's look-back and method are not published) |
-| Half-months | same ranking logic, values shifted by the years added since Goldman's chart |
 | Volatility composite | 95 years of S&P 500 instead of Nautilus's 125-year series |
 
-Known limits: breadth history uses today's members (past months ignore index changes); the forward P/E is Yahoo's
-estimate set, not Bloomberg's, so its level differs from the traced curve.
+Known limit: breadth history uses today's members (past months ignore index changes).
+
+Removed from the page on 6 Dec 2026, at the owner's request: tech forward P/E, Santa Claus rally by index, median
+half-month returns, S&P 500 since the Trump inaugurations. Their code and data were taken out of the scripts; `tools/traced.json` still holds the traced originals.
 
 ## Files
 
 | Path | What it is |
 |---|---|
 | `index.html`, `mtt.js`, `mtt.css` | The page (Chart.js v4 from `../assets/lib/`). |
-| `breadth.csv`, `forward_pe.csv` | Daily series built up by the fetch step. Committed: they cannot be re-downloaded in full. |
+| `breadth.csv` | Daily series built up by the fetch step. Committed: it cannot be re-downloaded in full. |
 | `fms_tech.csv` | Manual monthly series. |
-| `mtt-data.js` | Traced Bloomberg forward P/E curve (`window.MTT_TRACED`), backdrop only. |
 | `tools/` | Day-one tracing tools (`digitize.py`, `build.py`) and `traced.json`, the reference used by `build_mtt.py --check`. |
 | `cache/`, `captures/` | Git-ignored: price history cache, video frame crops. |
 

@@ -24,3 +24,4 @@
 .mtt .mtt-ctl label { display: inline-flex; align-items: center; gap: 6px; }
 .mtt .mtt-reset { border: 1px solid var(--border); border-radius: 8px; }
 .mtt .gm-ctl select { font: inherit; padding: 4px 8px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }
+.mtt .gm-ctl input[type=date] { font: inherit; padding: 4px 8px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }

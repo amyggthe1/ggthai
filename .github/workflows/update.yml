@@ -51,7 +51,7 @@ jobs:
         continue-on-error: true
         run: python Bourse/scripts/build_gave_regime.py
 
-      # MTT metrics page. Fetch index history, the S&P 500 breadth and the tech forward P/E, then
+      # MTT metrics page. Fetch index history and the S&P 500 breadth, then
       # rebuild Bourse/data/mtt.js. Same rule: a failure here is only reported.
       - name: Fetch MTT metrics data
         continue-on-error: true
@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add Bourse/data/ Bourse/watchlist.md Bourse/gave-regime/saisie.csv Bourse/mtt/breadth.csv Bourse/mtt/forward_pe.csv
+          git add Bourse/data/ Bourse/watchlist.md Bourse/gave-regime/saisie.csv Bourse/mtt/breadth.csv
           if git diff --cached --quiet; then
             echo "No changes."
           else

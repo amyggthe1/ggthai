@@ -4,7 +4,7 @@
     python scripts/build_mtt.py --check    # also compares the two tables with the Carson tables
                                            # copied from the video (mtt/tools/traced.json)
 
-No network access. Inputs: mtt/cache/*.csv (price history), mtt/breadth.csv, mtt/forward_pe.csv,
+No network access. Inputs: mtt/cache/*.csv (price history), mtt/breadth.csv,
 mtt/fms_tech.csv. Output: data/mtt.js, which sets window.MTT. A graph whose input is missing keeps
 the values of the previous build (listed under "stale"), so the page never loses a graph.
 
@@ -165,30 +165,6 @@ def spx_series(close, since="1948-01-01"):
 
 
 # --------------------------------------------------------------------------- #
-# A5. Median return of each half-month since 1950. First half = previous month-end close to the
-# last close on or before the 15th; second half = from there to the month-end close.
-# --------------------------------------------------------------------------- #
-def half_months(close, since=1950):
-    last = close.index[-1]
-    buckets = {(h, m): [] for m in range(1, 13) for h in (1, 2)}
-    c = close[close.index.year >= since - 1]
-    by_month = c.groupby([c.index.year, c.index.month])
-    prev_end = None
-    for (y, m), grp in by_month:
-        if prev_end is not None and y >= since and (y, m) < (last.year, last.month):
-            first = grp[grp.index.day <= 15]
-            if not first.empty:
-                mid = first.iloc[-1]
-                buckets[(1, m)].append((mid / prev_end - 1) * 100)
-                buckets[(2, m)].append((grp.iloc[-1] / mid - 1) * 100)
-        prev_end = grp.iloc[-1]
-    mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-    items = sorted(((f"{h}H {mon[m - 1]}", float(np.median(v))) for (h, m), v in buckets.items()), key=lambda t: -t[1])
-    return {"labels": [k for k, _ in items], "values": [r(v) for _, v in items],
-            "current": f"{1 if last.day <= 15 else 2}H {mon[last.month - 1]}", "since": since}
-
-
-# --------------------------------------------------------------------------- #
 # A6. S&P 500 around midterm elections since 1974: % change against the Election Day close, by
 # session offset. Election Day = the Tuesday after the first Monday of November.
 # --------------------------------------------------------------------------- #
@@ -223,26 +199,6 @@ def midterm(close, before=88, after=80):
 
 
 # --------------------------------------------------------------------------- #
-# A7. % change since each Trump inauguration (close of 20 Jan, or of the last session before it).
-# --------------------------------------------------------------------------- #
-def terms(close):
-    out = {}
-    for key, start, end in (("first", "2017-01-20", "2021-01-20"), ("second", "2025-01-20", "2029-01-20")):
-        i = close.index.searchsorted(pd.Timestamp(start), side="right") - 1
-        seg = close.iloc[i:][:pd.Timestamp(end)]
-        t0 = pd.Timestamp(start)
-        out[key] = {"points": [[r((d - t0).days / 30.4375, 3), r((v / seg.iloc[0] - 1) * 100)] for d, v in seg.items()],
-                    "last_date": seg.index[-1].strftime("%Y-%m-%d"), "last": r((seg.iloc[-1] / seg.iloc[0] - 1) * 100, 1)}
-    # the first term at the same number of days into the term as the second is today
-    days = (pd.Timestamp(out["second"]["last_date"]) - pd.Timestamp("2025-01-20")).days
-    j = close.index.searchsorted(pd.Timestamp("2017-01-20") + pd.Timedelta(days=days), side="right") - 1
-    i0 = close.index.searchsorted(pd.Timestamp("2017-01-20"), side="right") - 1
-    out["first"]["same_point"] = r((close.iloc[j] / close.iloc[i0] - 1) * 100, 1)
-    out["first"]["same_point_date"] = close.index[j].strftime("%Y-%m-%d")
-    return out
-
-
-# --------------------------------------------------------------------------- #
 # A8. Realized volatility (21 sessions, annualized, %) averaged by position in the 4-year
 # election cycle, all years available; the current cycle on top.
 # --------------------------------------------------------------------------- #
@@ -269,32 +225,6 @@ def vol_cycle(close):
     actual = [[r(start + (d.year - start) + (d.dayofyear - 1) / 365.25, 4), r(v, 1)] for d, v in cur.items()]
     return {"start": int(start), "first_year": first_year, "years": int(start - first_year),
             "composite": [[r(start + k / slots, 4), r(v, 2)] for k, v in enumerate(composite)], "actual": actual}
-
-
-# --------------------------------------------------------------------------- #
-# A4. Santa Claus rally: last 5 sessions of the year + first 2 of the next, average since 2000
-# (or since the series exists). Bond ETFs use the dividend-adjusted close (total return).
-# --------------------------------------------------------------------------- #
-SANTA = [("Nasdaq 100", "NDX", "close"), ("S&P 500", "GSPC", "close"), ("Russell 2000", "RUT", "close"),
-         ("U.S. Corporate Bonds (LQD)", "LQD", "adj"), ("U.S. Agg Bond (AGG)", "AGG", "adj"), ("U.S. Treasuries 7-10y (IEF)", "IEF", "adj")]
-
-
-def santa(since=2000):
-    labels, values, spans = [], [], []
-    for label, name, col in SANTA:
-        try:
-            c = load(name, col)
-        except Exception:
-            continue
-        rets, years = [], []
-        for y in range(since, c.index[-1].year):
-            a, b = c[c.index.year == y], c[c.index.year == y + 1]
-            if len(a) > 200 and len(b) >= 2:
-                rets.append((b.iloc[1] / a.iloc[-6] - 1) * 100)
-                years.append(y)
-        if rets:
-            labels.append(label); values.append(r(np.mean(rets))); spans.append([years[0], years[-1] + 1, len(rets)])
-    return {"labels": labels, "values": values, "spans": spans}
 
 
 # --------------------------------------------------------------------------- #
@@ -343,13 +273,6 @@ def check(out):
     print("December table video:   ", ref["dec"]["rows"])
     print("  all-years computed:", out["dec"]["all"])
     print("  all-years video:   ", ref["dec"]["all"])
-    print("Half-months computed:", list(zip(out["gs2w"]["labels"], out["gs2w"]["values"])))
-    print("Half-months video:   ", list(zip(ref["gs2w"]["labels"], ref["gs2w"]["values"])))
-    print("Terms: 1st on 2018-11-30 should be +21.5; 2nd on 2026-11-30 should be +22.5")
-    for key, date, start in (("first", "2018-11-30", "2017-01-20"), ("second", "2026-11-30", "2025-01-20")):
-        m = (pd.Timestamp(date) - pd.Timestamp(start)).days / 30.4375
-        print("  ", key, [p for p in out["terms"][key]["points"] if abs(p[0] - m) < 0.02])
-    print("Santa:", list(zip(out["santa"]["labels"], out["santa"]["values"])), "video", ref["santa"]["values"])
     for k in ("NDX", "GDAXI", "FCHI"):
         s = out["seasonality"].get(k)
         if s:
@@ -380,11 +303,8 @@ def main():
         part("t200", lambda: table_200d(sp))
         part("dec", lambda: table_december(sp))
         part("spx", lambda: spx_series(sp))
-        part("gs2w", lambda: half_months(sp))
         part("midterm", lambda: midterm(sp))
-        part("terms", lambda: terms(sp))
         part("vol", lambda: vol_cycle(sp))
-    part("santa", santa)
     seas = {}
     for name, label in (("NDX", "Nasdaq 100"), ("IXIC", "Nasdaq Composite"), ("GDAXI", "Dax"), ("FCHI", "CAC 40"), ("GSPC", "S&P 500"), ("DJI", "Dow Jones")):
         try:
@@ -395,7 +315,6 @@ def main():
     if seas:
         out["seasonality"] = seas
     part("breadth", lambda: read_csv_points(MTT / "breadth.csv", "pct_above_5d", keep_days=560))
-    part("forward_pe", lambda: read_csv_points(MTT / "forward_pe.csv", "forward_pe"))
     part("fms", fms)
 
     # A part that could not be computed keeps its previous value, so the page never loses a graph.
@@ -404,7 +323,9 @@ def main():
         previous = json.loads(txt[txt.index("{"):txt.rindex("}") + 1])
     except Exception:
         previous = {}
-    stale = [k for k in previous if k not in out and k not in ("generated_at", "stale")]
+    # Graphs taken off the page: never carried over from an older data file.
+    removed = ("gs2w", "santa", "forward_pe", "terms")
+    stale = [k for k in previous if k not in out and k not in ("generated_at", "stale") + removed]
     for k in stale:
         out[k] = previous[k]
     if stale:
@@ -420,7 +341,7 @@ def main():
     out["generated_at"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     body = json.dumps(out, separators=(",", ":"), ensure_ascii=False)
     body = re.sub(r"NaN", "null", body)
-    OUT.write_text("/* Generated by scripts/build_mtt.py from mtt/cache, mtt/breadth.csv, mtt/forward_pe.csv and\n"
+    OUT.write_text("/* Generated by scripts/build_mtt.py from mtt/cache, mtt/breadth.csv and\n"
                    "   mtt/fms_tech.csv. Do not edit: it is overwritten on every run. */\n"
                    "window.MTT = " + body + ";\n", encoding="utf-8")
     print(f"Wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size // 1024} KB), data to {out.get('asof')}: " + ", ".join(k for k in out if k not in ("asof", "sp500", "generated_at")))

@@ -1,16 +1,14 @@
 """Fetch what the MTT metrics page is computed from.
 
     python scripts/fetch_mtt.py              # everything
-    python scripts/fetch_mtt.py --no-stocks  # skip the two steps that query ~500 / ~70 single stocks
+    python scripts/fetch_mtt.py --no-stocks  # skip the step that downloads ~500 single stocks
 
 What it fetches (Yahoo Finance through yfinance, plus Wikipedia for the S&P 500 member list):
-  mtt/cache/<NAME>.csv   full daily history of the indices and bond ETFs (date, close, adj).
+  mtt/cache/<NAME>.csv   full daily history of the indices (date, close, adj).
                          Not committed (mtt/cache/ is git-ignored): rebuilt on every run.
   mtt/breadth.csv        share of S&P 500 members closing above their 5-day average, in %.
                          Our own computation of Barchart's $S5FD. First run: 2 years; then the last month
                          is refreshed and new days are appended.
-  mtt/forward_pe.csv     forward P/E of the S&P 500 Information Technology members: sum of market caps
-                         / sum of forward earnings (market cap / forward P/E of each stock). One row a day.
 
 Not fetched: mtt/fms_tech.csv (BofA Fund Manager Survey), typed by hand once a month.
 
@@ -18,10 +16,8 @@ A source that fails leaves the previous file in place and is only reported: the 
 so it cannot break the workflow it runs in. Run after it: scripts/build_mtt.py.
 """
 import csv
-import datetime as dt
 import re
 import sys
-import time
 from pathlib import Path
 
 from fetch_gave_regime import _windows_ca_bundle
@@ -30,13 +26,11 @@ ROOT = Path(__file__).resolve().parent.parent
 MTT = ROOT / "mtt"
 CACHE = MTT / "cache"
 BREADTH = MTT / "breadth.csv"
-FORWARD_PE = MTT / "forward_pe.csv"
 WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 
 # cache name -> Yahoo symbol
 SERIES = {
-    "GSPC": "^GSPC", "NDX": "^NDX", "IXIC": "^IXIC", "DJI": "^DJI", "RUT": "^RUT", "GDAXI": "^GDAXI", "FCHI": "^FCHI",
-    "LQD": "LQD", "AGG": "AGG", "IEF": "IEF",
+    "GSPC": "^GSPC", "NDX": "^NDX", "IXIC": "^IXIC", "DJI": "^DJI", "GDAXI": "^GDAXI", "FCHI": "^FCHI",
 }
 problems = []
 
@@ -121,44 +115,13 @@ def update_breadth(symbols):
     return f"{period} window, {added} new day(s), last {last} = {old[last]['pct_above_5d']}%"
 
 
-def update_forward_pe(symbols, today):
-    import yfinance as yf
-    rows = read_rows(FORWARD_PE)
-    if rows and rows[-1]["date"] >= today:
-        return "already recorded today"
-    cap = earn = 0.0
-    used = 0
-    total_cap = 0.0
-    for s in symbols:
-        try:
-            info = yf.Ticker(s).info
-        except Exception:
-            continue
-        mc, fpe = info.get("marketCap"), info.get("forwardPE")
-        if mc:
-            total_cap += mc
-        if mc and fpe and fpe > 0:
-            cap += mc
-            earn += mc / fpe
-            used += 1
-        time.sleep(0.15)
-    if not earn or cap < 0.8 * total_cap or used < 0.7 * len(symbols):
-        raise ValueError(f"forward P/E available for only {used} of {len(symbols)} members")
-    rows.append({"date": today, "forward_pe": f"{cap / earn:.2f}", "members": str(used)})
-    write_rows(FORWARD_PE, ["date", "forward_pe", "members"], rows)
-    return f"{today} = {cap / earn:.2f} ({used} of {len(symbols)} members)"
-
-
 def main():
     stocks = "--no-stocks" not in sys.argv
     _windows_ca_bundle()
-    last = None
     for name, symbol in SERIES.items():
         got = attempt(f"Yahoo {symbol}", lambda: fetch_series(name, symbol))
         if got:
             print(f"{symbol}: {got[0]} days to {got[1]}")
-            if name == "GSPC":
-                last = got[1]
     if stocks:
         members = attempt("Wikipedia S&P 500 members", sp500_members)
         if members:
@@ -166,11 +129,6 @@ def main():
             msg = attempt("breadth", lambda: update_breadth([s for s, _ in members]))
             if msg:
                 print("Breadth: " + msg)
-            tech = [s for s, sector in members if sector == "Information Technology"]
-            today = last or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-            msg = attempt("tech forward P/E", lambda: update_forward_pe(tech, today))
-            if msg:
-                print("Tech forward P/E: " + msg)
     for p in problems:
         print("[warn] " + p)
 
