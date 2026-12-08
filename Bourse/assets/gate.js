@@ -30,8 +30,12 @@
     if (src.includes("{p}")) return [src.replace("{p}", currentPortfolio())];
     return [src];
   }
+  // Version tag: changes every hour, so a new version of a data file or page script is picked up
+  // within the hour instead of staying in the browser's cache. Libraries (assets/lib) never change.
+  const STAMP = Math.floor(Date.now() / 3600000);
+  const tagged = (src) => /\/lib\//.test(src) ? src : src + (src.includes("?") ? "&" : "?") + "v=" + STAMP;
   const loadOne = (src) => new Promise((ok, fail) => {
-    const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = fail; document.body.appendChild(s);
+    const s = document.createElement("script"); s.src = tagged(src); s.onload = ok; s.onerror = fail; document.body.appendChild(s);
   });
 
   function loadApp() {
