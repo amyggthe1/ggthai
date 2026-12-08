@@ -31,6 +31,7 @@ WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 # cache name -> Yahoo symbol
 SERIES = {
     "GSPC": "^GSPC", "NDX": "^NDX", "IXIC": "^IXIC", "DJI": "^DJI", "GDAXI": "^GDAXI", "FCHI": "^FCHI",
+    "N225": "^N225", "HSI": "^HSI",
 }
 problems = []
 

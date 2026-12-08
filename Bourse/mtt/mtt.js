@@ -108,7 +108,7 @@
   const set = (id, html) => { const e = $(id); if (e) e.innerHTML = html; };
 
   // ---------- seasonality ----------
-  const SEAS = [["cNas", "IXIC"], ["cDax", "GDAXI"], ["cCac", "FCHI"], ["cSpx", "GSPC"], ["cDow", "DJI"], ["cNdx", "NDX"]];
+  const SEAS = [["cNas", "IXIC"], ["cDax", "GDAXI"], ["cCac", "FCHI"], ["cSpx", "GSPC"], ["cDow", "DJI"], ["cNdx", "NDX"], ["cNik", "N225"], ["cHsi", "HSI"]];
   // Value of a stored year path (points at the day indexes s.x) on any day, by linear interpolation.
   function pathAt(s, p, d) {
     const x = s.x;

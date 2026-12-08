@@ -302,7 +302,8 @@ def main():
         part("monthly", lambda: monthly_returns(sp))
         part("midterm", lambda: midterm(sp))
     seas = {}
-    for name, label in (("NDX", "Nasdaq 100"), ("IXIC", "Nasdaq Composite"), ("GDAXI", "Dax"), ("FCHI", "CAC 40"), ("GSPC", "S&P 500"), ("DJI", "Dow Jones")):
+    for name, label in (("NDX", "Nasdaq 100"), ("IXIC", "Nasdaq Composite"), ("GDAXI", "Dax"), ("FCHI", "CAC 40"), ("GSPC", "S&P 500"), ("DJI", "Dow Jones"),
+                        ("N225", "Nikkei 225"), ("HSI", "Hang Seng")):
         try:
             c = load(name)
             seas[name] = dict(seasonality(c, int(c.index[-1].year)), label=label)
