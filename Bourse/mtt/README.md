@@ -47,7 +47,7 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
   second-oldest history (1972); "All years" uses each index's full history.
 - The two tables are recomputed in the browser from the daily S&P 500 closes in `MTT.spx` (since 1948).
   Table 1: side of the cross, average length, minimum run, starting year. Table 2: month, number of
-  preceding months, all down or all up, with season buttons. "Video settings" restores Carson's.
+  preceding months, all down or all up, with season buttons. "Reset" restores Carson's.
   The prebuilt `MTT.t200` and `MTT.dec` stay in the data as the reference and as a fallback.
 - "S&P 500 around a selected date" is also computed in the browser from `MTT.spx`: pick a date, the years
   to compare with (same year of the 4-year election cycle, or every other year), the starting year and the

@@ -490,7 +490,7 @@
       <label>the <select data-k="ma">${opt([20, 50, 100, 150, 200], cfg.ma)}</select>-day average</label>
       <label>after at least <input type="number" data-k="run" min="5" max="1000" step="5" value="${cfg.run}"> sessions on the other side</label>
       <label>since <input type="number" data-k="since" min="1950" max="${new Date(SPX.day[SPX.n - 1] * 864e5).getUTCFullYear()}" step="1" value="${cfg.since}"></label>
-      <button type="button" class="seg mtt-reset" data-reset="1">Video settings</button>`;
+      <button type="button" class="seg mtt-reset" data-reset="1" title="Back to 200 days, 150 sessions, close below, since 1950, and December after a down autumn">Reset</button>`;
     const SEASONS = [["autumn", 11], ["winter", 2], ["spring", 5], ["summer", 8]];
     h2.innerHTML = `<span class="segs">${SEASONS.map(([s, m]) => `<button type="button" class="seg" data-m="${m}">After the ${s}</button>`).join("")}</span>
       <label>Month <select data-k="month">${opt(MONTHS.map((_, i) => i), cfg.month, (i) => MONTHS[i])}</select></label>
