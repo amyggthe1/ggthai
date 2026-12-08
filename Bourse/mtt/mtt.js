@@ -344,7 +344,7 @@
       <label>since <input type="number" data-k="since" min="1950" max="2100" step="1" value="${ev.since}"></label>
       <label>sessions before <input type="number" data-k="before" min="5" max="250" step="1" value="${ev.before}"></label>
       <label>after <input type="number" data-k="after" min="5" max="250" step="1" value="${ev.after}"></label>
-      <button type="button" class="seg mtt-reset" data-reset="1">Video settings</button>`;
+      <button type="button" class="seg mtt-reset" data-reset="1" title="Back to the midterm Election Day chart">Reset</button>`;
     const lim = { since: [1950, 2100], before: [5, 250], after: [5, 250] };
     const redraw = () => { try { localStorage.setItem("mttEvent", JSON.stringify(ev)); } catch (e) {} const ch = Chart.getChart($("cMid")); if (ch) ch.destroy(); midterm(); };
     h.querySelectorAll("[data-k]").forEach((e) => e.addEventListener("change", () => {
