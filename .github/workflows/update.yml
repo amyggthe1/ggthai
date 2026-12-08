@@ -43,25 +43,32 @@ jobs:
       # have a public source (yields, core inflation, gold, TLT; never the PMIs, and never over a
       # figure that is already there), then rebuild Bourse/data/gave-regime.js from it.
       # Neither step can block the stock refresh above: a failure here is only reported.
+      # The steps below also run when the stock refresh fails (Yahoo rate limit): the job still shows
+      # as failed, but these pages keep updating and the last good stock figures are committed as stale.
       - name: Fetch regime dashboard figures
+        if: ${{ !cancelled() }}
         continue-on-error: true
         run: python Bourse/scripts/fetch_gave_regime.py
 
       - name: Rebuild regime dashboard data
+        if: ${{ !cancelled() }}
         continue-on-error: true
         run: python Bourse/scripts/build_gave_regime.py
 
       # MTT metrics page. Fetch index history and the S&P 500 breadth, then
       # rebuild Bourse/data/mtt.js. Same rule: a failure here is only reported.
       - name: Fetch MTT metrics data
+        if: ${{ !cancelled() }}
         continue-on-error: true
         run: python Bourse/scripts/fetch_mtt.py
 
       - name: Rebuild MTT metrics data
+        if: ${{ !cancelled() }}
         continue-on-error: true
         run: python Bourse/scripts/build_mtt.py
 
       - name: Commit changes
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

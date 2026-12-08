@@ -397,6 +397,8 @@ def fetch_yahoo(ticker: str, chart_symbol: str | None = None) -> dict:
     except Exception:
         pass
     return {
+        # False when Yahoo refused the company data (rate limit, "Invalid Crumb"): prices alone are not enough.
+        "info_ok": bool(info.get("longName") or info.get("shortName") or info.get("marketCap") or info.get("quoteType")),
         "company": info.get("longName") or info.get("shortName") or ticker,
         "sector": info.get("sector"),
         "industry": info.get("industry"),
@@ -1067,6 +1069,8 @@ def analyse(entry: dict, y: dict, ed: dict | None, manual: dict | None = None,
     scorable, reason = True, None
     if not ttm or ttm <= 0:
         scorable, reason = False, "Zero or missing revenue: P/S undefined. Use EV/resource, P/B or cash runway."
+    elif not ps:
+        scorable, reason = False, "Market value unavailable: P/S undefined."
     elif growth is None:
         scorable, reason = False, "Revenue growth unavailable."
     elif growth <= 0:
@@ -1206,8 +1210,9 @@ def write_markdown(portfolios, generated):
     ]
     for pf in portfolios:
         records = pf["records"]
-        active = sorted([r for r in records if r["status"] != "removed" and r.get("scorable")], key=lambda r: r["garp_q"])
-        unscorable = [r for r in records if r["status"] != "removed" and not r.get("scorable")]
+        active = sorted([r for r in records if r["status"] != "removed" and r.get("scorable") and r.get("garp_q") is not None],
+                        key=lambda r: r["garp_q"])
+        unscorable = [r for r in records if r["status"] != "removed" and r not in active]
         removed = [r for r in records if r["status"] == "removed"]
         lines += [
             "",
@@ -1287,6 +1292,9 @@ def main():
                 y = fetch_yahoo(sym, entry.get("chart_symbol"))
                 if not y["price"] and not y["q_revenue"]:
                     raise RuntimeError("Yahoo returned no data")
+                if not y["info_ok"]:
+                    # Keep the last good figures (marked stale) rather than overwrite them with a half-empty record.
+                    raise RuntimeError("Yahoo refused the company data (rate-limited?)")
                 ed = None
                 if edgar and entry.get("kind") != "crypto":
                     try:
