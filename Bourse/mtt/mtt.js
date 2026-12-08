@@ -31,9 +31,10 @@
   const SY_ALL = SY_FIRSTS[0], SY_MIN = SY_FIRSTS.length > 1 ? SY_FIRSTS[1] : SY_FIRSTS[0];
   const SY_MAX = Math.max(...SEAS_KEYS.map((k) => D.seasonality[k].first_year + D.seasonality[k].paths.length - 1));
   const PRESETS = { max: null, "30y": 30, "20y": 20, "10y": 10, "5y": 5 };
-  const period = { y0: SY_ALL, y1: SY_MAX, preset: "max" };
+  const period = { y0: SY_ALL, y1: SY_MAX, preset: "max", m: 0 };
   try {
     const sv = JSON.parse(localStorage.getItem("mttPeriod") || "null");
+    if (sv && sv.m >= 0 && sv.m <= 11) period.m = Math.round(sv.m);
     if (sv && sv.preset in PRESETS) { period.preset = sv.preset; if (PRESETS[sv.preset]) period.y0 = SY_MAX - PRESETS[sv.preset] + 1; }
     else if (sv && sv.y0 >= SY_MIN && sv.y1 <= SY_MAX && sv.y0 <= sv.y1) { period.y0 = sv.y0; period.y1 = sv.y1; period.preset = null; }
   } catch (e) {}
@@ -108,33 +109,81 @@
 
   // ---------- seasonality ----------
   const SEAS = [["cNas", "IXIC"], ["cDax", "GDAXI"], ["cCac", "FCHI"], ["cSpx", "GSPC"], ["cDow", "DJI"], ["cNdx", "NDX"]];
+  // Value of a stored year path (points at the day indexes s.x) on any day, by linear interpolation.
+  function pathAt(s, p, d) {
+    const x = s.x;
+    let lo = 0, hi = x.length - 1;
+    if (d <= x[0]) return p[0];
+    if (d >= x[hi]) return p[hi];
+    while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (x[mid] <= d) lo = mid; else hi = mid; }
+    return p[lo] + ((p[hi] - p[lo]) * (d - x[lo])) / (x[hi] - x[lo]);
+  }
+  const WIN_X = []; for (let k = 0; k < 365; k += 5) WIN_X.push(k); WIN_X.push(364);
+  // The 12 months that start in month m of `year`, at 100 on the last close before that month:
+  // the rest of that year, then the next year up to the same month. null when a year is missing.
+  function windowPath(s, year, m) {
+    const d0 = MSTART[m], P = s.paths[year - s.first_year], Q = d0 ? s.paths[year + 1 - s.first_year] : P;
+    if (!P || !Q) return null;
+    const base = d0 ? pathAt(s, P, d0 - 1) : 100, end = P[P.length - 1];
+    return WIN_X.map((k) => { const d = d0 + k; return d <= 364 ? (pathAt(s, P, d) / base) * 100 : (end / base) * pathAt(s, Q, d - 365); });
+  }
   function seasonal(id, key) {
     const s = (D.seasonality || {})[key];
     if (!s) return;
+    const m = period.m || 0, d0 = MSTART[m];
     // The years of the selected period this index has (it may start later than the slider does).
     const a = Math.max(period.y0, s.first_year), b = Math.min(period.y1, s.first_year + s.paths.length - 1);
-    const used = [];
-    for (let y = a; y <= b; y++) { const p = s.paths[y - s.first_year]; if (p) used.push(p); }
-    const avg = used.length ? s.x.map((x, i) => ({ x, y: used.reduce((t, p) => t + p[i], 0) / used.length })) : [];
-    const dayLabel = (d) => { let m = 11; while (MSTART[m] > d) m--; return p2(Math.round(d) - MSTART[m] + 1) + "-" + p2(m + 1); };
+    const used = [], yrs = [];
+    for (let y = a; y <= b; y++) { const w = windowPath(s, y, m); if (w) { used.push(w); yrs.push(y); } }
+    const avg = used.length ? WIN_X.map((x, i) => ({ x, y: used.reduce((t, w) => t + w[i], 0) / used.length })) : [];
+    const dayLabel = (k) => { const d = (Math.round(k) + d0) % 365; let mm = 11; while (MSTART[mm] > d) mm--; return p2(d - MSTART[mm] + 1) + "-" + p2(mm + 1); };
+    // The window in progress: from the last close before the start month to the latest close.
     const cur = s.current, last = cur.path.length - 1;
+    const now = [];
+    let since = cur.year;
+    if (last >= d0) {
+      const base = d0 ? cur.path[d0 - 1] : 100;
+      for (let d = d0; d <= last; d++) now.push({ x: d - d0, y: (cur.path[d] / base) * 100 });
+    } else {
+      const P = s.paths[cur.year - 1 - s.first_year];
+      since = cur.year - 1;
+      if (P) {
+        const base = pathAt(s, P, d0 - 1), end = P[P.length - 1];
+        for (let d = d0; d <= 364; d++) now.push({ x: d - d0, y: (pathAt(s, P, d) / base) * 100 });
+        for (let d = 0; d <= last; d++) now.push({ x: 365 - d0 + d, y: (end / base) * cur.path[d] });
+      }
+    }
+    const nowLast = now[now.length - 1];
+    const span = yrs.length ? (yrs[0] === yrs[yrs.length - 1] ? yrs[0] : yrs[0] + "&ndash;" + yrs[yrs.length - 1]) : "";
+    const endName = MON[(m + 11) % 12];
+    let cap;
+    if (!used.length) cap = `No complete 12-month window for ${period.y0}&ndash;${period.y1}: history starts in ${s.first_year}`;
+    else if (!m) cap = `Average of ${span} (${used.length} year${used.length > 1 ? "s" : ""}): <b>${sign(avg[avg.length - 1].y - 100)}</b> over the year`;
+    else cap = `Average of the ${used.length} window${used.length > 1 ? "s" : ""} starting in ${MON[m]} ${span}: <b>${sign(avg[avg.length - 1].y - 100)}</b> over the 12 months`;
+    if (nowLast) {
+      cap += !m ? ` &middot; ${cur.year} so far: ${sign(nowLast.y - 100)}` : ` &middot; since the end of ${MON[(m + 11) % 12]} ${m ? since : since - 1}: ${sign(nowLast.y - 100)}`;
+      if (used.length && nowLast.x < 364) {
+        const i = WIN_X.findIndex((x) => x >= nowLast.x), x1 = WIN_X[i], x0 = WIN_X[Math.max(0, i - 1)];
+        const here = i <= 0 || x1 === x0 ? avg[Math.max(0, i)].y : avg[i - 1].y + ((avg[i].y - avg[i - 1].y) * (nowLast.x - x0)) / (x1 - x0);
+        const rest = (avg[avg.length - 1].y / here - 1) * 100;
+        cap += ` &middot; from here to the end of ${endName}, the average ${rest < 0 ? "loses" : "adds"} <b>${sign(rest)}</b>`;
+      }
+    }
     const clipped = used.length && period.preset !== "max" && (a > period.y0 || b < period.y1) ? ` &middot; <span class="muted">history starts in ${s.first_year}</span>` : "";
-    set(id + "S", (used.length
-      ? `Average of ${a === b ? a : a + "&ndash;" + b} (${used.length} year${used.length > 1 ? "s" : ""}): <b>${sign(avg[avg.length - 1].y - 100)}</b> over the year`
-      : `No data for ${period.y0}&ndash;${period.y1}: history starts in ${s.first_year}`) +
-      ` &middot; ${cur.year} so far: ${sign(cur.path[last] - 100)}` + clipped);
-    NOTES[id] = [{ type: "vline", x: last, color: T.faint }];
+    set(id + "S", cap + clipped);
+    NOTES[id] = nowLast ? [{ type: "vline", x: nowLast.x, color: T.faint }] : [];
+    const tk = MSTART.map((_, k) => (MSTART[(m + k) % 12] - d0 + 365) % 365);
     new Chart($(id), {
       type: "line",
       data: { datasets: [
         line(avg, T.teal, { label: "Average", fill: "start", backgroundColor: T.tealFill }),
-        line(seq(cur.path), T.now, { label: String(cur.year), borderWidth: 1.8 }),
+        line(now, T.now, { label: m ? `Since ${MON[(m + 11) % 12]} ${since}` : String(cur.year), borderWidth: 1.8 }),
       ] },
       options: opts({
         interaction: { mode: "nearest", axis: "x", intersect: false },
         plugins: { legend: legend(), tooltip: tip(dayLabel, (v) => v.toFixed(1)) },
         scales: {
-          x: { type: "linear", min: 0, max: 364, afterBuildTicks: fixed(MSTART), ticks: { callback: (v) => MON[MSTART.indexOf(v)], autoSkip: false, maxRotation: 0, font: { size: 10 } } },
+          x: { type: "linear", min: 0, max: 364, afterBuildTicks: fixed(tk), ticks: { callback: (v) => MON[(m + tk.indexOf(v)) % 12], autoSkip: false, maxRotation: 0, font: { size: 10 } } },
           y: { ticks: { maxTicksLimit: 8 } },
         },
       }),
@@ -576,6 +625,8 @@
     host.innerHTML = `<div class="controls"><span class="segs">${Object.keys(PRESETS).filter((k) => !PRESETS[k] || PRESETS[k] <= SY_MAX - SY_MIN + 1)
       .map((k) => `<button type="button" class="seg" data-p="${k}">${k === "max" ? "All years" : "Last " + PRESETS[k]}</button>`).join("")}</span>
       <span class="small">Years averaged: <b class="plabel"></b> <span class="muted pyears"></span></span></div>
+      <div class="controls"><span class="small">Start at 100 in</span><span class="segs mtt-months">${MON.map((n, i) => `<button type="button" class="seg" data-m="${i}">${n}</button>`).join("")}</span>
+        <button type="button" class="seg mtt-reset" data-reset="1" title="Back to January and all years">Reset</button></div>
       <div class="range" aria-label="Select the years"><div class="rtrack"><div class="rfill"></div></div>
         <input type="range" class="r0" min="${SY_MIN}" max="${SY_MAX}" step="1" aria-label="First year">
         <input type="range" class="r1" min="${SY_MIN}" max="${SY_MAX}" step="1" aria-label="Last year"></div>
@@ -590,14 +641,17 @@
       const n = period.y1 - period.y0 + 1, all = period.preset === "max";
       host.querySelector(".plabel").textContent = all ? "every year each index has" : period.y0 === period.y1 ? period.y0 : period.y0 + " – " + period.y1;
       host.querySelector(".pyears").textContent = all ? "(S&P 500 from " + SY_ALL + ")" : "(" + n + " year" + (n > 1 ? "s" : "") + ")";
-      host.querySelectorAll(".seg").forEach((x) => x.classList.toggle("on", x.dataset.p === period.preset));
+      host.querySelectorAll(".seg[data-p]").forEach((x) => x.classList.toggle("on", x.dataset.p === period.preset));
+      host.querySelectorAll(".seg[data-m]").forEach((x) => x.classList.toggle("on", +x.dataset.m === period.m));
     };
     const apply = () => {
       try { localStorage.setItem("mttPeriod", JSON.stringify(period)); } catch (e) {}
       sync();
       SEAS.forEach(([id, key]) => { const ch = Chart.getChart($(id)); if (ch) ch.destroy(); seasonal(id, key); });
     };
-    host.querySelectorAll(".seg").forEach((b) => b.addEventListener("click", () => {
+    host.querySelectorAll(".seg[data-m]").forEach((b) => b.addEventListener("click", () => { period.m = +b.dataset.m; apply(); }));
+    host.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(period, { y0: SY_ALL, y1: SY_MAX, preset: "max", m: 0 }); apply(); });
+    host.querySelectorAll(".seg[data-p]").forEach((b) => b.addEventListener("click", () => {
       const n = PRESETS[b.dataset.p];
       period.y0 = n ? SY_MAX - n + 1 : SY_ALL; period.y1 = SY_MAX; period.preset = b.dataset.p; apply();
     }));

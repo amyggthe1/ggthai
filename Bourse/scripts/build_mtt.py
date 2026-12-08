@@ -45,7 +45,8 @@ def eday(ts):
 # value of every calendar day being the latest close; average over the last N complete years.
 # --------------------------------------------------------------------------- #
 SEAS_STEP = 5
-SEAS_X = list(range(0, 365, SEAS_STEP)) + [364]
+# Every 5th day, plus the last day of each month: the base of a window that starts in any month is exact.
+SEAS_X = sorted(set(range(0, 365, SEAS_STEP)) | {30, 58, 89, 119, 150, 180, 211, 242, 272, 303, 333, 364})
 
 
 def year_path(close, year, complete=True):
