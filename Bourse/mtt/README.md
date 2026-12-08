@@ -45,6 +45,8 @@ Pushing that file triggers the workflow. Months up to 2026-11 were traced from t
   in the page by chaining a year and the next one; the orange line is the window in progress and the caption says
   what the average adds from today to the end of the window). Preset buttons and a two-handle slider choose the years averaged. The slider starts at the
   second-oldest history (1972); "All years" uses each index's full history.
+  Each graph also has its own two-handle slider under the chart (over that index's own history), which changes that
+  graph only (saved in `mttSeasOwn`); the shared year buttons, slider and Reset set every graph again.
 - The two tables are recomputed in the browser from the daily S&P 500 closes in `MTT.spx` (since 1948).
   Table 1: side of the cross, average length, minimum run, starting year. Table 2: month, number of
   preceding months, all down or all up, with season buttons. "Reset" restores Carson's.

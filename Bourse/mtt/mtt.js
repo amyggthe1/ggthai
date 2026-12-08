@@ -38,6 +38,16 @@
     if (sv && sv.preset in PRESETS) { period.preset = sv.preset; if (PRESETS[sv.preset]) period.y0 = SY_MAX - PRESETS[sv.preset] + 1; }
     else if (sv && sv.y0 >= SY_MIN && sv.y1 <= SY_MAX && sv.y0 <= sv.y1) { period.y0 = sv.y0; period.y1 = sv.y1; period.preset = null; }
   } catch (e) {}
+  // Years picked on one graph's own slider (key -> {y0, y1}); a graph without one follows the shared control.
+  let own = {};
+  try {
+    const so = JSON.parse(localStorage.getItem("mttSeasOwn") || "null") || {};
+    for (const k in so) {
+      const s = (D.seasonality || {})[k], last = s && s.first_year + s.paths.length - 1;
+      if (s && so[k].y0 >= s.first_year && so[k].y1 <= last && so[k].y0 <= so[k].y1) own[k] = { y0: so[k].y0, y1: so[k].y1 };
+    }
+  } catch (e) {}
+  const saveOwn = () => { try { localStorage.setItem("mttSeasOwn", JSON.stringify(own)); } catch (e) {} };
 
   function theme() {
     const dark = /^#[0-3]/.test(cssVar("--page"));
@@ -131,8 +141,9 @@
     const s = (D.seasonality || {})[key];
     if (!s) return;
     const m = period.m || 0, d0 = MSTART[m];
+    const pr = own[key] ? { y0: own[key].y0, y1: own[key].y1, preset: null } : period;
     // The years of the selected period this index has (it may start later than the slider does).
-    const a = Math.max(period.y0, s.first_year), b = Math.min(period.y1, s.first_year + s.paths.length - 1);
+    const a = Math.max(pr.y0, s.first_year), b = Math.min(pr.y1, s.first_year + s.paths.length - 1);
     const used = [], yrs = [];
     for (let y = a; y <= b; y++) { const w = windowPath(s, y, m); if (w) { used.push(w); yrs.push(y); } }
     const avg = used.length ? WIN_X.map((x, i) => ({ x, y: used.reduce((t, w) => t + w[i], 0) / used.length })) : [];
@@ -157,7 +168,7 @@
     const span = yrs.length ? (yrs[0] === yrs[yrs.length - 1] ? yrs[0] : yrs[0] + "&ndash;" + yrs[yrs.length - 1]) : "";
     const endName = MON[(m + 11) % 12];
     let cap;
-    if (!used.length) cap = `No complete 12-month window for ${period.y0}&ndash;${period.y1}: history starts in ${s.first_year}`;
+    if (!used.length) cap = `No complete 12-month window for ${pr.y0}&ndash;${pr.y1}: history starts in ${s.first_year}`;
     else if (!m) cap = `Average of ${span} (${used.length} year${used.length > 1 ? "s" : ""}): <b>${sign(avg[avg.length - 1].y - 100)}</b> over the year`;
     else cap = `Average of the ${used.length} window${used.length > 1 ? "s" : ""} starting in ${MON[m]} ${span}: <b>${sign(avg[avg.length - 1].y - 100)}</b> over the 12 months`;
     if (nowLast) {
@@ -169,8 +180,9 @@
         cap += ` &middot; from here to the end of ${endName}, the average ${rest < 0 ? "loses" : "adds"} <b>${sign(rest)}</b>`;
       }
     }
-    const clipped = used.length && period.preset !== "max" && (a > period.y0 || b < period.y1) ? ` &middot; <span class="muted">history starts in ${s.first_year}</span>` : "";
+    const clipped = used.length && pr.preset !== "max" && (a > pr.y0 || b < pr.y1) ? ` &middot; <span class="muted">history starts in ${s.first_year}</span>` : "";
     set(id + "S", cap + clipped);
+    ownSync(id, key);
     NOTES[id] = nowLast ? [{ type: "vline", x: nowLast.x, color: T.faint }] : [];
     const tk = MSTART.map((_, k) => (MSTART[(m + k) % 12] - d0 + 365) % 365);
     new Chart($(id), {
@@ -188,6 +200,40 @@
         },
       }),
     });
+  }
+
+  // Each graph's own two-handle year slider, under the chart, over that index's own history:
+  // handy on a phone, where the shared control is far above. It changes that graph only.
+  function ownSlider(id, key) {
+    const s = (D.seasonality || {})[key], cv = $(id);
+    if (!s || !cv || cv.parentNode.querySelector(".mtt-own")) return;
+    const lo = s.first_year, hi = s.first_year + s.paths.length - 1;
+    const box = document.createElement("div");
+    box.className = "mtt-own";
+    box.innerHTML = `<div class="small">Years: <b class="plabel"></b> <span class="muted pyears"></span></div>
+      <div class="range"><div class="rtrack"><div class="rfill"></div></div>
+        <input type="range" class="r0" min="${lo}" max="${hi}" step="1" aria-label="First year for this graph">
+        <input type="range" class="r1" min="${lo}" max="${hi}" step="1" aria-label="Last year for this graph"></div>
+      <div class="rends small muted"><span>${lo}</span><span>${hi}</span></div>`;
+    cv.parentNode.appendChild(box);
+    const r0 = box.querySelector(".r0"), r1 = box.querySelector(".r1");
+    const redraw = () => { saveOwn(); const ch = Chart.getChart(cv); if (ch) ch.destroy(); seasonal(id, key); };
+    const cur = () => own[key] || { y0: Math.min(hi, Math.max(lo, period.y0)), y1: Math.max(lo, Math.min(hi, period.y1)) };
+    r0.addEventListener("input", () => { const c = cur(); own[key] = { y0: Math.min(+r0.value, c.y1), y1: c.y1 }; redraw(); });
+    r1.addEventListener("input", () => { const c = cur(); own[key] = { y0: c.y0, y1: Math.max(+r1.value, c.y0) }; redraw(); });
+  }
+  function ownSync(id, key) {
+    const s = (D.seasonality || {})[key], cv = $(id), box = cv && cv.parentNode.querySelector(".mtt-own");
+    if (!s || !box) return;
+    const lo = s.first_year, hi = s.first_year + s.paths.length - 1;
+    const y0 = own[key] ? own[key].y0 : Math.min(hi, Math.max(lo, period.y0)), y1 = own[key] ? own[key].y1 : Math.max(lo, Math.min(hi, period.y1));
+    const r0 = box.querySelector(".r0"), r1 = box.querySelector(".r1"), fill = box.querySelector(".rfill");
+    const pc = (y) => ((y - lo) / Math.max(1, hi - lo)) * 100;
+    r0.value = y0; r1.value = y1;
+    r0.style.zIndex = y0 > (lo + hi) / 2 ? 2 : 1; r1.style.zIndex = 3 - r0.style.zIndex;
+    fill.style.left = pc(y0) + "%"; fill.style.width = (pc(y1) - pc(y0)) + "%";
+    box.querySelector(".plabel").textContent = y0 === y1 ? y0 : y0 + " – " + y1;
+    box.querySelector(".pyears").textContent = "(" + (y1 - y0 + 1) + " year" + (y1 > y0 ? "s" : "") + (own[key] ? ", this graph only)" : ")");
   }
 
   // ---------- breadth ----------
@@ -608,7 +654,7 @@
   }
 
   function build() {
-    SEAS.forEach(([id, key]) => seasonal(id, key));
+    SEAS.forEach(([id, key]) => { ownSlider(id, key); seasonal(id, key); });
     upMonths(); breadth(); fms(); midterm();
   }
   function rebuild() {
@@ -626,7 +672,7 @@
       .map((k) => `<button type="button" class="seg" data-p="${k}">${k === "max" ? "All years" : "Last " + PRESETS[k]}</button>`).join("")}</span>
       <span class="small">Years averaged: <b class="plabel"></b> <span class="muted pyears"></span></span></div>
       <div class="controls"><span class="small">Start at 100 in</span><span class="segs mtt-months">${MON.map((n, i) => `<button type="button" class="seg" data-m="${i}">${n}</button>`).join("")}</span>
-        <button type="button" class="seg mtt-reset" data-reset="1" title="Back to January and all years">Reset</button></div>
+        <button type="button" class="seg mtt-reset" data-reset="1" title="Back to January and all years, on every graph">Reset</button></div>
       <div class="range" aria-label="Select the years"><div class="rtrack"><div class="rfill"></div></div>
         <input type="range" class="r0" min="${SY_MIN}" max="${SY_MAX}" step="1" aria-label="First year">
         <input type="range" class="r1" min="${SY_MIN}" max="${SY_MAX}" step="1" aria-label="Last year"></div>
@@ -644,12 +690,14 @@
       host.querySelectorAll(".seg[data-p]").forEach((x) => x.classList.toggle("on", x.dataset.p === period.preset));
       host.querySelectorAll(".seg[data-m]").forEach((x) => x.classList.toggle("on", +x.dataset.m === period.m));
     };
-    const apply = () => {
+    // The shared control sets every graph: it clears the years picked on a graph's own slider.
+    const apply = (keepOwn) => {
       try { localStorage.setItem("mttPeriod", JSON.stringify(period)); } catch (e) {}
+      if (keepOwn !== true) { own = {}; saveOwn(); }
       sync();
       SEAS.forEach(([id, key]) => { const ch = Chart.getChart($(id)); if (ch) ch.destroy(); seasonal(id, key); });
     };
-    host.querySelectorAll(".seg[data-m]").forEach((b) => b.addEventListener("click", () => { period.m = +b.dataset.m; apply(); }));
+    host.querySelectorAll(".seg[data-m]").forEach((b) => b.addEventListener("click", () => { period.m = +b.dataset.m; apply(true); }));
     host.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(period, { y0: SY_ALL, y1: SY_MAX, preset: "max", m: 0 }); apply(); });
     host.querySelectorAll(".seg[data-p]").forEach((b) => b.addEventListener("click", () => {
       const n = PRESETS[b.dataset.p];
