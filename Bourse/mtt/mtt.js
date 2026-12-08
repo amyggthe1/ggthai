@@ -44,7 +44,11 @@
     const so = JSON.parse(localStorage.getItem("mttSeasOwn") || "null") || {};
     for (const k in so) {
       const s = (D.seasonality || {})[k], last = s && s.first_year + s.paths.length - 1;
-      if (s && so[k].y0 >= s.first_year && so[k].y1 <= last && so[k].y0 <= so[k].y1) own[k] = { y0: so[k].y0, y1: so[k].y1 };
+      if (!s) continue;
+      const o = {};
+      if (so[k].y0 >= s.first_year && so[k].y1 <= last && so[k].y0 <= so[k].y1) { o.y0 = so[k].y0; o.y1 = so[k].y1; }
+      if (so[k].m >= 0 && so[k].m <= 11) o.m = Math.round(so[k].m);
+      if (Object.keys(o).length) own[k] = o;
     }
   } catch (e) {}
   const saveOwn = () => { try { localStorage.setItem("mttSeasOwn", JSON.stringify(own)); } catch (e) {} };
@@ -140,8 +144,9 @@
   function seasonal(id, key) {
     const s = (D.seasonality || {})[key];
     if (!s) return;
-    const m = period.m || 0, d0 = MSTART[m];
-    const pr = own[key] ? { y0: own[key].y0, y1: own[key].y1, preset: null } : period;
+    const o = own[key] || {};
+    const m = o.m != null ? o.m : period.m || 0, d0 = MSTART[m];
+    const pr = o.y0 != null ? { y0: o.y0, y1: o.y1, preset: null } : period;
     // The years of the selected period this index has (it may start later than the slider does).
     const a = Math.max(pr.y0, s.first_year), b = Math.min(pr.y1, s.first_year + s.paths.length - 1);
     const used = [], yrs = [];
@@ -189,7 +194,7 @@
       type: "line",
       data: { datasets: [
         line(avg, T.teal, { label: "Average", fill: "start", backgroundColor: T.tealFill }),
-        line(now, T.now, { label: m ? `Since ${MON[(m + 11) % 12]} ${since}` : String(cur.year), borderWidth: 1.8 }),
+        line(now, T.now, { label: m ? `From ${MON[m]} ${since}` : String(cur.year), borderWidth: 1.8 }),
       ] },
       options: opts({
         interaction: { mode: "nearest", axis: "x", intersect: false },
@@ -210,7 +215,8 @@
     const lo = s.first_year, hi = s.first_year + s.paths.length - 1;
     const box = document.createElement("div");
     box.className = "mtt-own";
-    box.innerHTML = `<div class="small">Years: <b class="plabel"></b> <span class="muted pyears"></span></div>
+    box.innerHTML = `<div class="small mtt-ownrow"><label>Start at 100 in <select class="mtt-mon" aria-label="Start month for this graph">${MON.map((n, i) => `<option value="${i}">${n}</option>`).join("")}</select></label>
+        <span>Years: <b class="plabel"></b> <span class="muted pyears"></span></span></div>
       <div class="range"><div class="rtrack"><div class="rfill"></div></div>
         <input type="range" class="r0" min="${lo}" max="${hi}" step="1" aria-label="First year for this graph">
         <input type="range" class="r1" min="${lo}" max="${hi}" step="1" aria-label="Last year for this graph"></div>
@@ -218,22 +224,27 @@
     cv.parentNode.appendChild(box);
     const r0 = box.querySelector(".r0"), r1 = box.querySelector(".r1");
     const redraw = () => { saveOwn(); const ch = Chart.getChart(cv); if (ch) ch.destroy(); seasonal(id, key); };
-    const cur = () => own[key] || { y0: Math.min(hi, Math.max(lo, period.y0)), y1: Math.max(lo, Math.min(hi, period.y1)) };
-    r0.addEventListener("input", () => { const c = cur(); own[key] = { y0: Math.min(+r0.value, c.y1), y1: c.y1 }; redraw(); });
-    r1.addEventListener("input", () => { const c = cur(); own[key] = { y0: c.y0, y1: Math.max(+r1.value, c.y0) }; redraw(); });
+    const cur = () => (own[key] && own[key].y0 != null ? own[key] : { y0: Math.min(hi, Math.max(lo, period.y0)), y1: Math.max(lo, Math.min(hi, period.y1)) });
+    r0.addEventListener("input", () => { const c = cur(); own[key] = Object.assign({}, own[key], { y0: Math.min(+r0.value, c.y1), y1: c.y1 }); redraw(); });
+    r1.addEventListener("input", () => { const c = cur(); own[key] = Object.assign({}, own[key], { y0: c.y0, y1: Math.max(+r1.value, c.y0) }); redraw(); });
+    box.querySelector(".mtt-mon").addEventListener("change", (e) => { own[key] = Object.assign({}, own[key], { m: +e.target.value }); redraw(); });
   }
   function ownSync(id, key) {
     const s = (D.seasonality || {})[key], cv = $(id), box = cv && cv.parentNode.querySelector(".mtt-own");
     if (!s || !box) return;
     const lo = s.first_year, hi = s.first_year + s.paths.length - 1;
-    const y0 = own[key] ? own[key].y0 : Math.min(hi, Math.max(lo, period.y0)), y1 = own[key] ? own[key].y1 : Math.max(lo, Math.min(hi, period.y1));
+    const o = own[key] || {}, mine = o.y0 != null;
+    const y0 = mine ? o.y0 : Math.min(hi, Math.max(lo, period.y0)), y1 = mine ? o.y1 : Math.max(lo, Math.min(hi, period.y1));
+    const sel = box.querySelector(".mtt-mon");
+    sel.value = o.m != null ? o.m : period.m || 0;
+    sel.classList.toggle("mine", o.m != null);
     const r0 = box.querySelector(".r0"), r1 = box.querySelector(".r1"), fill = box.querySelector(".rfill");
     const pc = (y) => ((y - lo) / Math.max(1, hi - lo)) * 100;
     r0.value = y0; r1.value = y1;
     r0.style.zIndex = y0 > (lo + hi) / 2 ? 2 : 1; r1.style.zIndex = 3 - r0.style.zIndex;
     fill.style.left = pc(y0) + "%"; fill.style.width = (pc(y1) - pc(y0)) + "%";
     box.querySelector(".plabel").textContent = y0 === y1 ? y0 : y0 + " – " + y1;
-    box.querySelector(".pyears").textContent = "(" + (y1 - y0 + 1) + " year" + (y1 > y0 ? "s" : "") + (own[key] ? ", this graph only)" : ")");
+    box.querySelector(".pyears").textContent = "(" + (y1 - y0 + 1) + " year" + (y1 > y0 ? "s" : "") + (mine ? ", this graph only)" : ")");
   }
 
   // ---------- breadth ----------
@@ -691,21 +702,27 @@
       host.querySelectorAll(".seg[data-m]").forEach((x) => x.classList.toggle("on", +x.dataset.m === period.m));
     };
     // The shared control sets every graph: it clears the years picked on a graph's own slider.
-    const apply = (keepOwn) => {
+    // what: "years" (year buttons, slider), "month" (month buttons) or "all" (Reset): the per-graph choices of that kind are cleared.
+    const apply = (what) => {
       try { localStorage.setItem("mttPeriod", JSON.stringify(period)); } catch (e) {}
-      if (keepOwn !== true) { own = {}; saveOwn(); }
+      for (const k in own) {
+        if (what === "all" || what === "years") { delete own[k].y0; delete own[k].y1; }
+        if (what === "all" || what === "month") delete own[k].m;
+        if (!Object.keys(own[k]).length) delete own[k];
+      }
+      saveOwn();
       sync();
       SEAS.forEach(([id, key]) => { const ch = Chart.getChart($(id)); if (ch) ch.destroy(); seasonal(id, key); });
     };
-    host.querySelectorAll(".seg[data-m]").forEach((b) => b.addEventListener("click", () => { period.m = +b.dataset.m; apply(true); }));
-    host.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(period, { y0: SY_ALL, y1: SY_MAX, preset: "max", m: 0 }); apply(); });
+    host.querySelectorAll(".seg[data-m]").forEach((b) => b.addEventListener("click", () => { period.m = +b.dataset.m; apply("month"); }));
+    host.querySelector("[data-reset]").addEventListener("click", () => { Object.assign(period, { y0: SY_ALL, y1: SY_MAX, preset: "max", m: 0 }); apply("all"); });
     host.querySelectorAll(".seg[data-p]").forEach((b) => b.addEventListener("click", () => {
       const n = PRESETS[b.dataset.p];
-      period.y0 = n ? SY_MAX - n + 1 : SY_ALL; period.y1 = SY_MAX; period.preset = b.dataset.p; apply();
+      period.y0 = n ? SY_MAX - n + 1 : SY_ALL; period.y1 = SY_MAX; period.preset = b.dataset.p; apply("years");
     }));
     // Two overlapping range inputs form one slider; the handles can meet (a single year) but not cross.
-    r0.addEventListener("input", () => { period.y0 = Math.min(+r0.value, period.y1); period.preset = null; apply(); });
-    r1.addEventListener("input", () => { period.y1 = Math.max(+r1.value, period.y0); period.preset = null; apply(); });
+    r0.addEventListener("input", () => { period.y0 = Math.min(+r0.value, period.y1); period.preset = null; apply("years"); });
+    r1.addEventListener("input", () => { period.y1 = Math.max(+r1.value, period.y0); period.preset = null; apply("years"); });
     sync();
   }
   tableControls(); table200(); tableDec(); eventControls(); upControls();

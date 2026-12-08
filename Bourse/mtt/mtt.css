@@ -29,5 +29,8 @@
 .mtt .mtt-two .mtt-rng { display: grid; gap: 6px; }
 /* A seasonality graph's own year slider, under its chart. */
 .mtt .mtt-own { display: grid; gap: 6px; margin-top: 10px; }
+.mtt .mtt-ownrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
+.mtt .mtt-mon { font: inherit; padding: 3px 6px; margin-left: 4px; border: 1px solid var(--axis); border-radius: 8px; background: var(--page); color: var(--ink); }
+.mtt .mtt-mon.mine { border-color: var(--accent, #3b82f6); font-weight: 600; }   /* a month picked for this graph only */
 @media (max-width: 760px) { .mtt .mtt-two { grid-template-columns: 1fr; } }
 #tUp { margin-top: 12px; }
