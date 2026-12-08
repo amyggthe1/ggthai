@@ -31,7 +31,8 @@ WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 # cache name -> Yahoo symbol
 SERIES = {
     "GSPC": "^GSPC", "NDX": "^NDX", "IXIC": "^IXIC", "DJI": "^DJI", "GDAXI": "^GDAXI", "FCHI": "^FCHI",
-    "N225": "^N225", "HSI": "^HSI",
+    "SPXEW": "^SPXEW",                                                # S&P 500 Equal Weight (Yahoo: from Dec 2006)
+    "N225": "^N225", "HSI": "^HSI", "WORLD": "^990100-USD-STRD",     # MSCI World, price index in USD
 }
 problems = []
 
