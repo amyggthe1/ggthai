@@ -306,11 +306,19 @@
   const EV_DEF = { date: null, years: "cycle", since: 1974, before: 88, after: 80 };
   const ev = Object.assign({}, EV_DEF);
   try { Object.assign(ev, JSON.parse(localStorage.getItem("mttEvent") || "{}")); } catch (e) {}
-  function evDefaultDate() {            // Election Day of the latest midterm year that has started its window
+  // Election kinds: midterm years are 1974, 1978, ...; presidential years are 1976, 1980, ...
+  const EV_KIND = { midterm: { base: 1974, since: 1974, name: "midterm" }, presidential: { base: 1976, since: 1952, name: "presidential" } };
+  function evDefaultDate(kind) {        // Election Day of the latest midterm (or presidential) year that has started its window
+    const base = EV_KIND[kind || "midterm"].base;
     const lastY = new Date(SPX.day[SPX.n - 1] * 864e5).getUTCFullYear();
-    let y = lastY; while ((y - 1974) % 4) y--;
+    let y = lastY; while ((y - base) % 4) y--;
     if (Date.UTC(y, 10, electionDay(y)) / 864e5 > SPX.day[SPX.n - 1]) y -= 4;
     return y + "-11-" + p2(electionDay(y));
+  }
+  function evKind(date) {               // "midterm", "presidential" or "custom", read from the date
+    const [y, m, d] = (date || "").split("-").map(Number);
+    if (m !== 11 || d !== electionDay(y)) return "custom";
+    return y % 4 === 0 ? "presidential" : y % 2 === 0 ? "midterm" : "custom";
   }
   function calcEvent() {
     const { c, day, n } = SPX, B = ev.before, A = ev.after;
@@ -331,7 +339,8 @@
     }
     const col = (k) => paths.map((p) => p[k]).sort((a, b) => a - b);
     const q = (s, f) => { const pos = (s.length - 1) * f, lo = Math.floor(pos); return s[lo] + (s[Math.min(s.length - 1, lo + 1)] - s[lo]) * (pos - lo); };
-    const m = { before: B, after: A, years, election, median: [], average: [], upper: [], lower: [],
+    const kind = evKind(ev.date);
+    const m = { before: B, after: A, years, election, kind, median: [], average: [], upper: [], lower: [],
       label: election ? "Election Day" : p2(d0) + "-" + p2(m0), full: longDate(ev.date) };
     if (paths.length) for (let k = 0; k <= B + A; k++) {
       const s = col(k);
@@ -370,7 +379,8 @@
       note = ` &middot; <b>${m.current.year}: ${sign(p[p.length - 1])}</b> ${k >= 0 ? k + " sessions after" : -k + " sessions before"} ${m.election ? "Election Day" : m.full}` +
         (has && m.median[p.length - 1] != null ? `, against a median of ${sign(m.median[p.length - 1])}` : "");
     } else if (m.ahead) note = ` &middot; ${m.full} is still ahead: only the other years are shown`;
-    const which = !SPX ? "midterm years" : ev.years === "cycle" ? "same year of the 4-year election cycle" : "every other year";
+    const which = !SPX ? "midterm years" : ev.years !== "cycle" ? "every other year"
+      : m.kind === "custom" ? "same year of the 4-year election cycle" : EV_KIND[m.kind].name + " election years";
     set("csMid", (has
       ? `S&amp;P 500, % change against the close of ${m.election ? "Election Day" : m.label + " (or the last session before it)"}, ${which} ${m.years[0]}&ndash;${m.years[m.years.length - 1]} (${m.years.length}) &middot; band = 10th to 90th percentile`
       : `No other year has a complete window with these settings`) + note);
@@ -396,7 +406,9 @@
     if (!SPX || !h) return;
     if (!/^\d{4}-\d\d-\d\d$/.test(ev.date || "")) ev.date = evDefaultDate();
     const last = SPX.day[SPX.n - 1];
-    h.innerHTML = `<label>Date <input type="date" data-k="date" min="1950-01-01" max="${isoOf(last + 366)}" value="${ev.date}"></label>
+    const kind = evKind(ev.date);
+    h.innerHTML = `<label>Event <select data-k="kind"><option value="midterm"${kind === "midterm" ? " selected" : ""}>US midterm elections</option><option value="presidential"${kind === "presidential" ? " selected" : ""}>US presidential elections</option><option value="custom"${kind === "custom" ? " selected" : ""}>Other date</option></select></label>
+      <label>Date <input type="date" data-k="date" min="1950-01-01" max="${isoOf(last + 366)}" value="${ev.date}"></label>
       <label>compared with <select data-k="years"><option value="cycle"${ev.years === "cycle" ? " selected" : ""}>the same year of the 4-year election cycle</option><option value="all"${ev.years === "all" ? " selected" : ""}>every other year</option></select></label>
       <label>since <input type="number" data-k="since" min="1950" max="2100" step="1" value="${ev.since}"></label>
       <label>sessions before <input type="number" data-k="before" min="5" max="250" step="1" value="${ev.before}"></label>
@@ -406,7 +418,12 @@
     const redraw = () => { try { localStorage.setItem("mttEvent", JSON.stringify(ev)); } catch (e) {} const ch = Chart.getChart($("cMid")); if (ch) ch.destroy(); midterm(); };
     h.querySelectorAll("[data-k]").forEach((e) => e.addEventListener("change", () => {
       const k = e.dataset.k;
-      if (k === "date") { if (!/^\d{4}-\d\d-\d\d$/.test(e.value) || e.value < "1950-01-01") { e.value = ev.date; return; } ev.date = e.value; }
+      if (k === "kind") {
+        if (e.value === "custom") { h.querySelector('[data-k="date"]').focus(); return; }   // pick a date to leave the elections
+        Object.assign(ev, { date: evDefaultDate(e.value), years: "cycle", since: EV_KIND[e.value].since });
+        eventControls(); redraw(); return;
+      }
+      if (k === "date") { if (!/^\d{4}-\d\d-\d\d$/.test(e.value) || e.value < "1950-01-01") { e.value = ev.date; return; } ev.date = e.value; h.querySelector('[data-k="kind"]').value = evKind(ev.date); }
       else if (k === "years") ev.years = e.value;
       else { ev[k] = Math.min(lim[k][1], Math.max(lim[k][0], Math.round(Number(e.value)) || lim[k][0])); e.value = ev[k]; }
       redraw();
