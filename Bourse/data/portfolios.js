@@ -1,5 +1,5 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-09 06:58 UTC",
+ "generated_at": "2026-12-10 10:39 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -16,8 +16,8 @@ window.GARP_INDEX = {
     "KRKNF",
     "TEM",
     "BESIY",
-    "DGXX",
-    "NVMI"
+    "NVMI",
+    "CAMT"
    ]
   },
   {
@@ -25,15 +25,13 @@ window.GARP_INDEX = {
    "name": "DI Watchlist",
    "count": 19,
    "tiers": {
-    "4": 1,
+    "4": 0,
     "3": 0,
     "2": 0,
     "1": 0
    },
-   "not_scorable": 18,
-   "top": [
-    "TSM"
-   ]
+   "not_scorable": 19,
+   "top": []
   }
  ]
 };

@@ -2,7 +2,7 @@ window.GARP_PORTFOLIOS = window.GARP_PORTFOLIOS || {};
 window.GARP_PORTFOLIOS["di"] = {
  "id": "di",
  "name": "DI Watchlist",
- "generated_at": "2026-12-09 06:58 UTC",
+ "generated_at": "2026-12-10 10:39 UTC",
  "sec_used": false,
  "tickers": [
   {
@@ -15,28 +15,28 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 312.04,
-   "price_date": "2026-12-08",
-   "market_cap": 1489563549696.0,
-   "ttm_revenue": 89103998976.0,
+   "price": 316.37,
+   "price_date": "2026-12-09",
+   "market_cap": 1510233341952.0,
+   "ttm_revenue": 106530996224.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
-   "ttm_revenue_yahoo": 89103998976.0,
+   "ttm_revenue_yahoo": 106530996224.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 16.717,
-   "ps_yahoo": 16.717,
-   "ps_forward": 8.539,
-   "pe_trailing": 39.9,
-   "pe_forward": 16.1,
+   "ps": 14.176,
+   "ps_yahoo": 14.176,
+   "ps_forward": 5.475,
+   "pe_trailing": 40.1,
+   "pe_forward": 16.4,
    "pe_note": "Elevated.",
    "net_income_ttm": 38265000000.0,
    "operating_income_ttm": 43237000000.0,
    "ttm_growth": null,
    "growth_label": null,
    "growth_source": null,
-   "est_growth_cy": 0.6587,
-   "est_growth_ny": 0.6462,
+   "est_growth_cy": 0.6734,
+   "est_growth_ny": 0.5474,
    "cagr3": null,
    "cagr5": null,
    "garp_q": null,
@@ -46,9 +46,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 16.72,
-    "tier2_below": 33.43,
-    "tier3_below": 55.72
+    "tier1_below": 14.18,
+    "tier2_below": 28.35,
+    "tier3_below": 47.25
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -3675,8 +3675,8 @@ window.GARP_PORTFOLIOS["di"] = {
       317.18
      ],
      [
-      "2026-12-08",
-      312.04
+      "2026-12-09",
+      316.37
      ]
     ],
     "ma200": [
@@ -7138,93 +7138,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      367.01
+      366.964
      ]
     ],
     "fits": {
      "max": {
       "start": "2009-08-06",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 17.34,
-      "n_days": 4362,
-      "a": 0.462226,
-      "b": 0.302093,
-      "sigma": 0.252737,
+      "n_days": 4363,
+      "a": 0.462201,
+      "b": 0.302097,
+      "sigma": 0.25271,
       "trend_cagr": 0.3527,
       "sigma_pct": 0.2875,
-      "z": 0.17,
+      "z": 0.221,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 180.3099,
-       "-1": 232.1571,
-       "0": 298.9127,
-       "1": 384.8635,
-       "2": 495.529
+       "-2": 180.4783,
+       "-1": 232.3675,
+       "0": 299.1754,
+       "1": 385.1911,
+       "2": 495.9371
       },
-      "last_close": 312.04
+      "last_close": 316.37
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 2.585837,
-      "b": 0.315918,
-      "sigma": 0.2816,
-      "trend_cagr": 0.3715,
+      "a": 2.586292,
+      "b": 0.315981,
+      "sigma": 0.281555,
+      "trend_cagr": 0.3716,
       "sigma_pct": 0.3252,
-      "z": -0.005,
-      "zone": "Slightly below trend (0 to -1σ)",
+      "z": 0.04,
+      "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 177.9286,
-       "-1": 235.7997,
-       "0": 312.4932,
-       "1": 414.1313,
-       "2": 548.8269
+       "-2": 178.1375,
+       "-1": 236.0659,
+       "0": 312.8321,
+       "1": 414.5617,
+       "2": 549.3728
       },
-      "last_close": 312.04
+      "last_close": 316.37
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.702568,
-      "b": 0.494834,
-      "sigma": 0.178528,
+      "a": 3.703403,
+      "b": 0.494789,
+      "sigma": 0.178613,
       "trend_cagr": 0.6402,
-      "sigma_pct": 0.1955,
-      "z": -2.427,
+      "sigma_pct": 0.1956,
+      "z": -2.352,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 336.7505,
-       "-1": 402.5707,
-       "0": 481.2558,
-       "1": 575.3205,
-       "2": 687.7707
+       "-2": 336.8991,
+       "-1": 402.7823,
+       "0": 481.5495,
+       "1": 575.7203,
+       "2": 688.3068
       },
-      "last_close": 312.04
+      "last_close": 316.37
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.788885,
-      "b": 0.452316,
-      "sigma": 0.14773,
-      "trend_cagr": 0.5719,
-      "sigma_pct": 0.1592,
-      "z": -2.728,
+      "a": 4.79492,
+      "b": 0.450639,
+      "sigma": 0.148148,
+      "trend_cagr": 0.5693,
+      "sigma_pct": 0.1597,
+      "z": -2.617,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 347.4718,
-       "-1": 402.7893,
-       "0": 466.9135,
-       "1": 541.2462,
-       "2": 627.4128
+       "-2": 346.6726,
+       "-1": 402.0309,
+       "0": 466.2292,
+       "1": 540.6789,
+       "2": 627.0172
       },
-      "last_close": 312.04
+      "last_close": 316.37
      }
     },
     "history_years": 17.3,
@@ -7398,7 +7398,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-05-21",
-       1.38784
+       1.38783
       ],
       [
        "2010-05-28",
@@ -7534,7 +7534,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-01-14",
-       2.03777
+       2.03776
       ],
       [
        "2011-01-21",
@@ -7602,7 +7602,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-05-13",
-       2.45712
+       2.45713
       ],
       [
        "2011-05-20",
@@ -7610,7 +7610,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-05-27",
-       2.46557
+       2.46558
       ],
       [
        "2011-06-03",
@@ -7630,7 +7630,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-07-01",
-       2.72981
+       2.7298
       ],
       [
        "2011-07-08",
@@ -7650,7 +7650,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-08-05",
-       2.07171
+       2.07172
       ],
       [
        "2011-08-12",
@@ -7714,7 +7714,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-25",
-       2.01423
+       2.01422
       ],
       [
        "2011-12-02",
@@ -7730,7 +7730,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-23",
-       2.09025
+       2.09024
       ],
       [
        "2011-12-30",
@@ -7782,7 +7782,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-03-23",
-       2.71924
+       2.71923
       ],
       [
        "2012-03-30",
@@ -7802,7 +7802,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-04-27",
-       2.46943
+       2.46944
       ],
       [
        "2012-05-04",
@@ -7878,7 +7878,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-09-07",
-       2.59507
+       2.59506
       ],
       [
        "2012-09-14",
@@ -7906,7 +7906,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-26",
-       2.43621
+       2.43622
       ],
       [
        "2012-11-02",
@@ -7966,7 +7966,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-02-08",
-       2.55609
+       2.55608
       ],
       [
        "2013-02-15",
@@ -7990,7 +7990,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-03-22",
-       2.6046
+       2.60459
       ],
       [
        "2013-03-29",
@@ -8202,7 +8202,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-03-28",
-       4.76168
+       4.76169
       ],
       [
        "2014-04-04",
@@ -8258,7 +8258,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-07-04",
-       5.60684
+       5.60683
       ],
       [
        "2014-07-11",
@@ -8294,7 +8294,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-09-05",
-       6.55399
+       6.55398
       ],
       [
        "2014-09-12",
@@ -8314,7 +8314,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-10-10",
-       5.34138
+       5.34139
       ],
       [
        "2014-10-17",
@@ -8322,7 +8322,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-10-24",
-       6.12657
+       6.12658
       ],
       [
        "2014-10-31",
@@ -8350,7 +8350,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-12-12",
-       7.42524
+       7.42525
       ],
       [
        "2014-12-19",
@@ -8358,7 +8358,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-12-26",
-       7.55871
+       7.55872
       ],
       [
        "2015-01-02",
@@ -8366,7 +8366,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-01-09",
-       7.88024
+       7.88023
       ],
       [
        "2015-01-16",
@@ -8374,7 +8374,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-01-23",
-       8.03649
+       8.03648
       ],
       [
        "2015-01-30",
@@ -8382,7 +8382,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-02-06",
-       7.86822
+       7.86821
       ],
       [
        "2015-02-13",
@@ -8390,7 +8390,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-02-20",
-       8.4181
+       8.41811
       ],
       [
        "2015-02-27",
@@ -8402,7 +8402,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-03-13",
-       9.39017
+       9.39018
       ],
       [
        "2015-03-20",
@@ -8498,7 +8498,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-08-28",
-       9.64245
+       9.64246
       ],
       [
        "2015-09-04",
@@ -8510,7 +8510,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-09-18",
-       9.67042
+       9.67041
       ],
       [
        "2015-09-25",
@@ -8518,11 +8518,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-10-02",
-       9.34754
+       9.34753
       ],
       [
        "2015-10-09",
-       8.86094
+       8.86095
       ],
       [
        "2015-10-16",
@@ -8598,7 +8598,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-02-19",
-       9.78232
+       9.78231
       ],
       [
        "2016-02-26",
@@ -8614,7 +8614,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-03-18",
-       11.6317
+       11.6316
       ],
       [
        "2016-03-25",
@@ -8686,7 +8686,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-07-22",
-       12.2178
+       12.2177
       ],
       [
        "2016-07-29",
@@ -8814,7 +8814,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-03-03",
-       16.8518
+       16.8517
       ],
       [
        "2017-03-10",
@@ -8834,7 +8834,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-04-07",
-       16.9227
+       16.9228
       ],
       [
        "2017-04-14",
@@ -8846,7 +8846,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-04-28",
-       17.1213
+       17.1212
       ],
       [
        "2017-05-05",
@@ -8878,7 +8878,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-06-23",
-       19.098
+       19.0981
       ],
       [
        "2017-06-30",
@@ -9054,7 +9054,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-04-27",
-       18.5894
+       18.5895
       ],
       [
        "2018-05-04",
@@ -9062,7 +9062,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-05-11",
-       19.4359
+       19.436
       ],
       [
        "2018-05-18",
@@ -9082,7 +9082,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-06-15",
-       21.5801
+       21.5802
       ],
       [
        "2018-06-22",
@@ -9190,11 +9190,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-12-21",
-       20.1796
+       20.1797
       ],
       [
        "2018-12-28",
-       20.8949
+       20.8948
       ],
       [
        "2019-01-04",
@@ -9234,7 +9234,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-03-08",
-       21.7683
+       21.7682
       ],
       [
        "2019-03-15",
@@ -9286,7 +9286,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-06-07",
-       22.8506
+       22.8505
       ],
       [
        "2019-06-14",
@@ -9326,7 +9326,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-08-16",
-       22.9781
+       22.9782
       ],
       [
        "2019-08-23",
@@ -9402,7 +9402,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-12-27",
-       27.0822
+       27.0821
       ],
       [
        "2020-01-03",
@@ -9534,7 +9534,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-08-14",
-       28.8187
+       28.8188
       ],
       [
        "2020-08-21",
@@ -9574,7 +9574,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-10-23",
-       33.0647
+       33.0646
       ],
       [
        "2020-10-30",
@@ -9622,11 +9622,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-01-15",
-       39.8892
+       39.8891
       ],
       [
        "2021-01-22",
-       41.6042
+       41.6043
       ],
       [
        "2021-01-29",
@@ -9690,11 +9690,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-05-14",
-       39.8196
+       39.8195
       ],
       [
        "2021-05-21",
-       40.6869
+       40.687
       ],
       [
        "2021-05-28",
@@ -9838,7 +9838,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-01-28",
-       51.5988
+       51.5989
       ],
       [
        "2022-02-04",
@@ -9994,7 +9994,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-10-28",
-       44.5947
+       44.5946
       ],
       [
        "2022-11-04",
@@ -10114,7 +10114,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-05-26",
-       77.8365
+       77.8364
       ],
       [
        "2023-06-02",
@@ -10214,7 +10214,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-11-17",
-       94.6503
+       94.6504
       ],
       [
        "2023-11-24",
@@ -10326,7 +10326,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-05-31",
-       129.754
+       129.753
       ],
       [
        "2024-06-07",
@@ -10466,7 +10466,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2025-01-31",
-       218.087
+       218.086
       ],
       [
        "2025-02-07",
@@ -10853,8 +10853,8 @@ window.GARP_PORTFOLIOS["di"] = {
        317.18
       ],
       [
-       "2026-12-08",
-       312.04
+       "2026-12-09",
+       316.37
       ]
      ],
      "ma200": [
@@ -11388,7 +11388,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-11-30",
-       2.49714
+       2.49715
       ],
       [
        "2012-12-07",
@@ -11896,7 +11896,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-05-08",
-       7.44227
+       7.44226
       ],
       [
        "2015-05-15",
@@ -12040,7 +12040,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-01-15",
-       9.76632
+       9.76633
       ],
       [
        "2016-01-22",
@@ -14316,93 +14316,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       366.209
+       366.172
       ]
      ],
      "fits": {
       "max": {
        "start": "2009-08-06",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 17.34,
-       "n_days": 4362,
-       "a": 0.054242,
-       "b": 0.326753,
-       "sigma": 0.243942,
+       "n_days": 4363,
+       "a": 0.054225,
+       "b": 0.326756,
+       "sigma": 0.243915,
        "trend_cagr": 0.3865,
-       "sigma_pct": 0.2763,
-       "z": 0.096,
+       "sigma_pct": 0.2762,
+       "z": 0.149,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 187.1431,
-        "-1": 238.8452,
-        "0": 304.831,
-        "1": 389.0467,
-        "2": 496.5287
+        "-2": 187.3271,
+        "-1": 239.0734,
+        "0": 305.1139,
+        "1": 389.3972,
+        "2": 496.9624
        },
-       "last_close": 312.04
+       "last_close": 316.37
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 2.335489,
-       "b": 0.345131,
-       "sigma": 0.268035,
+       "a": 2.33608,
+       "b": 0.34518,
+       "sigma": 0.267994,
        "trend_cagr": 0.4122,
-       "sigma_pct": 0.3074,
-       "z": -0.161,
+       "sigma_pct": 0.3073,
+       "z": -0.114,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 190.6149,
-        "-1": 249.2086,
-        "0": 325.8137,
-        "1": 425.9667,
-        "2": 556.906
+        "-2": 190.8377,
+        "-1": 249.4896,
+        "0": 326.1676,
+        "1": 426.4118,
+        "2": 557.465
        },
-       "last_close": 312.04
+       "last_close": 316.37
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 3.630467,
-       "b": 0.511663,
-       "sigma": 0.177529,
-       "trend_cagr": 0.6681,
-       "sigma_pct": 0.1943,
-       "z": -2.508,
+       "a": 3.631419,
+       "b": 0.511591,
+       "sigma": 0.177663,
+       "trend_cagr": 0.6679,
+       "sigma_pct": 0.1944,
+       "z": -2.432,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 341.5088,
-        "-1": 407.851,
-        "0": 487.081,
-        "1": 581.7024,
-        "2": 694.7052
+        "-2": 341.6189,
+        "-1": 408.0375,
+        "0": 487.3695,
+        "1": 582.1254,
+        "2": 695.304
        },
-       "last_close": 312.04
+       "last_close": 316.37
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 4.761749,
-       "b": 0.462257,
-       "sigma": 0.148296,
-       "trend_cagr": 0.5877,
-       "sigma_pct": 0.1599,
-       "z": -2.736,
+       "a": 4.767901,
+       "b": 0.460558,
+       "sigma": 0.148711,
+       "trend_cagr": 0.585,
+       "sigma_pct": 0.1603,
+       "z": -2.626,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 348.0147,
-        "-1": 403.6472,
-        "0": 468.1729,
-        "1": 543.0134,
-        "2": 629.8178
+        "-2": 347.2164,
+        "-1": 402.8881,
+        "0": 467.4861,
+        "1": 542.4414,
+        "2": 629.415
        },
-       "last_close": 312.04
+       "last_close": 316.37
       }
      }
     }
@@ -14410,7 +14410,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "business": {
     "summary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. The company operates in two segments: Semiconductor Solutions and Infrastructure Software. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, SAS & raid products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. The company also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, private AI, live recovery, application networking and security, application development and data services; mainframe software, such as AIOPS & automation, database & data management, DEVX & DEVOPS, cybersecurity & compliance management, beyond code programs, foundational & open mainframe solutions; cybersecurity, such as endpoint, network, information, application security, and identity & access management; enterprise software; and fc san management. Its products are used in various applications in enterprise and data center networking, including artificial intelligence networking and connectivity, home connectivity, set-top boxes, broadband access, telecommunication equipment, wireless device and base stations, data center servers and storage systems, factory automation, power generation and alternative energy systems, and electronic displays. Broadcom Inc. was founded in 1961 and is headquartered in Palo Alto, California.",
     "website": "https://www.broadcom.com",
-    "employees": 33000.0,
+    "employees": null,
     "city": "Palo Alto",
     "country": "United States",
     "source": "Yahoo Finance"
@@ -14477,10 +14477,10 @@ window.GARP_PORTFOLIOS["di"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 8.54 far below trailing 16.72: consensus assumes a lot."
+     "text": "Forward P/S 5.47 far below trailing 14.18: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -14493,20 +14493,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 557.22,
-   "price_date": "2026-12-08",
-   "market_cap": 50531442688.0,
+   "price": 582.62,
+   "price_date": "2026-12-09",
+   "market_cap": 52834844672.0,
    "ttm_revenue": 3742799872.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 3742799872.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 13.501,
-   "ps_yahoo": 13.501,
-   "ps_forward": 4.801,
+   "ps": 14.116,
+   "ps_yahoo": 14.116,
+   "ps_forward": 5.005,
    "pe_trailing": null,
-   "pe_forward": 13.9,
+   "pe_forward": 14.5,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -6579000000.0,
    "operating_income_ttm": 874100000.0,
@@ -14514,7 +14514,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "growth_label": null,
    "growth_source": null,
    "est_growth_cy": 1.2042,
-   "est_growth_ny": 0.5843,
+   "est_growth_ny": 0.5891,
    "cagr3": null,
    "cagr5": null,
    "garp_q": null,
@@ -14524,9 +14524,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 13.5,
-    "tier2_below": 27.0,
-    "tier3_below": 45.0
+    "tier1_below": 14.12,
+    "tier2_below": 28.23,
+    "tier3_below": 47.05
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -16909,8 +16909,8 @@ window.GARP_PORTFOLIOS["di"] = {
       577.87
      ],
      [
-      "2026-12-08",
-      557.22
+      "2026-12-09",
+      582.62
      ]
     ],
     "ma200": [
@@ -19128,93 +19128,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      813.328
+      812.799
      ]
     ],
     "fits": {
      "max": {
       "start": "2015-07-23",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 11.38,
-      "n_days": 2862,
-      "a": 3.267021,
-      "b": 0.17844,
-      "sigma": 0.600601,
-      "trend_cagr": 0.1954,
-      "sigma_pct": 0.8232,
-      "z": 1.708,
+      "n_days": 2863,
+      "a": 3.266274,
+      "b": 0.178637,
+      "sigma": 0.600829,
+      "trend_cagr": 0.1956,
+      "sigma_pct": 0.8236,
+      "z": 1.778,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 60.1111,
-       "-1": 109.5955,
-       "0": 199.816,
-       "1": 364.3074,
-       "2": 664.2105
+       "-2": 60.2031,
+       "-1": 109.7881,
+       "0": 200.2127,
+       "1": 365.1138,
+       "2": 665.8322
       },
-      "last_close": 557.22
+      "last_close": 582.62
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 3.63079,
-      "b": 0.159952,
-      "sigma": 0.628582,
-      "trend_cagr": 0.1735,
-      "sigma_pct": 0.875,
-      "z": 1.739,
+      "a": 3.630097,
+      "b": 0.160258,
+      "sigma": 0.628985,
+      "trend_cagr": 0.1738,
+      "sigma_pct": 0.8757,
+      "z": 1.805,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 53.1399,
-       "-1": 99.6348,
-       "0": 186.8103,
-       "1": 350.2601,
-       "2": 656.7204
+       "-2": 53.2227,
+       "-1": 99.8301,
+       "0": 187.2519,
+       "1": 351.2293,
+       "2": 658.8026
       },
-      "last_close": 557.22
+      "last_close": 582.62
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.481459,
-      "b": 0.488072,
-      "sigma": 0.713832,
-      "trend_cagr": 0.6292,
-      "sigma_pct": 1.0418,
-      "z": 0.562,
+      "a": 3.478726,
+      "b": 0.489504,
+      "sigma": 0.713316,
+      "trend_cagr": 0.6315,
+      "sigma_pct": 1.0407,
+      "z": 0.619,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 89.4627,
-       "-1": 182.665,
-       "0": 372.9654,
-       "1": 761.5208,
-       "2": 1554.8733
+       "-2": 89.9522,
+       "-1": 183.5698,
+       "0": 374.6197,
+       "1": 764.5042,
+       "2": 1560.1601
       },
-      "last_close": 557.22
+      "last_close": 582.62
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 3.21263,
-      "b": 1.22572,
-      "sigma": 0.419494,
-      "trend_cagr": 2.4066,
-      "sigma_pct": 0.5212,
-      "z": -1.353,
+      "a": 3.221032,
+      "b": 1.225857,
+      "sigma": 0.419411,
+      "trend_cagr": 2.4071,
+      "sigma_pct": 0.5211,
+      "z": -1.252,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 424.8101,
-       "-1": 646.2175,
-       "0": 983.0205,
-       "1": 1495.3623,
-       "2": 2274.7322
+       "-2": 425.773,
+       "-1": 647.6287,
+       "0": 985.0859,
+       "1": 1498.3806,
+       "2": 2279.1356
       },
-      "last_close": 557.22
+      "last_close": 582.62
      }
     },
     "history_years": 11.4,
@@ -19291,10 +19291,10 @@ window.GARP_PORTFOLIOS["di"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 4.80 far below trailing 13.50: consensus assumes a lot."
+     "text": "Forward P/S 5.00 far below trailing 14.12: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -19311,7 +19311,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "yoy_5y": [],
-   "as_of": "2026-12-09"
+   "as_of": "2026-12-10"
   },
   {
    "ticker": "ALAB",
@@ -19323,28 +19323,28 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 181.2,
-   "price_date": "2026-12-08",
-   "market_cap": 31670511616.0,
+   "price": 192.18,
+   "price_date": "2026-12-09",
+   "market_cap": 33589618688.0,
    "ttm_revenue": 1556242944.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 1556242944.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 20.351,
-   "ps_yahoo": 20.351,
-   "ps_forward": 9.215,
-   "pe_trailing": 71.6,
-   "pe_forward": 25.0,
+   "ps": 21.584,
+   "ps_yahoo": 21.584,
+   "ps_forward": 9.775,
+   "pe_trailing": 76.0,
+   "pe_forward": 26.6,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 461324000.0,
    "operating_income_ttm": 397095000.0,
    "ttm_growth": null,
    "growth_label": null,
    "growth_source": null,
-   "est_growth_cy": 1.3785,
-   "est_growth_ny": 0.695,
+   "est_growth_cy": 1.3789,
+   "est_growth_ny": 0.6944,
    "cagr3": null,
    "cagr5": null,
    "garp_q": null,
@@ -19354,9 +19354,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 20.35,
-    "tier2_below": 40.7,
-    "tier3_below": 67.84
+    "tier1_below": 21.58,
+    "tier2_below": 43.17,
+    "tier3_below": 71.95
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -19931,8 +19931,8 @@ window.GARP_PORTFOLIOS["di"] = {
       201.43
      ],
      [
-      "2026-12-08",
-      181.2
+      "2026-12-09",
+      192.18
      ]
     ],
     "ma200": [
@@ -20342,30 +20342,30 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      262.165
+      262.484
      ]
     ],
     "fits": {
      "max": {
       "start": "2024-03-20",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 2.72,
-      "n_days": 683,
-      "a": 3.891312,
-      "b": 0.687584,
-      "sigma": 0.318328,
-      "trend_cagr": 0.9889,
-      "sigma_pct": 0.3748,
-      "z": -1.762,
+      "n_days": 684,
+      "a": 3.892772,
+      "b": 0.685973,
+      "sigma": 0.318677,
+      "trend_cagr": 0.9857,
+      "sigma_pct": 0.3753,
+      "z": -1.573,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 168.0027,
-       "-1": 230.9748,
-       "0": 317.5506,
-       "1": 436.5774,
-       "2": 600.2187
+       "-2": 167.7107,
+       "-1": 230.6536,
+       "0": 317.2194,
+       "1": 436.274,
+       "2": 600.0105
       },
-      "last_close": 181.2
+      "last_close": 192.18
      }
     },
     "history_years": 2.7,
@@ -20442,10 +20442,10 @@ window.GARP_PORTFOLIOS["di"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 9.21 far below trailing 20.35: consensus assumes a lot."
+     "text": "Forward P/S 9.77 far below trailing 21.58: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -20458,20 +20458,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 139.71,
-   "price_date": "2026-12-08",
-   "market_cap": 182036889600.0,
+   "price": 143.6,
+   "price_date": "2026-12-09",
+   "market_cap": 187105411072.0,
    "ttm_revenue": 14505794560.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 14505794560.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 12.549,
-   "ps_yahoo": 12.549,
-   "ps_forward": 8.053,
-   "pe_trailing": 35.0,
-   "pe_forward": 19.7,
+   "ps": 12.899,
+   "ps_yahoo": 12.899,
+   "ps_forward": 8.287,
+   "pe_trailing": 36.1,
+   "pe_forward": 20.2,
    "pe_note": "Elevated.",
    "net_income_ttm": 5258319000.0,
    "operating_income_ttm": 6185273000.0,
@@ -20479,7 +20479,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "growth_label": null,
    "growth_source": null,
    "est_growth_cy": 0.3905,
-   "est_growth_ny": 0.1972,
+   "est_growth_ny": 0.1958,
    "cagr3": null,
    "cagr5": null,
    "garp_q": null,
@@ -20489,9 +20489,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 12.55,
-    "tier2_below": 25.1,
-    "tier3_below": 41.83
+    "tier1_below": 12.9,
+    "tier2_below": 25.8,
+    "tier3_below": 43.0
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -30134,8 +30134,8 @@ window.GARP_PORTFOLIOS["di"] = {
       145.65
      ],
      [
-      "2026-12-08",
-      139.71
+      "2026-12-09",
+      143.6
      ]
     ],
     "ma200": [
@@ -39613,93 +39613,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      181.708
+      181.673
      ]
     ],
     "fits": {
      "max": {
       "start": "1980-10-08",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 46.17,
-      "n_days": 11635,
-      "a": -1.923205,
-      "b": 0.127855,
-      "sigma": 0.60229,
+      "n_days": 11636,
+      "a": -1.923374,
+      "b": 0.127866,
+      "sigma": 0.602334,
       "trend_cagr": 0.1364,
-      "sigma_pct": 0.8263,
-      "z": 1.594,
+      "sigma_pct": 0.8264,
+      "z": 1.639,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 16.0344,
-       "-1": 29.2835,
-       "0": 53.4804,
-       "1": 97.671,
-       "2": 178.3761
+       "-2": 16.044,
+       "-1": 29.3024,
+       "0": 53.5173,
+       "1": 97.7427,
+       "2": 178.5149
       },
-      "last_close": 139.71
+      "last_close": 143.6
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 1.902608,
-      "b": 0.313178,
-      "sigma": 0.188352,
+      "a": 1.903261,
+      "b": 0.313201,
+      "sigma": 0.188329,
       "trend_cagr": 0.3678,
-      "sigma_pct": 0.2073,
-      "z": -0.501,
+      "sigma_pct": 0.2072,
+      "z": -0.36,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 105.3466,
-       "-1": 127.1806,
-       "0": 153.5398,
-       "1": 185.3621,
-       "2": 223.7799
+       "-2": 105.4441,
+       "-1": 127.2953,
+       "0": 153.6748,
+       "1": 185.5208,
+       "2": 223.9663
       },
-      "last_close": 139.71
+      "last_close": 143.6
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.293802,
-      "b": 0.375016,
-      "sigma": 0.179581,
-      "trend_cagr": 0.455,
-      "sigma_pct": 0.1967,
-      "z": -1.276,
+      "a": 3.293726,
+      "b": 0.37525,
+      "sigma": 0.179227,
+      "trend_cagr": 0.4554,
+      "sigma_pct": 0.1963,
+      "z": -1.131,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 122.6659,
-       "-1": 146.7962,
-       "0": 175.6733,
-       "1": 210.231,
-       "2": 251.5868
+       "-2": 122.887,
+       "-1": 147.0088,
+       "0": 175.8655,
+       "1": 210.3865,
+       "2": 251.6837
       },
-      "last_close": 139.71
+      "last_close": 143.6
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 3.956333,
-      "b": 0.432411,
-      "sigma": 0.186707,
-      "trend_cagr": 0.541,
-      "sigma_pct": 0.2053,
-      "z": -1.683,
+      "a": 3.960526,
+      "b": 0.431708,
+      "sigma": 0.187,
+      "trend_cagr": 0.5399,
+      "sigma_pct": 0.2056,
+      "z": -1.532,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 131.6895,
-       "-1": 158.722,
-       "0": 191.3035,
-       "1": 230.5731,
-       "2": 277.9037
+       "-2": 131.5758,
+       "-1": 158.6313,
+       "0": 191.2502,
+       "1": 230.5764,
+       "2": 277.989
       },
-      "last_close": 139.71
+      "last_close": 143.6
      }
     },
     "history_years": 46.2,
@@ -39733,7 +39733,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1980-11-21",
-       0.0785036
+       0.0785035
       ],
       [
        "1980-11-28",
@@ -39741,11 +39741,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1980-12-05",
-       0.080139
+       0.0801391
       ],
       [
        "1980-12-12",
-       0.0708714
+       0.0708715
       ],
       [
        "1980-12-19",
@@ -39769,7 +39769,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-01-23",
-       0.0621487
+       0.0621486
       ],
       [
        "1981-01-30",
@@ -39785,7 +39785,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-02-20",
-       0.0621487
+       0.0621486
       ],
       [
        "1981-02-27",
@@ -39797,7 +39797,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-03-13",
-       0.0605131
+       0.0605132
       ],
       [
        "1981-03-20",
@@ -39813,7 +39813,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-04-10",
-       0.0708714
+       0.0708715
       ],
       [
        "1981-04-17",
@@ -39829,7 +39829,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-05-08",
-       0.0708714
+       0.0708715
       ],
       [
        "1981-05-15",
@@ -39841,7 +39841,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-05-29",
-       0.0763228
+       0.0763227
       ],
       [
        "1981-06-05",
@@ -39849,11 +39849,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-06-12",
-       0.0708714
+       0.0708715
       ],
       [
        "1981-06-19",
-       0.0637842
+       0.0637841
       ],
       [
        "1981-06-26",
@@ -39881,7 +39881,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-08-07",
-       0.0605131
+       0.0605132
       ],
       [
        "1981-08-14",
@@ -40093,7 +40093,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-08-13",
-       0.0348906
+       0.0348907
       ],
       [
        "1982-08-20",
@@ -40145,7 +40145,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-11-12",
-       0.0763228
+       0.0763227
       ],
       [
        "1982-11-19",
@@ -40161,11 +40161,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-12-10",
-       0.0763228
+       0.0763227
       ],
       [
        "1982-12-17",
-       0.0785036
+       0.0785035
       ],
       [
        "1982-12-24",
@@ -40177,7 +40177,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-01-07",
-       0.0894066
+       0.0894067
       ],
       [
        "1983-01-14",
@@ -40273,7 +40273,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-06-24",
-       0.231149
+       0.23115
       ],
       [
        "1983-07-01",
@@ -40513,7 +40513,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-08-17",
-       0.231149
+       0.23115
       ],
       [
        "1984-08-24",
@@ -40525,7 +40525,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-09-07",
-       0.244234
+       0.244233
       ],
       [
        "1984-09-14",
@@ -40553,7 +40553,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-10-26",
-       0.231149
+       0.23115
       ],
       [
        "1984-11-02",
@@ -40621,11 +40621,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-02-22",
-       0.271491
+       0.271492
       ],
       [
        "1985-03-01",
-       0.278033
+       0.278034
       ],
       [
        "1985-03-08",
@@ -40781,7 +40781,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-11-29",
-       0.271491
+       0.271492
       ],
       [
        "1985-12-06",
@@ -40793,7 +40793,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-12-20",
-       0.278033
+       0.278034
       ],
       [
        "1985-12-27",
@@ -40805,7 +40805,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-01-10",
-       0.271491
+       0.271492
       ],
       [
        "1986-01-17",
@@ -40833,7 +40833,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-02-28",
-       0.278033
+       0.278034
       ],
       [
        "1986-03-07",
@@ -40849,7 +40849,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-03-28",
-       0.278033
+       0.278034
       ],
       [
        "1986-04-04",
@@ -41005,7 +41005,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-12-26",
-       0.178268
+       0.178269
       ],
       [
        "1987-01-02",
@@ -41049,7 +41049,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-03-13",
-       0.278033
+       0.278034
       ],
       [
        "1987-03-20",
@@ -41073,7 +41073,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-04-24",
-       0.258407
+       0.258408
       ],
       [
        "1987-05-01",
@@ -41233,7 +41233,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-01-29",
-       0.174998
+       0.174997
       ],
       [
        "1988-02-05",
@@ -41273,7 +41273,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-04-08",
-       0.258407
+       0.258408
       ],
       [
        "1988-04-15",
@@ -41285,7 +41285,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-04-29",
-       0.258407
+       0.258408
       ],
       [
        "1988-05-06",
@@ -41293,7 +41293,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-05-13",
-       0.258407
+       0.258408
       ],
       [
        "1988-05-20",
@@ -41325,7 +41325,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-07-08",
-       0.258407
+       0.258408
       ],
       [
        "1988-07-15",
@@ -41373,7 +41373,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-09-30",
-       0.181539
+       0.18154
       ],
       [
        "1988-10-07",
@@ -41653,11 +41653,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-02-02",
-       0.0981295
+       0.0981294
       ],
       [
        "1990-02-09",
-       0.0981295
+       0.0981294
       ],
       [
        "1990-02-16",
@@ -41829,7 +41829,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-12-07",
-       0.0981295
+       0.0981294
       ],
       [
        "1990-12-14",
@@ -41897,7 +41897,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-04-05",
-       0.168456
+       0.168455
       ],
       [
        "1991-04-12",
@@ -41905,7 +41905,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-04-19",
-       0.181539
+       0.18154
       ],
       [
        "1991-04-26",
@@ -42181,7 +42181,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-08-14",
-       0.0981295
+       0.0981294
       ],
       [
        "1992-08-21",
@@ -42293,11 +42293,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-02-26",
-       0.168456
+       0.168455
       ],
       [
        "1993-03-05",
-       0.178268
+       0.178269
       ],
       [
        "1993-03-12",
@@ -42309,7 +42309,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-03-26",
-       0.184811
+       0.18481
       ],
       [
        "1993-04-02",
@@ -42389,7 +42389,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-08-13",
-       0.278033
+       0.278034
       ],
       [
        "1993-08-20",
@@ -42477,7 +42477,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-01-14",
-       0.374527
+       0.374528
       ],
       [
        "1994-01-21",
@@ -42485,7 +42485,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-01-28",
-       0.444854
+       0.444853
       ],
       [
        "1994-02-04",
@@ -42493,7 +42493,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-02-11",
-       0.441583
+       0.441582
       ],
       [
        "1994-02-18",
@@ -42505,7 +42505,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-03-04",
-       0.528263
+       0.528264
       ],
       [
        "1994-03-11",
@@ -42661,7 +42661,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-12-02",
-       0.628029
+       0.628028
       ],
       [
        "1994-12-09",
@@ -42721,7 +42721,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-03-17",
-       0.801391
+       0.80139
       ],
       [
        "1995-03-24",
@@ -42741,11 +42741,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-04-21",
-       0.821016
+       0.821017
       ],
       [
        "1995-04-28",
-       0.811203
+       0.811204
       ],
       [
        "1995-05-05",
@@ -42765,7 +42765,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-06-02",
-       0.953492
+       0.953491
       ],
       [
        "1995-06-09",
@@ -42773,7 +42773,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-06-16",
-       0.96821
+       0.968211
       ],
       [
        "1995-06-23",
@@ -42909,7 +42909,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-02-09",
-       0.817746
+       0.817745
       ],
       [
        "1996-02-16",
@@ -42933,7 +42933,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-03-22",
-       0.637841
+       0.637842
       ],
       [
        "1996-03-29",
@@ -42953,7 +42953,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-04-26",
-       0.785036
+       0.785035
       ],
       [
        "1996-05-03",
@@ -43069,7 +43069,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-11-15",
-       0.817746
+       0.817745
       ],
       [
        "1996-11-22",
@@ -43153,7 +43153,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-04-11",
-       1.0827
+       1.08269
       ],
       [
        "1997-04-18",
@@ -43293,7 +43293,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-12-12",
-       0.897885
+       0.897884
       ],
       [
        "1997-12-19",
@@ -43317,11 +43317,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-01-23",
-       0.984566
+       0.984565
       ],
       [
        "1998-01-30",
-       0.981294
+       0.981295
       ],
       [
        "1998-02-06",
@@ -43349,7 +43349,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-03-20",
-       0.984566
+       0.984565
       ],
       [
        "1998-03-27",
@@ -43385,7 +43385,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-05-22",
-       0.927324
+       0.927323
       ],
       [
        "1998-05-29",
@@ -43417,7 +43417,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-07-17",
-       0.727793
+       0.727794
       ],
       [
        "1998-07-24",
@@ -43437,7 +43437,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-08-21",
-       0.74742
+       0.747419
       ],
       [
        "1998-08-28",
@@ -43473,7 +43473,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-10-23",
-       0.888072
+       0.888071
       ],
       [
        "1998-10-30",
@@ -43485,7 +43485,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-11-13",
-       0.96821
+       0.968211
       ],
       [
        "1998-11-20",
@@ -43517,7 +43517,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-01-08",
-       1.38363
+       1.38362
       ],
       [
        "1999-01-15",
@@ -43697,7 +43697,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-11-19",
-       2.41399
+       2.41398
       ],
       [
        "1999-11-26",
@@ -43737,7 +43737,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-01-28",
-       2.94716
+       2.94715
       ],
       [
        "2000-02-04",
@@ -43809,7 +43809,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-06-02",
-       3.21864
+       3.21865
       ],
       [
        "2000-06-09",
@@ -43829,11 +43829,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-07-07",
-       2.81305
+       2.81304
       ],
       [
        "2000-07-14",
-       3.24481
+       3.24482
       ],
       [
        "2000-07-21",
@@ -43909,7 +43909,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-11-24",
-       1.71727
+       1.71726
       ],
       [
        "2000-12-01",
@@ -43957,7 +43957,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-02-16",
-       2.18175
+       2.18174
       ],
       [
        "2001-02-23",
@@ -43969,11 +43969,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-03-09",
-       2.18175
+       2.18174
       ],
       [
        "2001-03-16",
-       2.0182
+       2.01819
       ],
       [
        "2001-03-23",
@@ -44013,7 +44013,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-05-25",
-       2.96273
+       2.96272
       ],
       [
        "2001-06-01",
@@ -44053,11 +44053,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-08-03",
-       3.05955
+       3.05954
       ],
       [
        "2001-08-10",
-       2.7492
+       2.74919
       ],
       [
        "2001-08-17",
@@ -44125,7 +44125,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-12-07",
-       2.89417
+       2.89416
       ],
       [
        "2001-12-14",
@@ -44161,7 +44161,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-02-08",
-       2.91144
+       2.91143
       ],
       [
        "2002-02-15",
@@ -44181,7 +44181,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-03-15",
-       3.42747
+       3.42746
       ],
       [
        "2002-03-22",
@@ -44189,7 +44189,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-03-29",
-       3.48033
+       3.48032
       ],
       [
        "2002-04-05",
@@ -44285,7 +44285,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-09-13",
-       1.65643
+       1.65642
       ],
       [
        "2002-09-20",
@@ -44325,7 +44325,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-11-22",
-       2.24258
+       2.24259
       ],
       [
        "2002-11-29",
@@ -44393,7 +44393,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-03-21",
-       2.09291
+       2.0929
       ],
       [
        "2003-03-28",
@@ -44437,7 +44437,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-06-06",
-       2.5702
+       2.57021
       ],
       [
        "2003-06-13",
@@ -44497,7 +44497,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-09-19",
-       2.96587
+       2.96586
       ],
       [
        "2003-09-26",
@@ -44525,7 +44525,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-11-07",
-       3.11555
+       3.11554
       ],
       [
        "2003-11-14",
@@ -44545,7 +44545,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-12-12",
-       2.97528
+       2.97529
       ],
       [
        "2003-12-19",
@@ -44561,7 +44561,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-01-09",
-       3.18254
+       3.18253
       ],
       [
        "2004-01-16",
@@ -44589,7 +44589,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-02-27",
-       2.75862
+       2.75861
       ],
       [
        "2004-03-05",
@@ -44613,7 +44613,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-04-09",
-       2.7492
+       2.74919
       ],
       [
        "2004-04-16",
@@ -44633,7 +44633,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-05-14",
-       2.28759
+       2.2876
       ],
       [
        "2004-05-21",
@@ -44681,7 +44681,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-08-06",
-       2.00865
+       2.00864
       ],
       [
        "2004-08-13",
@@ -44729,7 +44729,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-10-29",
-       2.38285
+       2.38284
       ],
       [
        "2004-11-05",
@@ -44757,7 +44757,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-12-17",
-       2.41425
+       2.41424
       ],
       [
        "2004-12-24",
@@ -44805,7 +44805,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-03-11",
-       2.44669
+       2.4467
       ],
       [
        "2005-03-18",
@@ -44813,7 +44813,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-03-25",
-       2.40168
+       2.40169
       ],
       [
        "2005-04-01",
@@ -44957,7 +44957,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-12-02",
-       2.8532
+       2.85319
       ],
       [
        "2005-12-09",
@@ -44969,7 +44969,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-12-23",
-       2.66594
+       2.66593
       ],
       [
        "2005-12-30",
@@ -45005,7 +45005,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-02-24",
-       2.7386
+       2.73861
       ],
       [
        "2006-03-03",
@@ -45029,7 +45029,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-04-07",
-       2.51709
+       2.51708
       ],
       [
        "2006-04-14",
@@ -45069,7 +45069,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-06-16",
-       2.208
+       2.20801
       ],
       [
        "2006-06-23",
@@ -45097,7 +45097,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-08-04",
-       2.22709
+       2.22708
       ],
       [
        "2006-08-11",
@@ -45105,7 +45105,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-08-18",
-       2.40842
+       2.40843
       ],
       [
        "2006-08-25",
@@ -45193,7 +45193,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-01-19",
-       2.55826
+       2.55827
       ],
       [
        "2007-01-26",
@@ -45201,7 +45201,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-02-02",
-       2.66431
+       2.6643
       ],
       [
        "2007-02-09",
@@ -45249,7 +45249,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-04-27",
-       2.94531
+       2.94532
       ],
       [
        "2007-05-04",
@@ -45269,7 +45269,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-06-01",
-       2.96404
+       2.96405
       ],
       [
        "2007-06-08",
@@ -45277,7 +45277,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-06-15",
-       3.0042
+       3.00419
       ],
       [
        "2007-06-22",
@@ -45313,7 +45313,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-08-17",
-       3.193
+       3.19299
       ],
       [
        "2007-08-24",
@@ -45417,7 +45417,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-02-15",
-       2.20127
+       2.20128
       ],
       [
        "2008-02-22",
@@ -45453,7 +45453,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-04-18",
-       2.31392
+       2.31391
       ],
       [
        "2008-04-25",
@@ -45485,7 +45485,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-06-13",
-       2.27002
+       2.27003
       ],
       [
        "2008-06-20",
@@ -45573,7 +45573,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-11-14",
-       0.988078
+       0.988079
       ],
       [
        "2008-11-21",
@@ -45637,7 +45637,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-03-06",
-       0.866113
+       0.866114
       ],
       [
        "2009-03-13",
@@ -45681,7 +45681,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-05-22",
-       1.42259
+       1.42258
       ],
       [
        "2009-05-29",
@@ -45745,7 +45745,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-09-11",
-       1.91849
+       1.9185
       ],
       [
        "2009-09-18",
@@ -45929,7 +45929,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-07-30",
-       1.79931
+       1.79932
       ],
       [
        "2010-08-06",
@@ -45965,7 +45965,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-10-01",
-       2.00592
+       2.00591
       ],
       [
        "2010-10-08",
@@ -45981,7 +45981,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-10-29",
-       2.0466
+       2.04659
       ],
       [
        "2010-11-05",
@@ -46213,7 +46213,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-09",
-       2.90688
+       2.90687
       ],
       [
        "2011-12-16",
@@ -46237,7 +46237,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-01-20",
-       3.05518
+       3.05519
       ],
       [
        "2012-01-27",
@@ -46301,7 +46301,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-05-11",
-       3.01025
+       3.01024
       ],
       [
        "2012-05-18",
@@ -46329,7 +46329,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-06-29",
-       2.96332
+       2.96331
       ],
       [
        "2012-07-06",
@@ -46345,7 +46345,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-07-27",
-       3.0632
+       3.06319
       ],
       [
        "2012-08-03",
@@ -46397,7 +46397,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-26",
-       2.82705
+       2.82704
       ],
       [
        "2012-11-02",
@@ -46497,7 +46497,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-04-19",
-       3.26812
+       3.26813
       ],
       [
        "2013-04-26",
@@ -46517,7 +46517,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-05-24",
-       3.39273
+       3.39274
       ],
       [
        "2013-05-31",
@@ -46617,7 +46617,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-11-15",
-       4.00086
+       4.00085
       ],
       [
        "2013-11-22",
@@ -46637,7 +46637,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-12-20",
-       3.97503
+       3.97504
       ],
       [
        "2013-12-27",
@@ -46653,7 +46653,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-01-17",
-       3.95111
+       3.9511
       ],
       [
        "2014-01-24",
@@ -46681,7 +46681,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-03-07",
-       4.23985
+       4.23984
       ],
       [
        "2014-03-14",
@@ -46737,7 +46737,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-06-13",
-       4.38022
+       4.38023
       ],
       [
        "2014-06-20",
@@ -46785,11 +46785,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-09-05",
-       5.03695
+       5.03694
       ],
       [
        "2014-09-12",
-       5.03501
+       5.03502
       ],
       [
        "2014-09-19",
@@ -46885,7 +46885,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-02-27",
-       5.27091
+       5.2709
       ],
       [
        "2015-03-06",
@@ -46897,15 +46897,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-03-20",
-       5.15568
+       5.15569
       ],
       [
        "2015-03-27",
-       4.7873
+       4.78731
       ],
       [
        "2015-04-03",
-       4.71346
+       4.71347
       ],
       [
        "2015-04-10",
@@ -46961,7 +46961,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-07-10",
-       4.50996
+       4.50997
       ],
       [
        "2015-07-17",
@@ -46981,7 +46981,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-08-14",
-       4.23129
+       4.23128
       ],
       [
        "2015-08-21",
@@ -47029,7 +47029,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-11-06",
-       5.52464
+       5.52463
       ],
       [
        "2015-11-13",
@@ -47037,7 +47037,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-11-20",
-       5.58207
+       5.58208
       ],
       [
        "2015-11-27",
@@ -47077,11 +47077,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-01-29",
-       5.57958
+       5.57957
       ],
       [
        "2016-02-05",
-       5.4563
+       5.45631
       ],
       [
        "2016-02-12",
@@ -47089,7 +47089,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-02-19",
-       5.51602
+       5.51603
       ],
       [
        "2016-02-26",
@@ -47121,7 +47121,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-04-15",
-       6.09039
+       6.09038
       ],
       [
        "2016-04-22",
@@ -47261,7 +47261,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-12-16",
-       6.71291
+       6.71292
       ],
       [
        "2016-12-23",
@@ -47317,7 +47317,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-03-24",
-       8.26947
+       8.26948
       ],
       [
        "2017-03-31",
@@ -47369,7 +47369,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-06-23",
-       8.50773
+       8.50772
       ],
       [
        "2017-06-30",
@@ -47437,7 +47437,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-10-20",
-       9.47359
+       9.4736
       ],
       [
        "2017-10-27",
@@ -47493,7 +47493,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-01-26",
-       9.9773
+       9.97731
       ],
       [
        "2018-02-02",
@@ -47505,7 +47505,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-02-16",
-       9.51047
+       9.51048
       ],
       [
        "2018-02-23",
@@ -47541,11 +47541,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-04-20",
-       8.97622
+       8.97621
       ],
       [
        "2018-04-27",
-       9.03813
+       9.03814
       ],
       [
        "2018-05-04",
@@ -47585,11 +47585,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-07-06",
-       9.33913
+       9.33914
       ],
       [
        "2018-07-13",
-       9.33824
+       9.33825
       ],
       [
        "2018-07-20",
@@ -47685,7 +47685,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-12-28",
-       8.00925
+       8.00926
       ],
       [
        "2019-01-04",
@@ -47765,7 +47765,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-05-17",
-       9.95118
+       9.95117
       ],
       [
        "2019-05-24",
@@ -48065,7 +48065,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-10-23",
-       19.0772
+       19.0771
       ],
       [
        "2020-10-30",
@@ -48141,7 +48141,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-03-05",
-       27.9652
+       27.9653
       ],
       [
        "2021-03-12",
@@ -48221,7 +48221,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-07-23",
-       30.41
+       30.4101
       ],
       [
        "2021-07-30",
@@ -48293,11 +48293,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-11-26",
-       38.0419
+       38.042
       ],
       [
        "2021-12-03",
-       38.2059
+       38.206
       ],
       [
        "2021-12-10",
@@ -48325,7 +48325,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-01-21",
-       35.5695
+       35.5694
       ],
       [
        "2022-01-28",
@@ -48405,7 +48405,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-06-10",
-       32.0078
+       32.0079
       ],
       [
        "2022-06-17",
@@ -48513,7 +48513,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-12-16",
-       37.2414
+       37.2415
       ],
       [
        "2022-12-23",
@@ -48553,7 +48553,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-02-24",
-       36.8103
+       36.8104
       ],
       [
        "2023-03-03",
@@ -48629,7 +48629,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-07-07",
-       44.3224
+       44.3225
       ],
       [
        "2023-07-14",
@@ -48721,7 +48721,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-12-15",
-       57.2067
+       57.2068
       ],
       [
        "2023-12-22",
@@ -48761,7 +48761,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-02-23",
-       65.5342
+       65.5343
       ],
       [
        "2024-03-01",
@@ -48773,7 +48773,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-03-15",
-       67.0119
+       67.0118
       ],
       [
        "2024-03-22",
@@ -48889,7 +48889,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-10-04",
-       77.4508
+       77.4507
       ],
       [
        "2024-10-11",
@@ -48941,11 +48941,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2025-01-03",
-       64.8053
+       64.8054
       ],
       [
        "2025-01-10",
-       67.3749
+       67.3748
       ],
       [
        "2025-01-17",
@@ -49344,8 +49344,8 @@ window.GARP_PORTFOLIOS["di"] = {
        145.65
       ],
       [
-       "2026-12-08",
-       139.71
+       "2026-12-09",
+       143.6
       ]
      ],
      "ma200": [
@@ -49687,7 +49687,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-03-04",
-       0.0673441
+       0.067344
       ],
       [
        "1983-03-11",
@@ -49727,7 +49727,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-05-13",
-       0.094804
+       0.0948039
       ],
       [
        "1983-05-20",
@@ -50619,7 +50619,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-08-21",
-       0.262275
+       0.262276
       ],
       [
        "1987-08-28",
@@ -51931,7 +51931,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-12-03",
-       0.240801
+       0.240802
       ],
       [
        "1993-12-10",
@@ -52307,7 +52307,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-09-22",
-       0.890741
+       0.890742
       ],
       [
        "1995-09-29",
@@ -52451,7 +52451,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-05-31",
-       0.852357
+       0.852356
       ],
       [
        "1996-06-07",
@@ -52467,7 +52467,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-06-28",
-       0.801665
+       0.801664
       ],
       [
        "1996-07-05",
@@ -52579,7 +52579,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-01-10",
-       0.675908
+       0.675907
       ],
       [
        "1997-01-17",
@@ -52927,7 +52927,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-09-11",
-       0.915074
+       0.915073
       ],
       [
        "1998-09-18",
@@ -52999,7 +52999,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-01-15",
-       0.87406
+       0.874059
       ],
       [
        "1999-01-22",
@@ -53387,7 +53387,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-11-24",
-       2.94394
+       2.94395
       ],
       [
        "2000-12-01",
@@ -53751,7 +53751,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-08-23",
-       2.77979
+       2.77978
       ],
       [
        "2002-08-30",
@@ -53799,7 +53799,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-11-15",
-       2.46576
+       2.46575
       ],
       [
        "2002-11-22",
@@ -57275,7 +57275,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-07-12",
-       9.61606
+       9.61607
       ],
       [
        "2019-07-19",
@@ -57975,7 +57975,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-11-18",
-       32.669
+       32.6689
       ],
       [
        "2022-11-25",
@@ -58215,7 +58215,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-01-12",
-       46.3144
+       46.3145
       ],
       [
        "2024-01-19",
@@ -58823,93 +58823,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       181.262
+       181.23
       ]
      ],
      "fits": {
       "max": {
        "start": "1980-10-08",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 46.17,
-       "n_days": 11635,
-       "a": -2.759378,
-       "b": 0.14322,
-       "sigma": 0.61365,
+       "n_days": 11636,
+       "a": -2.759569,
+       "b": 0.143233,
+       "sigma": 0.61371,
        "trend_cagr": 0.154,
-       "sigma_pct": 0.8472,
-       "z": 1.772,
+       "sigma_pct": 0.8473,
+       "z": 1.815,
        "zone": "Well above trend (+1σ to +2σ)",
        "levels": {
-        "-2": 13.8071,
-        "-1": 25.5039,
-        "0": 47.1099,
-        "1": 87.0196,
-        "2": 160.7391
+        "-2": 13.8161,
+        "-1": 25.5222,
+        "0": 47.1464,
+        "1": 87.0924,
+        "2": 160.8833
        },
-       "last_close": 139.71
+       "last_close": 143.6
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 1.769916,
-       "b": 0.328239,
-       "sigma": 0.184549,
+       "a": 1.770656,
+       "b": 0.328252,
+       "sigma": 0.184535,
        "trend_cagr": 0.3885,
        "sigma_pct": 0.2027,
-       "z": -0.608,
+       "z": -0.464,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 108.0676,
-        "-1": 129.9703,
-        "0": 156.3122,
-        "1": 187.9929,
-        "2": 226.0946
+        "-2": 108.1653,
+        "-1": 130.086,
+        "0": 156.4492,
+        "1": 188.155,
+        "2": 226.2864
        },
-       "last_close": 139.71
+       "last_close": 143.6
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 3.248918,
-       "b": 0.384744,
-       "sigma": 0.178734,
-       "trend_cagr": 0.4692,
-       "sigma_pct": 0.1957,
-       "z": -1.303,
+       "a": 3.248884,
+       "b": 0.384972,
+       "sigma": 0.178387,
+       "trend_cagr": 0.4696,
+       "sigma_pct": 0.1953,
+       "z": -1.157,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 123.3356,
-        "-1": 147.4727,
-        "0": 176.3335,
-        "1": 210.8425,
-        "2": 252.1051
+        "-2": 123.5574,
+        "-1": 147.6868,
+        "0": 176.5283,
+        "1": 211.0022,
+        "2": 252.2084
        },
-       "last_close": 139.71
+       "last_close": 143.6
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 3.933918,
-       "b": 0.4403,
-       "sigma": 0.186457,
-       "trend_cagr": 0.5532,
-       "sigma_pct": 0.205,
-       "z": -1.692,
+       "a": 3.93818,
+       "b": 0.439594,
+       "sigma": 0.186752,
+       "trend_cagr": 0.5521,
+       "sigma_pct": 0.2053,
+       "z": -1.541,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 131.9213,
-        "-1": 158.9616,
-        "0": 191.5443,
-        "1": 230.8056,
-        "2": 278.1144
+        "-2": 131.8085,
+        "-1": 158.8726,
+        "0": 191.4937,
+        "1": 230.813,
+        "2": 278.2055
        },
-       "last_close": 139.71
+       "last_close": 143.6
       }
      }
     }
@@ -58982,7 +58982,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -58995,20 +58995,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 221.44,
-   "price_date": "2026-12-08",
-   "market_cap": 34572263424.0,
+   "price": 228.66,
+   "price_date": "2026-12-09",
+   "market_cap": 35699486720.0,
    "ttm_revenue": 5000771072.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 5000771072.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 6.913,
-   "ps_yahoo": 6.913,
-   "ps_forward": 5.285,
-   "pe_trailing": 25.5,
-   "pe_forward": 18.4,
+   "ps": 7.139,
+   "ps_yahoo": 7.139,
+   "ps_forward": 5.458,
+   "pe_trailing": 26.3,
+   "pe_forward": 19.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 1150219000.0,
    "operating_income_ttm": 1377440000.0,
@@ -59026,9 +59026,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 6.91,
-    "tier2_below": 13.83,
-    "tier3_below": 23.04
+    "tier1_below": 7.14,
+    "tier2_below": 14.28,
+    "tier3_below": 23.8
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -70263,8 +70263,8 @@ window.GARP_PORTFOLIOS["di"] = {
       235.6
      ],
      [
-      "2026-12-08",
-      221.44
+      "2026-12-09",
+      228.66
      ]
     ],
     "ma200": [
@@ -81334,93 +81334,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      344.818
+      344.316
      ]
     ],
     "fits": {
      "max": {
       "start": "1973-02-21",
-      "end": "2026-12-08",
-      "years": 53.79,
-      "n_days": 13564,
-      "a": 0.101036,
-      "b": 0.084197,
-      "sigma": 0.652063,
-      "trend_cagr": 0.0878,
+      "end": "2026-12-09",
+      "years": 53.8,
+      "n_days": 13565,
+      "a": 0.100918,
+      "b": 0.084204,
+      "sigma": 0.652076,
+      "trend_cagr": 0.0879,
       "sigma_pct": 0.9195,
-      "z": 1.181,
+      "z": 1.229,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 27.8311,
-       "-1": 53.4217,
-       "0": 102.5428,
-       "1": 196.8306,
-       "2": 377.8158
+       "-2": 27.8434,
+       "-1": 53.446,
+       "0": 102.5907,
+       "1": 196.925,
+       "2": 378.0017
       },
-      "last_close": 221.44
+      "last_close": 228.66
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 3.477008,
-      "b": 0.197805,
-      "sigma": 0.315892,
+      "a": 3.477902,
+      "b": 0.197749,
+      "sigma": 0.315865,
       "trend_cagr": 0.2187,
-      "sigma_pct": 0.3715,
-      "z": -0.173,
+      "sigma_pct": 0.3714,
+      "z": -0.072,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 124.3379,
-       "-1": 170.5273,
-       "0": 233.8751,
-       "1": 320.7555,
-       "2": 439.9104
+       "-2": 124.3868,
+       "-1": 170.5896,
+       "0": 233.9541,
+       "1": 320.8551,
+       "2": 440.035
       },
-      "last_close": 221.44
+      "last_close": 228.66
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 4.335679,
-      "b": 0.223834,
-      "sigma": 0.349074,
-      "trend_cagr": 0.2509,
-      "sigma_pct": 0.4178,
-      "z": -0.156,
+      "a": 4.333964,
+      "b": 0.224521,
+      "sigma": 0.348443,
+      "trend_cagr": 0.2517,
+      "sigma_pct": 0.4169,
+      "z": -0.069,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 116.3434,
-       "-1": 164.9464,
-       "0": 233.8536,
-       "1": 331.547,
-       "2": 470.0524
+       "-2": 116.6908,
+       "-1": 165.3345,
+       "0": 234.2558,
+       "1": 331.9077,
+       "2": 470.2667
       },
-      "last_close": 221.44
+      "last_close": 228.66
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.376829,
-      "b": 0.465748,
-      "sigma": 0.338676,
-      "trend_cagr": 0.5932,
-      "sigma_pct": 0.4031,
-      "z": -1.105,
+      "a": 4.380771,
+      "b": 0.465235,
+      "sigma": 0.338864,
+      "trend_cagr": 0.5924,
+      "sigma_pct": 0.4034,
+      "z": -1.009,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 163.5371,
-       "-1": 229.457,
-       "0": 321.9483,
-       "1": 451.7219,
-       "2": 633.8056
+       "-2": 163.452,
+       "-1": 229.3806,
+       "0": 321.9018,
+       "1": 451.7414,
+       "2": 633.9522
       },
-      "last_close": 221.44
+      "last_close": 228.66
      }
     },
     "history_years": 53.8,
@@ -81634,7 +81634,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1974-02-15",
-       1.04085
+       1.04084
       ],
       [
        "1974-02-22",
@@ -81726,7 +81726,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1974-07-26",
-       0.933171
+       0.93317
       ],
       [
        "1974-08-02",
@@ -81750,7 +81750,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1974-09-06",
-       0.825498
+       0.825497
       ],
       [
        "1974-09-13",
@@ -81778,7 +81778,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1974-10-25",
-       0.581437
+       0.581438
       ],
       [
        "1974-11-01",
@@ -81834,11 +81834,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-01-31",
-       0.581437
+       0.581438
       ],
       [
        "1975-02-07",
-       0.524011
+       0.524012
       ],
       [
        "1975-02-14",
@@ -81850,7 +81850,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-02-28",
-       0.495299
+       0.495298
       ],
       [
        "1975-03-07",
@@ -81898,11 +81898,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-05-23",
-       0.847032
+       0.847031
       ],
       [
        "1975-05-30",
-       0.825498
+       0.825497
       ],
       [
        "1975-06-06",
@@ -81926,11 +81926,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-07-11",
-       0.847032
+       0.847031
       ],
       [
        "1975-07-18",
-       0.825498
+       0.825497
       ],
       [
        "1975-07-25",
@@ -81978,7 +81978,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-10-10",
-       0.638864
+       0.638863
       ],
       [
        "1975-10-17",
@@ -81990,7 +81990,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-10-31",
-       0.638864
+       0.638863
       ],
       [
        "1975-11-07",
@@ -82050,7 +82050,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1976-02-13",
-       0.961884
+       0.961883
       ],
       [
        "1976-02-20",
@@ -82146,7 +82146,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1976-07-30",
-       1.04085
+       1.04084
       ],
       [
        "1976-08-06",
@@ -82242,11 +82242,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-01-14",
-       0.847032
+       0.847031
       ],
       [
        "1977-01-21",
-       0.847032
+       0.847031
       ],
       [
        "1977-01-28",
@@ -82274,7 +82274,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-03-11",
-       0.768071
+       0.768072
       ],
       [
        "1977-03-18",
@@ -82294,7 +82294,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-04-15",
-       0.768071
+       0.768072
       ],
       [
        "1977-04-22",
@@ -82362,7 +82362,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-08-12",
-       0.933171
+       0.93317
       ],
       [
        "1977-08-19",
@@ -82394,7 +82394,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-10-07",
-       0.933171
+       0.93317
       ],
       [
        "1977-10-14",
@@ -82534,7 +82534,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1978-06-09",
-       1.56485
+       1.56486
       ],
       [
        "1978-06-16",
@@ -82594,7 +82594,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1978-09-22",
-       1.48589
+       1.4859
       ],
       [
        "1978-09-29",
@@ -82662,11 +82662,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-01-19",
-       0.933171
+       0.93317
       ],
       [
        "1979-01-26",
-       0.933171
+       0.93317
       ],
       [
        "1979-02-02",
@@ -82678,7 +82678,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-02-16",
-       0.933171
+       0.93317
       ],
       [
        "1979-02-23",
@@ -82690,7 +82690,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-03-09",
-       0.925993
+       0.925992
       ],
       [
        "1979-03-16",
@@ -82702,7 +82702,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-03-30",
-       0.925993
+       0.925992
       ],
       [
        "1979-04-06",
@@ -82710,7 +82710,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-04-13",
-       1.04085
+       1.04084
       ],
       [
        "1979-04-20",
@@ -82854,7 +82854,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-12-21",
-       2.05297
+       2.05298
       ],
       [
        "1979-12-28",
@@ -82870,7 +82870,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1980-01-18",
-       2.34011
+       2.3401
       ],
       [
        "1980-01-25",
@@ -82914,11 +82914,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1980-04-04",
-       2.09604
+       2.09605
       ],
       [
        "1980-04-11",
-       2.09604
+       2.09605
       ],
       [
        "1980-04-18",
@@ -83086,7 +83086,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-01-30",
-       2.41907
+       2.41906
       ],
       [
        "1981-02-06",
@@ -83130,7 +83130,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-04-17",
-       2.34011
+       2.3401
       ],
       [
        "1981-04-24",
@@ -83178,11 +83178,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-07-10",
-       2.09604
+       2.09605
       ],
       [
        "1981-07-17",
-       2.05297
+       2.05298
       ],
       [
        "1981-07-24",
@@ -83214,7 +83214,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-09-11",
-       1.93095
+       1.93094
       ],
       [
        "1981-09-18",
@@ -83246,7 +83246,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1981-11-06",
-       1.93095
+       1.93094
       ],
       [
        "1981-11-13",
@@ -83318,7 +83318,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-03-12",
-       1.48589
+       1.4859
       ],
       [
        "1982-03-19",
@@ -83394,7 +83394,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-07-23",
-       2.05297
+       2.05298
       ],
       [
        "1982-07-30",
@@ -83490,7 +83490,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-01-07",
-       3.51733
+       3.51734
       ],
       [
        "1983-01-14",
@@ -83498,7 +83498,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-01-21",
-       4.29259
+       4.29258
       ],
       [
        "1983-01-28",
@@ -83566,7 +83566,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-05-20",
-       5.71387
+       5.71388
       ],
       [
        "1983-05-27",
@@ -83578,7 +83578,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-06-10",
-       7.09209
+       7.0921
       ],
       [
        "1983-06-17",
@@ -83630,11 +83630,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-09-09",
-       7.46537
+       7.46536
       ],
       [
        "1983-09-16",
-       6.97724
+       6.97725
       ],
       [
        "1983-09-23",
@@ -83650,7 +83650,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-10-14",
-       8.15447
+       8.15448
       ],
       [
        "1983-10-21",
@@ -83670,7 +83670,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-11-18",
-       8.6426
+       8.64259
       ],
       [
        "1983-11-25",
@@ -83686,7 +83686,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-12-16",
-       8.03963
+       8.03962
       ],
       [
        "1983-12-23",
@@ -83766,7 +83766,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-05-04",
-       6.8911
+       6.89111
       ],
       [
        "1984-05-11",
@@ -83942,7 +83942,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-03-08",
-       5.71387
+       5.71388
       ],
       [
        "1985-03-15",
@@ -84030,7 +84030,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-08-09",
-       5.22576
+       5.22575
       ],
       [
        "1985-08-16",
@@ -84090,7 +84090,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-11-22",
-       5.22576
+       5.22575
       ],
       [
        "1985-11-29",
@@ -84110,7 +84110,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-12-27",
-       5.22576
+       5.22575
       ],
       [
        "1986-01-03",
@@ -84282,7 +84282,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-10-24",
-       3.76139
+       3.7614
       ],
       [
        "1986-10-31",
@@ -84298,7 +84298,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-11-21",
-       3.96239
+       3.96238
       ],
       [
        "1986-11-28",
@@ -84318,11 +84318,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-12-26",
-       3.76139
+       3.7614
       ],
       [
        "1987-01-02",
-       3.84754
+       3.84753
       ],
       [
        "1987-01-09",
@@ -84398,7 +84398,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-05-15",
-       5.71387
+       5.71388
       ],
       [
        "1987-05-22",
@@ -84410,7 +84410,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-06-05",
-       6.11586
+       6.11585
       ],
       [
        "1987-06-12",
@@ -84430,7 +84430,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-07-10",
-       6.11586
+       6.11585
       ],
       [
        "1987-07-17",
@@ -84438,7 +84438,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-07-24",
-       6.20199
+       6.202
       ],
       [
        "1987-07-31",
@@ -84498,7 +84498,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-11-06",
-       3.96239
+       3.96238
       ],
       [
        "1987-11-13",
@@ -84522,11 +84522,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-12-18",
-       3.84754
+       3.84753
       ],
       [
        "1987-12-25",
-       3.96239
+       3.96238
       ],
       [
        "1988-01-01",
@@ -84622,7 +84622,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-06-10",
-       3.76139
+       3.7614
       ],
       [
        "1988-06-17",
@@ -84630,7 +84630,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-06-24",
-       3.84754
+       3.84753
       ],
       [
        "1988-07-01",
@@ -84638,7 +84638,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-07-08",
-       3.76139
+       3.7614
       ],
       [
        "1988-07-15",
@@ -84654,7 +84654,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-08-05",
-       3.76139
+       3.7614
       ],
       [
        "1988-08-12",
@@ -84958,7 +84958,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-01-19",
-       2.29704
+       2.29703
       ],
       [
        "1990-01-26",
@@ -85034,7 +85034,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-06-01",
-       2.29704
+       2.29703
       ],
       [
        "1990-06-08",
@@ -85182,7 +85182,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-02-15",
-       2.29704
+       2.29703
       ],
       [
        "1991-02-22",
@@ -85198,7 +85198,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-03-15",
-       2.29704
+       2.29703
       ],
       [
        "1991-03-22",
@@ -85578,7 +85578,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-01-08",
-       3.76139
+       3.7614
       ],
       [
        "1993-01-15",
@@ -85718,11 +85718,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-09-10",
-       6.11586
+       6.11585
       ],
       [
        "1993-09-17",
-       6.11586
+       6.11585
       ],
       [
        "1993-09-24",
@@ -85806,7 +85806,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-02-11",
-       6.60398
+       6.60397
       ],
       [
        "1994-02-18",
@@ -85822,7 +85822,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-03-11",
-       6.69011
+       6.69012
       ],
       [
        "1994-03-18",
@@ -85846,7 +85846,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-04-22",
-       5.22576
+       5.22575
       ],
       [
        "1994-04-29",
@@ -85914,15 +85914,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-08-19",
-       6.69011
+       6.69012
       ],
       [
        "1994-08-26",
-       6.8911
+       6.89111
       ],
       [
        "1994-09-02",
-       6.69011
+       6.69012
       ],
       [
        "1994-09-09",
@@ -85934,7 +85934,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-09-23",
-       6.8911
+       6.89111
       ],
       [
        "1994-09-30",
@@ -85974,7 +85974,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-12-02",
-       6.97724
+       6.97725
       ],
       [
        "1994-12-09",
@@ -85998,7 +85998,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-01-13",
-       8.06834
+       8.06833
       ],
       [
        "1995-01-20",
@@ -86018,7 +86018,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-02-17",
-       8.15447
+       8.15448
       ],
       [
        "1995-02-24",
@@ -86122,7 +86122,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-08-18",
-       18.9792
+       18.9793
       ],
       [
        "1995-08-25",
@@ -86322,7 +86322,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-08-02",
-       6.60398
+       6.60397
       ],
       [
        "1996-08-09",
@@ -86330,7 +86330,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-08-16",
-       6.8911
+       6.89111
       ],
       [
        "1996-08-23",
@@ -86366,7 +86366,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-10-18",
-       7.86735
+       7.86734
       ],
       [
        "1996-10-25",
@@ -86466,7 +86466,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-04-11",
-       14.7584
+       14.7585
       ],
       [
        "1997-04-18",
@@ -86482,7 +86482,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-05-09",
-       16.3089
+       16.309
       ],
       [
        "1997-05-16",
@@ -86522,7 +86522,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-07-18",
-       19.8407
+       19.8406
       ],
       [
        "1997-07-25",
@@ -86666,7 +86666,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-03-27",
-       18.7495
+       18.7496
       ],
       [
        "1998-04-03",
@@ -86754,7 +86754,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-08-28",
-       8.6426
+       8.64259
       ],
       [
        "1998-09-04",
@@ -86774,7 +86774,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-10-02",
-       8.03963
+       8.03962
       ],
       [
        "1998-10-09",
@@ -86958,7 +86958,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-08-20",
-       29.4021
+       29.402
       ],
       [
        "1999-08-27",
@@ -87054,7 +87054,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-02-04",
-       66.8437
+       66.8438
       ],
       [
        "2000-02-11",
@@ -87118,7 +87118,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-05-26",
-       66.8437
+       66.8438
       ],
       [
        "2000-06-02",
@@ -87130,11 +87130,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-06-16",
-       74.1943
+       74.1942
       ],
       [
        "2000-06-23",
-       74.4239
+       74.424
       ],
       [
        "2000-06-30",
@@ -87322,7 +87322,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-05-18",
-       39.2333
+       39.2334
       ],
       [
        "2001-05-25",
@@ -87666,7 +87666,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-01-10",
-       14.5264
+       14.5265
       ],
       [
        "2003-01-17",
@@ -87698,7 +87698,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-03-07",
-       9.61079
+       9.6108
       ],
       [
        "2003-03-14",
@@ -87850,7 +87850,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-11-28",
-       23.1265
+       23.1266
       ],
       [
        "2003-12-05",
@@ -87862,7 +87862,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-12-19",
-       21.6565
+       21.6564
       ],
       [
        "2003-12-26",
@@ -87970,7 +87970,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-06-25",
-       20.1036
+       20.1037
       ],
       [
        "2004-07-02",
@@ -88346,7 +88346,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-04-14",
-       14.9123
+       14.9124
       ],
       [
        "2006-04-21",
@@ -88358,7 +88358,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-05-05",
-       16.1527
+       16.1528
       ],
       [
        "2006-05-12",
@@ -88598,7 +88598,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-06-29",
-       16.1527
+       16.1528
       ],
       [
        "2007-07-06",
@@ -88714,7 +88714,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-01-18",
-       8.71955
+       8.71954
       ],
       [
        "2008-01-25",
@@ -88842,7 +88842,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-08-29",
-       8.57254
+       8.57253
       ],
       [
        "2008-09-05",
@@ -88918,7 +88918,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-01-09",
-       4.81459
+       4.81458
       ],
       [
        "2009-01-16",
@@ -89034,7 +89034,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-07-31",
-       7.24025
+       7.24026
       ],
       [
        "2009-08-07",
@@ -89074,7 +89074,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-10-09",
-       9.46379
+       9.46378
       ],
       [
        "2009-10-16",
@@ -89154,7 +89154,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-02-26",
-       9.17895
+       9.17896
       ],
       [
        "2010-03-05",
@@ -89166,7 +89166,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-03-19",
-       9.79455
+       9.79456
       ],
       [
        "2010-03-26",
@@ -89222,7 +89222,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-06-25",
-       9.77618
+       9.77619
       ],
       [
        "2010-07-02",
@@ -89234,7 +89234,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-07-16",
-       9.12383
+       9.12382
       ],
       [
        "2010-07-23",
@@ -89246,7 +89246,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-08-06",
-       9.95995
+       9.95994
       ],
       [
        "2010-08-13",
@@ -89254,7 +89254,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-08-20",
-       8.71955
+       8.71954
       ],
       [
        "2010-08-27",
@@ -89270,7 +89270,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-09-17",
-       9.46379
+       9.46378
       ],
       [
        "2010-09-24",
@@ -89346,7 +89346,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-01-28",
-       14.9123
+       14.9124
       ],
       [
        "2011-02-04",
@@ -89370,7 +89370,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-03-11",
-       15.6106
+       15.6107
       ],
       [
        "2011-03-18",
@@ -89542,7 +89542,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-01-06",
-       13.4423
+       13.4422
       ],
       [
        "2012-01-13",
@@ -89634,7 +89634,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-06-15",
-       13.2861
+       13.286
       ],
       [
        "2012-06-22",
@@ -89662,7 +89662,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-08-03",
-       13.5984
+       13.5985
       ],
       [
        "2012-08-10",
@@ -89730,7 +89730,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-11-30",
-       14.3702
+       14.3703
       ],
       [
        "2012-12-07",
@@ -89794,7 +89794,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-03-22",
-       14.5264
+       14.5265
       ],
       [
        "2013-03-29",
@@ -89990,7 +89990,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-02-28",
-       18.6336
+       18.6335
       ],
       [
        "2014-03-07",
@@ -90094,7 +90094,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-08-29",
-       18.9829
+       18.983
       ],
       [
        "2014-09-05",
@@ -90150,7 +90150,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-12-05",
-       18.7159
+       18.716
       ],
       [
        "2014-12-12",
@@ -90182,7 +90182,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-01-30",
-       16.7869
+       16.7868
       ],
       [
        "2015-02-06",
@@ -90210,7 +90210,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-03-20",
-       18.6979
+       18.6978
       ],
       [
        "2015-03-27",
@@ -90218,7 +90218,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-04-03",
-       17.5443
+       17.5444
       ],
       [
        "2015-04-10",
@@ -90274,7 +90274,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-07-10",
-       18.042
+       18.0419
       ],
       [
        "2015-07-17",
@@ -90306,7 +90306,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-09-04",
-       16.4937
+       16.4938
       ],
       [
        "2015-09-11",
@@ -90414,7 +90414,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-03-11",
-       18.9875
+       18.9876
       ],
       [
        "2016-03-18",
@@ -90506,7 +90506,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-08-19",
-       19.6886
+       19.6885
       ],
       [
        "2016-08-26",
@@ -90518,7 +90518,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-09-09",
-       19.2138
+       19.2139
       ],
       [
        "2016-09-16",
@@ -90526,7 +90526,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-09-23",
-       20.1707
+       20.1708
       ],
       [
        "2016-09-30",
@@ -90610,7 +90610,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-02-17",
-       27.7025
+       27.7026
       ],
       [
        "2017-02-24",
@@ -90650,7 +90650,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-04-28",
-       33.5755
+       33.5754
       ],
       [
        "2017-05-05",
@@ -90686,7 +90686,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-06-30",
-       28.6436
+       28.6435
       ],
       [
        "2017-07-07",
@@ -90766,7 +90766,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-11-17",
-       41.6407
+       41.6406
       ],
       [
        "2017-11-24",
@@ -90810,7 +90810,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-02-02",
-       42.5223
+       42.5222
       ],
       [
        "2018-02-09",
@@ -90958,11 +90958,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-10-19",
-       31.5768
+       31.5767
       ],
       [
        "2018-10-26",
-       31.172
+       31.1721
       ],
       [
        "2018-11-02",
@@ -91094,7 +91094,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-06-14",
-       42.7159
+       42.716
       ],
       [
        "2019-06-21",
@@ -91130,7 +91130,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-08-16",
-       51.3698
+       51.3697
       ],
       [
        "2019-08-23",
@@ -91182,7 +91182,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-11-15",
-       64.8875
+       64.8876
       ],
       [
        "2019-11-22",
@@ -91198,7 +91198,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-12-13",
-       64.9017
+       64.9016
       ],
       [
        "2019-12-20",
@@ -91230,7 +91230,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-02-07",
-       67.5876
+       67.5877
       ],
       [
        "2020-02-14",
@@ -91278,7 +91278,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-05-01",
-       56.3817
+       56.3816
       ],
       [
        "2020-05-08",
@@ -91318,7 +91318,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-07-10",
-       85.298
+       85.2981
       ],
       [
        "2020-07-17",
@@ -91382,7 +91382,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-10-30",
-       85.8574
+       85.8575
       ],
       [
        "2020-11-06",
@@ -91598,7 +91598,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-11-12",
-       143.337
+       143.338
       ],
       [
        "2021-11-19",
@@ -91738,7 +91738,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-07-15",
-       92.1659
+       92.1658
       ],
       [
        "2022-07-22",
@@ -91750,7 +91750,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-08-05",
-       99.0476
+       99.0475
       ],
       [
        "2022-08-12",
@@ -91982,7 +91982,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-09-15",
-       94.4029
+       94.4028
       ],
       [
        "2023-09-22",
@@ -92026,7 +92026,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-12-01",
-       92.902
+       92.9019
       ],
       [
        "2023-12-08",
@@ -92126,7 +92126,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-05-24",
-       142.832
+       142.831
       ],
       [
        "2024-05-31",
@@ -92146,7 +92146,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-06-28",
-       147.076
+       147.077
       ],
       [
        "2024-07-05",
@@ -92206,7 +92206,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-10-11",
-       130.954
+       130.955
       ],
       [
        "2024-10-18",
@@ -92326,7 +92326,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2025-05-09",
-       77.0264
+       77.0265
       ],
       [
        "2025-05-16",
@@ -92657,8 +92657,8 @@ window.GARP_PORTFOLIOS["di"] = {
        235.6
       ],
       [
-       "2026-12-08",
-       221.44
+       "2026-12-09",
+       228.66
       ]
      ],
      "ma200": [
@@ -93084,7 +93084,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1975-12-12",
-       0.72249
+       0.722489
       ],
       [
        "1975-12-19",
@@ -93340,7 +93340,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-03-04",
-       0.930587
+       0.930586
       ],
       [
        "1977-03-11",
@@ -93488,7 +93488,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1977-11-18",
-       0.845165
+       0.845166
       ],
       [
        "1977-11-25",
@@ -93768,7 +93768,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-03-23",
-       1.22593
+       1.22594
       ],
       [
        "1979-03-30",
@@ -93884,7 +93884,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1979-10-12",
-       1.12766
+       1.12767
       ],
       [
        "1979-10-19",
@@ -95336,7 +95336,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-09-26",
-       5.31074
+       5.31075
       ],
       [
        "1986-10-03",
@@ -95660,7 +95660,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-04-15",
-       4.88666
+       4.88665
       ],
       [
        "1988-04-22",
@@ -96620,7 +96620,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-11-20",
-       3.18225
+       3.18226
       ],
       [
        "1992-11-27",
@@ -96704,7 +96704,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-04-16",
-       3.22777
+       3.22776
       ],
       [
        "1993-04-23",
@@ -98288,7 +98288,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-11-17",
-       63.0032
+       63.0031
       ],
       [
        "2000-11-24",
@@ -100884,7 +100884,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-04-26",
-       14.3589
+       14.359
       ],
       [
        "2013-05-03",
@@ -103728,93 +103728,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       344.477
+       343.977
       ]
      ],
      "fits": {
       "max": {
        "start": "1973-02-21",
-       "end": "2026-12-08",
-       "years": 53.79,
-       "n_days": 13564,
-       "a": -0.002179,
-       "b": 0.085358,
-       "sigma": 0.657436,
+       "end": "2026-12-09",
+       "years": 53.8,
+       "n_days": 13565,
+       "a": -0.002304,
+       "b": 0.085365,
+       "sigma": 0.657451,
        "trend_cagr": 0.0891,
-       "sigma_pct": 0.9298,
-       "z": 1.233,
+       "sigma_pct": 0.9299,
+       "z": 1.281,
        "zone": "Well above trend (+1σ to +2σ)",
        "levels": {
-        "-2": 26.4331,
-        "-1": 51.0115,
-        "0": 98.444,
-        "1": 189.9808,
-        "2": 366.6321
+        "-2": 26.445,
+        "-1": 51.0354,
+        "0": 98.4915,
+        "1": 190.0755,
+        "2": 366.8205
        },
-       "last_close": 221.44
+       "last_close": 228.66
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 3.431047,
-       "b": 0.202817,
-       "sigma": 0.31633,
+       "a": 3.431966,
+       "b": 0.202759,
+       "sigma": 0.316301,
        "trend_cagr": 0.2248,
-       "sigma_pct": 0.3721,
-       "z": -0.186,
+       "sigma_pct": 0.372,
+       "z": -0.085,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 124.746,
-        "-1": 171.1617,
-        "0": 234.848,
-        "1": 322.2308,
-        "2": 442.1272
+        "-2": 124.7956,
+        "-1": 171.225,
+        "0": 234.928,
+        "1": 322.3313,
+        "2": 442.2524
        },
-       "last_close": 221.44
+       "last_close": 228.66
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 4.316663,
-       "b": 0.227917,
-       "sigma": 0.348755,
-       "trend_cagr": 0.256,
-       "sigma_pct": 0.4173,
-       "z": -0.16,
+       "a": 4.314962,
+       "b": 0.228602,
+       "sigma": 0.348123,
+       "trend_cagr": 0.2568,
+       "sigma_pct": 0.4164,
+       "z": -0.073,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 116.5806,
-        "-1": 165.2298,
-        "0": 234.1805,
-        "1": 331.9043,
-        "2": 470.4085
+        "-2": 116.9295,
+        "-1": 165.6197,
+        "0": 234.5848,
+        "1": 332.2674,
+        "2": 470.6257
        },
-       "last_close": 221.44
+       "last_close": 228.66
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 4.366731,
-       "b": 0.469396,
-       "sigma": 0.33845,
-       "trend_cagr": 0.599,
-       "sigma_pct": 0.4028,
-       "z": -1.108,
+       "a": 4.370706,
+       "b": 0.46888,
+       "sigma": 0.33864,
+       "trend_cagr": 0.5982,
+       "sigma_pct": 0.403,
+       "z": -1.012,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 163.7498,
-        "-1": 229.7037,
-        "0": 322.2219,
-        "1": 452.0039,
-        "2": 634.0585
+        "-2": 163.6649,
+        "-1": 229.6281,
+        "0": 322.1769,
+        "1": 452.0264,
+        "2": 634.2101
        },
-       "last_close": 221.44
+       "last_close": 228.66
       }
      }
     }
@@ -103887,7 +103887,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -103900,19 +103900,19 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "JPY",
-   "price": 169.9,
-   "price_date": "2026-12-08",
-   "market_cap": 122685440000.0,
+   "price": 171.45,
+   "price_date": "2026-12-09",
+   "market_cap": 123804704768.0,
    "ttm_revenue": 1447076954112.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 1447076954112.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 13.669,
-   "ps_yahoo": 0.085,
-   "ps_forward": 7.66,
-   "pe_trailing": 33.9,
+   "ps": 13.783,
+   "ps_yahoo": 0.086,
+   "ps_forward": 7.724,
+   "pe_trailing": 34.2,
    "pe_forward": null,
    "pe_note": "Elevated.",
    "net_income_ttm": 573623000000.0,
@@ -103931,12 +103931,12 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 13.67,
-    "tier2_below": 27.34,
-    "tier3_below": 45.56
+    "tier1_below": 13.78,
+    "tier2_below": 27.57,
+    "tier3_below": 45.94
    },
    "latest_q_yoy": null,
-   "fx_rate": 0.006202,
+   "fx_rate": 0.006207,
    "price_trend": {
     "weekly": [
      [
@@ -109204,8 +109204,8 @@ window.GARP_PORTFOLIOS["di"] = {
       173.68
      ],
      [
-      "2026-12-08",
-      169.9
+      "2026-12-09",
+      171.45
      ]
     ],
     "ma200": [
@@ -114311,93 +114311,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      188.196
+      188.181
      ]
     ],
     "fits": {
      "max": {
       "start": "2001-09-18",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 25.22,
-      "n_days": 6347,
-      "a": 1.210997,
-      "b": 0.078108,
-      "sigma": 0.877414,
-      "trend_cagr": 0.0812,
-      "sigma_pct": 1.4047,
-      "z": 2.227,
+      "n_days": 6348,
+      "a": 1.210378,
+      "b": 0.078181,
+      "sigma": 0.87769,
+      "trend_cagr": 0.0813,
+      "sigma_pct": 1.4053,
+      "z": 2.235,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 4.1625,
-       "-1": 10.0096,
-       "0": 24.0697,
-       "1": 57.8798,
-       "2": 139.1819
+       "-2": 4.1663,
+       "-1": 10.0213,
+       "0": 24.1047,
+       "1": 57.9799,
+       "2": 139.4613
       },
-      "last_close": 169.9
+      "last_close": 171.45
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 1.149485,
-      "b": 0.370771,
-      "sigma": 0.318584,
-      "trend_cagr": 0.4489,
+      "a": 1.15012,
+      "b": 0.370862,
+      "sigma": 0.31863,
+      "trend_cagr": 0.449,
       "sigma_pct": 0.3752,
-      "z": 0.874,
+      "z": 0.898,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 68.0005,
-       "-1": 93.5129,
-       "0": 128.597,
-       "1": 176.8439,
-       "2": 243.192
+       "-2": 68.0996,
+       "-1": 93.6534,
+       "0": 128.7961,
+       "1": 177.1258,
+       "2": 243.5908
       },
-      "last_close": 169.9
+      "last_close": 171.45
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 2.414051,
-      "b": 0.568413,
-      "sigma": 0.259524,
-      "trend_cagr": 0.7655,
-      "sigma_pct": 0.2963,
-      "z": -0.464,
+      "a": 2.413522,
+      "b": 0.568984,
+      "sigma": 0.258764,
+      "trend_cagr": 0.7665,
+      "sigma_pct": 0.2953,
+      "z": -0.44,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 114.0549,
-       "-1": 147.8507,
-       "0": 191.6608,
-       "1": 248.4523,
-       "2": 322.0718
+       "-2": 114.4944,
+       "-1": 148.3078,
+       "0": 192.1072,
+       "1": 248.8417,
+       "2": 322.3316
       },
-      "last_close": 169.9
+      "last_close": 171.45
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 3.318889,
-      "b": 0.708207,
-      "sigma": 0.209347,
-      "trend_cagr": 1.0303,
-      "sigma_pct": 0.2329,
-      "z": -1.475,
+      "a": 3.325147,
+      "b": 0.707586,
+      "sigma": 0.209621,
+      "trend_cagr": 1.0291,
+      "sigma_pct": 0.2332,
+      "z": -1.432,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 152.2158,
-       "-1": 187.6627,
-       "0": 231.3643,
-       "1": 285.2427,
-       "2": 351.6681
+       "-2": 152.2118,
+       "-1": 187.7093,
+       "0": 231.4852,
+       "1": 285.4701,
+       "2": 352.0449
       },
-      "last_close": 169.9
+      "last_close": 171.45
      }
     },
     "history_years": 25.2,
@@ -114515,7 +114515,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-03-29",
-       8.85647
+       8.85648
       ],
       [
        "2002-04-05",
@@ -114563,7 +114563,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-06-21",
-       6.93014
+       6.93013
       ],
       [
        "2002-06-28",
@@ -114627,7 +114627,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-10-11",
-       4.00618
+       4.00617
       ],
       [
        "2002-10-18",
@@ -114643,7 +114643,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-11-08",
-       4.76588
+       4.76589
       ],
       [
        "2002-11-15",
@@ -114727,7 +114727,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-04-04",
-       4.20871
+       4.20872
       ],
       [
        "2003-04-11",
@@ -114743,7 +114743,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-05-02",
-       4.03847
+       4.03848
       ],
       [
        "2003-05-09",
@@ -114823,7 +114823,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-09-19",
-       8.1337
+       8.13369
       ],
       [
        "2003-09-26",
@@ -114927,7 +114927,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-03-19",
-       9.16175
+       9.16174
       ],
       [
        "2004-03-26",
@@ -114943,7 +114943,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-04-16",
-       9.57801
+       9.57802
       ],
       [
        "2004-04-23",
@@ -114955,7 +114955,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-05-07",
-       8.57031
+       8.5703
       ],
       [
        "2004-05-14",
@@ -115047,7 +115047,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-10-15",
-       7.44082
+       7.44083
       ],
       [
        "2004-10-22",
@@ -115211,7 +115211,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-07-29",
-       9.49861
+       9.4986
       ],
       [
        "2005-08-05",
@@ -115223,7 +115223,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-08-19",
-       9.78108
+       9.78107
       ],
       [
        "2005-08-26",
@@ -115351,7 +115351,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-03-31",
-       14.321
+       14.3211
       ],
       [
        "2006-04-07",
@@ -115579,7 +115579,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-05-04",
-       10.5324
+       10.5323
       ],
       [
        "2007-05-11",
@@ -115675,7 +115675,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-10-19",
-       7.81802
+       7.81801
       ],
       [
        "2007-10-26",
@@ -115695,7 +115695,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-11-23",
-       6.62932
+       6.62933
       ],
       [
        "2007-11-30",
@@ -115851,7 +115851,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-08-22",
-       4.97688
+       4.97687
       ],
       [
        "2008-08-29",
@@ -115991,7 +115991,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-04-24",
-       3.99821
+       3.9982
       ],
       [
        "2009-05-01",
@@ -116323,7 +116323,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-11-26",
-       5.06615
+       5.06614
       ],
       [
        "2010-12-03",
@@ -116395,7 +116395,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-04-01",
-       4.52167
+       4.52166
       ],
       [
        "2011-04-08",
@@ -116431,7 +116431,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-06-03",
-       4.51671
+       4.51672
       ],
       [
        "2011-06-10",
@@ -116443,7 +116443,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-06-24",
-       4.52661
+       4.52662
       ],
       [
        "2011-07-01",
@@ -116475,7 +116475,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-08-19",
-       3.24709
+       3.24708
       ],
       [
        "2011-08-26",
@@ -116555,7 +116555,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-01-06",
-       2.25959
+       2.2596
       ],
       [
        "2012-01-13",
@@ -118723,7 +118723,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-05-27",
-       16.9792
+       16.9791
       ],
       [
        "2022-06-03",
@@ -118963,7 +118963,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-07-21",
-       35.5321
+       35.5322
       ],
       [
        "2023-07-28",
@@ -119670,8 +119670,8 @@ window.GARP_PORTFOLIOS["di"] = {
        173.68
       ],
       [
-       "2026-12-08",
-       169.9
+       "2026-12-09",
+       171.45
       ]
      ],
      "ma200": [
@@ -119709,7 +119709,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-08-30",
-       7.45535
+       7.45534
       ],
       [
        "2002-09-06",
@@ -119961,7 +119961,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-11-14",
-       6.14365
+       6.14364
       ],
       [
        "2003-11-21",
@@ -120317,7 +120317,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-07-29",
-       9.18244
+       9.18245
       ],
       [
        "2005-08-05",
@@ -121653,7 +121653,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-23",
-       3.68681
+       3.68682
       ],
       [
        "2011-12-30",
@@ -124777,93 +124777,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       188.196
+       188.181
       ]
      ],
      "fits": {
       "max": {
        "start": "2001-09-18",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 25.22,
-       "n_days": 6347,
-       "a": 1.16675,
-       "b": 0.080266,
-       "sigma": 0.870516,
-       "trend_cagr": 0.0836,
-       "sigma_pct": 1.3881,
-       "z": 2.233,
+       "n_days": 6348,
+       "a": 1.166135,
+       "b": 0.080339,
+       "sigma": 0.870793,
+       "trend_cagr": 0.0837,
+       "sigma_pct": 1.3888,
+       "z": 2.241,
        "zone": "Far above trend (beyond +2σ)",
        "levels": {
-        "-2": 4.2635,
-        "-1": 10.182,
-        "0": 24.316,
-        "1": 58.0701,
-        "2": 138.6797
+        "-2": 4.2674,
+        "-1": 10.1939,
+        "0": 24.3513,
+        "1": 58.1705,
+        "2": 138.9579
        },
-       "last_close": 169.9
+       "last_close": 171.45
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 1.142507,
-       "b": 0.371281,
-       "sigma": 0.31937,
-       "trend_cagr": 0.4496,
+       "a": 1.143139,
+       "b": 0.371373,
+       "sigma": 0.319416,
+       "trend_cagr": 0.4497,
        "sigma_pct": 0.3763,
-       "z": 0.878,
+       "z": 0.901,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 67.7667,
-        "-1": 93.2647,
-        "0": 128.3564,
-        "1": 176.6518,
-        "2": 243.1189
+        "-2": 67.8658,
+        "-1": 93.4053,
+        "0": 128.5559,
+        "1": 176.9345,
+        "2": 243.5191
        },
-       "last_close": 169.9
+       "last_close": 171.45
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 2.40683,
-       "b": 0.569955,
-       "sigma": 0.259771,
-       "trend_cagr": 0.7682,
-       "sigma_pct": 0.2966,
-       "z": -0.466,
+       "a": 2.4063,
+       "b": 0.570527,
+       "sigma": 0.259008,
+       "trend_cagr": 0.7692,
+       "sigma_pct": 0.2956,
+       "z": -0.441,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 114.0539,
-        "-1": 147.8861,
-        "0": 191.754,
-        "1": 248.6346,
-        "2": 322.3879
+        "-2": 114.4948,
+        "-1": 148.3445,
+        "0": 192.2017,
+        "1": 249.025,
+        "2": 322.6478
        },
-       "last_close": 169.9
+       "last_close": 171.45
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 3.313268,
-       "b": 0.710645,
-       "sigma": 0.208982,
-       "trend_cagr": 1.0353,
-       "sigma_pct": 0.2324,
-       "z": -1.486,
+       "a": 3.31955,
+       "b": 0.71002,
+       "sigma": 0.20926,
+       "trend_cagr": 1.034,
+       "sigma_pct": 0.2328,
+       "z": -1.443,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 152.5854,
-        "-1": 188.0498,
-        "0": 231.7569,
-        "1": 285.6226,
-        "2": 352.0079
+        "-2": 152.5801,
+        "-1": 188.0955,
+        "0": 231.8776,
+        "1": 285.8507,
+        "2": 352.387
        },
-       "last_close": 169.9
+       "last_close": 171.45
       }
      }
     }
@@ -124942,14 +124942,14 @@ window.GARP_PORTFOLIOS["di"] = {
     },
     {
      "level": "info",
-     "text": "Yahoo's P/S 0.08 divides a USD market cap by JPY revenue (no currency conversion); the converted P/S is 13.67."
+     "text": "Yahoo's P/S 0.09 divides a USD market cap by JPY revenue (no currency conversion); the converted P/S is 13.78."
     },
     {
      "level": "warn",
-     "text": "Forward P/S 7.66 far below trailing 13.67: consensus assumes a lot."
+     "text": "Forward P/S 7.72 far below trailing 13.78: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -124962,20 +124962,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 76.56,
-   "price_date": "2026-12-08",
-   "market_cap": 5989697536.0,
+   "price": 78.0,
+   "price_date": "2026-12-09",
+   "market_cap": 6102356992.0,
    "ttm_revenue": 980096000.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 980096000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 6.111,
-   "ps_yahoo": 6.111,
-   "ps_forward": 4.58,
-   "pe_trailing": 35.1,
-   "pe_forward": 17.8,
+   "ps": 6.226,
+   "ps_yahoo": 6.226,
+   "ps_forward": 4.666,
+   "pe_trailing": 35.8,
+   "pe_forward": 18.2,
    "pe_note": "Elevated.",
    "net_income_ttm": 133078000.0,
    "operating_income_ttm": 155941000.0,
@@ -124993,9 +124993,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 6.11,
-    "tier2_below": 12.22,
-    "tier3_below": 20.37
+    "tier1_below": 6.23,
+    "tier2_below": 12.45,
+    "tier3_below": 20.75
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -129906,8 +129906,8 @@ window.GARP_PORTFOLIOS["di"] = {
       79.83
      ],
      [
-      "2026-12-08",
-      76.56
+      "2026-12-09",
+      78.0
      ]
     ],
     "ma200": [
@@ -134653,93 +134653,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      113.873
+      113.76
      ]
     ],
     "fits": {
      "max": {
       "start": "2003-06-12",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 23.49,
-      "n_days": 5911,
-      "a": 2.509169,
-      "b": 0.037364,
-      "sigma": 0.71842,
+      "n_days": 5912,
+      "a": 2.508841,
+      "b": 0.037406,
+      "sigma": 0.71847,
       "trend_cagr": 0.0381,
-      "sigma_pct": 1.0512,
-      "z": 1.324,
+      "sigma_pct": 1.0513,
+      "z": 1.349,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 7.029,
-       "-1": 14.4178,
-       "0": 29.5736,
-       "1": 60.6612,
-       "2": 124.4276
+       "-2": 7.0336,
+       "-1": 14.428,
+       "0": 29.5961,
+       "1": 60.7103,
+       "2": 124.5345
       },
-      "last_close": 76.56
+      "last_close": 78.0
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 2.49392,
-      "b": 0.182085,
-      "sigma": 0.305888,
+      "a": 2.494474,
+      "b": 0.182082,
+      "sigma": 0.305887,
       "trend_cagr": 0.1997,
       "sigma_pct": 0.3578,
-      "z": 0.077,
+      "z": 0.136,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 40.5586,
-       "-1": 55.0716,
-       "0": 74.778,
-       "1": 101.5358,
-       "2": 137.8684
+       "-2": 40.5797,
+       "-1": 55.1004,
+       "0": 74.8169,
+       "1": 101.5886,
+       "2": 137.9399
       },
-      "last_close": 76.56
+      "last_close": 78.0
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.238501,
-      "b": 0.224703,
-      "sigma": 0.34998,
-      "trend_cagr": 0.252,
-      "sigma_pct": 0.419,
-      "z": -0.068,
+      "a": 3.237344,
+      "b": 0.225232,
+      "sigma": 0.349622,
+      "trend_cagr": 0.2526,
+      "sigma_pct": 0.4185,
+      "z": -0.019,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 38.9354,
-       "-1": 55.2509,
-       "0": 78.4032,
-       "1": 111.2572,
-       "2": 157.8783
+       "-2": 39.0212,
+       "-1": 55.3528,
+       "0": 78.5197,
+       "1": 111.3827,
+       "2": 157.9999
       },
-      "last_close": 76.56
+      "last_close": 78.0
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 3.447234,
-      "b": 0.375059,
-      "sigma": 0.370696,
-      "trend_cagr": 0.4551,
-      "sigma_pct": 0.4487,
-      "z": -0.633,
+      "a": 3.449955,
+      "b": 0.374952,
+      "sigma": 0.370726,
+      "trend_cagr": 0.4549,
+      "sigma_pct": 0.4488,
+      "z": -0.583,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 46.1214,
-       "-1": 66.818,
-       "0": 96.8022,
-       "1": 140.2415,
-       "2": 203.1739
+       "-2": 46.1346,
+       "-1": 66.8392,
+       "0": 96.8357,
+       "1": 140.2941,
+       "2": 203.2561
       },
-      "last_close": 76.56
+      "last_close": 78.0
      }
     },
     "history_years": 23.5,
@@ -134814,7 +134814,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -134827,20 +134827,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 665.15,
-   "price_date": "2026-12-08",
-   "market_cap": 754901581824.0,
+   "price": 739.08,
+   "price_date": "2026-12-09",
+   "market_cap": 838807257088.0,
    "ttm_revenue": 133188001792.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 133188001792.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 5.668,
-   "ps_yahoo": 5.668,
-   "ps_forward": 2.394,
-   "pe_trailing": 9.1,
-   "pe_forward": 3.3,
+   "ps": 6.298,
+   "ps_yahoo": 6.298,
+   "ps_forward": 2.66,
+   "pe_trailing": 8.9,
+   "pe_forward": 3.6,
    "pe_note": "Moderate.",
    "net_income_ttm": 84969000000.0,
    "operating_income_ttm": 99340000000.0,
@@ -134858,9 +134858,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 5.67,
-    "tier2_below": 11.34,
-    "tier3_below": 18.89
+    "tier1_below": 6.3,
+    "tier2_below": 12.6,
+    "tier3_below": 20.99
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -143743,8 +143743,8 @@ window.GARP_PORTFOLIOS["di"] = {
       727.08
      ],
      [
-      "2026-12-08",
-      665.15
+      "2026-12-09",
+      739.08
      ]
     ],
     "ma200": [
@@ -152462,93 +152462,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      787.963
+      789.568
      ]
     ],
     "fits": {
      "max": {
       "start": "1984-06-01",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 42.52,
-      "n_days": 10713,
-      "a": 0.435756,
-      "b": 0.099069,
-      "sigma": 0.897183,
-      "trend_cagr": 0.1041,
-      "sigma_pct": 1.4527,
-      "z": 2.064,
+      "n_days": 10714,
+      "a": 0.435391,
+      "b": 0.099095,
+      "sigma": 0.897341,
+      "trend_cagr": 0.1042,
+      "sigma_pct": 1.4531,
+      "z": 2.18,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 17.3519,
-       "-1": 42.5588,
-       "0": 104.3833,
-       "1": 256.0192,
-       "2": 627.9346
+       "-2": 17.3639,
+       "-1": 42.5948,
+       "0": 104.488,
+       "1": 256.3164,
+       "2": 628.7624
       },
-      "last_close": 665.15
+      "last_close": 739.08
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 3.163714,
-      "b": 0.23741,
-      "sigma": 0.478757,
-      "trend_cagr": 0.268,
-      "sigma_pct": 0.6141,
-      "z": 2.01,
+      "a": 3.16373,
+      "b": 0.237632,
+      "sigma": 0.479222,
+      "trend_cagr": 0.2682,
+      "sigma_pct": 0.6148,
+      "z": 2.224,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 97.5116,
-       "-1": 157.3902,
-       "0": 254.0384,
-       "1": 410.0351,
-       "2": 661.8242
+       "-2": 97.6394,
+       "-1": 157.67,
+       "0": 254.6084,
+       "1": 411.1462,
+       "2": 663.9265
       },
-      "last_close": 665.15
+      "last_close": 739.08
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.581323,
-      "b": 0.506614,
-      "sigma": 0.496443,
-      "trend_cagr": 0.6597,
-      "sigma_pct": 0.6429,
-      "z": 0.777,
+      "a": 3.57915,
+      "b": 0.507915,
+      "sigma": 0.496019,
+      "trend_cagr": 0.6618,
+      "sigma_pct": 0.6422,
+      "z": 0.982,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 167.5302,
-       "-1": 275.2298,
-       "0": 452.1658,
-       "1": 742.8481,
-       "2": 1220.4003
+       "-2": 168.4,
+       "-1": 276.5414,
+       "0": 454.1282,
+       "1": 745.7559,
+       "2": 1224.6582
       },
-      "last_close": 665.15
+      "last_close": 739.08
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 3.943283,
-      "b": 0.895991,
-      "sigma": 0.441789,
-      "trend_cagr": 1.4498,
-      "sigma_pct": 0.5555,
-      "z": -0.298,
+      "a": 3.948722,
+      "b": 0.896913,
+      "sigma": 0.441578,
+      "trend_cagr": 1.452,
+      "sigma_pct": 0.5552,
+      "z": -0.067,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 313.6539,
-       "-1": 487.8846,
-       "0": 758.8984,
-       "1": 1180.4568,
-       "2": 1836.1857
+       "-2": 314.8219,
+       "-1": 489.5983,
+       "0": 761.4037,
+       "1": 1184.1045,
+       "2": 1841.4718
       },
-      "last_close": 665.15
+      "last_close": 739.08
      }
     },
     "history_years": 42.5,
@@ -152594,7 +152594,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-08-03",
-       2.23495
+       2.23496
       ],
       [
        "1984-08-10",
@@ -152666,11 +152666,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-12-07",
-       2.74887
+       2.74888
       ],
       [
        "1984-12-14",
-       2.60546
+       2.60545
       ],
       [
        "1984-12-21",
@@ -152786,11 +152786,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-07-05",
-       0.824662
+       0.824663
       ],
       [
        "1985-07-12",
-       0.920276
+       0.920275
       ],
       [
        "1985-07-19",
@@ -152814,7 +152814,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-08-23",
-       0.824662
+       0.824663
       ],
       [
        "1985-08-30",
@@ -152978,7 +152978,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-06-06",
-       0.95613
+       0.956131
       ],
       [
        "1986-06-13",
@@ -153270,7 +153270,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-10-30",
-       0.824662
+       0.824663
       ],
       [
        "1987-11-06",
@@ -153486,7 +153486,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-11-11",
-       1.64932
+       1.64933
       ],
       [
        "1988-11-18",
@@ -153594,11 +153594,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-05-19",
-       2.30667
+       2.30666
       ],
       [
        "1989-05-26",
-       2.37838
+       2.37837
       ],
       [
        "1989-06-02",
@@ -153690,7 +153690,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-11-03",
-       0.95613
+       0.956131
       ],
       [
        "1989-11-10",
@@ -153706,15 +153706,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-12-01",
-       0.920276
+       0.920275
       ],
       [
        "1989-12-08",
-       0.95613
+       0.956131
       ],
       [
        "1989-12-15",
-       0.920276
+       0.920275
       ],
       [
        "1989-12-22",
@@ -153746,7 +153746,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-02-09",
-       0.824662
+       0.824663
       ],
       [
        "1990-02-16",
@@ -154166,7 +154166,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-02-14",
-       2.05186
+       2.05185
       ],
       [
        "1992-02-21",
@@ -154330,11 +154330,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-11-27",
-       1.78065
+       1.78066
       ],
       [
        "1992-12-04",
-       1.86488
+       1.86487
       ],
       [
        "1992-12-11",
@@ -154450,7 +154450,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-06-25",
-       3.52522
+       3.52521
       ],
       [
        "1993-07-02",
@@ -154482,7 +154482,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-08-20",
-       5.18556
+       5.18555
       ],
       [
        "1993-08-27",
@@ -154550,15 +154550,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-12-17",
-       4.45657
+       4.45658
       ],
       [
        "1993-12-24",
-       4.45657
+       4.45658
       ],
       [
        "1993-12-31",
-       4.48067
+       4.48066
       ],
       [
        "1994-01-07",
@@ -154590,7 +154590,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-02-25",
-       6.61259
+       6.6126
       ],
       [
        "1994-03-04",
@@ -154638,7 +154638,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-05-20",
-       8.20194
+       8.20193
       ],
       [
        "1994-05-27",
@@ -154646,7 +154646,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-06-03",
-       8.50347
+       8.50348
       ],
       [
        "1994-06-10",
@@ -154734,7 +154734,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-11-04",
-       9.40306
+       9.40305
       ],
       [
        "1994-11-11",
@@ -154970,7 +154970,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-12-22",
-       21.0915
+       21.0914
       ],
       [
        "1995-12-29",
@@ -154998,7 +154998,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-02-09",
-       18.8643
+       18.8642
       ],
       [
        "1996-02-16",
@@ -155298,7 +155298,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-07-18",
-       22.8817
+       22.8816
       ],
       [
        "1997-07-25",
@@ -155366,7 +155366,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-11-14",
-       11.2733
+       11.2732
       ],
       [
        "1997-11-21",
@@ -155782,7 +155782,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-11-12",
-       35.8307
+       35.8306
       ],
       [
        "1999-11-19",
@@ -155874,7 +155874,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-04-21",
-       61.0584
+       61.0583
       ],
       [
        "2000-04-28",
@@ -155946,7 +155946,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-08-25",
-       86.7735
+       86.7736
       ],
       [
        "2000-09-01",
@@ -155966,7 +155966,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-09-29",
-       44.8492
+       44.8493
       ],
       [
        "2000-10-06",
@@ -156006,7 +156006,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-12-08",
-       33.8198
+       33.8197
       ],
       [
        "2000-12-15",
@@ -156050,7 +156050,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-02-23",
-       36.3181
+       36.3182
       ],
       [
        "2001-03-02",
@@ -156102,7 +156102,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-05-25",
-       39.6818
+       39.6819
       ],
       [
        "2001-06-01",
@@ -156254,7 +156254,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-02-15",
-       36.0257
+       36.0256
       ],
       [
        "2002-02-22",
@@ -156274,7 +156274,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-03-22",
-       33.0519
+       33.052
       ],
       [
        "2002-03-29",
@@ -156450,7 +156450,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-01-24",
-       8.02412
+       8.02411
       ],
       [
        "2003-01-31",
@@ -156482,7 +156482,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-03-21",
-       8.65786
+       8.65785
       ],
       [
        "2003-03-28",
@@ -156902,7 +156902,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-03-25",
-       9.97409
+       9.97408
       ],
       [
        "2005-04-01",
@@ -157450,7 +157450,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-11-09",
-       9.39884
+       9.39885
       ],
       [
        "2007-11-16",
@@ -157462,7 +157462,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-11-30",
-       8.11187
+       8.11186
       ],
       [
        "2007-12-07",
@@ -157482,7 +157482,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-01-04",
-       6.23989
+       6.2399
       ],
       [
        "2008-01-11",
@@ -157490,7 +157490,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-01-18",
-       6.27889
+       6.2789
       ],
       [
        "2008-01-25",
@@ -157546,7 +157546,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-04-25",
-       7.48788
+       7.48787
       ],
       [
        "2008-05-02",
@@ -157570,7 +157570,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-06-06",
-       8.08261
+       8.08262
       ],
       [
        "2008-06-13",
@@ -157634,7 +157634,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-09-26",
-       4.53367
+       4.53368
       ],
       [
        "2008-10-03",
@@ -157698,7 +157698,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-01-16",
-       3.31494
+       3.31495
       ],
       [
        "2009-01-23",
@@ -157734,7 +157734,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-03-20",
-       3.34419
+       3.3442
       ],
       [
        "2009-03-27",
@@ -157810,7 +157810,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-07-31",
-       6.23015
+       6.23014
       ],
       [
        "2009-08-07",
@@ -157934,7 +157934,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-03-05",
-       9.22334
+       9.22335
       ],
       [
        "2010-03-12",
@@ -157978,7 +157978,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-05-21",
-       8.70661
+       8.7066
       ],
       [
        "2010-05-28",
@@ -157990,7 +157990,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-06-11",
-       8.70661
+       8.7066
       ],
       [
        "2010-06-18",
@@ -157998,7 +157998,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-06-25",
-       9.22334
+       9.22335
       ],
       [
        "2010-07-02",
@@ -158070,7 +158070,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-10-29",
-       8.05336
+       8.05337
       ],
       [
        "2010-11-05",
@@ -158086,7 +158086,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-11-26",
-       7.43912
+       7.43913
       ],
       [
        "2010-12-03",
@@ -158214,7 +158214,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-07-08",
-       7.48788
+       7.48787
       ],
       [
        "2011-07-15",
@@ -158282,7 +158282,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-04",
-       5.74265
+       5.74266
       ],
       [
        "2011-11-11",
@@ -158298,11 +158298,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-02",
-       5.6549
+       5.65491
       ],
       [
        "2011-12-09",
-       5.74265
+       5.74266
       ],
       [
        "2011-12-16",
@@ -158310,7 +158310,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-23",
-       6.23989
+       6.2399
       ],
       [
        "2011-12-30",
@@ -158354,7 +158354,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-03-09",
-       8.12162
+       8.12161
       ],
       [
        "2012-03-16",
@@ -158410,7 +158410,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-06-15",
-       5.74265
+       5.74266
       ],
       [
        "2012-06-22",
@@ -158474,7 +158474,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-05",
-       5.74265
+       5.74266
       ],
       [
        "2012-10-12",
@@ -158510,7 +158510,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-12-07",
-       6.27889
+       6.2789
       ],
       [
        "2012-12-14",
@@ -158570,7 +158570,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-03-22",
-       9.78884
+       9.78883
       ],
       [
        "2013-03-29",
@@ -158666,7 +158666,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-09-06",
-       14.8782
+       14.8783
       ],
       [
        "2013-09-13",
@@ -158682,7 +158682,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-10-04",
-       18.008
+       18.0079
       ],
       [
        "2013-10-11",
@@ -158730,7 +158730,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-12-27",
-       20.9816
+       20.9817
       ],
       [
        "2014-01-03",
@@ -158850,7 +158850,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-07-25",
-       32.5839
+       32.584
       ],
       [
        "2014-08-01",
@@ -158954,7 +158954,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-01-23",
-       30.1757
+       30.1758
       ],
       [
        "2015-01-30",
@@ -158974,7 +158974,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-02-27",
-       29.9027
+       29.9028
       ],
       [
        "2015-03-06",
@@ -159062,7 +159062,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-07-31",
-       18.047
+       18.0469
       ],
       [
        "2015-08-07",
@@ -159542,7 +159542,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-11-17",
-       45.0052
+       45.0053
       ],
       [
        "2017-11-24",
@@ -159574,11 +159574,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-01-12",
-       41.7391
+       41.739
       ],
       [
        "2018-01-19",
-       41.6806
+       41.6805
       ],
       [
        "2018-01-26",
@@ -159670,7 +159670,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-06-29",
-       51.1281
+       51.1282
       ],
       [
        "2018-07-06",
@@ -159794,7 +159794,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-02-01",
-       38.6094
+       38.6093
       ],
       [
        "2019-02-08",
@@ -160010,7 +160010,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-02-14",
-       57.0366
+       57.0365
       ],
       [
        "2020-02-21",
@@ -160126,7 +160126,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-09-04",
-       45.3173
+       45.3172
       ],
       [
        "2020-09-11",
@@ -160186,7 +160186,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-12-18",
-       69.6723
+       69.6724
       ],
       [
        "2020-12-25",
@@ -160198,7 +160198,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-01-08",
-       75.4833
+       75.4832
       ],
       [
        "2021-01-15",
@@ -160250,7 +160250,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-04-09",
-       92.9159
+       92.916
       ],
       [
        "2021-04-16",
@@ -160346,7 +160346,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-09-24",
-       72.1976
+       72.1975
       ],
       [
        "2021-10-01",
@@ -160358,15 +160358,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-10-15",
-       66.0792
+       66.0791
       ],
       [
        "2021-10-22",
-       65.9132
+       65.9131
       ],
       [
        "2021-10-29",
-       67.4656
+       67.4655
       ],
       [
        "2021-11-05",
@@ -160394,11 +160394,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-12-17",
-       81.0367
+       81.0368
       ],
       [
        "2021-12-24",
-       92.1867
+       92.1866
       ],
       [
        "2021-12-31",
@@ -160442,11 +160442,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-03-11",
-       71.1733
+       71.1734
       ],
       [
        "2022-03-18",
-       77.6144
+       77.6143
       ],
       [
        "2022-03-25",
@@ -160462,7 +160462,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-04-15",
-       68.6378
+       68.6379
       ],
       [
        "2022-04-22",
@@ -160478,7 +160478,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-05-13",
-       70.3898
+       70.3897
       ],
       [
        "2022-05-20",
@@ -160494,7 +160494,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-06-10",
-       61.2877
+       61.2876
       ],
       [
        "2022-06-17",
@@ -160526,7 +160526,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-08-05",
-       61.2507
+       61.2508
       ],
       [
        "2022-08-12",
@@ -160678,7 +160678,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-04-28",
-       63.5192
+       63.5191
       ],
       [
        "2023-05-05",
@@ -160706,7 +160706,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-06-16",
-       66.776
+       66.7761
       ],
       [
        "2023-06-23",
@@ -160802,7 +160802,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-12-01",
-       75.2043
+       75.2042
       ],
       [
        "2023-12-08",
@@ -161433,8 +161433,8 @@ window.GARP_PORTFOLIOS["di"] = {
        727.08
       ],
       [
-       "2026-12-08",
-       665.15
+       "2026-12-09",
+       739.08
       ]
      ],
      "ma200": [
@@ -161500,7 +161500,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-06-28",
-       1.8396
+       1.83959
       ],
       [
        "1985-07-05",
@@ -161592,7 +161592,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-12-06",
-       0.824424
+       0.824423
       ],
       [
        "1985-12-13",
@@ -161644,7 +161644,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-03-07",
-       0.771299
+       0.771298
       ],
       [
        "1986-03-14",
@@ -161696,7 +161696,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-06-06",
-       0.916093
+       0.916092
       ],
       [
        "1986-06-13",
@@ -161996,7 +161996,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-11-13",
-       0.996647
+       0.996646
       ],
       [
        "1987-11-20",
@@ -162168,7 +162168,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-09-09",
-       1.73335
+       1.73334
       ],
       [
        "1988-09-16",
@@ -162820,7 +162820,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-10-25",
-       1.36518
+       1.36517
       ],
       [
        "1991-11-01",
@@ -164324,7 +164324,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-01-08",
-       16.2902
+       16.2901
       ],
       [
        "1999-01-15",
@@ -165336,7 +165336,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-11-14",
-       11.2343
+       11.2342
       ],
       [
        "2003-11-21",
@@ -166464,7 +166464,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-04-10",
-       3.81769
+       3.8177
       ],
       [
        "2009-04-17",
@@ -167008,7 +167008,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-18",
-       8.07755
+       8.07754
       ],
       [
        "2011-11-25",
@@ -167192,7 +167192,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-05",
-       6.66085
+       6.66084
       ],
       [
        "2012-10-12",
@@ -167296,7 +167296,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-04-05",
-       6.65734
+       6.65733
       ],
       [
        "2013-04-12",
@@ -168576,7 +168576,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-05-24",
-       39.4768
+       39.4767
       ],
       [
        "2019-05-31",
@@ -169872,7 +169872,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2025-08-08",
-       98.7482
+       98.7483
       ],
       [
        "2025-08-15",
@@ -170152,93 +170152,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       787.797
+       789.404
       ]
      ],
      "fits": {
       "max": {
        "start": "1984-06-01",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 42.52,
-       "n_days": 10713,
-       "a": 0.392259,
-       "b": 0.099805,
-       "sigma": 0.900834,
+       "n_days": 10714,
+       "a": 0.391892,
+       "b": 0.099831,
+       "sigma": 0.900993,
        "trend_cagr": 0.105,
-       "sigma_pct": 1.4617,
-       "z": 2.069,
+       "sigma_pct": 1.462,
+       "z": 2.185,
        "zone": "Far above trend (beyond +2σ)",
        "levels": {
-        "-2": 17.0162,
-        "-1": 41.8881,
-        "0": 103.114,
-        "1": 253.8312,
-        "2": 624.8451
+        "-2": 17.028,
+        "-1": 41.9237,
+        "0": 103.2181,
+        "1": 254.1279,
+        "2": 625.6748
        },
-       "last_close": 665.15
+       "last_close": 739.08
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 3.131071,
-       "b": 0.240532,
-       "sigma": 0.479396,
-       "trend_cagr": 0.2719,
-       "sigma_pct": 0.6151,
-       "z": 2.011,
+       "a": 3.131083,
+       "b": 0.240757,
+       "sigma": 0.479862,
+       "trend_cagr": 0.2722,
+       "sigma_pct": 0.6159,
+       "z": 2.224,
        "zone": "Far above trend (beyond +2σ)",
        "levels": {
-        "-2": 97.2489,
-        "-1": 157.0665,
-        "0": 253.6778,
-        "1": 409.7145,
-        "2": 661.7292
+        "-2": 97.3778,
+        "-1": 157.3481,
+        "0": 254.2512,
+        "1": 410.8322,
+        "2": 663.8441
        },
-       "last_close": 665.15
+       "last_close": 739.08
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 3.559815,
-       "b": 0.511709,
-       "sigma": 0.495081,
-       "trend_cagr": 0.6681,
-       "sigma_pct": 0.6406,
-       "z": 0.772,
+       "a": 3.55767,
+       "b": 0.513004,
+       "sigma": 0.494656,
+       "trend_cagr": 0.6703,
+       "sigma_pct": 0.6399,
+       "z": 0.977,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 168.6537,
-        "-1": 276.6986,
-        "0": 453.9604,
-        "1": 744.7816,
-        "2": 1221.912
+        "-2": 169.5292,
+        "-1": 278.0168,
+        "0": 455.9294,
+        "1": 747.6944,
+        "2": 1226.17
        },
-       "last_close": 665.15
+       "last_close": 739.08
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 3.93492,
-       "b": 0.89931,
-       "sigma": 0.441274,
-       "trend_cagr": 1.4579,
-       "sigma_pct": 0.5547,
-       "z": -0.302,
+       "a": 3.940398,
+       "b": 0.900225,
+       "sigma": 0.441065,
+       "trend_cagr": 1.4602,
+       "sigma_pct": 0.5544,
+       "z": -0.071,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 314.4787,
-        "-1": 488.916,
-        "0": 760.1114,
-        "1": 1181.7353,
-        "2": 1837.2284
+        "-2": 315.6481,
+        "-1": 490.6314,
+        "0": 762.6186,
+        "1": 1185.3852,
+        "2": 1842.5174
        },
-       "last_close": 665.15
+       "last_close": 739.08
       }
      }
     }
@@ -170313,10 +170313,10 @@ window.GARP_PORTFOLIOS["di"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 2.39 far below trailing 5.67: consensus assumes a lot."
+     "text": "Forward P/S 2.66 far below trailing 6.30: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -170329,20 +170329,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 193.62,
-   "price_date": "2026-12-08",
-   "market_cap": 244619968512.0,
+   "price": 195.0,
+   "price_date": "2026-12-09",
+   "market_cap": 246363455488.0,
    "ttm_revenue": 11890100224.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 11890100224.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 20.573,
-   "ps_yahoo": 20.573,
-   "ps_forward": 13.049,
-   "pe_trailing": 51.9,
-   "pe_forward": 32.1,
+   "ps": 20.72,
+   "ps_yahoo": 20.72,
+   "ps_forward": 13.142,
+   "pe_trailing": 52.3,
+   "pe_forward": 32.3,
    "pe_note": "Elevated.",
    "net_income_ttm": 4752000000.0,
    "operating_income_ttm": 5211100000.0,
@@ -170360,9 +170360,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 20.57,
-    "tier2_below": 41.15,
-    "tier3_below": 68.58
+    "tier1_below": 20.72,
+    "tier2_below": 41.44,
+    "tier3_below": 69.07
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -172981,8 +172981,8 @@ window.GARP_PORTFOLIOS["di"] = {
       196.05
      ],
      [
-      "2026-12-08",
-      193.62
+      "2026-12-09",
+      195.0
      ]
     ],
     "ma200": [
@@ -175432,93 +175432,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      171.201
+      171.532
      ]
     ],
     "fits": {
      "max": {
       "start": "2014-06-06",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 12.51,
-      "n_days": 3146,
-      "a": 1.135432,
-      "b": 0.309377,
-      "sigma": 0.271,
+      "n_days": 3147,
+      "a": 1.135262,
+      "b": 0.309417,
+      "sigma": 0.270999,
       "trend_cagr": 0.3626,
       "sigma_pct": 0.3113,
-      "z": 0.964,
+      "z": 0.986,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 86.7172,
-       "-1": 113.71,
-       "0": 149.1051,
-       "1": 195.5177,
-       "2": 256.3774
+       "-2": 86.8204,
+       "-1": 113.8452,
+       "0": 149.2822,
+       "1": 195.7497,
+       "2": 256.6814
       },
-      "last_close": 193.62
+      "last_close": 195.0
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 1.916717,
-      "b": 0.309474,
-      "sigma": 0.278553,
-      "trend_cagr": 0.3627,
-      "sigma_pct": 0.3212,
-      "z": 0.915,
+      "a": 1.91756,
+      "b": 0.309506,
+      "sigma": 0.27859,
+      "trend_cagr": 0.3628,
+      "sigma_pct": 0.3213,
+      "z": 0.936,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 85.9636,
-       "-1": 113.5765,
-       "0": 150.0591,
-       "1": 198.2606,
-       "2": 261.9451
+       "-2": 86.0571,
+       "-1": 113.7043,
+       "0": 150.2335,
+       "1": 198.4983,
+       "2": 262.2689
       },
-      "last_close": 193.62
+      "last_close": 195.0
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.153412,
-      "b": 0.437101,
-      "sigma": 0.151767,
-      "trend_cagr": 0.5482,
-      "sigma_pct": 0.1639,
-      "z": -0.479,
+      "a": 3.153783,
+      "b": 0.437317,
+      "sigma": 0.151553,
+      "trend_cagr": 0.5485,
+      "sigma_pct": 0.1636,
+      "z": -0.443,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 153.7126,
-       "-1": 178.9044,
-       "0": 208.2248,
-       "1": 242.3505,
-       "2": 282.069
+       "-2": 154.0014,
+       "-1": 179.2022,
+       "0": 208.5268,
+       "1": 242.65,
+       "2": 282.3572
       },
-      "last_close": 193.62
+      "last_close": 195.0
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.152369,
-      "b": 0.375081,
-      "sigma": 0.126876,
-      "trend_cagr": 0.4551,
-      "sigma_pct": 0.1353,
-      "z": -0.094,
+      "a": 4.156143,
+      "b": 0.374726,
+      "sigma": 0.126791,
+      "trend_cagr": 0.4546,
+      "sigma_pct": 0.1352,
+      "z": -0.044,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 152.0357,
-       "-1": 172.6025,
-       "0": 195.9515,
-       "1": 222.459,
-       "2": 252.5525
+       "-2": 152.1616,
+       "-1": 172.7307,
+       "0": 196.0804,
+       "1": 222.5865,
+       "2": 252.6757
       },
-      "last_close": 193.62
+      "last_close": 195.0
      }
     },
     "history_years": 12.5,
@@ -175593,7 +175593,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -175606,20 +175606,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 178.85,
-   "price_date": "2026-12-08",
-   "market_cap": 68868055040.0,
+   "price": 185.03,
+   "price_date": "2026-12-09",
+   "market_cap": 71247724544.0,
    "ttm_revenue": 13116600320.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 13116600320.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 5.25,
-   "ps_yahoo": 5.25,
-   "ps_forward": 3.515,
-   "pe_trailing": 33.4,
-   "pe_forward": 18.1,
+   "ps": 5.432,
+   "ps_yahoo": 5.432,
+   "ps_forward": 3.636,
+   "pe_trailing": 34.6,
+   "pe_forward": 18.7,
    "pe_note": "Elevated.",
    "net_income_ttm": 2098000000.0,
    "operating_income_ttm": 2669500000.0,
@@ -175637,9 +175637,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 5.25,
-    "tier2_below": 10.5,
-    "tier3_below": 17.5
+    "tier1_below": 5.43,
+    "tier2_below": 10.86,
+    "tier3_below": 18.11
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -177390,8 +177390,8 @@ window.GARP_PORTFOLIOS["di"] = {
       191.54
      ],
      [
-      "2026-12-08",
-      178.85
+      "2026-12-09",
+      185.03
      ]
     ],
     "ma200": [
@@ -178973,72 +178973,72 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      269.171
+      268.831
      ]
     ],
     "fits": {
      "max": {
       "start": "2018-08-02",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 8.35,
-      "n_days": 2099,
-      "a": 1.704851,
-      "b": 0.430681,
-      "sigma": 0.480867,
+      "n_days": 2100,
+      "a": 1.704929,
+      "b": 0.430653,
+      "sigma": 0.480755,
       "trend_cagr": 0.5383,
-      "sigma_pct": 0.6175,
-      "z": -0.238,
+      "sigma_pct": 0.6173,
+      "z": -0.17,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 76.6686,
-       "-1": 124.0095,
-       "0": 200.5823,
-       "1": 324.437,
-       "2": 524.7688
+       "-2": 76.7641,
+       "-1": 124.1503,
+       "0": 200.7877,
+       "1": 324.733,
+       "2": 525.1891
       },
-      "last_close": 178.85
+      "last_close": 185.03
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 2.235175,
-      "b": 0.738222,
-      "sigma": 0.344272,
-      "trend_cagr": 1.0922,
-      "sigma_pct": 0.411,
-      "z": -2.147,
+      "a": 2.234967,
+      "b": 0.738553,
+      "sigma": 0.343566,
+      "trend_cagr": 1.0929,
+      "sigma_pct": 0.41,
+      "z": -2.057,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 188.149,
-       "-1": 265.4712,
-       "0": 374.5699,
-       "1": 528.504,
-       "2": 745.6993
+       "-2": 188.6876,
+       "-1": 266.0431,
+       "0": 375.1119,
+       "1": 528.8952,
+       "2": 745.7244
       },
-      "last_close": 178.85
+      "last_close": 185.03
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.079267,
-      "b": 0.546448,
-      "sigma": 0.224732,
-      "trend_cagr": 0.7271,
-      "sigma_pct": 0.252,
-      "z": -2.369,
+      "a": 4.086285,
+      "b": 0.54452,
+      "sigma": 0.225315,
+      "trend_cagr": 0.7238,
+      "sigma_pct": 0.2527,
+      "z": -2.205,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 194.3228,
-       "-1": 243.2896,
-       "0": 304.5955,
-       "1": 381.3497,
-       "2": 477.445
+       "-2": 193.7576,
+       "-1": 242.7234,
+       "0": 304.0636,
+       "1": 380.9056,
+       "2": 477.1668
       },
-      "last_close": 178.85
+      "last_close": 185.03
      }
     },
     "history_years": 8.4,
@@ -179056,7 +179056,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-08-17",
-       9.77035
+       9.77036
       ],
       [
        "2018-08-24",
@@ -179092,7 +179092,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-10-19",
-       9.76041
+       9.76042
       ],
       [
        "2018-10-26",
@@ -179112,7 +179112,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-11-23",
-       9.77035
+       9.77036
       ],
       [
        "2018-11-30",
@@ -179172,11 +179172,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-03-08",
-       9.9095
+       9.90951
       ],
       [
        "2019-03-15",
-       9.91945
+       9.91944
       ],
       [
        "2019-03-22",
@@ -179392,7 +179392,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-03-27",
-       8.17013
+       8.17012
       ],
       [
        "2020-04-03",
@@ -180284,7 +180284,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-07-05",
-       91.4832
+       91.4833
       ],
       [
        "2024-07-12",
@@ -180304,7 +180304,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-08-09",
-       71.2289
+       71.229
       ],
       [
        "2024-08-16",
@@ -180791,14 +180791,14 @@ window.GARP_PORTFOLIOS["di"] = {
        191.54
       ],
       [
-       "2026-12-08",
-       178.85
+       "2026-12-09",
+       185.03
       ]
      ],
      "ma200": [
       [
        "2019-05-24",
-       9.81612
+       9.81613
       ],
       [
        "2019-05-31",
@@ -180850,7 +180850,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-08-23",
-       9.93733
+       9.93734
       ],
       [
        "2019-08-30",
@@ -182374,72 +182374,72 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       268.954
+       268.615
       ]
      ],
      "fits": {
       "max": {
        "start": "2018-08-02",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 8.35,
-       "n_days": 2099,
-       "a": 1.697579,
-       "b": 0.431396,
-       "sigma": 0.481232,
+       "n_days": 2100,
+       "a": 1.697656,
+       "b": 0.431369,
+       "sigma": 0.481121,
        "trend_cagr": 0.5394,
-       "sigma_pct": 0.6181,
-       "z": -0.236,
+       "sigma_pct": 0.6179,
+       "z": -0.167,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 76.5134,
-        "-1": 123.8039,
-        "0": 200.3229,
-        "1": 324.1359,
-        "2": 524.4735
+        "-2": 76.6092,
+        "-1": 123.945,
+        "0": 200.5289,
+        "1": 324.433,
+        "2": 524.8957
        },
-       "last_close": 178.85
+       "last_close": 185.03
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 2.229313,
-       "b": 0.739293,
-       "sigma": 0.344269,
-       "trend_cagr": 1.0945,
-       "sigma_pct": 0.411,
-       "z": -2.146,
+       "a": 2.229105,
+       "b": 0.739625,
+       "sigma": 0.343561,
+       "trend_cagr": 1.0951,
+       "sigma_pct": 0.41,
+       "z": -2.056,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 188.0546,
-        "-1": 265.3372,
-        "0": 374.3798,
-        "1": 528.2345,
-        "2": 745.317
+        "-2": 188.5949,
+        "-1": 265.9111,
+        "0": 374.9237,
+        "1": 528.627,
+        "2": 745.3425
        },
-       "last_close": 178.85
+       "last_close": 185.03
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 4.075259,
-       "b": 0.547702,
-       "sigma": 0.224725,
-       "trend_cagr": 0.7293,
-       "sigma_pct": 0.252,
-       "z": -2.368,
+       "a": 4.082286,
+       "b": 0.545776,
+       "sigma": 0.225307,
+       "trend_cagr": 0.7259,
+       "sigma_pct": 0.2527,
+       "z": -2.204,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 194.2782,
-        "-1": 243.2321,
-        "0": 304.5213,
-        "1": 381.2542,
-        "2": 477.322
+        "-2": 193.7143,
+        "-1": 242.6673,
+        "0": 303.9911,
+        "1": 380.8119,
+        "2": 477.0459
        },
-       "last_close": 178.85
+       "last_close": 185.03
       }
      }
     }
@@ -182512,7 +182512,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -182525,20 +182525,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 18.43,
-   "price_date": "2026-12-08",
-   "market_cap": 4630568448.0,
+   "price": 19.53,
+   "price_date": "2026-12-09",
+   "market_cap": 4906945536.0,
    "ttm_revenue": 1079600000.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 1079600000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 4.289,
-   "ps_yahoo": 4.289,
-   "ps_forward": 3.72,
-   "pe_trailing": 167.5,
-   "pe_forward": 27.7,
+   "ps": 4.545,
+   "ps_yahoo": 4.545,
+   "ps_forward": 3.942,
+   "pe_trailing": 162.8,
+   "pe_forward": 29.4,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 29000000.0,
    "operating_income_ttm": 64300000.0,
@@ -182556,9 +182556,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 4.29,
-    "tier2_below": 8.58,
-    "tier3_below": 14.3
+    "tier1_below": 4.55,
+    "tier2_below": 9.09,
+    "tier3_below": 15.15
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -183881,8 +183881,8 @@ window.GARP_PORTFOLIOS["di"] = {
       19.22
      ],
      [
-      "2026-12-08",
-      18.43
+      "2026-12-09",
+      19.53
      ]
     ],
     "ma200": [
@@ -185036,72 +185036,72 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      17.4914
+      17.4838
      ]
     ],
     "fits": {
      "max": {
       "start": "2020-08-20",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 6.3,
-      "n_days": 1583,
-      "a": 1.987344,
-      "b": 0.146807,
-      "sigma": 0.281584,
-      "trend_cagr": 0.1581,
-      "sigma_pct": 0.3252,
-      "z": 0.006,
+      "n_days": 1584,
+      "a": 1.987269,
+      "b": 0.146843,
+      "sigma": 0.281499,
+      "trend_cagr": 0.1582,
+      "sigma_pct": 0.3251,
+      "z": 0.21,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 10.4754,
-       "-1": 13.8823,
-       "0": 18.3972,
-       "1": 24.3805,
-       "2": 32.3098
+       "-2": 10.483,
+       "-1": 13.8912,
+       "0": 18.4074,
+       "1": 24.3919,
+       "2": 32.3221
       },
-      "last_close": 18.43
+      "last_close": 19.53
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 1.82682,
-      "b": 0.258493,
-      "sigma": 0.215967,
-      "trend_cagr": 0.295,
-      "sigma_pct": 0.2411,
-      "z": -0.95,
+      "a": 1.825896,
+      "b": 0.258911,
+      "sigma": 0.215372,
+      "trend_cagr": 0.2955,
+      "sigma_pct": 0.2403,
+      "z": -0.689,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 14.6901,
-       "-1": 18.2313,
-       "0": 22.6262,
-       "1": 28.0805,
-       "2": 34.8496
+       "-2": 14.7248,
+       "-1": 18.2635,
+       "0": 22.6526,
+       "1": 28.0966,
+       "2": 34.8488
       },
-      "last_close": 18.43
+      "last_close": 19.53
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 2.385132,
-      "b": 0.249124,
-      "sigma": 0.218428,
-      "trend_cagr": 0.2829,
+      "a": 2.388382,
+      "b": 0.248308,
+      "sigma": 0.218441,
+      "trend_cagr": 0.2819,
       "sigma_pct": 0.2441,
-      "z": -1.001,
-      "zone": "Well below trend (-1σ to -2σ)",
+      "z": -0.733,
+      "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 14.8177,
-       "-1": 18.4349,
-       "0": 22.9353,
-       "1": 28.5342,
-       "2": 35.4999
+       "-2": 14.809,
+       "-1": 18.4244,
+       "0": 22.9225,
+       "1": 28.5186,
+       "2": 35.4811
       },
-      "last_close": 18.43
+      "last_close": 19.53
      }
     },
     "history_years": 6.3,
@@ -185176,7 +185176,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -185189,20 +185189,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 287.36,
-   "price_date": "2026-12-08",
-   "market_cap": 47164022784.0,
+   "price": 275.07,
+   "price_date": "2026-12-09",
+   "market_cap": 45146882048.0,
    "ttm_revenue": 3513736960.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 3513736960.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 13.423,
-   "ps_yahoo": 13.423,
-   "ps_forward": 10.265,
+   "ps": 12.849,
+   "ps_yahoo": 12.849,
+   "ps_forward": 9.826,
    "pe_trailing": null,
-   "pe_forward": 50.5,
+   "pe_forward": 48.4,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -63179000.0,
    "operating_income_ttm": -121139000.0,
@@ -185220,9 +185220,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 13.42,
-    "tier2_below": 26.85,
-    "tier3_below": 44.74
+    "tier1_below": 12.85,
+    "tier2_below": 25.7,
+    "tier3_below": 42.83
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -187053,8 +187053,8 @@ window.GARP_PORTFOLIOS["di"] = {
       296.94
      ],
      [
-      "2026-12-08",
-      287.36
+      "2026-12-09",
+      275.07
      ]
     ],
     "ma200": [
@@ -188716,72 +188716,72 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      171.863
+      172.491
      ]
     ],
     "fits": {
      "max": {
       "start": "2018-03-16",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 8.73,
-      "n_days": 2195,
-      "a": 4.06364,
-      "b": 0.188507,
-      "sigma": 0.439116,
+      "n_days": 2196,
+      "a": 4.063725,
+      "b": 0.188478,
+      "sigma": 0.43902,
       "trend_cagr": 0.2074,
-      "sigma_pct": 0.5513,
-      "z": -0.111,
+      "sigma_pct": 0.5512,
+      "z": -0.211,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 125.3692,
-       "-1": 194.4897,
-       "0": 301.7185,
-       "1": 468.0664,
-       "2": 726.1277
+       "-2": 125.4367,
+       "-1": 194.5757,
+       "0": 301.8232,
+       "1": 468.184,
+       "2": 726.2406
       },
-      "last_close": 287.36
+      "last_close": 275.07
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 5.097674,
-      "b": 0.047588,
-      "sigma": 0.27193,
-      "trend_cagr": 0.0487,
-      "sigma_pct": 0.3125,
-      "z": 1.196,
+      "a": 5.095304,
+      "b": 0.048472,
+      "sigma": 0.271433,
+      "trend_cagr": 0.0497,
+      "sigma_pct": 0.3118,
+      "z": 1.029,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 120.5086,
-       "-1": 158.1671,
-       "0": 207.5936,
-       "1": 272.4657,
-       "2": 357.6101
+       "-2": 120.8759,
+       "-1": 158.5702,
+       "0": 208.0192,
+       "1": 272.8885,
+       "2": 357.9869
       },
-      "last_close": 287.36
+      "last_close": 275.07
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 5.356762,
-      "b": -0.027458,
-      "sigma": 0.230624,
-      "trend_cagr": -0.0271,
-      "sigma_pct": 0.2594,
-      "z": 1.675,
+      "a": 5.355976,
+      "b": -0.026724,
+      "sigma": 0.230949,
+      "trend_cagr": -0.0264,
+      "sigma_pct": 0.2598,
+      "z": 1.477,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 123.1153,
-       "-1": 155.0496,
-       "0": 195.2672,
-       "1": 245.9166,
-       "2": 309.7037
+       "-2": 123.2277,
+       "-1": 155.2417,
+       "0": 195.5728,
+       "1": 246.3817,
+       "2": 310.3906
       },
-      "last_close": 287.36
+      "last_close": 275.07
      }
     },
     "history_years": 8.7,
@@ -188856,7 +188856,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -188869,20 +188869,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 471.11,
-   "price_date": "2026-12-08",
-   "market_cap": 386781282304.0,
+   "price": 455.87,
+   "price_date": "2026-12-09",
+   "market_cap": 374269280256.0,
    "ttm_revenue": 12451000320.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 12451000320.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 31.064,
-   "ps_yahoo": 31.064,
-   "ps_forward": 23.064,
-   "pe_trailing": 798.5,
-   "pe_forward": 95.7,
+   "ps": 30.059,
+   "ps_yahoo": 30.059,
+   "ps_forward": 22.318,
+   "pe_trailing": 828.9,
+   "pe_forward": 92.6,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 455000000.0,
    "operating_income_ttm": 482000000.0,
@@ -188900,9 +188900,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 31.06,
-    "tier2_below": 62.13,
-    "tier3_below": 103.55
+    "tier1_below": 30.06,
+    "tier2_below": 60.12,
+    "tier3_below": 100.2
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -191913,8 +191913,8 @@ window.GARP_PORTFOLIOS["di"] = {
       466.61
      ],
      [
-      "2026-12-08",
-      471.11
+      "2026-12-09",
+      455.87
      ]
     ],
     "ma200": [
@@ -194756,93 +194756,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      295.107
+      296.678
      ]
     ],
     "fits": {
      "max": {
       "start": "2012-07-20",
-      "end": "2026-12-08",
-      "years": 14.38,
-      "n_days": 3617,
-      "a": 2.093296,
-      "b": 0.240027,
-      "sigma": 0.234673,
-      "trend_cagr": 0.2713,
-      "sigma_pct": 0.2645,
-      "z": 2.595,
+      "end": "2026-12-09",
+      "years": 14.39,
+      "n_days": 3618,
+      "a": 2.092978,
+      "b": 0.240093,
+      "sigma": 0.234835,
+      "trend_cagr": 0.2714,
+      "sigma_pct": 0.2647,
+      "z": 2.448,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 160.2371,
-       "-1": 202.619,
-       "0": 256.2106,
-       "1": 323.9771,
-       "2": 409.6673
+       "-2": 160.3924,
+       "-1": 202.8483,
+       "0": 256.5424,
+       "1": 324.4492,
+       "2": 410.3311
       },
-      "last_close": 471.11
+      "last_close": 455.87
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 2.917246,
-      "b": 0.275614,
-      "sigma": 0.169054,
-      "trend_cagr": 0.3173,
-      "sigma_pct": 0.1842,
-      "z": 2.852,
+      "a": 2.917383,
+      "b": 0.27576,
+      "sigma": 0.169258,
+      "trend_cagr": 0.3175,
+      "sigma_pct": 0.1844,
+      "z": 2.645,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 207.4513,
-       "-1": 245.6605,
-       "0": 290.9071,
-       "1": 344.4875,
-       "2": 407.9364
+       "-2": 207.6982,
+       "-1": 246.0032,
+       "0": 291.3726,
+       "1": 345.1093,
+       "2": 408.7564
       },
-      "last_close": 471.11
+      "last_close": 455.87
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 4.295728,
-      "b": 0.280889,
-      "sigma": 0.170456,
-      "trend_cagr": 0.3243,
-      "sigma_pct": 0.1858,
-      "z": 2.67,
+      "a": 4.295234,
+      "b": 0.281469,
+      "sigma": 0.170788,
+      "trend_cagr": 0.3251,
+      "sigma_pct": 0.1862,
+      "z": 2.458,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 212.5268,
-       "-1": 252.0241,
-       "0": 298.8618,
-       "1": 354.4041,
-       "2": 420.2686
+       "-2": 212.897,
+       "-1": 252.5469,
+       "0": 299.5811,
+       "1": 355.375,
+       "2": 421.5598
       },
-      "last_close": 471.11
+      "last_close": 455.87
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.913782,
-      "b": 0.253649,
-      "sigma": 0.184994,
-      "trend_cagr": 0.2887,
-      "sigma_pct": 0.2032,
-      "z": 2.596,
+      "a": 4.914197,
+      "b": 0.255076,
+      "sigma": 0.185677,
+      "trend_cagr": 0.2906,
+      "sigma_pct": 0.204,
+      "z": 2.391,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 201.324,
-       "-1": 242.2354,
-       "0": 291.4604,
-       "1": 350.6886,
-       "2": 421.9526
+       "-2": 201.7135,
+       "-1": 242.8698,
+       "0": 292.4233,
+       "1": 352.0873,
+       "2": 423.9248
       },
-      "last_close": 471.11
+      "last_close": 455.87
      }
     },
     "history_years": 14.4,
@@ -194917,7 +194917,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -194930,20 +194930,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 257.23,
-   "price_date": "2026-12-08",
-   "market_cap": 265100361728.0,
+   "price": 246.37,
+   "price_date": "2026-12-09",
+   "market_cap": 253908058112.0,
    "ttm_revenue": 5745319936.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 5745319936.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 46.142,
-   "ps_yahoo": 46.142,
-   "ps_forward": 35.16,
-   "pe_trailing": 1978.7,
-   "pe_forward": 155.0,
+   "ps": 44.194,
+   "ps_yahoo": 44.194,
+   "ps_forward": 33.676,
+   "pe_trailing": 2053.1,
+   "pe_forward": 148.5,
    "pe_note": "Possibly distorted: net income well above operating income (one-offs, tax, fair-value?).",
    "net_income_ttm": 58460000.0,
    "operating_income_ttm": -119489000.0,
@@ -194961,9 +194961,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 46.14,
-    "tier2_below": 92.28,
-    "tier3_below": 153.81
+    "tier1_below": 44.19,
+    "tier2_below": 88.39,
+    "tier3_below": 147.31
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -196534,8 +196534,8 @@ window.GARP_PORTFOLIOS["di"] = {
       267.31
      ],
      [
-      "2026-12-08",
-      257.23
+      "2026-12-09",
+      246.37
      ]
     ],
     "ma200": [
@@ -197941,72 +197941,72 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      183.587
+      184.382
      ]
     ],
     "fits": {
      "max": {
       "start": "2019-06-12",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 7.49,
-      "n_days": 1884,
-      "a": 2.899352,
-      "b": 0.293379,
-      "sigma": 0.349659,
-      "trend_cagr": 0.341,
+      "n_days": 1885,
+      "a": 2.89892,
+      "b": 0.293553,
+      "sigma": 0.349693,
+      "trend_cagr": 0.3412,
       "sigma_pct": 0.4186,
-      "z": 1.296,
+      "z": 1.167,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 81.2612,
-       "-1": 115.2759,
-       "0": 163.5284,
-       "1": 231.9787,
-       "2": 329.0812
+       "-2": 81.3916,
+       "-1": 115.4647,
+       "0": 163.8019,
+       "1": 232.3745,
+       "2": 329.6538
       },
-      "last_close": 257.23
+      "last_close": 246.37
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 3.368335,
-      "b": 0.368468,
-      "sigma": 0.260957,
-      "trend_cagr": 0.4455,
-      "sigma_pct": 0.2982,
-      "z": 1.301,
+      "a": 3.366999,
+      "b": 0.369311,
+      "sigma": 0.260558,
+      "trend_cagr": 0.4467,
+      "sigma_pct": 0.2977,
+      "z": 1.127,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 108.6906,
-       "-1": 141.0992,
-       "0": 183.171,
-       "1": 237.7875,
-       "2": 308.6891
+       "-2": 109.0915,
+       "-1": 141.563,
+       "0": 183.6997,
+       "1": 238.3786,
+       "2": 309.3328
       },
-      "last_close": 257.23
+      "last_close": 246.37
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.115395,
-      "b": 0.386085,
-      "sigma": 0.181164,
-      "trend_cagr": 0.4712,
-      "sigma_pct": 0.1986,
-      "z": 1.524,
+      "a": 4.118009,
+      "b": 0.38667,
+      "sigma": 0.181361,
+      "trend_cagr": 0.4721,
+      "sigma_pct": 0.1988,
+      "z": 1.272,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 135.8546,
-       "-1": 162.8369,
-       "0": 195.1783,
-       "1": 233.9431,
-       "2": 280.407
+       "-2": 136.1077,
+       "-1": 163.1724,
+       "0": 195.6188,
+       "1": 234.517,
+       "2": 281.1501
       },
-      "last_close": 257.23
+      "last_close": 246.37
      }
     },
     "history_years": 7.5,
@@ -198086,7 +198086,7 @@ window.GARP_PORTFOLIOS["di"] = {
      "text": "Net income diverges from operating income: check P/E for one-time items."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -198099,28 +198099,28 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 364.7,
-   "price_date": "2026-12-08",
-   "market_cap": 1441570881536.0,
+   "price": 349.02,
+   "price_date": "2026-12-09",
+   "market_cap": 1379591520256.0,
    "ttm_revenue": 103569997824.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 103569997824.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 13.919,
-   "ps_yahoo": 13.919,
-   "ps_forward": 11.782,
-   "pe_trailing": 400.8,
-   "pe_forward": 168.5,
+   "ps": 13.32,
+   "ps_yahoo": 13.32,
+   "ps_forward": 11.29,
+   "pe_trailing": 387.8,
+   "pe_forward": 161.2,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 3218000000.0,
    "operating_income_ttm": 3628000000.0,
    "ttm_growth": null,
    "growth_label": null,
    "growth_source": null,
-   "est_growth_cy": 0.13,
-   "est_growth_ny": 0.1418,
+   "est_growth_cy": 0.1297,
+   "est_growth_ny": 0.1407,
    "cagr3": null,
    "cagr5": null,
    "garp_q": null,
@@ -198130,9 +198130,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 13.92,
-    "tier2_below": 27.84,
-    "tier3_below": 46.4
+    "tier1_below": 13.32,
+    "tier2_below": 26.64,
+    "tier3_below": 44.4
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -201571,8 +201571,8 @@ window.GARP_PORTFOLIOS["di"] = {
       410.65
      ],
      [
-      "2026-12-08",
-      364.7
+      "2026-12-09",
+      349.02
      ]
     ],
     "ma200": [
@@ -204846,93 +204846,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      380.761
+      380.459
      ]
     ],
     "fits": {
      "max": {
       "start": "2010-06-29",
-      "end": "2026-12-08",
-      "years": 16.44,
-      "n_days": 4137,
-      "a": 0.483821,
-      "b": 0.369947,
-      "sigma": 0.534937,
-      "trend_cagr": 0.4477,
-      "sigma_pct": 0.7073,
-      "z": -1.249,
+      "end": "2026-12-09",
+      "years": 16.45,
+      "n_days": 4138,
+      "a": 0.484165,
+      "b": 0.369884,
+      "sigma": 0.534988,
+      "trend_cagr": 0.4476,
+      "sigma_pct": 0.7074,
+      "z": -1.331,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 244.0044,
-       "-1": 416.5989,
-       "0": 711.2765,
-       "1": 1214.392,
-       "2": 2073.3818
+       "-2": 244.0589,
+       "-1": 416.7127,
+       "0": 711.5065,
+       "1": 1214.8455,
+       "2": 2074.26
       },
-      "last_close": 364.7
+      "last_close": 349.02
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 2.802742,
-      "b": 0.375596,
-      "sigma": 0.572671,
-      "trend_cagr": 0.4559,
-      "sigma_pct": 0.773,
-      "z": -1.151,
+      "a": 2.804732,
+      "b": 0.375367,
+      "sigma": 0.57282,
+      "trend_cagr": 0.4555,
+      "sigma_pct": 0.7733,
+      "z": -1.227,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 224.2681,
-       "-1": 397.6263,
-       "0": 704.9897,
-       "1": 1249.9437,
-       "2": 2216.1446
+       "-2": 224.1352,
+       "-1": 397.4502,
+       "0": 704.7831,
+       "1": 1249.7646,
+       "2": 2216.1593
       },
-      "last_close": 364.7
+      "last_close": 349.02
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 5.31037,
-      "b": 0.12497,
-      "sigma": 0.261931,
-      "trend_cagr": 0.1331,
-      "sigma_pct": 0.2994,
-      "z": -0.138,
+      "a": 5.309038,
+      "b": 0.125434,
+      "sigma": 0.261452,
+      "trend_cagr": 0.1336,
+      "sigma_pct": 0.2988,
+      "z": -0.31,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 223.9168,
-       "-1": 290.9657,
-       "0": 378.0915,
-       "1": 491.3059,
-       "2": 638.4208
+       "-2": 224.3525,
+       "-1": 291.3921,
+       "0": 378.4642,
+       "1": 491.5547,
+       "2": 638.4382
       },
-      "last_close": 364.7
+      "last_close": 349.02
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 5.30421,
-      "b": 0.282419,
-      "sigma": 0.1939,
-      "trend_cagr": 0.3263,
-      "sigma_pct": 0.214,
-      "z": -1.303,
+      "a": 5.306288,
+      "b": 0.282147,
+      "sigma": 0.194076,
+      "trend_cagr": 0.326,
+      "sigma_pct": 0.2142,
+      "z": -1.526,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 318.576,
-       "-1": 386.7433,
-       "0": 469.4967,
-       "1": 569.9573,
-       "2": 691.914
+       "-2": 318.3734,
+       "-1": 386.5652,
+       "0": 469.3628,
+       "1": 569.8947,
+       "2": 691.9594
       },
-      "last_close": 364.7
+      "last_close": 349.02
      }
     },
     "history_years": 16.4,
@@ -205007,7 +205007,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -205020,9 +205020,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 1416.01,
-   "price_date": "2026-12-09",
-   "market_cap": 173154942976.0,
+   "price": 1465.56,
+   "price_date": "2026-12-10",
+   "market_cap": 179176030208.0,
    "ttm_revenue": null,
    "ttm_revenue_prior": null,
    "ttm_end": null,
@@ -206952,8 +206952,8 @@ window.GARP_PORTFOLIOS["di"] = {
       1412.35
      ],
      [
-      "2026-12-09",
-      1416.01
+      "2026-12-10",
+      1465.56
      ]
     ],
     "ma200": [
@@ -208739,72 +208739,72 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      2071.26
+      2065.13
      ]
     ],
     "fits": {
      "max": {
       "start": "2017-11-09",
-      "end": "2026-12-09",
+      "end": "2026-12-10",
       "years": 9.08,
-      "n_days": 3317,
-      "a": 5.556109,
-      "b": 0.321142,
-      "sigma": 0.732544,
-      "trend_cagr": 0.3787,
-      "sigma_pct": 1.0804,
-      "z": -1.661,
+      "n_days": 3319,
+      "a": 5.557508,
+      "b": 0.320679,
+      "sigma": 0.732879,
+      "trend_cagr": 0.3781,
+      "sigma_pct": 1.0811,
+      "z": -1.611,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 1104.8389,
-       "-1": 2298.4699,
-       "0": 4781.6602,
-       "1": 9947.6064,
-       "2": 20694.6684
+       "-2": 1101.9799,
+       "-1": 2293.2892,
+       "0": 4772.4785,
+       "1": 9931.8268,
+       "2": 20668.7542
       },
-      "last_close": 1416.01
+      "last_close": 1465.5601
      },
      "5y": {
-      "start": "2021-12-09",
-      "end": "2026-12-09",
+      "start": "2021-12-10",
+      "end": "2026-12-10",
       "years": 5.0,
-      "n_days": 1826,
-      "a": 7.576697,
-      "b": 0.066289,
-      "sigma": 0.32535,
-      "trend_cagr": 0.0685,
-      "sigma_pct": 0.3845,
-      "z": -2.006,
-      "zone": "Far below trend (beyond -2σ)",
-      "levels": {
-       "-2": 1418.5608,
-       "-1": 1964.0196,
-       "0": 2719.2157,
-       "1": 3764.7965,
-       "2": 5212.4195
-      },
-      "last_close": 1416.01
-     },
-     "3y": {
-      "start": "2023-12-09",
-      "end": "2026-12-09",
-      "years": 3.0,
-      "n_days": 1096,
-      "a": 8.065703,
-      "b": -0.117279,
-      "sigma": 0.249245,
-      "trend_cagr": -0.1107,
-      "sigma_pct": 0.2831,
-      "z": -1.838,
+      "n_days": 1827,
+      "a": 7.57655,
+      "b": 0.065995,
+      "sigma": 0.325393,
+      "trend_cagr": 0.0682,
+      "sigma_pct": 0.3846,
+      "z": -1.895,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 1360.0762,
-       "-1": 1745.0546,
-       "0": 2239.0036,
-       "1": 2872.7681,
-       "2": 3685.9238
+       "-2": 1416.1459,
+       "-1": 1960.7597,
+       "0": 2714.8181,
+       "1": 3758.8682,
+       "2": 5204.4335
       },
-      "last_close": 1416.01
+      "last_close": 1465.5601
+     },
+     "3y": {
+      "start": "2023-12-10",
+      "end": "2026-12-10",
+      "years": 3.0,
+      "n_days": 1097,
+      "a": 8.067969,
+      "b": -0.119308,
+      "sigma": 0.24955,
+      "trend_cagr": -0.1125,
+      "sigma_pct": 0.2834,
+      "z": -1.683,
+      "zone": "Well below trend (-1σ to -2σ)",
+      "levels": {
+       "-2": 1354.0602,
+       "-1": 1737.8659,
+       "0": 2230.4605,
+       "1": 2862.6801,
+       "2": 3674.1011
+      },
+      "last_close": 1465.5601
      }
     },
     "history_years": 9.1,
@@ -208812,7 +208812,7 @@ window.GARP_PORTFOLIOS["di"] = {
     "currency": "USD"
    },
    "business": {
-    "summary": "Ethereum (ETH) is a cryptocurrency . Ethereum has a current supply of 122,285,142.23828807. The last known price of Ethereum is 1,436.38767675 USD and is down -1.37 over the last 24 hours. It is currently trading on 14569 active market(s) with $11,151,861,508.70 traded over the last 24 hours. More information can be found at https://www.ethereum.org/.",
+    "summary": "Ethereum (ETH) is a cryptocurrency . Ethereum has a current supply of 122,290,695.19076155. The last known price of Ethereum is 1,481.93099337 USD and is up 4.66 over the last 24 hours. It is currently trading on 14574 active market(s) with $14,005,161,172.01 traded over the last 24 hours. More information can be found at https://www.ethereum.org/.",
     "website": "https://www.ethereum.org/",
     "employees": null,
     "city": null,
@@ -208842,7 +208842,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false,
    "kind": "crypto"
   },
@@ -208856,43 +208856,43 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "TWD",
-   "price": 337.64,
-   "price_date": "2026-12-08",
-   "market_cap": 1751160848384.0,
-   "ttm_revenue": 5164234663000.0,
-   "ttm_revenue_prior": 3684658367000.0,
-   "ttm_end": "2026-10-31",
+   "price": 341.43,
+   "price_date": "2026-12-09",
+   "market_cap": 1770817454080.0,
+   "ttm_revenue": 4944817553408.0,
+   "ttm_revenue_prior": null,
+   "ttm_end": null,
    "ttm_revenue_yahoo": 4944817553408.0,
-   "revenue_source": "Monthly revenue, TWSE-verified",
+   "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 11.201,
-   "ps_yahoo": 0.354,
-   "ps_forward": 7.498,
-   "pe_trailing": 22.1,
-   "pe_forward": 14.4,
+   "ps": 11.831,
+   "ps_yahoo": 0.358,
+   "ps_forward": 7.583,
+   "pe_trailing": 21.9,
+   "pe_forward": 14.6,
    "pe_note": "Moderate.",
    "net_income_ttm": 2527571475000.0,
    "operating_income_ttm": 2866829715000.0,
-   "ttm_growth": 0.4016,
-   "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (Monthly revenue, TWSE-verified)",
+   "ttm_growth": null,
+   "growth_label": null,
+   "growth_source": null,
    "est_growth_cy": 0.4667,
    "est_growth_ny": 0.3809,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": 0.2789,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
-   "scorable": true,
-   "unscorable_reason": null,
+   "garp_q": null,
+   "tier": null,
+   "tier_name": null,
+   "tier_verdict": null,
+   "scorable": false,
+   "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 11.2,
-    "tier2_below": 22.4,
-    "tier3_below": 37.34
+    "tier1_below": 11.83,
+    "tier2_below": 23.66,
+    "tier3_below": 39.44
    },
-   "latest_q_yoy": 0.5095,
-   "fx_rate": 0.030275,
+   "latest_q_yoy": null,
+   "fx_rate": 0.030269,
    "price_trend": {
     "weekly": [
      [
@@ -214984,8 +214984,8 @@ window.GARP_PORTFOLIOS["di"] = {
       358.41
      ],
      [
-      "2026-12-08",
-      337.64
+      "2026-12-09",
+      341.43
      ]
     ],
     "ma200": [
@@ -220911,93 +220911,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      403.232
+      403.01
      ]
     ],
     "fits": {
      "max": {
       "start": "1997-10-09",
-      "end": "2026-12-08",
-      "years": 29.16,
-      "n_days": 7336,
-      "a": 1.293202,
-      "b": 0.126211,
-      "sigma": 0.481684,
+      "end": "2026-12-09",
+      "years": 29.17,
+      "n_days": 7337,
+      "a": 1.292968,
+      "b": 0.126235,
+      "sigma": 0.481756,
       "trend_cagr": 0.1345,
-      "sigma_pct": 0.6188,
-      "z": 1.761,
+      "sigma_pct": 0.6189,
+      "z": 1.782,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 55.18,
-       "-1": 89.3252,
-       "0": 144.5996,
-       "1": 234.0775,
-       "2": 378.9244
+       "-2": 55.217,
+       "-1": 89.3916,
+       "0": 144.7173,
+       "1": 234.2849,
+       "2": 379.2872
       },
-      "last_close": 337.64
+      "last_close": 341.43
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 3.305877,
-      "b": 0.245613,
-      "sigma": 0.25412,
-      "trend_cagr": 0.2784,
+      "a": 3.306339,
+      "b": 0.245653,
+      "sigma": 0.254117,
+      "trend_cagr": 0.2785,
       "sigma_pct": 0.2893,
-      "z": 0.237,
+      "z": 0.278,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 191.2216,
-       "-1": 246.5471,
-       "0": 317.8797,
-       "1": 409.8507,
-       "2": 528.4315
+       "-2": 191.3878,
+       "-1": 246.7606,
+       "0": 318.1539,
+       "1": 410.2029,
+       "2": 528.8837
       },
-      "last_close": 337.64
+      "last_close": 341.43
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 4.163215,
-      "b": 0.366464,
-      "sigma": 0.217312,
-      "trend_cagr": 0.4426,
-      "sigma_pct": 0.2427,
-      "z": -0.797,
+      "a": 4.162441,
+      "b": 0.366919,
+      "sigma": 0.216607,
+      "trend_cagr": 0.4433,
+      "sigma_pct": 0.2419,
+      "z": -0.755,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 259.9947,
-       "-1": 323.1035,
-       "0": 401.5309,
-       "1": 498.995,
-       "2": 620.1167
+       "-2": 260.7523,
+       "-1": 323.8168,
+       "0": 402.1339,
+       "1": 499.3926,
+       "2": 620.1738
       },
-      "last_close": 337.64
+      "last_close": 341.43
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 4.750763,
-      "b": 0.468308,
-      "sigma": 0.115288,
-      "trend_cagr": 0.5973,
-      "sigma_pct": 0.1222,
-      "z": -2.897,
+      "a": 4.756225,
+      "b": 0.467071,
+      "sigma": 0.115772,
+      "trend_cagr": 0.5953,
+      "sigma_pct": 0.1227,
+      "z": -2.782,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 374.4405,
-       "-1": 420.1956,
-       "0": 471.5419,
-       "1": 529.1624,
-       "2": 593.824
+       "-2": 373.7753,
+       "-1": 419.6524,
+       "0": 471.1606,
+       "1": 528.9908,
+       "2": 593.9191
       },
-      "last_close": 337.64
+      "last_close": 341.43
      }
     },
     "history_years": 29.2,
@@ -221055,7 +221055,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-01-02",
-       1.93023
+       1.93024
       ],
       [
        "1998-01-09",
@@ -221075,7 +221075,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-02-06",
-       2.59109
+       2.5911
       ],
       [
        "1998-02-13",
@@ -221083,11 +221083,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-02-20",
-       2.83974
+       2.83973
       ],
       [
        "1998-02-27",
-       3.00331
+       3.00332
       ],
       [
        "1998-03-06",
@@ -221155,7 +221155,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-06-26",
-       1.93023
+       1.93024
       ],
       [
        "1998-07-03",
@@ -221291,7 +221291,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-02-19",
-       2.90321
+       2.9032
       ],
       [
        "1999-02-26",
@@ -221327,7 +221327,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-04-23",
-       4.203
+       4.20301
       ],
       [
        "1999-04-30",
@@ -221343,7 +221343,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-05-21",
-       3.65272
+       3.65273
       ],
       [
        "1999-05-28",
@@ -221383,7 +221383,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-07-30",
-       4.71534
+       4.71533
       ],
       [
        "1999-08-06",
@@ -221539,7 +221539,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-04-28",
-       9.76757
+       9.76758
       ],
       [
        "2000-05-05",
@@ -221571,11 +221571,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-06-23",
-       8.79805
+       8.79806
       ],
       [
        "2000-06-30",
-       9.2163
+       9.21629
       ],
       [
        "2000-07-07",
@@ -221615,7 +221615,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-09-08",
-       7.08026
+       7.08027
       ],
       [
        "2000-09-15",
@@ -221751,7 +221751,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-05-04",
-       5.49691
+       5.49692
       ],
       [
        "2001-05-11",
@@ -221787,7 +221787,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-07-06",
-       4.68768
+       4.68767
       ],
       [
        "2001-07-13",
@@ -221835,7 +221835,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-09-28",
-       3.17531
+       3.1753
       ],
       [
        "2001-10-05",
@@ -221907,7 +221907,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-02-01",
-       5.6948
+       5.69481
       ],
       [
        "2002-02-08",
@@ -221919,7 +221919,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-02-22",
-       5.41375
+       5.41374
       ],
       [
        "2002-03-01",
@@ -221963,7 +221963,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-05-10",
-       5.97586
+       5.97587
       ],
       [
        "2002-05-17",
@@ -221971,7 +221971,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-05-24",
-       5.8186
+       5.81861
       ],
       [
        "2002-05-31",
@@ -221983,7 +221983,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-06-14",
-       4.91854
+       4.91855
       ],
       [
        "2002-06-21",
@@ -222011,7 +222011,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-08-02",
-       3.07325
+       3.07326
       ],
       [
        "2002-08-09",
@@ -222023,7 +222023,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-08-23",
-       3.22048
+       3.22047
       ],
       [
        "2002-08-30",
@@ -222235,7 +222235,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-08-29",
-       4.68254
+       4.68253
       ],
       [
        "2003-09-05",
@@ -222247,7 +222247,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-09-19",
-       4.60303
+       4.60304
       ],
       [
        "2003-09-26",
@@ -222259,7 +222259,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-10-10",
-       4.66663
+       4.66664
       ],
       [
        "2003-10-17",
@@ -222275,7 +222275,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-11-07",
-       4.53944
+       4.53943
       ],
       [
        "2003-11-14",
@@ -222419,7 +222419,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-07-16",
-       3.21287
+       3.21288
       ],
       [
        "2004-07-23",
@@ -222527,7 +222527,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-01-21",
-       3.5887
+       3.58871
       ],
       [
        "2005-01-28",
@@ -222563,7 +222563,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-03-25",
-       3.84078
+       3.84079
       ],
       [
        "2005-04-01",
@@ -222571,7 +222571,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-04-08",
-       3.95537
+       3.95536
       ],
       [
        "2005-04-15",
@@ -222607,11 +222607,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-06-10",
-       4.44577
+       4.44578
       ],
       [
        "2005-06-17",
-       4.57583
+       4.57582
       ],
       [
        "2005-06-24",
@@ -222619,7 +222619,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-07-01",
-       4.57583
+       4.57582
       ],
       [
        "2005-07-08",
@@ -222651,7 +222651,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-08-26",
-       4.13718
+       4.13719
       ],
       [
        "2005-09-02",
@@ -222679,7 +222679,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-10-14",
-       3.95276
+       3.95275
       ],
       [
        "2005-10-21",
@@ -222711,7 +222711,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-12-09",
-       4.87988
+       4.87989
       ],
       [
        "2005-12-16",
@@ -222747,7 +222747,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-02-10",
-       5.10917
+       5.10918
       ],
       [
        "2006-02-17",
@@ -222763,7 +222763,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-03-10",
-       4.80512
+       4.80511
       ],
       [
        "2006-03-17",
@@ -222779,7 +222779,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-04-07",
-       5.1989
+       5.19889
       ],
       [
        "2006-04-14",
@@ -222811,7 +222811,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-06-02",
-       4.87988
+       4.87989
       ],
       [
        "2006-06-09",
@@ -222855,7 +222855,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-08-18",
-       5.08668
+       5.08669
       ],
       [
        "2006-08-25",
@@ -222863,7 +222863,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-09-01",
-       5.01156
+       5.01157
       ],
       [
        "2006-09-08",
@@ -222903,7 +222903,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-11-10",
-       5.08668
+       5.08669
       ],
       [
        "2006-11-17",
@@ -222915,7 +222915,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-12-01",
-       5.69838
+       5.69837
       ],
       [
        "2006-12-08",
@@ -222923,7 +222923,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-12-15",
-       5.76276
+       5.76277
       ],
       [
        "2006-12-22",
@@ -222939,7 +222939,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-01-12",
-       6.03641
+       6.03642
       ],
       [
        "2007-01-19",
@@ -223011,7 +223011,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-05-18",
-       5.65009
+       5.65008
       ],
       [
        "2007-05-25",
@@ -223227,7 +223227,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-05-30",
-       6.41132
+       6.41131
       ],
       [
        "2008-06-06",
@@ -223287,7 +223287,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-09-12",
-       5.36265
+       5.36264
       ],
       [
        "2008-09-19",
@@ -223355,7 +223355,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-01-09",
-       4.41872
+       4.41873
       ],
       [
        "2009-01-16",
@@ -223371,11 +223371,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-02-06",
-       5.12667
+       5.12666
       ],
       [
        "2009-02-13",
-       4.89068
+       4.89069
       ],
       [
        "2009-02-20",
@@ -223415,7 +223415,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-04-24",
-       5.35085
+       5.35084
       ],
       [
        "2009-05-01",
@@ -223495,7 +223495,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-09-11",
-       6.79544
+       6.79543
       ],
       [
        "2009-09-18",
@@ -223535,7 +223535,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-11-20",
-       6.4597
+       6.45971
       ],
       [
        "2009-11-27",
@@ -223551,7 +223551,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-12-18",
-       6.90734
+       6.90735
       ],
       [
        "2009-12-25",
@@ -223559,7 +223559,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-01-01",
-       7.11252
+       7.11251
       ],
       [
        "2010-01-08",
@@ -223631,7 +223631,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-05-07",
-       6.14884
+       6.14885
       ],
       [
        "2010-05-14",
@@ -223663,11 +223663,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-07-02",
-       6.14884
+       6.14885
       ],
       [
        "2010-07-09",
-       6.62465
+       6.62464
       ],
       [
        "2010-07-16",
@@ -223719,7 +223719,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-10-08",
-       6.76171
+       6.7617
       ],
       [
        "2010-10-15",
@@ -223759,11 +223759,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-12-17",
-       8.28244
+       8.28243
       ],
       [
        "2010-12-24",
-       7.98221
+       7.9822
       ],
       [
        "2010-12-31",
@@ -223775,7 +223775,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-01-14",
-       8.92859
+       8.92858
       ],
       [
        "2011-01-21",
@@ -223787,7 +223787,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-02-04",
-       8.88942
+       8.88943
       ],
       [
        "2011-02-11",
@@ -223803,7 +223803,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-03-04",
-       8.09968
+       8.09969
       ],
       [
        "2011-03-11",
@@ -223855,7 +223855,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-06-03",
-       8.90248
+       8.90247
       ],
       [
        "2011-06-10",
@@ -223895,7 +223895,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-08-12",
-       7.79522
+       7.79523
       ],
       [
        "2011-08-19",
@@ -223955,7 +223955,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-25",
-       8.21015
+       8.21016
       ],
       [
        "2011-12-02",
@@ -223971,7 +223971,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-23",
-       8.78834
+       8.78833
       ],
       [
        "2011-12-30",
@@ -223979,7 +223979,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-01-06",
-       8.94479
+       8.94478
       ],
       [
        "2012-01-13",
@@ -223991,7 +223991,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-01-27",
-       9.59779
+       9.59778
       ],
       [
        "2012-02-03",
@@ -224079,7 +224079,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-06-29",
-       9.49575
+       9.49576
       ],
       [
        "2012-07-06",
@@ -224099,7 +224099,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-08-03",
-       9.99279
+       9.9928
       ],
       [
        "2012-08-10",
@@ -224119,7 +224119,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-09-07",
-       10.2254
+       10.2253
       ],
       [
        "2012-09-14",
@@ -224691,7 +224691,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-06-05",
-       16.9317
+       16.9316
       ],
       [
        "2015-06-12",
@@ -224819,7 +224819,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-01-15",
-       16.1249
+       16.1248
       ],
       [
        "2016-01-22",
@@ -224859,7 +224859,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-03-25",
-       19.6632
+       19.6631
       ],
       [
        "2016-04-01",
@@ -225039,7 +225039,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-02-03",
-       24.5559
+       24.556
       ],
       [
        "2017-02-10",
@@ -225223,7 +225223,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2017-12-22",
-       32.4463
+       32.4462
       ],
       [
        "2017-12-29",
@@ -225255,7 +225255,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-02-16",
-       35.5984
+       35.5983
       ],
       [
        "2018-02-23",
@@ -225403,7 +225403,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-11-02",
-       32.9116
+       32.9115
       ],
       [
        "2018-11-09",
@@ -225423,7 +225423,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-12-07",
-       30.9936
+       30.9935
       ],
       [
        "2018-12-14",
@@ -225559,7 +225559,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-08-02",
-       36.4965
+       36.4966
       ],
       [
        "2019-08-09",
@@ -225619,11 +225619,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-11-15",
-       47.0325
+       47.0326
       ],
       [
        "2019-11-22",
-       46.5912
+       46.5913
       ],
       [
        "2019-11-29",
@@ -225667,11 +225667,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-02-07",
-       49.9474
+       49.9473
       ],
       [
        "2020-02-14",
-       51.7159
+       51.716
       ],
       [
        "2020-02-21",
@@ -225803,7 +225803,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-10-02",
-       73.4108
+       73.4107
       ],
       [
        "2020-10-09",
@@ -226139,7 +226139,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-05-13",
-       84.72
+       84.7199
       ],
       [
        "2022-05-20",
@@ -226207,7 +226207,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-09-09",
-       76.3369
+       76.3368
       ],
       [
        "2022-09-16",
@@ -226231,7 +226231,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-10-21",
-       60.0269
+       60.027
       ],
       [
        "2022-10-28",
@@ -226243,7 +226243,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-11-11",
-       69.5183
+       69.5182
       ],
       [
        "2022-11-18",
@@ -226267,7 +226267,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-12-23",
-       70.9161
+       70.916
       ],
       [
        "2022-12-30",
@@ -226287,7 +226287,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-01-27",
-       88.3492
+       88.3491
       ],
       [
        "2023-02-03",
@@ -226347,7 +226347,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-05-12",
-       79.4142
+       79.4141
       ],
       [
        "2023-05-19",
@@ -226423,7 +226423,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-09-22",
-       82.284
+       82.2841
       ],
       [
        "2023-09-29",
@@ -227094,8 +227094,8 @@ window.GARP_PORTFOLIOS["di"] = {
        358.41
       ],
       [
-       "2026-12-08",
-       337.64
+       "2026-12-09",
+       341.43
       ]
      ],
      "ma200": [
@@ -227345,7 +227345,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-10-01",
-       4.08128
+       4.08127
       ],
       [
        "1999-10-08",
@@ -227445,7 +227445,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-03-24",
-       7.27898
+       7.27897
       ],
       [
        "2000-03-31",
@@ -227589,7 +227589,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-12-01",
-       7.90352
+       7.90353
       ],
       [
        "2000-12-08",
@@ -227849,7 +227849,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2002-03-01",
-       4.98418
+       4.98419
       ],
       [
        "2002-03-08",
@@ -229541,7 +229541,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-04-09",
-       6.41711
+       6.41712
       ],
       [
        "2010-04-16",
@@ -231189,7 +231189,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-03-02",
-       31.8717
+       31.8716
       ],
       [
        "2018-03-09",
@@ -233005,7 +233005,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-11-13",
-       401.669
+       401.67
       ],
       [
        "2026-11-20",
@@ -233021,93 +233021,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       402.07
+       401.864
       ]
      ],
      "fits": {
       "max": {
        "start": "1997-10-09",
-       "end": "2026-12-08",
-       "years": 29.16,
-       "n_days": 7336,
-       "a": 0.462812,
-       "b": 0.156416,
-       "sigma": 0.490235,
+       "end": "2026-12-09",
+       "years": 29.17,
+       "n_days": 7337,
+       "a": 0.462591,
+       "b": 0.156439,
+       "sigma": 0.490292,
        "trend_cagr": 0.1693,
-       "sigma_pct": 0.6327,
-       "z": 1.627,
+       "sigma_pct": 0.6328,
+       "z": 1.648,
        "zone": "Well above trend (+1σ to +2σ)",
        "levels": {
-        "-2": 57.0543,
-        "-1": 93.1525,
-        "0": 152.0901,
-        "1": 248.3175,
-        "2": 405.4279
+        "-2": 57.0973,
+        "-1": 93.2281,
+        "0": 152.2223,
+        "1": 248.5476,
+        "2": 405.827
        },
-       "last_close": 337.64
+       "last_close": 341.43
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 3.097475,
-       "b": 0.269146,
-       "sigma": 0.251188,
-       "trend_cagr": 0.3088,
-       "sigma_pct": 0.2856,
-       "z": 0.133,
+       "a": 3.098061,
+       "b": 0.269174,
+       "sigma": 0.251186,
+       "trend_cagr": 0.3089,
+       "sigma_pct": 0.2855,
+       "z": 0.174,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 197.5883,
-        "-1": 254.0101,
-        "0": 326.5433,
-        "1": 419.7884,
-        "2": 539.6599
+        "-2": 197.7604,
+        "-1": 254.2306,
+        "0": 326.8258,
+        "1": 420.1505,
+        "2": 540.1239
        },
-       "last_close": 337.64
+       "last_close": 341.43
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 4.08986,
-       "b": 0.382513,
-       "sigma": 0.215433,
-       "trend_cagr": 0.466,
-       "sigma_pct": 0.2404,
-       "z": -0.836,
+       "a": 4.089161,
+       "b": 0.382956,
+       "sigma": 0.214743,
+       "trend_cagr": 0.4666,
+       "sigma_pct": 0.2395,
+       "z": -0.794,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 262.7752,
-        "-1": 325.9461,
-        "0": 404.3032,
-        "1": 501.4973,
-        "2": 622.0567
+        "-2": 263.5365,
+        "-1": 326.6648,
+        "0": 404.915,
+        "1": 501.9095,
+        "2": 622.1383
        },
-       "last_close": 337.64
+       "last_close": 341.43
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 4.714723,
-       "b": 0.48123,
-       "sigma": 0.115327,
-       "trend_cagr": 0.6181,
-       "sigma_pct": 0.1222,
-       "z": -2.92,
+       "a": 4.720319,
+       "b": 0.479975,
+       "sigma": 0.115815,
+       "trend_cagr": 0.616,
+       "sigma_pct": 0.1228,
+       "z": -2.804,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 375.4363,
-        "-1": 421.3296,
-        "0": 472.8328,
-        "1": 530.6318,
-        "2": 595.4962
+        "-2": 374.7705,
+        "-1": 420.7877,
+        "0": 472.4553,
+        "1": 530.467,
+        "2": 595.6019
        },
-       "last_close": 337.64
+       "last_close": 341.43
       }
      }
     }
@@ -233175,167 +233175,14 @@ window.GARP_PORTFOLIOS["di"] = {
    },
    "annual_source": "Yahoo",
    "esef": null,
-   "monthly_revenue": [
-    {
-     "month": "2024-11",
-     "revenue": 276058358000.0
-    },
-    {
-     "month": "2024-12",
-     "revenue": 278163107000.0
-    },
-    {
-     "month": "2025-01",
-     "revenue": 293288038000.0
-    },
-    {
-     "month": "2025-02",
-     "revenue": 260008796000.0
-    },
-    {
-     "month": "2025-03",
-     "revenue": 285956830000.0
-    },
-    {
-     "month": "2025-04",
-     "revenue": 349566940000.0
-    },
-    {
-     "month": "2025-05",
-     "revenue": 320515951000.0
-    },
-    {
-     "month": "2025-06",
-     "revenue": 263708978000.0
-    },
-    {
-     "month": "2025-07",
-     "revenue": 323165707000.0
-    },
-    {
-     "month": "2025-08",
-     "revenue": 335771691000.0
-    },
-    {
-     "month": "2025-09",
-     "revenue": 330980920000.0
-    },
-    {
-     "month": "2025-10",
-     "revenue": 367473051000.0
-    },
-    {
-     "month": "2025-11",
-     "revenue": 343613802000.0
-    },
-    {
-     "month": "2025-12",
-     "revenue": 335003568000.0
-    },
-    {
-     "month": "2026-01",
-     "revenue": 401255128000.0
-    },
-    {
-     "month": "2026-02",
-     "revenue": 317656613000.0
-    },
-    {
-     "month": "2026-03",
-     "revenue": 415191699000.0
-    },
-    {
-     "month": "2026-04",
-     "revenue": 410725118000.0
-    },
-    {
-     "month": "2026-05",
-     "revenue": 416975163000.0
-    },
-    {
-     "month": "2026-06",
-     "revenue": 442679969000.0
-    },
-    {
-     "month": "2026-07",
-     "revenue": 467580548000.0
-    },
-    {
-     "month": "2026-08",
-     "revenue": 514805337000.0
-    },
-    {
-     "month": "2026-09",
-     "revenue": 511857399000.0
-    },
-    {
-     "month": "2026-10",
-     "revenue": 586890319000.0
-    }
-   ],
+   "monthly_revenue": null,
    "yoy_5y": [],
    "annual": [],
-   "quarterly": [
-    {
-     "end": "2024-03-31",
-     "revenue": 592644201000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 673510177000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 759692143000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 868461178000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 839253664000.0,
-     "yoy": 0.4161
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 933791869000.0,
-     "yoy": 0.3865
-    },
-    {
-     "end": "2025-09-30",
-     "revenue": 989918318000.0,
-     "yoy": 0.3031
-    },
-    {
-     "end": "2025-12-31",
-     "revenue": 1046090421000.0,
-     "yoy": 0.2045
-    },
-    {
-     "end": "2026-03-31",
-     "revenue": 1134103440000.0,
-     "yoy": 0.3513
-    },
-    {
-     "end": "2026-06-30",
-     "revenue": 1270380250000.0,
-     "yoy": 0.3605
-    },
-    {
-     "end": "2026-09-30",
-     "revenue": 1494243284000.0,
-     "yoy": 0.5095
-    }
-   ],
+   "quarterly": [],
    "flags": [
     {
-     "level": "info",
-     "text": "TTM uses monthly revenue to 2026-10 (12 months vs the 12 before), checked against the official Taiwan Stock Exchange figures: 2026-10 revenue: matches the official TWSE figure; 2026-09 revenue: matches the official TWSE figure; 2025-10 revenue: matches the official TWSE figure; 2026 Jan–10 total: matches the official TWSE figure; 2025 Jan–10 total: matches the official TWSE figure."
+     "level": "warn",
+     "text": "Monthly revenue not used: FinMind's latest month differs from TWSE's (2026-10) Falling back to the usual sources."
     },
     {
      "level": "info",
@@ -233343,10 +233190,10 @@ window.GARP_PORTFOLIOS["di"] = {
     },
     {
      "level": "info",
-     "text": "Yahoo's P/S 0.35 divides a USD market cap by TWD revenue (no currency conversion); the converted P/S is 11.20."
+     "text": "Yahoo's P/S 0.36 divides a USD market cap by TWD revenue (no currency conversion); the converted P/S is 11.83."
     }
    ],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   },
   {
@@ -233359,20 +233206,20 @@ window.GARP_PORTFOLIOS["di"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 394.23,
-   "price_date": "2026-12-08",
-   "market_cap": 43270164480.0,
+   "price": 399.31,
+   "price_date": "2026-12-09",
+   "market_cap": 43827736576.0,
    "ttm_revenue": 8988999680.0,
    "ttm_revenue_prior": null,
    "ttm_end": null,
    "ttm_revenue_yahoo": 8988999680.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 4.814,
-   "ps_yahoo": 4.814,
-   "ps_forward": 4.276,
+   "ps": 4.876,
+   "ps_yahoo": 4.876,
+   "ps_forward": 4.331,
    "pe_trailing": 31.2,
-   "pe_forward": 23.6,
+   "pe_forward": 23.9,
    "pe_note": "Elevated.",
    "net_income_ttm": 1410000000.0,
    "operating_income_ttm": 1769000000.0,
@@ -233390,9 +233237,9 @@ window.GARP_PORTFOLIOS["di"] = {
    "scorable": false,
    "unscorable_reason": "Revenue growth unavailable.",
    "sensitivity": {
-    "tier1_below": 4.81,
-    "tier2_below": 9.63,
-    "tier3_below": 16.05
+    "tier1_below": 4.88,
+    "tier2_below": 9.75,
+    "tier3_below": 16.25
    },
    "latest_q_yoy": null,
    "fx_rate": null,
@@ -242779,8 +242626,8 @@ window.GARP_PORTFOLIOS["di"] = {
       402.62
      ],
      [
-      "2026-12-08",
-      394.23
+      "2026-12-09",
+      399.31
      ]
     ],
     "ma200": [
@@ -252002,93 +251849,93 @@ window.GARP_PORTFOLIOS["di"] = {
      ],
      [
       "2026-12-11",
-      425.34
+      425.31
      ]
     ],
     "fits": {
      "max": {
       "start": "1981-12-31",
-      "end": "2026-12-08",
+      "end": "2026-12-09",
       "years": 44.94,
-      "n_days": 11325,
-      "a": 2.485757,
-      "b": 0.06943,
-      "sigma": 0.376559,
+      "n_days": 11326,
+      "a": 2.485689,
+      "b": 0.069434,
+      "sigma": 0.37656,
       "trend_cagr": 0.0719,
       "sigma_pct": 0.4573,
-      "z": 0.986,
-      "zone": "Slightly above trend (0 to +1σ)",
+      "z": 1.019,
+      "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 128.0672,
-       "-1": 186.6275,
-       "0": 271.9652,
-       "1": 396.3245,
-       "2": 577.5488
+       "-2": 128.1088,
+       "-1": 186.6882,
+       "0": 272.0538,
+       "1": 396.454,
+       "2": 577.7377
       },
-      "last_close": 394.23
+      "last_close": 399.31
      },
      "10y": {
-      "start": "2016-12-08",
-      "end": "2026-12-08",
+      "start": "2016-12-09",
+      "end": "2026-12-09",
       "years": 10.0,
       "n_days": 2513,
-      "a": 5.015583,
-      "b": 0.096198,
-      "sigma": 0.139649,
+      "a": 5.015982,
+      "b": 0.096179,
+      "sigma": 0.139638,
       "trend_cagr": 0.101,
       "sigma_pct": 0.1499,
-      "z": -0.004,
-      "zone": "Slightly below trend (0 to -1σ)",
+      "z": 0.087,
+      "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 298.3101,
-       "-1": 343.018,
-       "0": 394.4263,
-       "1": 453.5392,
-       "2": 521.5114
+       "-2": 298.3797,
+       "-1": 343.094,
+       "0": 394.5091,
+       "1": 453.6291,
+       "2": 521.6087
       },
-      "last_close": 394.23
+      "last_close": 399.31
      },
      "5y": {
-      "start": "2021-12-08",
-      "end": "2026-12-08",
+      "start": "2021-12-09",
+      "end": "2026-12-09",
       "years": 5.0,
       "n_days": 1255,
-      "a": 5.451088,
-      "b": 0.107118,
-      "sigma": 0.135584,
-      "trend_cagr": 0.1131,
-      "sigma_pct": 0.1452,
-      "z": -0.071,
-      "zone": "Slightly below trend (0 to -1σ)",
+      "a": 5.450095,
+      "b": 0.107505,
+      "sigma": 0.135106,
+      "trend_cagr": 0.1135,
+      "sigma_pct": 0.1447,
+      "z": 0.016,
+      "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 303.5159,
-       "-1": 347.5883,
-       "0": 398.0601,
-       "1": 455.8608,
-       "2": 522.0545
+       "-2": 304.093,
+       "-1": 348.0824,
+       "0": 398.4351,
+       "1": 456.0718,
+       "2": 522.046
       },
-      "last_close": 394.23
+      "last_close": 399.31
      },
      "3y": {
-      "start": "2023-12-08",
-      "end": "2026-12-08",
+      "start": "2023-12-11",
+      "end": "2026-12-09",
       "years": 3.0,
       "n_days": 752,
-      "a": 5.499792,
-      "b": 0.200767,
-      "sigma": 0.102119,
-      "trend_cagr": 0.2223,
+      "a": 5.501047,
+      "b": 0.200815,
+      "sigma": 0.102092,
+      "trend_cagr": 0.2224,
       "sigma_pct": 0.1075,
-      "z": -1.227,
+      "z": -1.105,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 364.3051,
-       "-1": 403.4735,
-       "0": 446.8532,
-       "1": 494.8968,
-       "2": 548.1059
+       "-2": 364.4334,
+       "-1": 403.6047,
+       "0": 446.9864,
+       "1": 495.031,
+       "2": 548.2397
       },
-      "last_close": 394.23
+      "last_close": 399.31
      }
     },
     "history_years": 44.9,
@@ -252098,11 +251945,11 @@ window.GARP_PORTFOLIOS["di"] = {
      "weekly": [
       [
        "1982-01-01",
-       0.736431
+       0.736432
       ],
       [
        "1982-01-08",
-       0.691459
+       0.691458
       ],
       [
        "1982-01-15",
@@ -252118,7 +251965,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-02-05",
-       0.708324
+       0.708323
       ],
       [
        "1982-02-12",
@@ -252130,7 +251977,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-02-26",
-       0.651679
+       0.65168
       ],
       [
        "1982-03-05",
@@ -252186,7 +252033,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-06-04",
-       0.662205
+       0.662206
       ],
       [
        "1982-06-11",
@@ -252206,7 +252053,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-07-09",
-       0.745701
+       0.745702
       ],
       [
        "1982-07-16",
@@ -252218,7 +252065,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-07-30",
-       0.768735
+       0.768734
       ],
       [
        "1982-08-06",
@@ -252230,15 +252077,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-08-20",
-       0.807525
+       0.807524
       ],
       [
        "1982-08-27",
-       0.845422
+       0.845423
       ],
       [
        "1982-09-03",
-       0.932879
+       0.93288
       ],
       [
        "1982-09-10",
@@ -252250,7 +252097,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-09-24",
-       0.918303
+       0.918304
       ],
       [
        "1982-10-01",
@@ -252262,7 +252109,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-10-15",
-       0.918303
+       0.918304
       ],
       [
        "1982-10-22",
@@ -252270,7 +252117,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-10-29",
-       0.93871
+       0.938711
       ],
       [
        "1982-11-05",
@@ -252290,7 +252137,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-12-03",
-       0.994481
+       0.99448
       ],
       [
        "1982-12-10",
@@ -252306,7 +252153,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1982-12-31",
-       1.00037
+       1.00036
       ],
       [
        "1983-01-07",
@@ -252366,7 +252213,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-04-15",
-       1.29868
+       1.29869
       ],
       [
        "1983-04-22",
@@ -252542,7 +252389,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-02-17",
-       1.36948
+       1.36949
       ],
       [
        "1984-02-24",
@@ -252574,11 +252421,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1984-04-13",
-       1.22275
+       1.22276
       ],
       [
        "1984-04-20",
-       1.22275
+       1.22276
       ],
       [
        "1984-04-27",
@@ -252742,11 +252589,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-02-01",
-       1.7507
+       1.75069
       ],
       [
        "1985-02-08",
-       1.8009
+       1.80089
       ],
       [
        "1985-02-15",
@@ -252790,7 +252637,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-04-26",
-       1.8009
+       1.80089
       ],
       [
        "1985-05-03",
@@ -252894,7 +252741,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1985-10-25",
-       1.74481
+       1.74482
       ],
       [
        "1985-11-01",
@@ -253010,11 +252857,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-05-16",
-       2.37286
+       2.37287
       ],
       [
        "1986-05-23",
-       2.42531
+       2.4253
       ],
       [
        "1986-05-30",
@@ -253062,11 +252909,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-08-15",
-       2.27742
+       2.27741
       ],
       [
        "1986-08-22",
-       2.27742
+       2.27741
       ],
       [
        "1986-08-29",
@@ -253122,7 +252969,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1986-11-28",
-       2.30729
+       2.3073
       ],
       [
        "1986-12-05",
@@ -253218,7 +253065,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-05-15",
-       2.96982
+       2.96981
       ],
       [
        "1987-05-22",
@@ -253266,7 +253113,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-08-07",
-       2.96982
+       2.96981
       ],
       [
        "1987-08-14",
@@ -253286,7 +253133,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-09-11",
-       2.77197
+       2.77196
       ],
       [
        "1987-09-18",
@@ -253322,7 +253169,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-11-13",
-       2.06301
+       2.06302
       ],
       [
        "1987-11-20",
@@ -253350,7 +253197,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-01-01",
-       2.06301
+       2.06302
       ],
       [
        "1988-01-08",
@@ -253390,7 +253237,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-03-11",
-       2.06301
+       2.06302
       ],
       [
        "1988-03-18",
@@ -253442,7 +253289,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-06-10",
-       2.19264
+       2.19265
       ],
       [
        "1988-06-17",
@@ -253494,7 +253341,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-09-09",
-       2.29478
+       2.29477
       ],
       [
        "1988-09-16",
@@ -253510,7 +253357,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1988-10-07",
-       2.50213
+       2.50214
       ],
       [
        "1988-10-14",
@@ -253590,7 +253437,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-02-24",
-       2.36158
+       2.36159
       ],
       [
        "1989-03-03",
@@ -253614,7 +253461,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-04-07",
-       2.45999
+       2.45998
       ],
       [
        "1989-04-14",
@@ -253642,7 +253489,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-05-26",
-       2.53884
+       2.53885
       ],
       [
        "1989-06-02",
@@ -253670,7 +253517,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-07-14",
-       2.53884
+       2.53885
       ],
       [
        "1989-07-21",
@@ -253722,7 +253569,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-10-13",
-       2.55997
+       2.55998
       ],
       [
        "1989-10-20",
@@ -253746,7 +253593,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-11-24",
-       2.43655
+       2.43656
       ],
       [
        "1989-12-01",
@@ -253754,11 +253601,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-12-08",
-       2.43655
+       2.43656
       ],
       [
        "1989-12-15",
-       2.59515
+       2.59514
       ],
       [
        "1989-12-22",
@@ -253830,11 +253677,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-04-20",
-       2.79394
+       2.79395
       ],
       [
        "1990-04-27",
-       2.79394
+       2.79395
       ],
       [
        "1990-05-04",
@@ -253890,11 +253737,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-08-03",
-       3.13857
+       3.13856
       ],
       [
        "1990-08-10",
-       3.06197
+       3.06198
       ],
       [
        "1990-08-17",
@@ -253942,7 +253789,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-11-02",
-       2.98802
+       2.98801
       ],
       [
        "1990-11-09",
@@ -254202,7 +254049,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-01-31",
-       3.40539
+       3.40538
       ],
       [
        "1992-02-07",
@@ -254306,7 +254153,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-07-31",
-       3.12079
+       3.12078
       ],
       [
        "1992-08-07",
@@ -254350,7 +254197,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-10-16",
-       3.41807
+       3.41806
       ],
       [
        "1992-10-23",
@@ -254386,7 +254233,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-12-18",
-       3.73661
+       3.7366
       ],
       [
        "1992-12-25",
@@ -254398,7 +254245,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-01-08",
-       3.65676
+       3.65677
       ],
       [
        "1993-01-15",
@@ -254410,7 +254257,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-01-29",
-       3.65676
+       3.65677
       ],
       [
        "1993-02-05",
@@ -254450,7 +254297,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-04-09",
-       4.11963
+       4.11962
       ],
       [
        "1993-04-16",
@@ -254466,7 +254313,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-05-07",
-       4.24836
+       4.24837
       ],
       [
        "1993-05-14",
@@ -254518,11 +254365,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-08-06",
-       4.55659
+       4.55658
       ],
       [
        "1993-08-13",
-       4.55659
+       4.55658
       ],
       [
        "1993-08-20",
@@ -254554,7 +254401,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-10-08",
-       4.63825
+       4.63824
       ],
       [
        "1993-10-15",
@@ -254570,7 +254417,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-11-05",
-       4.57292
+       4.57291
       ],
       [
        "1993-11-12",
@@ -254594,11 +254441,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-12-17",
-       5.06639
+       5.0664
       ],
       [
        "1993-12-24",
-       4.83611
+       4.8361
       ],
       [
        "1993-12-31",
@@ -254626,7 +254473,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-02-11",
-       5.4291
+       5.42911
       ],
       [
        "1994-02-18",
@@ -254634,7 +254481,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-02-25",
-       5.4291
+       5.42911
       ],
       [
        "1994-03-04",
@@ -254642,11 +254489,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-03-11",
-       5.51187
+       5.51186
       ],
       [
        "1994-03-18",
-       5.67739
+       5.67738
       ],
       [
        "1994-03-25",
@@ -254678,7 +254525,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-05-13",
-       4.86668
+       4.86667
       ],
       [
        "1994-05-20",
@@ -254690,7 +254537,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-06-03",
-       4.86668
+       4.86667
       ],
       [
        "1994-06-10",
@@ -254718,7 +254565,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-07-22",
-       4.86668
+       4.86667
       ],
       [
        "1994-07-29",
@@ -254782,11 +254629,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-11-11",
-       4.82309
+       4.8231
       ],
       [
        "1994-11-18",
-       4.72155
+       4.72156
       ],
       [
        "1994-11-25",
@@ -254798,7 +254645,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-12-09",
-       4.72155
+       4.72156
       ],
       [
        "1994-12-16",
@@ -254806,7 +254653,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-12-23",
-       4.82309
+       4.8231
       ],
       [
        "1994-12-30",
@@ -254814,7 +254661,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-01-06",
-       4.89078
+       4.89079
       ],
       [
        "1995-01-13",
@@ -254822,7 +254669,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-01-20",
-       5.1954
+       5.19541
       ],
       [
        "1995-01-27",
@@ -254854,11 +254701,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-03-17",
-       5.36819
+       5.3682
       ],
       [
        "1995-03-24",
-       5.30003
+       5.30002
       ],
       [
        "1995-03-31",
@@ -254882,7 +254729,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-05-05",
-       6.101
+       6.10099
       ],
       [
        "1995-05-12",
@@ -254894,7 +254741,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-05-26",
-       6.03515
+       6.03516
       ],
       [
        "1995-06-02",
@@ -254910,7 +254757,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-06-23",
-       6.25805
+       6.25804
       ],
       [
        "1995-06-30",
@@ -254926,7 +254773,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-07-21",
-       6.25805
+       6.25804
       ],
       [
        "1995-07-28",
@@ -254938,7 +254785,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-08-11",
-       6.12283
+       6.12282
       ],
       [
        "1995-08-18",
@@ -254950,7 +254797,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-09-01",
-       6.2608
+       6.26081
       ],
       [
        "1995-09-08",
@@ -254970,7 +254817,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-10-06",
-       6.24355
+       6.24356
       ],
       [
        "1995-10-13",
@@ -254978,7 +254825,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1995-10-20",
-       6.32979
+       6.3298
       ],
       [
        "1995-10-27",
@@ -255026,7 +254873,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-01-12",
-       7.4628
+       7.46279
       ],
       [
        "1996-01-19",
@@ -255034,7 +254881,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-01-26",
-       8.10494
+       8.10495
       ],
       [
        "1996-02-02",
@@ -255042,7 +254889,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-02-09",
-       8.66032
+       8.66031
       ],
       [
        "1996-02-16",
@@ -255062,7 +254909,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-03-15",
-       7.96844
+       7.96843
       ],
       [
        "1996-03-22",
@@ -255086,7 +254933,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-04-26",
-       8.12536
+       8.12537
       ],
       [
        "1996-05-03",
@@ -255094,7 +254941,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-05-10",
-       7.8866
+       7.88659
       ],
       [
        "1996-05-17",
@@ -255106,15 +254953,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-05-31",
-       8.18453
+       8.18454
       ],
       [
        "1996-06-07",
-       8.27216
+       8.27217
       ],
       [
        "1996-06-14",
-       8.18453
+       8.18454
       ],
       [
        "1996-06-21",
@@ -255130,7 +254977,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-07-12",
-       7.30825
+       7.30824
       ],
       [
        "1996-07-19",
@@ -255154,7 +255001,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-08-23",
-       7.55869
+       7.55868
       ],
       [
        "1996-08-30",
@@ -255170,7 +255017,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-09-20",
-       7.671
+       7.67101
       ],
       [
        "1996-09-27",
@@ -255182,7 +255029,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-10-11",
-       7.80535
+       7.80536
       ],
       [
        "1996-10-18",
@@ -255222,7 +255069,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1996-12-20",
-       8.6754
+       8.67539
       ],
       [
        "1996-12-27",
@@ -255230,7 +255077,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-01-03",
-       8.49835
+       8.49834
       ],
       [
        "1997-01-10",
@@ -255290,7 +255137,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-04-18",
-       9.05002
+       9.05003
       ],
       [
        "1997-04-25",
@@ -255314,7 +255161,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-05-30",
-       9.21385
+       9.21386
       ],
       [
        "1997-06-06",
@@ -255326,7 +255173,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-06-20",
-       8.53531
+       8.53532
       ],
       [
        "1997-06-27",
@@ -255374,7 +255221,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-09-12",
-       8.69124
+       8.69123
       ],
       [
        "1997-09-19",
@@ -255394,11 +255241,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-10-17",
-       8.96047
+       8.96046
       ],
       [
        "1997-10-24",
-       8.66383
+       8.66382
       ],
       [
        "1997-10-31",
@@ -255406,7 +255253,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-11-07",
-       7.35454
+       7.35453
       ],
       [
        "1997-11-14",
@@ -255414,7 +255261,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-11-21",
-       7.94141
+       7.94142
       ],
       [
        "1997-11-28",
@@ -255438,7 +255285,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-01-02",
-       8.84665
+       8.84666
       ],
       [
        "1998-01-09",
@@ -255466,7 +255313,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-02-20",
-       9.91794
+       9.91793
       ],
       [
        "1998-02-27",
@@ -255474,7 +255321,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-03-06",
-       9.85595
+       9.85594
       ],
       [
        "1998-03-13",
@@ -255486,7 +255333,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-03-27",
-       9.50468
+       9.50469
       ],
       [
        "1998-04-03",
@@ -255498,7 +255345,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-04-17",
-       9.18441
+       9.18442
       ],
       [
        "1998-04-24",
@@ -255518,7 +255365,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-05-22",
-       9.42287
+       9.42286
       ],
       [
        "1998-05-29",
@@ -255542,7 +255389,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-07-03",
-       7.95963
+       7.95962
       ],
       [
        "1998-07-10",
@@ -255550,7 +255397,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-07-17",
-       7.91811
+       7.91812
       ],
       [
        "1998-07-24",
@@ -255566,7 +255413,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-08-14",
-       6.03699
+       6.03698
       ],
       [
        "1998-08-21",
@@ -255602,7 +255449,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-10-16",
-       5.83853
+       5.83854
       ],
       [
        "1998-10-23",
@@ -255638,15 +255485,15 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-12-18",
-       7.81289
+       7.8129
       ],
       [
        "1998-12-25",
-       8.04392
+       8.04393
       ],
       [
        "1999-01-01",
-       8.15944
+       8.15943
       ],
       [
        "1999-01-08",
@@ -255654,11 +255501,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-01-15",
-       8.56832
+       8.56833
       ],
       [
        "1999-01-22",
-       8.6725
+       8.67249
       ],
       [
        "1999-01-29",
@@ -255826,7 +255673,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-11-12",
-       9.77828
+       9.77827
       ],
       [
        "1999-11-19",
@@ -255838,7 +255685,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-12-03",
-       10.9209
+       10.9208
       ],
       [
        "1999-12-10",
@@ -255854,7 +255701,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1999-12-31",
-       10.1768
+       10.1769
       ],
       [
        "2000-01-07",
@@ -255878,7 +255725,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-02-11",
-       9.48776
+       9.48775
       ],
       [
        "2000-02-18",
@@ -255886,7 +255733,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-02-25",
-       9.91538
+       9.91537
       ],
       [
        "2000-03-03",
@@ -255902,7 +255749,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-03-24",
-       8.85969
+       8.8597
       ],
       [
        "2000-03-31",
@@ -255922,11 +255769,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-04-28",
-       8.41872
+       8.41871
       ],
       [
        "2000-05-05",
-       8.60579
+       8.6058
       ],
       [
        "2000-05-12",
@@ -255950,7 +255797,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-06-16",
-       8.14268
+       8.14269
       ],
       [
        "2000-06-23",
@@ -255966,7 +255813,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-07-14",
-       8.0754
+       8.07539
       ],
       [
        "2000-07-21",
@@ -255990,11 +255837,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-08-25",
-       8.9031
+       8.90309
       ],
       [
        "2000-09-01",
-       8.57787
+       8.57786
       ],
       [
        "2000-09-08",
@@ -256006,7 +255853,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-09-22",
-       6.17932
+       6.17931
       ],
       [
        "2000-09-29",
@@ -256026,7 +255873,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-10-27",
-       7.95452
+       7.95451
       ],
       [
        "2000-11-03",
@@ -256058,7 +255905,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-12-22",
-       9.23128
+       9.23127
       ],
       [
        "2000-12-29",
@@ -256086,7 +255933,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-02-09",
-       9.92393
+       9.92392
       ],
       [
        "2001-02-16",
@@ -256094,7 +255941,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-02-23",
-       9.99631
+       9.99632
       ],
       [
        "2001-03-02",
@@ -256158,7 +256005,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-06-15",
-       8.3186
+       8.31861
       ],
       [
        "2001-06-22",
@@ -256166,7 +256013,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-06-29",
-       8.41127
+       8.41128
       ],
       [
        "2001-07-06",
@@ -256178,7 +256025,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-07-20",
-       9.18851
+       9.1885
       ],
       [
        "2001-07-27",
@@ -256194,11 +256041,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-08-17",
-       9.75907
+       9.75908
       ],
       [
        "2001-08-24",
-       9.82887
+       9.82886
       ],
       [
        "2001-08-31",
@@ -256210,7 +256057,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-09-14",
-       9.16586
+       9.16585
       ],
       [
        "2001-09-21",
@@ -256230,7 +256077,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-10-19",
-       8.67151
+       8.6715
       ],
       [
        "2001-10-26",
@@ -256246,7 +256093,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-11-16",
-       8.94559
+       8.9456
       ],
       [
        "2001-11-23",
@@ -256262,7 +256109,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2001-12-14",
-       9.97551
+       9.97552
       ],
       [
        "2001-12-21",
@@ -256514,7 +256361,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-02-28",
-       14.1245
+       14.1246
       ],
       [
        "2003-03-07",
@@ -256674,7 +256521,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2003-12-05",
-       21.6344
+       21.6343
       ],
       [
        "2003-12-12",
@@ -256806,7 +256653,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-07-23",
-       22.5305
+       22.5306
       ],
       [
        "2004-07-30",
@@ -256966,7 +256813,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-04-29",
-       29.5382
+       29.5381
       ],
       [
        "2005-05-06",
@@ -257038,7 +256885,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-09-02",
-       33.6289
+       33.629
       ],
       [
        "2005-09-09",
@@ -257054,7 +256901,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2005-09-30",
-       34.106
+       34.1061
       ],
       [
        "2005-10-07",
@@ -257138,7 +256985,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-02-24",
-       44.9373
+       44.9372
       ],
       [
        "2006-03-03",
@@ -257166,7 +257013,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-04-14",
-       47.7754
+       47.7755
       ],
       [
        "2006-04-21",
@@ -257198,7 +257045,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-06-09",
-       42.6675
+       42.6674
       ],
       [
        "2006-06-16",
@@ -257210,7 +257057,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-06-30",
-       46.9082
+       46.9081
       ],
       [
        "2006-07-07",
@@ -257274,7 +257121,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-10-20",
-       39.6825
+       39.6824
       ],
       [
        "2006-10-27",
@@ -257290,7 +257137,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2006-11-17",
-       41.8264
+       41.8265
       ],
       [
        "2006-11-24",
@@ -257394,7 +257241,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-05-18",
-       42.3167
+       42.3166
       ],
       [
        "2007-05-25",
@@ -257430,7 +257277,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-07-20",
-       48.5332
+       48.5333
       ],
       [
        "2007-07-27",
@@ -257446,7 +257293,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-08-17",
-       45.421
+       45.4211
       ],
       [
        "2007-08-24",
@@ -257474,7 +257321,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-10-05",
-       48.3958
+       48.3959
       ],
       [
        "2007-10-12",
@@ -257490,7 +257337,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-11-02",
-       44.5027
+       44.5026
       ],
       [
        "2007-11-09",
@@ -257522,11 +257369,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2007-12-28",
-       46.6196
+       46.6195
       ],
       [
        "2008-01-04",
-       42.8303
+       42.8304
       ],
       [
        "2008-01-11",
@@ -257562,7 +257409,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-03-07",
-       34.9496
+       34.9495
       ],
       [
        "2008-03-14",
@@ -257570,7 +257417,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-03-21",
-       36.5546
+       36.5547
       ],
       [
        "2008-03-28",
@@ -257598,7 +257445,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-05-09",
-       36.5344
+       36.5343
       ],
       [
        "2008-05-16",
@@ -257662,7 +257509,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-08-29",
-       32.0785
+       32.0784
       ],
       [
        "2008-09-05",
@@ -257686,7 +257533,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2008-10-10",
-       17.4696
+       17.4695
       ],
       [
        "2008-10-17",
@@ -257886,7 +257733,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-09-25",
-       29.8612
+       29.8611
       ],
       [
        "2009-10-02",
@@ -257934,7 +257781,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2009-12-18",
-       32.3091
+       32.309
       ],
       [
        "2009-12-25",
@@ -257958,7 +257805,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-01-29",
-       34.3301
+       34.3302
       ],
       [
        "2010-02-05",
@@ -258034,7 +257881,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-06-11",
-       38.0298
+       38.0299
       ],
       [
        "2010-06-18",
@@ -258042,7 +257889,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-06-25",
-       37.4977
+       37.4976
       ],
       [
        "2010-07-02",
@@ -258050,11 +257897,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2010-07-09",
-       37.4114
+       37.4113
       ],
       [
        "2010-07-16",
-       36.3111
+       36.311
       ],
       [
        "2010-07-23",
@@ -258178,11 +258025,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-02-18",
-       65.3282
+       65.3283
       ],
       [
        "2011-02-25",
-       64.919
+       64.9189
       ],
       [
        "2011-03-04",
@@ -258202,7 +258049,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-04-01",
-       70.8977
+       70.8978
       ],
       [
        "2011-04-08",
@@ -258234,7 +258081,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-05-27",
-       61.0883
+       61.0882
       ],
       [
        "2011-06-03",
@@ -258246,7 +258093,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-06-17",
-       58.0717
+       58.0716
       ],
       [
        "2011-06-24",
@@ -258258,7 +258105,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-07-08",
-       64.3398
+       64.3397
       ],
       [
        "2011-07-15",
@@ -258290,7 +258137,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-09-02",
-       43.8425
+       43.8426
       ],
       [
        "2011-09-09",
@@ -258318,7 +258165,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-10-21",
-       49.1953
+       49.1954
       ],
       [
        "2011-10-28",
@@ -258326,7 +258173,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-04",
-       51.7386
+       51.7387
       ],
       [
        "2011-11-11",
@@ -258334,7 +258181,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-11-18",
-       52.9806
+       52.9805
       ],
       [
        "2011-11-25",
@@ -258346,7 +258193,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-09",
-       57.6057
+       57.6056
       ],
       [
        "2011-12-16",
@@ -258358,7 +258205,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2011-12-30",
-       54.557
+       54.5569
       ],
       [
        "2012-01-06",
@@ -258398,7 +258245,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-03-09",
-       60.3362
+       60.3363
       ],
       [
        "2012-03-16",
@@ -258414,7 +258261,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-04-06",
-       59.2598
+       59.2597
       ],
       [
        "2012-04-13",
@@ -258466,7 +258313,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-07-06",
-       49.0025
+       49.0026
       ],
       [
        "2012-07-13",
@@ -258490,7 +258337,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-08-17",
-       55.7875
+       55.7874
       ],
       [
        "2012-08-24",
@@ -258518,7 +258365,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-05",
-       53.555
+       53.5551
       ],
       [
        "2012-10-12",
@@ -258530,11 +258377,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2012-10-26",
-       52.488
+       52.4881
       ],
       [
        "2012-11-02",
-       57.1421
+       57.142
       ],
       [
        "2012-11-09",
@@ -258610,7 +258457,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-03-15",
-       67.7581
+       67.758
       ],
       [
        "2013-03-22",
@@ -258626,7 +258473,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-04-12",
-       67.0617
+       67.0616
       ],
       [
        "2013-04-19",
@@ -258650,7 +258497,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-05-24",
-       67.2876
+       67.2875
       ],
       [
        "2013-05-31",
@@ -258674,7 +258521,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-07-05",
-       66.7717
+       66.7718
       ],
       [
        "2013-07-12",
@@ -258694,7 +258541,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-08-09",
-       76.3964
+       76.3963
       ],
       [
        "2013-08-16",
@@ -258730,11 +258577,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-10-11",
-       84.0345
+       84.0344
       ],
       [
        "2013-10-18",
-       85.4507
+       85.4506
       ],
       [
        "2013-10-25",
@@ -258754,11 +258601,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-11-22",
-       88.7277
+       88.7276
       ],
       [
        "2013-11-29",
-       88.3466
+       88.3465
       ],
       [
        "2013-12-06",
@@ -258766,7 +258613,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2013-12-13",
-       85.9663
+       85.9664
       ],
       [
        "2013-12-20",
@@ -258814,7 +258661,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-03-07",
-       97.501
+       97.5009
       ],
       [
        "2014-03-14",
@@ -258850,11 +258697,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-05-09",
-       92.6107
+       92.6108
       ],
       [
        "2014-05-16",
-       94.4176
+       94.4175
       ],
       [
        "2014-05-23",
@@ -258894,7 +258741,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-07-25",
-       96.6722
+       96.6721
       ],
       [
        "2014-08-01",
@@ -258906,7 +258753,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-08-15",
-       90.251
+       90.2511
       ],
       [
        "2014-08-22",
@@ -258958,7 +258805,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-11-14",
-       87.4638
+       87.4637
       ],
       [
        "2014-11-21",
@@ -258978,11 +258825,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-12-19",
-       88.7901
+       88.7902
       ],
       [
        "2014-12-26",
-       89.7591
+       89.7592
       ],
       [
        "2015-01-02",
@@ -259046,7 +258893,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-04-17",
-       89.7087
+       89.7088
       ],
       [
        "2015-04-24",
@@ -259146,7 +258993,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-10-09",
-       85.2573
+       85.2572
       ],
       [
        "2015-10-16",
@@ -259154,11 +259001,11 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-10-23",
-       87.2438
+       87.2437
       ],
       [
        "2015-10-30",
-       88.1482
+       88.1481
       ],
       [
        "2015-11-06",
@@ -259166,7 +259013,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2015-11-13",
-       82.8831
+       82.8832
       ],
       [
        "2015-11-20",
@@ -259250,7 +259097,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-04-08",
-       91.3424
+       91.3423
       ],
       [
        "2016-04-15",
@@ -259266,7 +259113,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-05-06",
-       91.9158
+       91.9159
       ],
       [
        "2016-05-13",
@@ -259278,7 +259125,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-05-27",
-       96.0666
+       96.0665
       ],
       [
        "2016-06-03",
@@ -259326,7 +259173,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-08-19",
-       98.2465
+       98.2466
       ],
       [
        "2016-08-26",
@@ -259358,7 +259205,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-10-14",
-       96.8944
+       96.8943
       ],
       [
        "2016-10-21",
@@ -259386,7 +259233,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-12-02",
-       114.171
+       114.172
       ],
       [
        "2016-12-09",
@@ -259742,7 +259589,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2018-08-17",
-       149.89
+       149.891
       ],
       [
        "2018-08-24",
@@ -259902,7 +259749,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2019-05-24",
-       135.869
+       135.868
       ],
       [
        "2019-05-31",
@@ -260118,7 +259965,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2020-06-05",
-       204.13
+       204.129
       ],
       [
        "2020-06-12",
@@ -260434,7 +260281,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2021-12-10",
-       322.447
+       322.448
       ],
       [
        "2021-12-17",
@@ -260526,7 +260373,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-05-20",
-       185.231
+       185.23
       ],
       [
        "2022-05-27",
@@ -260570,7 +260417,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2022-08-05",
-       234.186
+       234.187
       ],
       [
        "2022-08-12",
@@ -260770,7 +260617,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-07-21",
-       318.47
+       318.471
       ],
       [
        "2023-07-28",
@@ -260838,7 +260685,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-11-17",
-       262.369
+       262.368
       ],
       [
        "2023-11-24",
@@ -260858,7 +260705,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2023-12-22",
-       293.365
+       293.366
       ],
       [
        "2023-12-29",
@@ -260942,7 +260789,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-05-17",
-       259.472
+       259.473
       ],
       [
        "2024-05-24",
@@ -260970,7 +260817,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-07-05",
-       253.999
+       254.0
       ],
       [
        "2024-07-12",
@@ -260978,7 +260825,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-07-19",
-       259.472
+       259.473
       ],
       [
        "2024-07-26",
@@ -261070,7 +260917,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2024-12-27",
-       282.072
+       282.073
       ],
       [
        "2025-01-03",
@@ -261086,7 +260933,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2025-01-24",
-       280.063
+       280.062
       ],
       [
        "2025-01-31",
@@ -261346,7 +261193,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-04-24",
-       397.282
+       397.281
       ],
       [
        "2026-05-01",
@@ -261477,8 +261324,8 @@ window.GARP_PORTFOLIOS["di"] = {
        402.62
       ],
       [
-       "2026-12-08",
-       394.23
+       "2026-12-09",
+       399.31
       ]
      ],
      "ma200": [
@@ -261568,7 +261415,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-03-11",
-       0.933364
+       0.933365
       ],
       [
        "1983-03-18",
@@ -261588,7 +261435,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1983-04-15",
-       0.997414
+       0.997415
       ],
       [
        "1983-04-22",
@@ -262492,7 +262339,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-08-14",
-       2.80695
+       2.80694
       ],
       [
        "1987-08-21",
@@ -262504,7 +262351,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-09-04",
-       2.86064
+       2.86063
       ],
       [
        "1987-09-11",
@@ -262560,7 +262407,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1987-12-11",
-       2.72482
+       2.72481
       ],
       [
        "1987-12-18",
@@ -262912,7 +262759,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1989-08-18",
-       2.44912
+       2.44911
       ],
       [
        "1989-08-25",
@@ -263076,7 +262923,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1990-06-01",
-       2.67815
+       2.67816
       ],
       [
        "1990-06-08",
@@ -263276,7 +263123,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-05-17",
-       3.12216
+       3.12217
       ],
       [
        "1991-05-24",
@@ -263312,7 +263159,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1991-07-19",
-       3.20746
+       3.20747
       ],
       [
        "1991-07-26",
@@ -263508,7 +263355,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1992-06-26",
-       3.16851
+       3.1685
       ],
       [
        "1992-07-03",
@@ -263676,7 +263523,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-04-16",
-       3.47325
+       3.47324
       ],
       [
        "1993-04-23",
@@ -263800,7 +263647,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1993-11-19",
-       4.28332
+       4.28331
       ],
       [
        "1993-11-26",
@@ -263896,7 +263743,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-05-06",
-       4.91877
+       4.91876
       ],
       [
        "1994-05-13",
@@ -263980,7 +263827,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1994-09-30",
-       5.03822
+       5.03821
       ],
       [
        "1994-10-07",
@@ -264524,7 +264371,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1997-05-09",
-       8.59841
+       8.5984
       ],
       [
        "1997-05-16",
@@ -264756,7 +264603,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-06-19",
-       8.92353
+       8.92354
       ],
       [
        "1998-06-26",
@@ -264764,7 +264611,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "1998-07-03",
-       8.88906
+       8.88907
       ],
       [
        "1998-07-10",
@@ -265180,7 +265027,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2000-06-30",
-       9.5685
+       9.56849
       ],
       [
        "2000-07-07",
@@ -266020,7 +265867,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2004-07-09",
-       20.5429
+       20.5428
       ],
       [
        "2004-07-16",
@@ -268048,7 +267895,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-03-28",
-       83.4049
+       83.405
       ],
       [
        "2014-04-04",
@@ -268076,7 +267923,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-05-16",
-       88.1265
+       88.1266
       ],
       [
        "2014-05-23",
@@ -268184,7 +268031,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2014-11-21",
-       92.8631
+       92.863
       ],
       [
        "2014-11-28",
@@ -268440,7 +268287,7 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2016-02-12",
-       88.8928
+       88.8929
       ],
       [
        "2016-02-19",
@@ -270700,93 +270547,93 @@ window.GARP_PORTFOLIOS["di"] = {
       ],
       [
        "2026-12-11",
-       422.783
+       422.773
       ]
      ],
      "fits": {
       "max": {
        "start": "1981-12-31",
-       "end": "2026-12-08",
+       "end": "2026-12-09",
        "years": 44.94,
-       "n_days": 11325,
-       "a": -0.044549,
-       "b": 0.135946,
-       "sigma": 0.229025,
+       "n_days": 11326,
+       "a": -0.044536,
+       "b": 0.135945,
+       "sigma": 0.229016,
        "trend_cagr": 0.1456,
        "sigma_pct": 0.2574,
-       "z": -0.382,
+       "z": -0.327,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 272.1408,
-        "-1": 342.1826,
-        "0": 430.2513,
-        "1": 540.9866,
-        "2": 680.2222
+        "-2": 272.2398,
+        "-1": 342.304,
+        "0": 430.4,
+        "1": 541.1687,
+        "2": 680.445
        },
-       "last_close": 394.23
+       "last_close": 399.31
       },
       "10y": {
-       "start": "2016-12-08",
-       "end": "2026-12-08",
+       "start": "2016-12-09",
+       "end": "2026-12-09",
        "years": 10.0,
        "n_days": 2513,
-       "a": 4.837817,
-       "b": 0.114542,
-       "sigma": 0.139442,
-       "trend_cagr": 0.1214,
+       "a": 4.838276,
+       "b": 0.114521,
+       "sigma": 0.13943,
+       "trend_cagr": 0.1213,
        "sigma_pct": 0.1496,
-       "z": -0.044,
-       "zone": "Slightly below trend (0 to -1σ)",
+       "z": 0.046,
+       "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 300.1255,
-        "-1": 345.034,
-        "0": 396.6623,
-        "1": 456.0158,
-        "2": 524.2505
+        "-2": 300.2078,
+        "-1": 345.1242,
+        "0": 396.7609,
+        "1": 456.1235,
+        "2": 524.3677
        },
-       "last_close": 394.23
+       "last_close": 399.31
       },
       "5y": {
-       "start": "2021-12-08",
-       "end": "2026-12-08",
+       "start": "2021-12-09",
+       "end": "2026-12-09",
        "years": 5.0,
        "n_days": 1255,
-       "a": 5.367614,
-       "b": 0.124283,
-       "sigma": 0.134894,
-       "trend_cagr": 0.1323,
-       "sigma_pct": 0.1444,
-       "z": -0.089,
+       "a": 5.366672,
+       "b": 0.124668,
+       "sigma": 0.134413,
+       "trend_cagr": 0.1328,
+       "sigma_pct": 0.1439,
+       "z": -0.001,
        "zone": "Slightly below trend (0 to -1σ)",
        "levels": {
-        "-2": 304.6478,
-        "-1": 348.6435,
-        "0": 398.9929,
-        "1": 456.6135,
-        "2": 522.5554
+        "-2": 305.2399,
+        "-1": 349.1533,
+        "0": 399.3843,
+        "1": 456.8419,
+        "2": 522.5655
        },
-       "last_close": 394.23
+       "last_close": 399.31
       },
       "3y": {
-       "start": "2023-12-08",
-       "end": "2026-12-08",
+       "start": "2023-12-11",
+       "end": "2026-12-09",
        "years": 3.0,
        "n_days": 752,
-       "a": 5.4524,
-       "b": 0.21691,
-       "sigma": 0.10169,
-       "trend_cagr": 0.2422,
+       "a": 5.453793,
+       "b": 0.216953,
+       "sigma": 0.101666,
+       "trend_cagr": 0.2423,
        "sigma_pct": 0.107,
-       "z": -1.242,
+       "z": -1.12,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 365.0002,
-        "-1": 404.0701,
-        "0": 447.3221,
-        "1": 495.2037,
-        "2": 548.2107
+        "-2": 365.1404,
+        "-1": 404.2154,
+        "0": 447.4719,
+        "1": 495.3575,
+        "2": 548.3675
        },
-       "last_close": 394.23
+       "last_close": 399.31
       }
      }
     }
@@ -270859,7 +270706,7 @@ window.GARP_PORTFOLIOS["di"] = {
    "annual": [],
    "quarterly": [],
    "flags": [],
-   "as_of": "2026-12-09",
+   "as_of": "2026-12-10",
    "stale": false
   }
  ]
