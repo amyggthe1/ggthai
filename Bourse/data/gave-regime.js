@@ -56,8 +56,8 @@ window.GAVE_REGIME = {
     "lect": "Expansion (≥ 50)"
    },
    {
-    "trend": "en attente",
-    "lect": "Donnée du mois pas encore publiée : à saisir au prochain relevé"
+    "trend": "Mixte",
+    "lect": "2,5–3 % : pause des banques centrales, favorable aux obligations longues"
    },
    {
     "trend": "Baisse",
@@ -1221,11 +1221,11 @@ window.GAVE_REGIME = {
     "lect": "Expansion (≥ 50)"
    },
    "s3": {
-    "v": null,
-    "d": null,
-    "avg": null,
-    "trend": null,
-    "lect": null
+    "v": 2.9,
+    "d": -1.1,
+    "avg": 2.7,
+    "trend": "Mixte",
+    "lect": "2,5–3 % : pause des banques centrales, favorable aux obligations longues"
    },
    "s4": {
     "v": 44.973623,
@@ -1235,7 +1235,7 @@ window.GAVE_REGIME = {
     "ma7": 25.591001,
     "lect": "Au-dessus de la MM 7 ans : l'or prime sur les obligations"
    },
-   "dispo": 3,
+   "dispo": 4,
    "up": 1,
    "down": 2,
    "orient": "Aucune",
