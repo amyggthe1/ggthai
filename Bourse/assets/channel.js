@@ -432,7 +432,7 @@ window.GARP.Channel = (function () {
         const other = home.other && seas.key === "WORLD" ? `No index for this market (${esc(home.other)}) in the data, so MSCI World is shown. ` : "";
         seasCap.innerHTML = picked + other + (idxL
           ? `From ${esc(dfmt(idxL.from))}, at the stock's price that day: index <b>${spct(idxL.chg, 1)}</b>, stock <b>${spct(idxL.stock, 1)}</b> over the same weeks (prices without dividends).` +
-            (ext ? ` Dotted: the index's average seasonal path over the next 12 months, from all ${ext.n} years of its history (${ext.y0}–${ext.y1}): ` +
+            (ext ? ` Dotted: the index's average seasonal path over the next 12 months, from all ${ext.n} years of its history (${ext.y0}–${ext.y1}), whatever period is shown: ` +
               `3 months <b>${spct(ext.at(91), 1)}</b>, 6 months <b>${spct(ext.at(182), 1)}</b>, 12 months <b>${spct(ext.at(365), 1)}</b>. A typical pattern, not a forecast.` : "")
           : `No ${name} history for this period.`);
       }
