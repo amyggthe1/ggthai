@@ -65,6 +65,7 @@ End with a brief, non-advisory read, source links, and a short "not financial ad
 
 - Call it the **regression channel graph** (Hiboo calls it "Droite Hiboo"; elsewhere: standard deviation channel, log regression bands).
 - What it is: price on a log scale (split-adjusted, without dividends by default; an "Include dividends" option switches to total return), a least-squares line through log(price) against time, bands at ±1σ and ±2σ of the residuals, and the 200-day moving average.
+- Option "Show market seasonality" (under "Fit the line on the selected period"): the average calendar path of the index of the stock's home market (from `data/mtt.js`: S&P 500 for US listings, CAC 40 for Paris, Dax for Germany, Nikkei for Tokyo, Hang Seng for Hong Kong, MSCI World otherwise; any index can be picked), drawn as a dashed line over the 12 months after the period end, starting from that close. A market pattern, not a forecast.
 - What it reports: the trend's growth per year, the size of 1σ, and today's distance from the line in σ (one line under the graph).
 - Its right-hand panel shows diluted EPS, equity per share, return on equity, dividends per share, operating cash flow, free cash flow and free cash flow per share by fiscal year (up to 10 years, plus TTM).
 - Below it, "About the company" describes the business (Yahoo Finance business summary; Twelve Data profile for tickers outside the portfolios).

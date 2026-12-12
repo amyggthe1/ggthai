@@ -360,7 +360,7 @@
       if (!PT) throw new Error("Not enough price history for " + esc(tk) + " (needs at least 30 weeks).");
       if (my !== run) return false;   // another ticker was asked for meanwhile
       status(why ? `Showing Twelve Data.${because}` : "", why ? "warn" : undefined);
-      chart = Channel.mount(host, PT, { ticker: meta.symbol || tk,
+      chart = Channel.mount(host, PT, { ticker: meta.symbol || tk, exchange: exch || meta.exchange,
         side: Channel.fundamentalsPanel(fund || { message: "EPS, dividends and cash flow could not be loaded." }),
         // "Include dividends": fetched only when ticked, and only if the company pays dividends.
         loadDividends: fund && fund.pays_dividends === false ? undefined : async () => {

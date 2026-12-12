@@ -282,6 +282,14 @@ table.fund td:first-child { color: var(--ink-2); }
 .sw.ma { border-top: 2px dotted var(--ink-2); }
 .sw.trend { border-top: 2px solid var(--trend); }
 .sw.sigma { border-top: 1px dashed var(--muted); }
+.sw.seas { border-top: 2px dashed #8b5cf6; }
+.legend-line .seas-leg:not([hidden]) { display: inline-flex; align-items: center; gap: 12px; }
+.chart .seas { fill: none; stroke: #8b5cf6; stroke-width: 1.8; stroke-dasharray: 5 4; stroke-linejoin: round; }
+.chart .seas-zone { fill: #8b5cf6; opacity: 0.06; }
+.chart .seaslbl { fill: #8b5cf6; font-weight: 600; }
+.seas-row { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.seas-opts select { font: inherit; font-size: 12.5px; padding: 1px 4px; margin-right: 4px; }
+.seas-cap { margin: 0; }
 
 /* stock page */
 .crumbs { margin: 6px 0 0; font-size: 14px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }

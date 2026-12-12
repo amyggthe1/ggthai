@@ -69,6 +69,69 @@ window.GARP.Channel = (function () {
                            fits, history_years: Math.round(hist * 10) / 10 }, extra || {});
   }
 
+  // ---------- market seasonality (index paths from data/mtt.js, built by scripts/build_mtt.py) ----------
+  // The home market's index, from the Yahoo suffix (MC.PA) or the Twelve Data exchange name.
+  // US listings (no suffix) default to the S&P 500; markets without an index in the data get MSCI World.
+  const SUFFIX_MKT = { PA: "FCHI", DE: "GDAXI", F: "GDAXI", BE: "GDAXI", MU: "GDAXI", SG: "GDAXI", DU: "GDAXI", HM: "GDAXI", T: "N225", HK: "HSI" };
+  function homeMarket(sym, exch) {
+    const x = String(exch || "").toUpperCase(), s = String(sym || "").toUpperCase();
+    if (x) {
+      if (/NASDAQ|NYSE|AMEX|OTC|CBOE|BATS|ARCA|XNAS|XNYS/.test(x)) return { key: "GSPC" };
+      if (/EURONEXT|XPAR|PARIS/.test(x)) return { key: "FCHI" };
+      if (/XETR|XETRA|FSX|XFRA|FRANKFURT|GER/.test(x)) return { key: "GDAXI" };
+      if (/^TSE$|XTKS|TOKYO|JPX/.test(x)) return { key: "N225" };
+      if (/HKEX|XHKG|HONG KONG/.test(x)) return { key: "HSI" };
+      return { key: "WORLD", other: x };
+    }
+    if (/-USD$/.test(s)) return { key: "WORLD", other: "crypto" };
+    const m = s.match(/\.([A-Z]{1,3})$/);
+    if (!m) return { key: "GSPC" };
+    return SUFFIX_MKT[m[1]] ? { key: SUFFIX_MKT[m[1]] } : { key: "WORLD", other: m[1] };
+  }
+  let mttLoad = null;
+  function loadMTT() {
+    if (window.MTT) return Promise.resolve(window.MTT);
+    if (!mttLoad) mttLoad = new Promise((ok, fail) => {
+      const s = document.createElement("script");
+      s.src = "data/mtt.js?v=" + Math.floor(Date.now() / 3600000);
+      s.onload = () => (window.MTT ? ok(window.MTT) : fail(new Error("no data")));
+      s.onerror = () => { mttLoad = null; fail(new Error("download failed")); };
+      document.body.appendChild(s);
+    });
+    return mttLoad;
+  }
+  // Calendar day 0..364 of a UTC time (29 Feb counts as 28 Feb, as in the stored paths).
+  function dayOfYear(t) {
+    const d = new Date(t), y = d.getUTCFullYear();
+    let k = Math.round((Date.UTC(y, d.getUTCMonth(), d.getUTCDate()) - Date.UTC(y, 0, 1)) / 864e5);
+    if (y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0) && k >= 59) k -= 1;
+    return Math.min(364, k);
+  }
+  function pathAt(s, p, d) {
+    const x = s.x;
+    if (d <= x[0]) return p[0];
+    let lo = 0, hi = x.length - 1;
+    if (d >= x[hi]) return p[hi];
+    while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (x[mid] <= d) lo = mid; else hi = mid; }
+    return p[lo] + ((p[hi] - p[lo]) * (d - x[lo])) / (x[hi] - x[lo]);
+  }
+  const SEAS_K = []; for (let k = 0; k <= 365; k += 5) SEAS_K.push(k);
+  /** Average path of the index over the 12 months starting on calendar day d0, at 1 on that day.
+      Uses the last `nYears` complete windows (0 = all). Returns {avg:[ratio per SEAS_K], y0, y1, n}. */
+  function seasonPath(s, d0, nYears) {
+    const wins = [];
+    for (let i = 0; i < s.paths.length; i++) {
+      const P = s.paths[i], Q = d0 ? s.paths[i + 1] : P;
+      if (!P || !Q) continue;
+      const base = pathAt(s, P, d0), end = P[P.length - 1];
+      wins.push({ y: s.first_year + i, w: SEAS_K.map((k) => { const d = d0 + k; return d <= 364 ? pathAt(s, P, d) / base : (end / base) * (pathAt(s, Q, d - 365) / 100); }) });
+    }
+    const use = nYears ? wins.slice(-nYears) : wins;
+    if (!use.length) return null;
+    return { avg: SEAS_K.map((_, j) => use.reduce((t, x) => t + x.w[j], 0) / use.length),
+             y0: use[0].y, y1: use[use.length - 1].y, n: use.length };
+  }
+
   // ---------- rendering ----------
   /** Renders the whole card into `host`. opts: {currency, ticker, note}. Returns {redraw}. */
   function mount(host, PT, opts) {
@@ -96,7 +159,7 @@ window.GARP.Channel = (function () {
           <label class="small divs-lbl" title="${canDivs ? "Total return: dividends reinvested in the stock" : "This stock paid no dividends over its history"}"><input type="checkbox" class="divs-cb" ${canDivs ? "" : "disabled"}> Include dividends</label></div></div>
       <div class="trend-wrap">
         <div><div class="chart plot"></div>
-          <p class="legend-line small muted"><span class="sw price"></span><span class="wlabel">Weekly close</span> <span class="sw ma"></span>${esc(PT.ma_label || "200-day moving average")} <span class="sw trend"></span>Regression line <span class="sw sigma"></span>±1σ / ±2σ</p>
+          <p class="legend-line small muted"><span class="sw price"></span><span class="wlabel">Weekly close</span> <span class="sw ma"></span>${esc(PT.ma_label || "200-day moving average")} <span class="sw trend"></span>Regression line <span class="sw sigma"></span>±1σ / ±2σ<span class="seas-leg" hidden> <span class="sw seas"></span>Market seasonality</span></p>
           <div class="chstrip" ${opts.side ? "" : "hidden"}></div>
           <div class="period">
             <div class="small">Period: <b class="plabel"></b> <span class="muted pyears"></span></div>
@@ -107,6 +170,10 @@ window.GARP.Channel = (function () {
             </div>
             <div class="rends small muted"><span>${esc(dfmt(WK[0][0]))}</span><span>${esc(dfmt(WK[N - 1][0]))}</span></div>
             <label class="small"><input type="checkbox" class="sync" checked> Fit the line on the selected period</label>
+            <div class="seas-row small"><label title="Average calendar path of the market index where the stock trades, drawn for the 12 months after the end of the period"><input type="checkbox" class="seas-cb"> Show market seasonality</label>
+              <span class="seas-opts" hidden><select class="seas-mkt" aria-label="Market index"></select>
+                <select class="seas-yrs" aria-label="Years averaged"><option value="0">all years</option><option value="30">last 30 years</option><option value="20">last 20 years</option><option value="10">last 10 years</option></select></span></div>
+            <p class="seas-cap small muted" hidden></p>
           </div></div>
         <div class="stats"></div>
       </div>
@@ -167,6 +234,42 @@ window.GARP.Channel = (function () {
       syncControls(); draw();
     });
 
+    // Market seasonality: the home market's average calendar path over the 12 months after the
+    // period end, applied to that close as a dashed line. Remembered between visits (on/off, years).
+    const home = homeMarket(PT.symbol || opts.ticker, opts.exchange);
+    const seas = { on: false, key: home.key, years: 0 };
+    try { seas.on = localStorage.getItem("garpSeas") === "1"; seas.years = +(localStorage.getItem("garpSeasYears") || 0); } catch (e) {}
+    const seasCb = host.querySelector(".seas-cb"), seasOpts = host.querySelector(".seas-opts"), seasCap = host.querySelector(".seas-cap");
+    const seasMkt = host.querySelector(".seas-mkt"), seasYrs = host.querySelector(".seas-yrs");
+    seasYrs.value = String(seas.years);
+    function seasOn() {
+      seasCb.checked = seas.on; seasOpts.hidden = !seas.on; seasCap.hidden = !seas.on;
+      host.querySelector(".seas-leg").hidden = !seas.on;
+      if (!seas.on) { draw(); return; }
+      if (window.MTT) { fillMkts(); draw(); return; }
+      seasCap.textContent = "Loading the index seasonality…";
+      loadMTT().then(() => { fillMkts(); draw(); })
+        .catch(() => { seasCap.textContent = "The index seasonality data could not be loaded."; });
+    }
+    function fillMkts() {
+      if (seasMkt.options.length) return;
+      const S = window.MTT.seasonality || {};
+      if (!S[seas.key]) seas.key = S.GSPC ? "GSPC" : Object.keys(S)[0];
+      seasMkt.innerHTML = Object.keys(S).map((k) => `<option value="${esc(k)}"${k === seas.key ? " selected" : ""}>${esc(S[k].label || k)}${k === home.key && !home.other ? " (home market)" : ""}</option>`).join("");
+    }
+    seasCb.addEventListener("change", () => { seas.on = seasCb.checked; try { localStorage.setItem("garpSeas", seas.on ? "1" : "0"); } catch (e) {} seasOn(); });
+    seasMkt.addEventListener("change", () => { seas.key = seasMkt.value; draw(); });
+    seasYrs.addEventListener("change", () => { seas.years = +seasYrs.value; try { localStorage.setItem("garpSeasYears", String(seas.years)); } catch (e) {} draw(); });
+    // The projected path for the current period end, or null when off / not loaded.
+    function seasProjection(tEnd, endClose) {
+      if (!seas.on || !window.MTT) return null;
+      const s = (window.MTT.seasonality || {})[seas.key];
+      if (!s) return null;
+      const sp = seasonPath(s, dayOfYear(tEnd), seas.years);
+      if (!sp) return null;
+      return Object.assign(sp, { label: s.label || seas.key, pts: SEAS_K.map((k, j) => [tEnd + k * 864e5, endClose * sp.avg[j]]) });
+    }
+
     // The line in use: the precomputed fit when the period matches one (daily closes for watchlist
     // names), otherwise a fit on the selected weekly closes. Unsynced: always the full-history fit.
     function currentFit() {
@@ -191,12 +294,14 @@ window.GARP.Channel = (function () {
       const zEnd = (Math.log(endClose) - Math.log(lineAt(tEnd, 0))) / f.sigma;
       const levels = {}; [-2, -1, 0, 1, 2].forEach((k) => (levels[k] = lineAt(tEnd, k)));
       const atLatest = state.i1 === N - 1;
+      const proj = seasProjection(tEnd, endClose);
+      const tAxis = proj ? proj.pts[proj.pts.length - 1][0] : tEnd;   // the x axis runs 12 months further with seasonality on
 
       const W = 760, H = 380, m = { l: 52, r: 64, t: 14, b: 34 };
       const iw = W - m.l - m.r, ih = H - m.t - m.b;
-      const vals = pts.map((p) => p[1]).concat([-2, 2].flatMap((k) => [lineAt(lineFrom, k), lineAt(tEnd, k)]));
+      const vals = pts.map((p) => p[1]).concat([-2, 2].flatMap((k) => [lineAt(lineFrom, k), lineAt(tEnd, k)]), proj ? proj.pts.map((p) => p[1]) : []);
       const vMin = Math.min(...vals) * 0.85, vMax = Math.max(...vals) * 1.15;
-      const X = (t) => m.l + ((t - tStart) / (tEnd - tStart)) * iw;
+      const X = (t) => m.l + ((t - tStart) / (tAxis - tStart)) * iw;
       const Y = (v) => m.t + ih - ((Math.log(v) - Math.log(vMin)) / (Math.log(vMax) - Math.log(vMin))) * ih;
       const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Price on a log scale with regression line and ±1σ / ±2σ bands" }, plot);
 
@@ -204,7 +309,7 @@ window.GARP.Channel = (function () {
         el("line", { x1: m.l, x2: m.l + iw, y1: Y(v), y2: Y(v), class: "gridline" }, svg);
         text(svg, m.l - 6, Y(v) + 4, priceFmt(v), { "text-anchor": "end" });
       });
-      const y0 = new Date(tStart).getUTCFullYear(), y1 = new Date(tEnd).getUTCFullYear();
+      const y0 = new Date(tStart).getUTCFullYear(), y1 = new Date(tAxis).getUTCFullYear();
       const every = Math.max(1, Math.ceil((y1 - y0) / 8));
       for (let y = y0 + 1; y <= y1; y++) {
         if ((y - y0 - 1) % every) continue;
@@ -223,6 +328,12 @@ window.GARP.Channel = (function () {
       if (ma.length) el("path", { d: path(ma), class: "ma" }, g);
       el("path", { d: path(pts), class: "price" }, g);
       el("line", { x1: X(lineFrom), y1: Y(lineAt(lineFrom, 0)), x2: X(tEnd), y2: Y(lineAt(tEnd, 0)), class: "trend" }, g);
+      if (proj) {
+        el("rect", { x: X(tEnd), y: m.t, width: X(tAxis) - X(tEnd), height: ih, class: "seas-zone" }, g);
+        el("path", { d: proj.pts.map(([t, v], i) => `${i ? "L" : "M"}${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(""), class: "seas" }, g);
+        const pl = proj.pts[proj.pts.length - 1];
+        text(svg, X(pl[0]) + 4, Y(pl[1]) + 4, priceFmt(pl[1]), { class: "seaslbl" });
+      }
 
       // right-edge level labels, nudged apart so they never overlap
       const labels = [2, 1, 0, -1, -2].map((k) => ({ k, v: lineAt(tEnd, k), y: Y(lineAt(tEnd, k)) }));
@@ -239,7 +350,15 @@ window.GARP.Channel = (function () {
       const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, class: "hit", style: "cursor:crosshair" }, svg);
       hit.addEventListener("mousemove", (e) => {
         const bb = svg.getBoundingClientRect();
-        const t = tStart + ((e.clientX - bb.left) * (W / bb.width) - m.l) / iw * (tEnd - tStart);
+        const t = tStart + ((e.clientX - bb.left) * (W / bb.width) - m.l) / iw * (tAxis - tStart);
+        if (proj && t > tEnd) {
+          let j = 0;
+          for (let i = 1; i < proj.pts.length; i++) if (Math.abs(proj.pts[i][0] - t) < Math.abs(proj.pts[j][0] - t)) j = i;
+          const [tp, vp] = proj.pts[j];
+          cross.setAttribute("x1", X(tp)); cross.setAttribute("x2", X(tp)); cross.setAttribute("visibility", "visible");
+          showTip(e, `<b>${esc(dfmt(new Date(tp).toISOString().slice(0, 10)))}</b>${esc(proj.label)} seasonality: ${spct(proj.avg[j] - 1, 1)} since ${esc(dfmt(pts[pts.length - 1][0]))}<br>Applied to the close: ${priceFmt(vp)} ${esc(TC)}`);
+          return;
+        }
         let best = pts[0];
         for (const p of pts) if (Math.abs(toT(p[0]) - t) < Math.abs(toT(best[0]) - t)) best = p;
         const tt = toT(best[0]);
@@ -250,6 +369,14 @@ window.GARP.Channel = (function () {
           (onLine ? `<br>Trend ${priceFmt(lineAt(tt, 0))} · ${z >= 0 ? "+" : ""}${z.toFixed(2)}σ` : ""));
       });
       hit.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); });
+
+      if (proj) {
+        const at = (days) => spct(proj.avg[SEAS_K.indexOf(days)] - 1, 1);
+        const other = home.other && seas.key === "WORLD" ? ` No index for this market (${esc(home.other)}) in the data, so MSCI World is shown.` : "";
+        seasCap.innerHTML = `<b>${esc(proj.label)}</b>, average of ${proj.n} years (${proj.y0}–${proj.y1 + (dayOfYear(tEnd) ? 1 : 0)}), from ${esc(dfmt(pts[pts.length - 1][0]))}: ` +
+          `next 3 months <b>${at(90)}</b>, 6 months <b>${at(180)}</b>, 12 months <b>${at(365)}</b>.${other} ` +
+          `The dashed line applies the index's typical calendar path to the ${atLatest ? "last" : "period-end"} close: a market pattern, not a forecast for this stock.`;
+      }
 
       const rel = PT.history_years >= 20 ? "More than 20 years of history: the line is reliable."
         : PT.history_years >= 10 ? "10–20 years of history: usable, but less reliable than with 20+ years."
@@ -277,7 +404,7 @@ window.GARP.Channel = (function () {
         <p class="muted small">${when}: ${priceFmt(endClose)} ${esc(TC)}${PT.symbol && PT.symbol !== opts.ticker ? ` (charted listing: ${esc(PT.symbol)})` : ""}. Percentages: move from that close to each level. ${fitNote} ${rel}</p>`;
     }
     syncControls();
-    draw();
+    seasOn();
     return { redraw: draw };
   }
 
