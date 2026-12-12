@@ -2,7 +2,7 @@ window.GARP_PORTFOLIOS = window.GARP_PORTFOLIOS || {};
 window.GARP_PORTFOLIOS["dx"] = {
  "id": "dx",
  "name": "DX Watchlist",
- "generated_at": "2026-12-12 05:00 UTC",
+ "generated_at": "2026-12-12 05:08 UTC",
  "sec_used": true,
  "tickers": [
   {
@@ -453,7 +453,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (214M) differs from the listed units implied by market cap ÷ price (417M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.95).",
+    "share_note": "The statements' diluted share count (213.9M) differs from the listed units implied by market cap ÷ price (416.6M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2024-01-31",
@@ -8534,7 +8534,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (56M) differs from the listed units implied by market cap ÷ price (73M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.30).",
+    "share_note": "The statements' diluted share count (56.3M) differs from the listed units implied by market cap ÷ price (73.0M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2019-12-31",
@@ -10777,7 +10777,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (104M) differs from the listed units implied by market cap ÷ price (144M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.38).",
+    "share_note": "The statements' diluted share count (104.3M) differs from the listed units implied by market cap ÷ price (144.3M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2022-12-31",
@@ -30449,7 +30449,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (32M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 969.70).",
+    "share_note": "Some filings report the diluted share count in thousands (32,800 against 32M listed units): those years are scaled to the market-cap basis.",
     "rows": [
      {
       "end": "2016-12-31",
@@ -30457,8 +30457,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 0.35,
       "ocf": -4160000.0,
       "fcf": -7293000.0,
-      "fcf_ps": -0.0003,
-      "bvps": 0.0066,
+      "fcf_ps": -0.2652,
+      "bvps": 6.3525,
       "roe": 0.0552,
       "dps": 0
      },
@@ -30468,8 +30468,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 1.63,
       "ocf": 61811000.0,
       "fcf": 55516000.0,
-      "fcf_ps": 0.002,
-      "bvps": 0.0082,
+      "fcf_ps": 1.9463,
+      "bvps": 7.9489,
       "roe": 0.2315,
       "dps": 0
      },
@@ -30479,8 +30479,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 1.89,
       "ocf": 37124000.0,
       "fcf": 33446000.0,
-      "fcf_ps": 0.0012,
-      "bvps": 0.0101,
+      "fcf_ps": 1.1627,
+      "bvps": 9.7597,
       "roe": 0.2143,
       "dps": 0
      },
@@ -30490,8 +30490,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 1.23,
       "ocf": 40692000.0,
       "fcf": 19423000.0,
-      "fcf_ps": 0.0007,
-      "bvps": 0.0114,
+      "fcf_ps": 0.6797,
+      "bvps": 11.0078,
       "roe": 0.1182,
       "dps": 0
      },
@@ -30501,8 +30501,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 1.65,
       "ocf": 60253000.0,
       "fcf": 53810000.0,
-      "fcf_ps": 0.0019,
-      "bvps": 0.0132,
+      "fcf_ps": 1.8587,
+      "bvps": 12.8339,
       "roe": 0.1397,
       "dps": 0
      },
@@ -41733,7 +41733,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-09-15",
-       8.91999
+       8.92
       ],
       [
        "2000-09-22",
@@ -42165,7 +42165,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2002-10-11",
-       0.342898
+       0.342899
       ],
       [
        "2002-10-18",
@@ -42245,7 +42245,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2003-02-28",
-       0.342898
+       0.342899
       ],
       [
        "2003-03-07",
@@ -42261,7 +42261,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2003-03-28",
-       0.342898
+       0.342899
       ],
       [
        "2003-04-04",
@@ -42441,7 +42441,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-02-06",
-       6.01462
+       6.01463
       ],
       [
        "2004-02-13",
@@ -42549,7 +42549,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-08-13",
-       3.5402
+       3.54019
       ],
       [
        "2004-08-20",
@@ -43005,7 +43005,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-10-20",
-       6.01462
+       6.01463
       ],
       [
        "2006-10-27",
@@ -43097,7 +43097,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2007-03-30",
-       3.5402
+       3.54019
       ],
       [
        "2007-04-06",
@@ -43461,7 +43461,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-12-26",
-       0.342898
+       0.342899
       ],
       [
        "2009-01-02",
@@ -43497,7 +43497,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-02-27",
-       0.342898
+       0.342899
       ],
       [
        "2009-03-06",
@@ -43545,7 +43545,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-05-22",
-       0.518982
+       0.518981
       ],
       [
        "2009-05-29",
@@ -44233,7 +44233,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2012-09-07",
-       1.7423
+       1.74229
       ],
       [
        "2012-09-14",
@@ -44481,7 +44481,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-11-15",
-       1.7423
+       1.74229
       ],
       [
        "2013-11-22",
@@ -44941,7 +44941,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-01-29",
-       1.7423
+       1.74229
       ],
       [
        "2016-02-05",
@@ -45001,7 +45001,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-05-13",
-       1.7423
+       1.74229
       ],
       [
        "2016-05-20",
@@ -45189,7 +45189,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-04-07",
-       3.5402
+       3.54019
       ],
       [
        "2017-04-14",
@@ -45237,7 +45237,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-06-30",
-       4.47621
+       4.47622
       ],
       [
        "2017-07-07",
@@ -45301,7 +45301,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-10-20",
-       5.30102
+       5.30103
       ],
       [
        "2017-10-27",
@@ -49339,7 +49339,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-07-22",
-       3.01727
+       3.01728
       ],
       [
        "2011-07-29",
@@ -49595,7 +49595,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2012-10-12",
-       2.02254
+       2.02255
       ],
       [
        "2012-10-19",
@@ -49755,7 +49755,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-07-19",
-       1.54137
+       1.54138
       ],
       [
        "2013-07-26",
@@ -52659,7 +52659,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": true,
-    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (47M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 935.07).",
+    "share_note": "Some filings report the diluted share count in thousands (49,970 against 47M listed units): those years are scaled to the market-cap basis.",
     "rows": [
      {
       "end": "2016-12-31",
@@ -52667,8 +52667,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 0.13,
       "ocf": -17348000.0,
       "fcf": -18641000.0,
-      "fcf_ps": -0.0006,
-      "bvps": 0.0022,
+      "fcf_ps": -0.5269,
+      "bvps": 2.0739,
       "roe": 0.0645,
       "dps": 0
      },
@@ -52678,8 +52678,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 0.39,
       "ocf": 1635000.0,
       "fcf": -1503000.0,
-      "fcf_ps": -0.0,
-      "bvps": 0.0025,
+      "fcf_ps": -0.0418,
+      "bvps": 2.344,
       "roe": 0.1771,
       "dps": 0.14
      },
@@ -52689,8 +52689,8 @@ window.GARP_PORTFOLIOS["dx"] = {
       "eps": 0.51,
       "ocf": 16791000.0,
       "fcf": 14548000.0,
-      "fcf_ps": 0.0004,
-      "bvps": 0.003,
+      "fcf_ps": 0.3959,
+      "bvps": 2.7596,
       "roe": 0.2017,
       "dps": 0.14
      },
@@ -52944,7 +52944,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "ps": 12.183,
    "ps_yahoo": 13.113,
    "ps_forward": 8.102,
-   "pe_trailing": 34.8,
+   "pe_trailing": 36.0,
    "pe_forward": null,
    "pe_note": "Elevated.",
    "net_income_ttm": 290579000.0,
@@ -65879,7 +65879,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-01-19",
-       3.18963
+       3.18962
       ],
       [
        "1996-01-26",
@@ -66051,7 +66051,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-11-15",
-       3.18963
+       3.18962
       ],
       [
        "1996-11-22",
@@ -66235,11 +66235,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1997-10-03",
-       5.23514
+       5.23515
       ],
       [
        "1997-10-10",
-       5.23514
+       5.23515
       ],
       [
        "1997-10-17",
@@ -66271,11 +66271,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1997-12-05",
-       3.18963
+       3.18962
       ],
       [
        "1997-12-12",
-       3.01627
+       3.01628
       ],
       [
        "1997-12-19",
@@ -66299,11 +66299,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-01-23",
-       3.01627
+       3.01628
       ],
       [
        "1998-01-30",
-       3.01627
+       3.01628
       ],
       [
        "1998-02-06",
@@ -66339,7 +66339,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-04-03",
-       3.15496
+       3.15495
       ],
       [
        "1998-04-10",
@@ -66351,15 +66351,15 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-04-24",
-       3.18963
+       3.18962
       ],
       [
        "1998-05-01",
-       3.05095
+       3.05094
       ],
       [
        "1998-05-08",
-       3.05095
+       3.05094
       ],
       [
        "1998-05-15",
@@ -66611,7 +66611,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-07-23",
-       3.15496
+       3.15495
       ],
       [
        "1999-07-30",
@@ -66683,7 +66683,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-11-26",
-       3.18963
+       3.18962
       ],
       [
        "1999-12-03",
@@ -67103,7 +67103,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-11-30",
-       2.13844
+       2.13843
       ],
       [
        "2001-12-07",
@@ -67131,7 +67131,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2002-01-18",
-       2.13844
+       2.13843
       ],
       [
        "2002-01-25",
@@ -67667,7 +67667,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-08-13",
-       1.29527
+       1.29526
       ],
       [
        "2004-08-20",
@@ -67751,7 +67751,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2005-01-07",
-       1.4811
+       1.48109
       ],
       [
        "2005-01-14",
@@ -68043,7 +68043,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-06-02",
-       1.58926
+       1.58927
       ],
       [
        "2006-06-09",
@@ -68063,7 +68063,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-07-07",
-       1.58926
+       1.58927
       ],
       [
        "2006-07-14",
@@ -68447,7 +68447,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-05-09",
-       1.4811
+       1.48109
       ],
       [
        "2008-05-16",
@@ -69043,11 +69043,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-03-18",
-       2.35478
+       2.35477
       ],
       [
        "2011-03-25",
-       2.43244
+       2.43243
       ],
       [
        "2011-04-01",
@@ -69511,19 +69511,19 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-06-14",
-       3.05462
+       3.05461
       ],
       [
        "2013-06-21",
-       3.05462
+       3.05461
       ],
       [
        "2013-06-28",
-       3.05462
+       3.05461
       ],
       [
        "2013-07-05",
-       3.05462
+       3.05461
       ],
       [
        "2013-07-12",
@@ -69875,7 +69875,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-03-13",
-       10.2533
+       10.2532
       ],
       [
        "2015-03-20",
@@ -69907,7 +69907,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-05-08",
-       9.13952
+       9.13953
       ],
       [
        "2015-05-15",
@@ -69919,7 +69919,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-05-29",
-       9.40155
+       9.40156
       ],
       [
        "2015-06-05",
@@ -70407,7 +70407,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-09-29",
-       24.9405
+       24.9406
       ],
       [
        "2017-10-06",
@@ -70791,7 +70791,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2019-08-02",
-       24.3479
+       24.3478
       ],
       [
        "2019-08-09",
@@ -70959,7 +70959,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2020-05-22",
-       32.2893
+       32.2892
       ],
       [
        "2020-05-29",
@@ -71083,7 +71083,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2020-12-25",
-       49.7892
+       49.7891
       ],
       [
        "2021-01-01",
@@ -71303,7 +71303,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2022-01-14",
-       83.5235
+       83.5234
       ],
       [
        "2022-01-21",
@@ -72613,7 +72613,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-01-23",
-       4.05254
+       4.05253
       ],
       [
        "1998-01-30",
@@ -72697,7 +72697,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-06-19",
-       3.46779
+       3.46778
       ],
       [
        "1998-06-26",
@@ -72769,7 +72769,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-10-23",
-       2.51853
+       2.51852
       ],
       [
        "1998-10-30",
@@ -72877,7 +72877,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-04-30",
-       1.86131
+       1.86132
       ],
       [
        "1999-05-07",
@@ -73113,7 +73113,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-06-16",
-       4.32602
+       4.32601
       ],
       [
        "2000-06-23",
@@ -74937,7 +74937,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-03-13",
-       0.918653
+       0.918654
       ],
       [
        "2009-03-20",
@@ -74957,7 +74957,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-04-17",
-       0.812702
+       0.812703
       ],
       [
        "2009-04-24",
@@ -75457,7 +75457,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-09-09",
-       2.20381
+       2.2038
       ],
       [
        "2011-09-16",
@@ -75845,7 +75845,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-07-19",
-       2.55072
+       2.55071
       ],
       [
        "2013-07-26",
@@ -75969,7 +75969,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2014-02-21",
-       3.49828
+       3.49827
       ],
       [
        "2014-02-28",
@@ -76469,7 +76469,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-07-15",
-       7.94306
+       7.94305
       ],
       [
        "2016-07-22",
@@ -76529,7 +76529,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-10-28",
-       9.55474
+       9.55473
       ],
       [
        "2016-11-04",
@@ -77637,7 +77637,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2022-02-18",
-       73.9492
+       73.9491
       ],
       [
        "2022-02-25",
@@ -94409,7 +94409,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (40M) differs from the listed units implied by market cap ÷ price (62M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.54).",
+    "share_note": "The statements' diluted share count (40.2M) differs from the listed units implied by market cap ÷ price (62.1M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2023-12-31",
@@ -98318,7 +98318,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (200M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1147.46).",
+    "share_note": "Some filings report the diluted share count in thousands (174,264 against 200M listed units): those years are scaled to the market-cap basis.",
     "rows": [
      {
       "end": "2021-12-31",
@@ -104167,7 +104167,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (44M) differs from the listed units implied by market cap ÷ price (101M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 2.28).",
+    "share_note": "The statements' diluted share count (44.5M) differs from the listed units implied by market cap ÷ price (101.4M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2022-12-31",
@@ -120930,7 +120930,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (132M) differs from the listed units implied by market cap ÷ price (606M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 4.61).",
+    "share_note": "The statements' diluted share count (131.6M) differs from the listed units implied by market cap ÷ price (606.3M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2020-09-26",
@@ -123607,7 +123607,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "div_currency": "USD",
     "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (120M) differs from the listed units implied by market cap ÷ price (250M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 2.09).",
+    "share_note": "The statements' diluted share count (119.5M) differs from the listed units implied by market cap ÷ price (250.2M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
     "rows": [
      {
       "end": "2021-12-31",

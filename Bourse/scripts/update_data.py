@@ -783,13 +783,27 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
     q_sh = (y.get("q_shares") or [[None, None]])[-1][1] or latest_sh
     if implied and q_sh and abs(implied / q_sh - 1) > 0.25:
         k = implied / q_sh
-        share_note = (f"The statements' diluted share count ({q_sh/1e6:,.0f}M) differs from the listed units implied by "
-                      f"market cap ÷ price ({implied/1e6:,.0f}M), e.g. several share classes: FCF/share uses the "
-                      f"market-cap basis (share counts × {k:.2f}).")
+        if 500 <= k <= 2000:
+            share_note = (f"Some filings report the diluted share count in thousands ({q_sh:,.0f} against "
+                          f"{implied/1e6:,.0f}M listed units): those years are scaled to the market-cap basis.")
+        else:
+            share_note = (f"The statements' diluted share count ({q_sh/1e6:,.1f}M) differs from the listed units implied by "
+                          f"market cap ÷ price ({implied/1e6:,.1f}M), e.g. several share classes or an ADR basis: per-share "
+                          f"figures use the market-cap basis.")
+    # Filings don't all use one basis (NVMI: recent SEC counts in thousands, older ones in units), so
+    # each year takes the rescaling (kk) or none, whichever lands nearer the listed units.
+    def scaled(sh, kk):
+        if not sh:
+            return None
+        if not implied or kk == 1.0:
+            return sh * kk
+        return min((sh * kk, sh), key=lambda v: abs(math.log(v / implied)))
+
     # Free cash flow per share: FCF / diluted average shares of the same fiscal year, in the reporting
     # currency, per listed unit (per ADR for ADRs, like Yahoo's EPS).
     for r in ordered:
-        r["fcf_ps"] = r["fcf"] / (r["shares"] * k) if r.get("fcf") is not None and r.get("shares") else None
+        sh = scaled(r.get("shares"), k)
+        r["fcf_ps"] = r["fcf"] / sh if r.get("fcf") is not None and sh else None
     # Equity per share: shareholders' equity at the fiscal year end ÷ shares outstanding at that date
     # (diluted average shares as a fallback), rescaled to listed units like FCF/share (per ADR for ADRs).
     end_sh = (y.get("q_shares_end") or [[None, None]])[-1][1] or next(
@@ -799,9 +813,8 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
     def per_share(equity, shares_end, shares_avg):
         if equity is None:
             return None
-        if shares_end:
-            return equity / (shares_end * k_end)
-        return equity / (shares_avg * k) if shares_avg else None
+        sh = scaled(shares_end, k_end) or scaled(shares_avg, k)
+        return equity / sh if sh else None
 
     # Return on equity: net income to common shareholders ÷ average equity over the year (opening and
     # closing balance; the closing one alone for the first year). Undefined when equity is negative.
