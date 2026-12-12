@@ -166,7 +166,10 @@ window.GARP.Channel = (function () {
       wins.push({ y: s.first_year + i, w: K.map((k) => { const d = d0 + k; return d <= 364 ? at(P, d) / base : (end / base) * (at(Q, d - 365) / 100); }) });
     }
     if (!wins.length) return null;
-    return { f: K.map((k, j) => [k, wins.reduce((t, x) => t + x.w[j], 0) / wins.length]), n: wins.length, y0: wins[0].y, y1: wins[wins.length - 1].y + 1 };
+    // Usual range: the middle half of past years (25th to 75th percentile) at each point.
+    const q = (arr, p) => { const v = arr.slice().sort((a, b) => a - b), i = (v.length - 1) * p, lo = Math.floor(i); return v[lo] + (v[Math.min(lo + 1, v.length - 1)] - v[lo]) * (i - lo); };
+    const band = K.map((_, j) => { const col = wins.map((x) => x.w[j]); return [q(col, 0.25), q(col, 0.75)]; });
+    return { f: K.map((k, j) => [k, wins.reduce((t, x) => t + x.w[j], 0) / wins.length]), band, n: wins.length, y0: wins[0].y, y1: wins[wins.length - 1].y + 1 };
   }
 
   // ---------- rendering ----------
@@ -315,6 +318,7 @@ window.GARP.Channel = (function () {
       // Extension: 12 months past the period end along the index's all-years average seasonal path.
       const [tl, vl] = out[out.length - 1], sa = seasonAhead(s, tl);
       const ext = sa ? { pts: sa.f.map(([k, r]) => [tl + k * 864e5, vl * r]), n: sa.n, y0: sa.y0, y1: sa.y1,
+                         band: sa.band.map(([lo, hi], j) => [tl + sa.f[j][0] * 864e5, vl * lo, vl * hi]),
                          at: (k) => (sa.f.find(([x]) => x >= k) || sa.f[sa.f.length - 1])[1] - 1 } : null;
       return { pts: out, ext, from: pts[first][0], label: s.label || seas.key,
         chg: out[out.length - 1][1] / p0 - 1, stock: pts[pts.length - 1][1] / p0 - 1 };
@@ -350,7 +354,7 @@ window.GARP.Channel = (function () {
       const W = 760, H = 380, m = { l: 52, r: 64, t: 14, b: 34 };
       const iw = W - m.l - m.r, ih = H - m.t - m.b;
       const vals = pts.map((p) => p[1]).concat([-2, 2].flatMap((k) => [lineAt(lineFrom, k), lineAt(tEnd, k)]), idxL ? idxL.pts.map((p) => p[1]) : [],
-        ext ? ext.pts.map((p) => p[1]) : []);
+        ext ? ext.band.flatMap((b) => [b[1], b[2]]) : []);
       const vMin = Math.min(...vals) * 0.85, vMax = Math.max(...vals) * 1.15;
       const X = (t) => m.l + ((t - tStart) / (tAxis - tStart)) * iw;
       const Y = (v) => m.t + ih - ((Math.log(v) - Math.log(vMin)) / (Math.log(vMax) - Math.log(vMin))) * ih;
@@ -382,6 +386,8 @@ window.GARP.Channel = (function () {
       const tpath = (arr) => arr.map(([t, v], i) => `${i ? "L" : "M"}${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join("");
       if (idxL) el("path", { d: tpath(idxL.pts), class: "idx" }, g);
       if (ext) {
+        const bp = ext.band.map(([t, lo]) => [t, lo]).concat(ext.band.slice().reverse().map(([t, , hi]) => [t, hi]));
+        el("path", { d: tpath(bp) + "Z", class: "idx-band" }, g);
         el("path", { d: tpath(ext.pts), class: "idx-ext" }, g);
         const pl = ext.pts[ext.pts.length - 1];
         text(svg, X(pl[0]) + 4, Y(pl[1]) + 4, spct(ext.at(365), 0), { class: "idx-extlbl" });
@@ -409,7 +415,8 @@ window.GARP.Channel = (function () {
           const [tp, vp] = ext.pts[j];
           cross.setAttribute("x1", X(tp)); cross.setAttribute("x2", X(tp)); cross.setAttribute("visibility", "visible");
           showTip(e, `<b>${esc(dfmt(new Date(tp).toISOString().slice(0, 10)))}</b>${esc(idxL.label)} seasonal extension: ${priceFmt(vp)}` +
-            `<br>${spct(vp / ext.pts[0][1] - 1, 1)} since ${esc(dfmt(pts[pts.length - 1][0]))} (average of ${ext.n} years)`);
+            `<br>${spct(vp / ext.pts[0][1] - 1, 1)} since ${esc(dfmt(pts[pts.length - 1][0]))} (average of ${ext.n} years)` +
+            `<br>Usual range (middle half of years): ${spct(ext.band[j][1] / ext.pts[0][1] - 1, 1)} to ${spct(ext.band[j][2] / ext.pts[0][1] - 1, 1)}`);
           return;
         }
         let best = pts[0];
@@ -433,7 +440,9 @@ window.GARP.Channel = (function () {
         seasCap.innerHTML = picked + other + (idxL
           ? `From ${esc(dfmt(idxL.from))}, at the stock's price that day: index <b>${spct(idxL.chg, 1)}</b>, stock <b>${spct(idxL.stock, 1)}</b> over the same weeks (prices without dividends).` +
             (ext ? ` Dotted: the index's average seasonal path over the next 12 months, from all ${ext.n} years of its history (${ext.y0}–${ext.y1}), whatever period is shown: ` +
-              `3 months <b>${spct(ext.at(91), 1)}</b>, 6 months <b>${spct(ext.at(182), 1)}</b>, 12 months <b>${spct(ext.at(365), 1)}</b>. A typical pattern, not a forecast.` : "")
+              `3 months <b>${spct(ext.at(91), 1)}</b>, 6 months <b>${spct(ext.at(182), 1)}</b>, 12 months <b>${spct(ext.at(365), 1)}</b>. ` +
+              `The shaded band is the usual range around it, the middle half of those years (25th to 75th percentile): ` +
+              `${spct(ext.band[ext.band.length - 1][1] / ext.pts[0][1] - 1, 0)} to ${spct(ext.band[ext.band.length - 1][2] / ext.pts[0][1] - 1, 0)} after 12 months. A typical pattern, not a forecast.` : "")
           : `No ${name} history for this period.`);
       }
 

@@ -286,6 +286,7 @@ table.fund td:first-child { color: var(--ink-2); }
 .sw.idx-ext { border-top: 2px dotted #15803d; }
 .chart .idx-ext { fill: none; stroke: #15803d; stroke-width: 2; stroke-dasharray: 1.5 3; stroke-linecap: round; }
 .chart .idx-extlbl { fill: #15803d; font-weight: 600; }
+.chart .idx-band { fill: #15803d; opacity: 0.16; stroke: none; }
 .chart .idx { fill: none; stroke: #16a34a; stroke-width: 1.3; stroke-linejoin: round; opacity: 0.85; }
 .legend-line .seas-leg:not([hidden]) { display: inline-flex; align-items: center; gap: 12px; }
 .seas-row { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
