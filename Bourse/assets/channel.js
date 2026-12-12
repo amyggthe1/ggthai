@@ -328,21 +328,23 @@ window.GARP.Channel = (function () {
     const eps = (x) => (isNum(x) ? `<span class="${x < 0 ? "negtext" : ""}">${x.toFixed(Math.abs(x) < 1 ? 2 : 2)}</span>` : '<span class="muted">n/a</span>');
     const dps = (x) => (isNum(x) && x > 0 ? x.toFixed(2) : '<span class="muted">–</span>');
     const cf = (x) => (isNum(x) ? `<span class="${x < 0 ? "negtext" : ""}">${money(x).replace(/^-?\$/, (m) => (m.startsWith("-") ? "-" : ""))}</span>` : '<span class="muted">n/a</span>');
+    const pct = (x) => (isNum(x) ? `<span class="${x < 0 ? "negtext" : ""}">${(x * 100).toFixed(Math.abs(x) < 0.1 ? 1 : 0)}%</span>` : '<span class="muted">n/a</span>');
     const rows = f.rows.slice().reverse();
     const t = f.ttm || {};
-    const hasTtm = [t.eps, t.ocf, t.fcf, t.fcf_ps].some(isNum) || (isNum(t.dps) && t.dps > 0);
+    const hasTtm = [t.eps, t.bvps, t.roe, t.ocf, t.fcf, t.fcf_ps].some(isNum) || (isNum(t.dps) && t.dps > 0);
+    const cells = (r) => `<td class="num">${eps(r.eps)}</td><td class="num">${eps(r.bvps)}</td><td class="num">${pct(r.roe)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td>`;
     const err = f.errors || {};
     const ccyNote = f.div_currency && f.div_currency !== f.currency
-      ? `EPS, FCF/share and cash flow in ${esc(f.currency)}, dividends in ${esc(f.div_currency)} (as paid on this listing). Per-share figures are per listed unit (per ADR for ADRs).`
+      ? `EPS, equity/share, FCF/share and cash flow in ${esc(f.currency)}, dividends in ${esc(f.div_currency)} (as paid on this listing). Per-share figures are per listed unit (per ADR for ADRs).`
       : `In ${esc(f.currency || "USD")}.`;
     return `<h3 class="side-h">Per share & cash flow</h3>
       <div class="table-wrap"><table class="grid fund"><thead><tr>
-        <th>FY</th><th class="num">EPS</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th>
+        <th>FY</th><th class="num">EPS</th><th class="num" title="Shareholders' equity (book value) per share at the period end">Equity/sh</th><th class="num" title="Return on equity = net income ÷ average shareholders' equity">ROE</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th>
       </tr></thead><tbody>
-        ${hasTtm ? `<tr class="total"><td>TTM</td><td class="num">${eps(t.eps)}</td><td class="num">${dps(t.dps)}</td><td class="num">${cf(t.ocf)}</td><td class="num">${cf(t.fcf)}</td><td class="num">${eps(t.fcf_ps)}</td></tr>` : ""}
-        ${rows.map((r) => `<tr><td title="Fiscal year ended ${esc(r.end)}">${esc(r.fy.replace("FY20", "FY"))}</td><td class="num">${eps(r.eps)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td></tr>`).join("")}
+        ${hasTtm ? `<tr class="total"><td title="Trailing twelve months${t.bvps_end ? "; equity/share at " + esc(t.bvps_end) : ""}">TTM</td>${cells(t)}</tr>` : ""}
+        ${rows.map((r) => `<tr><td title="Fiscal year ended ${esc(r.end)}">${esc(r.fy.replace("FY20", "FY"))}</td>${cells(r)}</tr>`).join("")}
       </tbody></table></div>
-      <p class="muted small">Diluted EPS · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares. ${ccyNote}
+      <p class="muted small">Diluted EPS · Equity/sh = shareholders' equity per share at the period end (latest quarter on the TTM line) · ROE = net income to common shareholders ÷ average equity over the year (n/a when equity is negative) · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares. ${ccyNote}
         ${f.pays_dividends === false ? "No dividends paid. " : ""}${f.share_note ? esc(f.share_note) + " " : ""}Source: ${esc(f.source || "n/a")}.${Object.keys(err).length ? " " + Object.values(err).map(esc).join(" ") : ""}</p>`;
   }
 

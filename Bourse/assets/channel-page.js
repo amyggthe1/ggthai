@@ -92,7 +92,7 @@
   // ---------- EPS, dividends and cash flow from Twelve Data (cached a week in this browser) ----------
   const fyLabel = (end) => { const d = new Date(end + "T00:00:00Z"); return "FY" + (d.getUTCMonth() === 0 && d.getUTCDate() <= 10 ? d.getUTCFullYear() - 1 : d.getUTCFullYear()); };
   async function fetchFundamentals(tk, exch) {
-    const cacheKey = "garp-tdf2-" + tk + "-" + (exch || "");   // v2: includes FCF per share
+    const cacheKey = "garp-tdf3-" + tk + "-" + (exch || "");   // v3: includes equity per share and ROE
     try {
       const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
       if (c && Date.now() - c.at < 7 * 864e5) return c.data;
@@ -105,7 +105,8 @@
         return j.status === "error" ? { error: j.message || "error" } : j;
       } catch (e) { return { error: "could not reach Twelve Data" }; }
     };
-    const [inc, cf, dv] = await Promise.all([get("income_statement?period=annual"), get("cash_flow?period=annual"), get("dividends?range=full")]);
+    const [inc, cf, dv, bs] = await Promise.all([get("income_statement?period=annual"), get("cash_flow?period=annual"),
+      get("dividends?range=full"), get("balance_sheet?period=annual")]);
     const rows = {}, errors = {};
     const slot = (end) => (rows[end] = rows[end] || { end, fy: fyLabel(end) });
     const planMsg = (what, e) => `${what}: not available (${/plan|upgrade|grow|pro/i.test(e) ? "needs a paid Twelve Data plan" : e}).`;
@@ -114,6 +115,17 @@
       const r = slot(x.fiscal_date);
       r.eps = x.eps_diluted ?? x.eps_basic ?? null;
       r.shares = x.diluted_shares_outstanding ?? x.basic_shares_outstanding ?? null;
+      r.ni = x.net_income ?? null;
+    });
+    // Balance sheet: shareholders' equity at each fiscal year end (matched to the income statement's
+    // year when the dates differ by a few days).
+    const near = (a, b) => Math.abs(Date.parse(a) - Date.parse(b)) <= 21 * 864e5;
+    if (bs.error) errors.bs = planMsg("Equity", bs.error);
+    else (bs.balance_sheet || []).forEach((x) => {
+      const eq = x.shareholders_equity ? x.shareholders_equity.total_shareholders_equity : null;
+      if (eq == null) return;
+      const k = Object.keys(rows).find((e) => near(e, x.fiscal_date));
+      slot(k || x.fiscal_date).equity = eq;
     });
     if (cf.error) errors.cf = planMsg("Cash flow", cf.error);
     else (cf.cash_flow || []).forEach((x) => {
@@ -125,7 +137,16 @@
     if (dv.error) errors.dps = planMsg("Dividends", dv.error);
     const ordered = Object.values(rows).sort((a, b) => (a.end < b.end ? -1 : 1));
     // Free cash flow per share: FCF ÷ diluted shares of the same fiscal year.
-    ordered.forEach((r) => { r.fcf_ps = r.fcf != null && r.shares ? r.fcf / r.shares : null; delete r.shares; });
+    // Equity per share (÷ diluted shares of the year) and ROE (net income ÷ average equity, closing
+    // equity alone for the first year; n/a when equity is negative), as in update_data.py.
+    ordered.forEach((r, i) => {
+      r.fcf_ps = r.fcf != null && r.shares ? r.fcf / r.shares : null;
+      r.bvps = r.equity != null && r.shares ? r.equity / r.shares : null;
+      const open = i ? ordered[i - 1].equity : null;
+      const base = open != null && open > 0 && r.equity != null ? (open + r.equity) / 2 : r.equity;
+      r.roe = r.ni != null && r.equity > 0 && base > 0 ? r.ni / base : null;
+    });
+    ordered.forEach((r) => { delete r.shares; delete r.equity; delete r.ni; });
     ordered.forEach((r, i) => {
       const start = i ? ordered[i - 1].end : new Date(Date.parse(r.end) - 365 * 864e5).toISOString().slice(0, 10);
       r.dps = dv.error ? null : divs.filter(([d]) => d > start && d <= r.end).reduce((s, [, a]) => s + a, 0);

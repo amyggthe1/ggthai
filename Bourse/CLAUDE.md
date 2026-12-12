@@ -66,7 +66,7 @@ End with a brief, non-advisory read, source links, and a short "not financial ad
 - Call it the **regression channel graph** (Hiboo calls it "Droite Hiboo"; elsewhere: standard deviation channel, log regression bands).
 - What it is: price on a log scale (split-adjusted, without dividends by default; an "Include dividends" option switches to total return), a least-squares line through log(price) against time, bands at ±1σ and ±2σ of the residuals, and the 200-day moving average.
 - What it reports: the trend's growth per year, the size of 1σ, and today's distance from the line in σ (one line under the graph).
-- Its right-hand panel shows diluted EPS, dividends per share, operating cash flow, free cash flow and free cash flow per share by fiscal year (up to 10 years, plus TTM).
+- Its right-hand panel shows diluted EPS, equity per share, return on equity, dividends per share, operating cash flow, free cash flow and free cash flow per share by fiscal year (up to 10 years, plus TTM).
 - Below it, "About the company" describes the business (Yahoo Finance business summary; Twelve Data profile for tickers outside the portfolios).
 - It is on each stock page of the dashboard, computed by `scripts/update_data.py`.
 - The regression channel tool (`channel.html`) charts any ticker. Sources, in order: watchlist data; then Yahoo Finance via `data/lookup/<SYMBOL>.json` (written by `scripts/lookup.py` in the Lookup workflow, requested from the page through `config/lookups.json`); then Twelve Data with the viewer's own key when Yahoo isn't available.

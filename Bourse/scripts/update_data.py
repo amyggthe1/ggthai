@@ -208,6 +208,32 @@ OCF_CONCEPTS = ["NetCashProvidedByUsedInOperatingActivities", "NetCashProvidedBy
 CAPEX_CONCEPTS = ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"]
 SHARES_CONCEPTS = ["WeightedAverageNumberOfDilutedSharesOutstanding",
                    "WeightedAverageNumberOfShareOutstandingBasicAndDiluted", "WeightedAverageNumberOfSharesOutstandingBasic"]
+NI_CONCEPTS = ["NetIncomeLoss", "NetIncomeLossAvailableToCommonStockholdersBasic", "ProfitLoss"]
+EQUITY_CONCEPTS = ["StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"]
+
+
+def parse_instant_concept(facts: dict, names, unit_pref):
+    """Fiscal-year-end balances (instant values from annual reports) of the first concept that has
+    data: [(end, val, filed)], one per year (latest filing wins; ends within 3 weeks are the same year)."""
+    gaap = facts.get("us-gaap", {})
+    for name in names:
+        units = gaap.get(name, {}).get("units", {})
+        unit = unit_pref if unit_pref in units else next((u for u in units if u.startswith(unit_pref)), None)
+        if not unit:
+            continue
+        per = {}
+        for e in units[unit]:
+            if "start" in e or e.get("fp") != "FY" or not str(e.get("form", "")).startswith(("10-K", "20-F", "40-F")):
+                continue
+            dup = next((k for k in per if abs((_d(k) - _d(e["end"])).days) <= 21), None)
+            if dup is not None:
+                if e.get("filed", "") <= per[dup][1]:
+                    continue
+                del per[dup]
+            per[e["end"]] = (float(e["val"]), e.get("filed", ""))
+        if per:
+            return sorted((k, v, f) for k, (v, f) in per.items())
+    return []
 
 
 def parse_annual_concept(facts: dict, names, unit_pref):
@@ -240,6 +266,8 @@ def parse_fundamental_facts(facts: dict):
         "ocf": parse_annual_concept(facts, OCF_CONCEPTS, "USD"),
         "capex": parse_annual_concept(facts, CAPEX_CONCEPTS, "USD"),
         "shares": parse_annual_concept(facts, SHARES_CONCEPTS, "shares"),
+        "ni": parse_annual_concept(facts, NI_CONCEPTS, "USD"),
+        "equity": parse_instant_concept(facts, EQUITY_CONCEPTS, "USD"),
     }
 
 
@@ -334,12 +362,18 @@ def consecutive(qs) -> bool:
 # --------------------------------------------------------------------------- #
 # Yahoo
 # --------------------------------------------------------------------------- #
-def _row(df, name):
-    if df is None or getattr(df, "empty", True) or name not in df.index:
+def _row(df, *names):
+    """The first of the named rows that has values: [(end, value)], oldest first. Yahoo renames rows
+    now and then (e.g. "Total Revenue" became "Operating Revenue" in Dec 2026), hence the fallbacks."""
+    if df is None or getattr(df, "empty", True):
         return []
-    s = df.loc[name]
-    out = [(c.date().isoformat(), num(v)) for c, v in s.items()]
-    return sorted((e, v) for e, v in out if v is not None)
+    for name in names:
+        if name in df.index:
+            out = sorted((c.date().isoformat(), num(v)) for c, v in df.loc[name].items())
+            out = [(e, v) for e, v in out if v is not None]
+            if out:
+                return out
+    return []
 
 
 def merge_saved_revenue(y: dict, saved: dict | None, today: str) -> dict | None:
@@ -409,6 +443,11 @@ def fetch_yahoo(ticker: str, chart_symbol: str | None = None) -> dict:
     ais = t.income_stmt
     acf, qcf = t.cashflow, t.quarterly_cashflow
     try:
+        abs_, qbs = t.balance_sheet, t.quarterly_balance_sheet
+    except Exception as exc:
+        print(f"   [warn] balance sheet failed for {ticker}: {exc}")
+        abs_ = qbs = None
+    try:
         divs = [(d.date().isoformat(), float(v)) for d, v in t.dividends.items() if v > 0]
     except Exception:
         divs = []
@@ -451,8 +490,18 @@ def fetch_yahoo(ticker: str, chart_symbol: str | None = None) -> dict:
         "pe_trailing": num(info.get("trailingPE")),
         "pe_forward": num(info.get("forwardPE")),
         "ttm_revenue": num(info.get("totalRevenue")),
-        "q_revenue": _row(qis, "Total Revenue"),
-        "a_revenue": _row(ais, "Total Revenue"),
+        "q_revenue": _row(qis, "Total Revenue", "Operating Revenue"),
+        "a_revenue": _row(ais, "Total Revenue", "Operating Revenue"),
+        # Equity per share and return on equity: shareholders' equity at each period end, period-end
+        # share count, and net income attributable to common shareholders.
+        "a_equity": _row(abs_, "Stockholders Equity", "Common Stock Equity"),
+        "q_equity": _row(qbs, "Stockholders Equity", "Common Stock Equity"),
+        "a_shares_end": _row(abs_, "Ordinary Shares Number", "Share Issued"),
+        "q_shares_end": _row(qbs, "Ordinary Shares Number", "Share Issued"),
+        "a_ni_common": _row(ais, "Net Income Common Stockholders", "Net Income"),
+        "q_ni_common": _row(qis, "Net Income Common Stockholders", "Net Income"),
+        "book_value_ps": num(info.get("bookValue")),
+        "roe": num(info.get("returnOnEquity")),
         "a_op_income": _row(ais, "Operating Income"),
         "a_net_income": _row(ais, "Net Income"),
         "a_eps": _row(ais, "Diluted EPS"),
@@ -666,7 +715,8 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
         both = [(sv, yv) for se, sv, _f in sec_series for ye, yv in (y_series or []) if near(se, ye)]
         return all(abs(sv - yv) <= max(tol_abs, 0.05 * abs(yv)) for sv, yv in both)
 
-    for key, ykey, tol in (("eps", "a_eps", 0.02), ("ocf", "a_ocf", 1e5), ("capex", "a_ocf", None), ("shares", "a_shares", 1.0)):
+    for key, ykey, tol in (("eps", "a_eps", 0.02), ("ocf", "a_ocf", 1e5), ("capex", "a_ocf", None), ("shares", "a_shares", 1.0),
+                           ("ni", "a_ni_common", 1e5), ("equity", "a_equity", 1e5)):
         if tol is not None and not agrees(sec.get(key, []), y.get(ykey), tol):
             sec[key] = []                     # different basis from Yahoo: don't mix
         sec[key] = [x for x in sec.get(key, []) if any(near(x[0], e) for e in rev_ends)]
@@ -691,9 +741,15 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
 
     src = set()
     # Yahoo first: it is the source for every year it covers.
-    for key, series in (("eps", y.get("a_eps")), ("ocf", y.get("a_ocf")), ("fcf", y.get("a_fcf")), ("shares", y.get("a_shares"))):
+    for key, series in (("eps", y.get("a_eps")), ("ocf", y.get("a_ocf")), ("fcf", y.get("a_fcf")), ("shares", y.get("a_shares")),
+                        ("ni", y.get("a_ni_common")), ("equity", y.get("a_equity")), ("shares_end", y.get("a_shares_end"))):
         for end, v in series or []:
             slot(end)[key] = v; src.add("Yahoo")
+    for key in ("ni", "equity"):
+        for end, v, _f in sec.get(key, []):
+            r = slot(end)
+            if r.get(key) is None:
+                r[key] = v; src.add("SEC")
     # SEC fills older years only.
     for end, v, filed in sec.get("eps", []):
         r = slot(end)
@@ -730,6 +786,31 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
     # currency, per listed unit (per ADR for ADRs, like Yahoo's EPS).
     for r in ordered:
         r["fcf_ps"] = r["fcf"] / (r["shares"] * k) if r.get("fcf") is not None and r.get("shares") else None
+    # Equity per share: shareholders' equity at the fiscal year end ÷ shares outstanding at that date
+    # (diluted average shares as a fallback), rescaled to listed units like FCF/share (per ADR for ADRs).
+    end_sh = (y.get("q_shares_end") or [[None, None]])[-1][1] or next(
+        (r["shares_end"] for r in reversed(ordered) if r.get("shares_end")), None)
+    k_end = implied / end_sh if implied and end_sh and abs(implied / end_sh - 1) > 0.25 else 1.0
+
+    def per_share(equity, shares_end, shares_avg):
+        if equity is None:
+            return None
+        if shares_end:
+            return equity / (shares_end * k_end)
+        return equity / (shares_avg * k) if shares_avg else None
+
+    # Return on equity: net income to common shareholders ÷ average equity over the year (opening and
+    # closing balance; the closing one alone for the first year). Undefined when equity is negative.
+    def roe(ni, eq_open, eq_close):
+        if ni is None or eq_close is None:
+            return None
+        base = (eq_open + eq_close) / 2 if eq_open is not None and eq_open > 0 else eq_close
+        return ni / base if base > 0 and eq_close > 0 else None
+
+    for i, r in enumerate(ordered):
+        r["bvps"] = per_share(r.get("equity"), r.get("shares_end"), r.get("shares"))
+        prev = ordered[i - 1] if i and 300 <= (_d(r["end"]) - _d(ordered[i - 1]["end"])).days <= 430 else {}
+        r["roe"] = roe(r.get("ni"), prev.get("equity"), r.get("equity"))
     # Dividends per share: payments (by ex-date) falling inside each fiscal year.
     divs = y.get("dividends") or []
     for i, r in enumerate(ordered):
@@ -749,11 +830,23 @@ def fundamentals(y: dict, sec: dict | None, revenue_years=None, years: int = 10)
     q_last = (y.get("q_shares") or [[None, None]])[-1][1]
     sh = q_last * k if q_last else (implied or (y.get("shares_out") if y.get("currency") == y.get("financial_currency") else None))
     ttm["fcf_ps"] = ttm["fcf"] / sh if ttm.get("fcf") is not None and sh else None
+    # Latest quarter's equity per share, and TTM net income ÷ average equity (latest quarter and a year
+    # before). Yahoo's own figures only as a fallback: its book value per share is wrong for ADRs.
+    q_eq = y.get("q_equity") or []
+    ttm["bvps"] = per_share(q_eq[-1][1], (y.get("q_shares_end") or [[None, None]])[-1][1], None) if q_eq else None
+    if ttm["bvps"] is None and y.get("currency") == y.get("financial_currency"):
+        ttm["bvps"] = y.get("book_value_ps")
+    eq_year_ago = next((v for e, v in q_eq if q_eq and 330 <= (_d(q_eq[-1][0]) - _d(e)).days <= 400), None)
+    ttm["roe"] = roe(last4(y.get("q_ni_common")), eq_year_ago, q_eq[-1][1]) if q_eq else None
+    if ttm["roe"] is None:
+        ttm["roe"] = y.get("roe")
+    ttm["bvps_end"] = q_eq[-1][0] if q_eq else None
     for r in ordered:
-        for k in ("eps", "dps", "fcf_ps"):
+        for k in ("eps", "dps", "fcf_ps", "bvps", "roe"):
             r[k] = rnd(r.get(k), 4)
-        r.pop("shares", None)
-    for k in ("eps", "dps", "fcf_ps"):
+        for k in ("shares", "shares_end", "equity", "ni"):
+            r.pop(k, None)
+    for k in ("eps", "dps", "fcf_ps", "bvps", "roe"):
         ttm[k] = rnd(ttm[k], 4)
     return {
         "currency": y["financial_currency"],

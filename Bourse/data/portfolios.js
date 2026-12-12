@@ -1,23 +1,23 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-11 11:42 UTC",
+ "generated_at": "2026-12-12 01:35 UTC",
  "portfolios": [
   {
    "id": "dx",
    "name": "DX Watchlist",
    "count": 20,
    "tiers": {
-    "4": 3,
-    "3": 0,
-    "2": 3,
+    "4": 15,
+    "3": 1,
+    "2": 4,
     "1": 0
    },
-   "not_scorable": 14,
+   "not_scorable": 0,
    "top": [
+    "BZAI",
+    "INOD",
+    "CRDO",
     "KRKNF",
-    "TEM",
-    "BESIY",
-    "NVMI",
-    "CAMT"
+    "RDW"
    ]
   },
   {
@@ -25,13 +25,19 @@ window.GARP_INDEX = {
    "name": "DI Watchlist",
    "count": 19,
    "tiers": {
-    "4": 0,
-    "3": 0,
-    "2": 0,
-    "1": 0
+    "4": 9,
+    "3": 2,
+    "2": 4,
+    "1": 2
    },
-   "not_scorable": 19,
-   "top": []
+   "not_scorable": 2,
+   "top": [
+    "MU",
+    "TER",
+    "LITE",
+    "VRT",
+    "ALAB"
+   ]
   }
  ]
 };

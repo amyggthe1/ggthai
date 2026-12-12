@@ -1,8 +1,8 @@
 {
  "id": "dx",
  "name": "DX Watchlist",
- "generated_at": "2026-12-11 11:42 UTC",
- "sec_used": false,
+ "generated_at": "2026-12-12 01:35 UTC",
+ "sec_used": true,
  "tickers": [
   {
    "ticker": "NTSK",
@@ -14,42 +14,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 34.44,
-   "price_date": "2026-12-10",
-   "market_cap": 14346969088.0,
-   "ttm_revenue": 851811008.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 33.51,
+   "price_date": "2026-12-11",
+   "market_cap": 13959550976.0,
+   "ttm_revenue": 851811000.0,
+   "ttm_revenue_prior": 661153000.0,
+   "ttm_end": "2026-10-31",
    "ttm_revenue_yahoo": 851811008.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 16.843,
-   "ps_yahoo": 16.843,
-   "ps_forward": 13.059,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 16.388,
+   "ps_yahoo": 16.388,
+   "ps_forward": 12.707,
    "pe_trailing": null,
-   "pe_forward": 881.3,
+   "pe_forward": 857.5,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -737158000.0,
    "operating_income_ttm": -759792000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.2884,
+   "growth_label": "Fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.2704,
    "est_growth_ny": 0.2197,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "garp_q": 0.5683,
+   "tier": 2,
+   "tier_name": "Good",
+   "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 16.84,
-    "tier2_below": 33.69,
-    "tier3_below": 56.14
+    "tier1_below": 16.39,
+    "tier2_below": 32.78,
+    "tier3_below": 54.63
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.267,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -446,36 +446,42 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (214M) differs from the listed units implied by market cap ÷ price (417M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.95).",
     "rows": [
      {
       "end": "2024-01-31",
       "fy": "FY2024",
       "ocf": -167166000.0,
       "fcf": -208318000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.77,
+      "fcf_ps": -1.1703,
+      "bvps": -0.6722,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2025-01-31",
       "fy": "FY2025",
       "ocf": -110678000.0,
       "fcf": -151100000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.64,
+      "fcf_ps": -0.7956,
+      "bvps": -1.2709,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2026-01-31",
       "fy": "FY2026",
       "ocf": 38073000.0,
       "fcf": 12373000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.18,
+      "fcf_ps": 0.0297,
+      "bvps": 0.4883,
+      "roe": -3.4924,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -484,17 +490,96 @@
      "fcf": -74693000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.1793
+     "fcf_ps": -0.1793,
+     "bvps": 0.3843,
+     "roe": -4.7017,
+     "bvps_end": "2026-07-31"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2025",
+     "end": "2025-01-31",
+     "yoy": 0.3229
+    },
+    {
+     "fy": "FY2026",
+     "end": "2026-01-31",
+     "yoy": 0.3172
+    }
+   ],
+   "annual": [
+    {
+     "end": "2024-01-31",
+     "fy": "FY2024",
+     "revenue": 406883000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-01-31",
+     "fy": "FY2025",
+     "revenue": 538268000.0,
+     "yoy": 0.3229
+    },
+    {
+     "end": "2026-01-31",
+     "fy": "FY2026",
+     "revenue": 708997000.0,
+     "yoy": 0.3172
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2024-10-31",
+     "revenue": 138532000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-01-31",
+     "revenue": 148486000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-04-30",
+     "revenue": 157736000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-07-31",
+     "revenue": 170758000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-10-31",
+     "revenue": 184173000.0,
+     "yoy": 0.3295
+    },
+    {
+     "end": "2026-01-31",
+     "revenue": 196330000.0,
+     "yoy": 0.3222
+    },
+    {
+     "end": "2026-04-30",
+     "revenue": 201592000.0,
+     "yoy": 0.278
+    },
+    {
+     "end": "2026-07-31",
+     "revenue": 220541000.0,
+     "yoy": 0.2915
+    },
+    {
+     "end": "2026-10-31",
+     "revenue": 233348000.0,
+     "yoy": 0.267
+    }
+   ],
    "flags": [],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -507,42 +592,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 17.85,
-   "price_date": "2026-12-10",
-   "market_cap": 887770880.0,
+   "price": 18.05,
+   "price_date": "2026-12-11",
+   "market_cap": 897717888.0,
    "ttm_revenue": 92981000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 65931000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 92981000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 9.548,
-   "ps_yahoo": 9.548,
-   "ps_forward": 7.577,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 9.655,
+   "ps_yahoo": 9.655,
+   "ps_forward": 7.662,
    "pe_trailing": null,
-   "pe_forward": 145.7,
+   "pe_forward": 147.3,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -41682000.0,
    "operating_income_ttm": -40071000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.4103,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.4034,
    "est_growth_ny": 0.1829,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.119,
+   "cagr5": 0.1728,
+   "garp_q": 0.2353,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 9.55,
-    "tier2_below": 19.1,
-    "tier3_below": 31.83
+    "tier1_below": 9.65,
+    "tier2_below": 19.31,
+    "tier3_below": 32.18
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.4806,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -2609,45 +2694,75 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": -0.19,
+      "ocf": 2163000.0,
+      "fcf": 1509000.0,
+      "fcf_ps": 0.0858,
+      "bvps": -0.6831,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -1.06,
+      "ocf": -814000.0,
+      "fcf": -1622000.0,
+      "fcf_ps": -0.0738,
+      "bvps": 2.4078,
+      "roe": -0.442,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -6767000.0,
       "fcf": -7818000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.84,
+      "fcf_ps": -0.24,
+      "bvps": 1.084,
+      "roe": -0.6056,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -15729000.0,
       "fcf": -17232000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.03,
+      "fcf_ps": -0.483,
+      "bvps": 0.4025,
+      "roe": -1.4009,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -720000.0,
       "fcf": -1044000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.86,
+      "fcf_ps": -0.0268,
+      "bvps": -0.0292,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 6733000.0,
       "fcf": 5345000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.82,
+      "fcf_ps": 0.1264,
+      "bvps": -0.3305,
+      "roe": null,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -2656,17 +2771,153 @@
      "fcf": 2168000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 0.0436
+     "fcf_ps": 0.0436,
+     "bvps": 1.3264,
+     "roe": -0.6328,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
-   "flags": [],
-   "as_of": "2026-12-11",
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.1902
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.3305
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.0653
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.0756
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.2227
+    }
+   ],
+   "annual": [
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 31812000.0,
+     "yoy": null
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 37864000.0,
+     "yoy": 0.1902
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 50378000.0,
+     "yoy": 0.3305
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 53666000.0,
+     "yoy": 0.0653
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 57724000.0,
+     "yoy": 0.0756
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 70579000.0,
+     "yoy": 0.2227
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 12504000.0,
+     "yoy": 0.1161
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 12947000.0,
+     "yoy": -0.0157
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 14575000.0,
+     "yoy": -0.0108
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 14713000.0,
+     "yoy": 0.1084
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 15489000.0,
+     "yoy": 0.2387
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 16532000.0,
+     "yoy": 0.2769
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 16502000.0,
+     "yoy": 0.1322
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 17408000.0,
+     "yoy": 0.1832
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 20137000.0,
+     "yoy": 0.3001
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 22936000.0,
+     "yoy": 0.3874
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 24134000.0,
+     "yoy": 0.4625
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 25774000.0,
+     "yoy": 0.4806
+    }
+   ],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "TTM growth 41.0% is >1.5x the 3-yr CAGR (11.9%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 18.3% vs TTM 41.0%."
+    }
+   ],
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -2679,42 +2930,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 9.45,
-   "price_date": "2026-12-10",
-   "market_cap": 660519744.0,
+   "price": 9.52,
+   "price_date": "2026-12-11",
+   "market_cap": 665412544.0,
    "ttm_revenue": 24688000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 15154000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 24688000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 26.755,
-   "ps_yahoo": 26.755,
-   "ps_forward": 9.484,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 26.953,
+   "ps_yahoo": 26.953,
+   "ps_forward": 9.555,
    "pe_trailing": null,
-   "pe_forward": -6.0,
+   "pe_forward": -6.1,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -135470000.0,
    "operating_income_ttm": -137904000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.6291,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.723,
    "est_growth_ny": 1.2357,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.6277,
+   "cagr5": 0.3014,
+   "garp_q": 0.4284,
+   "tier": 3,
+   "tier_name": "Great",
+   "tier_verdict": "Green light; attractively priced relative to growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 26.75,
-    "tier2_below": 53.51,
-    "tier3_below": 89.18
+    "tier1_below": 26.95,
+    "tier2_below": 53.91,
+    "tier3_below": 89.84
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.8634,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -5477,45 +5728,86 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "ocf": -16384000.0,
+      "fcf": -16805000.0,
+      "fcf_ps": -0.7309,
+      "bvps": 2.1138,
+      "roe": -0.4031,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": -0.9,
+      "ocf": -21231000.0,
+      "fcf": -22086000.0,
+      "fcf_ps": -0.7791,
+      "bvps": 0.9494,
+      "roe": -0.6772,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -2.55,
+      "ocf": -82105000.0,
+      "fcf": -85955000.0,
+      "fcf_ps": -2.1398,
+      "bvps": 11.3612,
+      "roe": -0.4216,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -109911000.0,
       "fcf": -117350000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.39,
+      "fcf_ps": -2.7001,
+      "bvps": 7.5412,
+      "roe": -0.3747,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -118826000.0,
       "fcf": -124930000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.29,
+      "fcf_ps": -2.751,
+      "bvps": 4.3605,
+      "roe": -0.5349,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -106913000.0,
       "fcf": -112020000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.85,
+      "fcf_ps": -2.0993,
+      "bvps": 1.8351,
+      "roe": -0.929,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -115077000.0,
       "fcf": -119686000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.55,
+      "fcf_ps": -2.0989,
+      "bvps": 0.2146,
+      "roe": -2.5838,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -5524,22 +5816,155 @@
      "fcf": -113696000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -1.6266
+     "fcf_ps": -1.6266,
+     "bvps": 0.6193,
+     "roe": -3.5428,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.9131
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": -0.5475
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.0286
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 1.1023
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.9944
+    }
+   ],
+   "annual": [
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 1384000.0,
+     "yoy": null
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 4843000.0,
+     "yoy": 2.4993
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 9265000.0,
+     "yoy": 0.9131
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 4192000.0,
+     "yoy": -0.5475
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 4312000.0,
+     "yoy": 0.0286
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 9065000.0,
+     "yoy": 1.1023
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 18079000.0,
+     "yoy": 0.9944
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 1611000.0,
+     "yoy": 7.5691
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 2107000.0,
+     "yoy": 0.8354
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 2012000.0,
+     "yoy": 1.7079
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 2250000.0,
+     "yoy": 1.7778
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 2696000.0,
+     "yoy": 0.6735
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 3368000.0,
+     "yoy": 0.5985
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 5511000.0,
+     "yoy": 1.7391
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 3579000.0,
+     "yoy": 0.5907
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 5621000.0,
+     "yoy": 1.0849
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 6262000.0,
+     "yoy": 0.8593
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 6136000.0,
+     "yoy": 0.1134
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 6669000.0,
+     "yoy": 0.8634
+    }
+   ],
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 9.48 far below trailing 26.75: consensus assumes a lot."
+     "text": "Forward P/S 9.55 far below trailing 26.95: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -5552,42 +5977,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 27.68,
-   "price_date": "2026-12-10",
-   "market_cap": 2020561664.0,
-   "ttm_revenue": 224707008.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 27.84,
+   "price_date": "2026-12-11",
+   "market_cap": 2032241152.0,
+   "ttm_revenue": 224707000.0,
+   "ttm_revenue_prior": 137298000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 224707008.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 8.992,
-   "ps_yahoo": 8.992,
-   "ps_forward": 6.618,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 9.044,
+   "ps_yahoo": 9.044,
+   "ps_forward": 6.656,
    "pe_trailing": null,
-   "pe_forward": 291.4,
+   "pe_forward": 293.1,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -45750000.0,
    "operating_income_ttm": -57613000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.6366,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.33,
    "est_growth_ny": 0.3553,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.6042,
+   "cagr5": 0.5505,
+   "garp_q": 0.1421,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 8.99,
-    "tier2_below": 17.98,
-    "tier3_below": 29.97
+    "tier1_below": 9.04,
+    "tier2_below": 18.09,
+    "tier3_below": 30.15
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.5009,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -8090,45 +8515,86 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (56M) differs from the listed units implied by market cap ÷ price (73M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.30).",
     "rows": [
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": -69.9,
+      "ocf": -40187000.0,
+      "fcf": -47681000.0,
+      "fcf_ps": -49.7904,
+      "bvps": -104.7571,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": -59.8,
+      "ocf": -42117000.0,
+      "fcf": -45626000.0,
+      "fcf_ps": -19.7164,
+      "bvps": -32.8017,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -7.0,
+      "ocf": -71061000.0,
+      "fcf": -75344000.0,
+      "fcf_ps": -4.3419,
+      "bvps": 15.0236,
+      "roe": -0.3605,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -110690000.0,
       "fcf": -116112000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -7.79,
+      "fcf_ps": -5.0364,
+      "bvps": 9.1978,
+      "roe": -0.641,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -137890000.0,
       "fcf": -140896000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -10.1,
+      "fcf_ps": -2.9355,
+      "bvps": 4.1535,
+      "roe": -2.1299,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -33694000.0,
       "fcf": -37450000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.08,
+      "fcf_ps": -0.6204,
+      "bvps": 3.4419,
+      "roe": -0.5383,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -39956000.0,
       "fcf": -64849000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.07,
+      "fcf_ps": -0.8884,
+      "bvps": 4.2945,
+      "roe": -0.2728,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -8137,17 +8603,155 @@
      "fcf": -97446000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -1.3349
+     "fcf_ps": -1.3349,
+     "bvps": 7.6893,
+     "roe": -0.1131,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
-   "flags": [],
-   "as_of": "2026-12-11",
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.7762
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.2219
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 1.0298
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.3341
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.5246
+    }
+   ],
+   "annual": [
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 11413000.0,
+     "yoy": null
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 18904000.0,
+     "yoy": 0.6564
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 33578000.0,
+     "yoy": 0.7762
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 41029000.0,
+     "yoy": 0.2219
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 83279000.0,
+     "yoy": 1.0298
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 111101000.0,
+     "yoy": 0.3341
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 169384000.0,
+     "yoy": 0.5246
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 24444000.0,
+     "yoy": 1.2348
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 25944000.0,
+     "yoy": 0.5057
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 26990000.0,
+     "yoy": 0.3915
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 28075000.0,
+     "yoy": 0.2641
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 30092000.0,
+     "yoy": 0.2311
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 32632000.0,
+     "yoy": 0.2578
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 35049000.0,
+     "yoy": 0.2986
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 39525000.0,
+     "yoy": 0.4078
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 62178000.0,
+     "yoy": 1.0663
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 48578000.0,
+     "yoy": 0.4887
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 54626000.0,
+     "yoy": 0.5586
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 59325000.0,
+     "yoy": 0.5009
+    }
+   ],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 35.5% vs TTM 63.7%."
+    }
+   ],
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -8160,42 +8764,42 @@
    "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 0.12,
-   "price_date": "2026-12-10",
-   "market_cap": 17691638.0,
+   "price": 0.11,
+   "price_date": "2026-12-11",
+   "market_cap": 15443930.0,
    "ttm_revenue": 50366000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 3771000.0,
+   "ttm_end": "2026-06-30",
    "ttm_revenue_yahoo": 50366000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 0.351,
-   "ps_yahoo": 0.351,
-   "ps_forward": 0.156,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 0.307,
+   "ps_yahoo": 0.307,
+   "ps_forward": 0.136,
    "pe_trailing": null,
    "pe_forward": -0.4,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -81016000.0,
    "operating_income_ttm": -97929000.0,
-   "ttm_growth": -0.597,
-   "growth_label": "Slow",
-   "growth_source": "Fiscal year ending 2024-12-31 (fallback: not true TTM)",
+   "ttm_growth": 12.3561,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.0803,
    "est_growth_ny": 1.7189,
-   "cagr3": null,
+   "cagr3": 1.1586,
    "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Last fiscal year shrank (-59.7%). True TTM growth unavailable: check the filings and set growth_override.",
+   "garp_q": 0.0002,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 0.35,
-    "tier2_below": 0.7,
-    "tier3_below": 1.17
+    "tier1_below": 0.31,
+    "tier2_below": 0.61,
+    "tier3_below": 1.02
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 5.0469,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -10150,9 +10754,9 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (104M) differs from the listed units implied by market cap ÷ price (145M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.39).",
     "rows": [
      {
       "end": "2022-12-31",
@@ -10160,6 +10764,8 @@
       "ocf": -40222000.0,
       "fcf": -40715000.0,
       "fcf_ps": null,
+      "bvps": -0.6944,
+      "roe": null,
       "dps": 0,
       "eps": null
      },
@@ -10169,6 +10775,8 @@
       "ocf": -2335341.0,
       "fcf": -2335341.0,
       "fcf_ps": null,
+      "bvps": 0.3067,
+      "roe": 0.043,
       "dps": 0,
       "eps": null
      },
@@ -10177,18 +10785,22 @@
       "fy": "FY2024",
       "ocf": -53532000.0,
       "fcf": -54434000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.5,
+      "fcf_ps": -2.2397,
+      "bvps": -1.0874,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -73751000.0,
       "fcf": -74539000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.98,
+      "fcf_ps": -0.514,
+      "bvps": 0.3196,
+      "roe": -5.3052,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -10197,7 +10809,10 @@
      "fcf": -83421000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.5753
+     "fcf_ps": -0.5753,
+     "bvps": 0.2997,
+     "roe": -1.8933,
+     "bvps_end": "2026-06-30"
     }
    },
    "annual_source": "Yahoo + researched years (2026-11-30)",
@@ -10213,6 +10828,11 @@
      "fy": "FY2024",
      "end": "2024-12-31",
      "yoy": -0.597
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 23.8597
     }
    ],
    "annual": [
@@ -10233,20 +10853,97 @@
      "fy": "FY2024",
      "revenue": 1554000.0,
      "yoy": -0.597
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 38632000.0,
+     "yoy": 23.8597
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "end": "2024-03-31",
+     "revenue": 549000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 223000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 781000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 1000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 1007000.0,
+     "yoy": 0.8342
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 1982000.0,
+     "yoy": 7.8879
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 11867000.0,
+     "yoy": 14.1946
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 23776000.0,
+     "yoy": 23775.0
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 2738000.0,
+     "yoy": 1.719
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 11985000.0,
+     "yoy": 5.0469
+    }
+   ],
    "flags": [
     {
-     "level": "warn",
-     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Check the latest filings and set growth_override."
+     "level": "info",
+     "text": "FY2022 revenue: researched 3.8M replaces 3.6M from Yahoo."
     },
     {
      "level": "warn",
-     "text": "Forward P/S 0.16 far below trailing 0.35: consensus assumes a lot."
+     "text": "Prior fiscal year declined (-59.7%): current growth may be a rebound."
+    },
+    {
+     "level": "warn",
+     "text": "Prior-year TTM revenue was tiny (3.8M vs 50.4M now): growth is a base effect, not a sustainable rate."
+    },
+    {
+     "level": "warn",
+     "text": "TTM growth 1235.6% is >1.5x the 3-yr CAGR (115.9%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 171.9% vs TTM 1235.6%."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 0.14 far below trailing 0.31: consensus assumes a lot."
+    },
+    {
+     "level": "warn",
+     "text": "Quotient is >5x below the portfolio median (0.198): check inputs."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -10259,18 +10956,18 @@
    "notes": "TTM growth is mostly ACQUISITION-driven: Covelya Group consolidated from 2026-07-02 (Q3-26 revenue CAD 102.2M vs 31.3M a year earlier). Q3-26 missed consensus (~115.6M); FY26 guidance cut to CAD 250-260M from 290-320M on 2026-11-24. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "CAD",
-   "price": 2.13,
-   "price_date": "2026-12-10",
-   "market_cap": 791645696.0,
+   "price": 2.15,
+   "price_date": "2026-12-11",
+   "market_cap": 799079040.0,
    "ttm_revenue": 179610000.0,
    "ttm_revenue_prior": 101930000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 179604000.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 6.325,
-   "ps_yahoo": 4.408,
-   "ps_forward": 2.293,
+   "ps": 6.399,
+   "ps_yahoo": 4.449,
+   "ps_forward": 2.32,
    "pe_trailing": null,
    "pe_forward": null,
    "pe_note": "Not meaningful (net loss).",
@@ -10281,21 +10978,21 @@
    "growth_source": "TTM vs prior TTM (Manual research (2026-11-29))",
    "est_growth_cy": 1.482,
    "est_growth_ny": 0.9526,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": 0.083,
+   "cagr3": 0.3569,
+   "cagr5": 0.5273,
+   "garp_q": 0.084,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.32,
-    "tier2_below": 12.65,
-    "tier3_below": 21.08
+    "tier1_below": 6.4,
+    "tier2_below": 12.8,
+    "tier3_below": 21.33
    },
    "latest_q_yoy": 2.2649,
-   "fx_rate": 0.696888,
+   "fx_rate": 0.695314,
    "price_trend": {
     "weekly": [
      [
@@ -12759,8 +13456,8 @@
       3.04
      ],
      [
-      "2026-12-10",
-      3.07
+      "2026-12-11",
+      3.08
      ]
     ],
     "ma200": [
@@ -15062,93 +15759,93 @@
      ],
      [
       "2026-12-11",
-      6.1766
+      6.1477
      ]
     ],
     "fits": {
      "max": {
       "start": "2015-02-24",
-      "end": "2026-12-10",
+      "end": "2026-12-11",
       "years": 11.79,
-      "n_days": 2962,
-      "a": -2.221215,
-      "b": 0.284325,
-      "sigma": 0.556586,
+      "n_days": 2963,
+      "a": -2.22121,
+      "b": 0.284324,
+      "sigma": 0.556492,
       "trend_cagr": 0.3289,
-      "sigma_pct": 0.7447,
-      "z": -0.018,
+      "sigma_pct": 0.7445,
+      "z": -0.013,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 1.0185,
-       "-1": 1.777,
-       "0": 3.1004,
-       "1": 5.4092,
-       "2": 9.4375
+       "-2": 1.0195,
+       "-1": 1.7786,
+       "0": 3.1028,
+       "1": 5.4129,
+       "2": 9.443
       },
-      "last_close": 3.07
+      "last_close": 3.08
      },
      "10y": {
       "start": "2016-12-12",
-      "end": "2026-12-10",
-      "years": 9.99,
-      "n_days": 2509,
-      "a": -1.951752,
-      "b": 0.322615,
-      "sigma": 0.566854,
+      "end": "2026-12-11",
+      "years": 10.0,
+      "n_days": 2510,
+      "a": -1.951634,
+      "b": 0.32258,
+      "sigma": 0.566749,
       "trend_cagr": 0.3807,
-      "sigma_pct": 0.7627,
-      "z": -0.266,
+      "sigma_pct": 0.7625,
+      "z": -0.261,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 1.1485,
-       "-1": 2.0245,
-       "0": 3.5687,
-       "1": 6.2905,
-       "2": 11.0884
+       "-2": 1.1495,
+       "-1": 2.026,
+       "0": 3.571,
+       "1": 6.2939,
+       "2": 11.0932
       },
-      "last_close": 3.07
+      "last_close": 3.08
      },
      "5y": {
-      "start": "2021-12-10",
-      "end": "2026-12-10",
-      "years": 5.0,
+      "start": "2021-12-13",
+      "end": "2026-12-11",
+      "years": 4.99,
       "n_days": 1255,
-      "a": -1.500863,
-      "b": 0.721188,
-      "sigma": 0.352749,
-      "trend_cagr": 1.0569,
-      "sigma_pct": 0.423,
-      "z": -2.786,
+      "a": -1.49487,
+      "b": 0.720699,
+      "sigma": 0.353591,
+      "trend_cagr": 1.0559,
+      "sigma_pct": 0.4242,
+      "z": -2.769,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 4.0515,
-       "-1": 5.7652,
-       "0": 8.2037,
-       "1": 11.6736,
-       "2": 16.6113
+       "-2": 4.0431,
+       "-1": 5.758,
+       "0": 8.2004,
+       "1": 11.6788,
+       "2": 16.6327
       },
-      "last_close": 3.07
+      "last_close": 3.08
      },
      "3y": {
       "start": "2023-12-11",
-      "end": "2026-12-10",
+      "end": "2026-12-11",
       "years": 3.0,
-      "n_days": 754,
-      "a": -0.117006,
-      "b": 0.778744,
-      "sigma": 0.356364,
-      "trend_cagr": 1.1787,
-      "sigma_pct": 0.4281,
-      "z": -3.075,
+      "n_days": 755,
+      "a": -0.114128,
+      "b": 0.775868,
+      "sigma": 0.358344,
+      "trend_cagr": 1.1725,
+      "sigma_pct": 0.431,
+      "z": -3.039,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 4.5037,
-       "-1": 6.4319,
-       "0": 9.1855,
-       "1": 13.1181,
-       "2": 18.7343
+       "-2": 4.4697,
+       "-1": 6.3959,
+       "0": 9.1523,
+       "1": 13.0966,
+       "2": 18.7407
       },
-      "last_close": 3.07
+      "last_close": 3.08
      }
     },
     "history_years": 11.8,
@@ -15176,6 +15873,8 @@
       "ocf": 5237000.0,
       "fcf": 93000.0,
       "fcf_ps": null,
+      "bvps": 0.1174,
+      "roe": -0.1794,
       "dps": 0,
       "eps": null
      },
@@ -15185,6 +15884,8 @@
       "ocf": 8427000.0,
       "fcf": 870000.0,
       "fcf_ps": null,
+      "bvps": 0.1553,
+      "roe": 0.1991,
       "dps": 0,
       "eps": null
      },
@@ -15194,6 +15895,8 @@
       "ocf": -11590000.0,
       "fcf": -16739000.0,
       "fcf_ps": null,
+      "bvps": 0.4634,
+      "roe": 0.2612,
       "dps": 0,
       "eps": null
      },
@@ -15203,6 +15906,8 @@
       "ocf": 1489000.0,
       "fcf": -28804000.0,
       "fcf_ps": null,
+      "bvps": 0.7806,
+      "roe": 0.0158,
       "dps": 0,
       "eps": null
      }
@@ -15213,7 +15918,10 @@
      "fcf": -53487000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.1439
+     "fcf_ps": -0.1439,
+     "bvps": 0.7593,
+     "roe": -0.0425,
+     "bvps_end": "2026-06-30"
     }
    },
    "annual_source": "Yahoo + researched years (2026-11-30)",
@@ -15224,6 +15932,26 @@
      "fy": "FY2021",
      "end": "2021-12-31",
      "yoy": 1.0837
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.5961
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.7009
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.312
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.1196
     }
    ],
    "annual": [
@@ -15238,6 +15966,30 @@
      "fy": "FY2021",
      "revenue": 25630000.0,
      "yoy": 1.0837
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 40908000.0,
+     "yoy": 0.5961
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 69581000.0,
+     "yoy": 0.7009
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 91292000.0,
+     "yoy": 0.312
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 102210000.0,
+     "yoy": 0.1196
     }
    ],
    "quarterly": [
@@ -15285,18 +16037,22 @@
    "flags": [
     {
      "level": "info",
-     "text": "Quote in USD, reports in CAD: revenue converted at 0.6969 USD/CAD."
+     "text": "Quote in USD, reports in CAD: revenue converted at 0.6953 USD/CAD."
     },
     {
      "level": "info",
-     "text": "Yahoo's P/S 4.41 divides a USD market cap by CAD revenue (no currency conversion); the converted P/S is 6.32."
+     "text": "Yahoo's P/S 4.45 divides a USD market cap by CAD revenue (no currency conversion); the converted P/S is 6.40."
     },
     {
      "level": "warn",
-     "text": "Forward P/S 2.29 far below trailing 6.32: consensus assumes a lot."
+     "text": "TTM growth 76.2% is >1.5x the 3-yr CAGR (35.7%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 2.32 far below trailing 6.40: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -15309,42 +16065,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 167.99,
-   "price_date": "2026-12-10",
-   "market_cap": 8245676544.0,
-   "ttm_revenue": 1311692032.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 172.33,
+   "price_date": "2026-12-11",
+   "market_cap": 8458702336.0,
+   "ttm_revenue": 1311692000.0,
+   "ttm_revenue_prior": 1002336000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1311692032.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 6.286,
-   "ps_yahoo": 6.286,
-   "ps_forward": 4.081,
-   "pe_trailing": 55.1,
-   "pe_forward": 13.1,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 6.449,
+   "ps_yahoo": 6.449,
+   "ps_forward": 4.187,
+   "pe_trailing": 56.7,
+   "pe_forward": 13.4,
    "pe_note": "Elevated.",
    "net_income_ttm": 151227000.0,
    "operating_income_ttm": 223521000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.3086,
+   "growth_label": "Fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.4786,
    "est_growth_ny": 0.3593,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.0,
+   "cagr5": 0.1255,
+   "garp_q": 0.2089,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.29,
-    "tier2_below": 12.57,
-    "tier3_below": 20.95
+    "tier1_below": 6.45,
+    "tier2_below": 12.9,
+    "tier3_below": 21.5
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.8779,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -18243,45 +18999,119 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2016-12-31",
+      "fy": "FY2016",
+      "eps": 1.75,
+      "ocf": 45685000.0,
+      "fcf": 41686000.0,
+      "fcf_ps": 1.6573,
+      "bvps": 11.6779,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2017-12-31",
+      "fy": "FY2017",
+      "eps": 1.27,
+      "ocf": 64171000.0,
+      "fcf": 53961000.0,
+      "fcf_ps": 2.0863,
+      "bvps": 12.8805,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2018-12-31",
+      "fy": "FY2018",
+      "eps": 1.74,
+      "ocf": 35094000.0,
+      "fcf": 27552000.0,
+      "fcf_ps": 1.064,
+      "bvps": 13.9752,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": 0.06,
+      "ocf": 18146000.0,
+      "fcf": 11344000.0,
+      "fcf_ps": 0.228,
+      "bvps": 25.4004,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2020-12-26",
+      "fy": "FY2020",
+      "eps": 0.63,
+      "ocf": 105984000.0,
+      "fcf": 102155000.0,
+      "fcf_ps": 2.0648,
+      "bvps": 25.5633,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2022-01-01",
+      "fy": "FY2021",
+      "eps": 2.86,
+      "ocf": 175281000.0,
+      "fcf": 163242000.0,
+      "fcf_ps": 3.2827,
+      "bvps": 28.6771,
+      "roe": null,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 136703000.0,
       "fcf": 118298000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 4.49,
+      "fcf_ps": 2.3772,
+      "bvps": 32.7916,
+      "roe": 0.1478,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 171973000.0,
       "fcf": 149400000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 2.46,
+      "fcf_ps": 3.0293,
+      "bvps": 35.3774,
+      "roe": 0.0727,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 245676000.0,
       "fcf": 213773000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 4.06,
+      "fcf_ps": 4.3047,
+      "bvps": 39.1137,
+      "roe": 0.1101,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 328315000.0,
       "fcf": 299802000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 2.78,
+      "fcf_ps": 6.0845,
+      "bvps": 42.2648,
+      "roe": 0.0679,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -18290,17 +19120,173 @@
      "fcf": 247643000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 5.0453
+     "fcf_ps": 5.0453,
+     "bvps": 40.3247,
+     "roe": 0.076,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
-   "flags": [],
-   "as_of": "2026-12-11",
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2022-01-01",
+     "yoy": 0.4176
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.2742
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-30",
+     "yoy": -0.1883
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-28",
+     "yoy": 0.2101
+    },
+    {
+     "fy": "FY2025",
+     "end": "2026-01-03",
+     "yoy": 0.0182
+    }
+   ],
+   "annual": [
+    {
+     "end": "2016-12-31",
+     "fy": "FY2016",
+     "revenue": 221129000.0,
+     "yoy": 0.1802
+    },
+    {
+     "end": "2017-12-31",
+     "fy": "FY2017",
+     "revenue": 255098000.0,
+     "yoy": 0.1536
+    },
+    {
+     "end": "2018-12-31",
+     "fy": "FY2018",
+     "revenue": 273784000.0,
+     "yoy": 0.0733
+    },
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 305896000.0,
+     "yoy": 0.1173
+    },
+    {
+     "end": "2020-12-26",
+     "fy": "FY2020",
+     "revenue": 556496000.0,
+     "yoy": 0.8192
+    },
+    {
+     "end": "2022-01-01",
+     "fy": "FY2021",
+     "revenue": 788899000.0,
+     "yoy": 0.4176
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 1005183000.0,
+     "yoy": 0.2742
+    },
+    {
+     "end": "2023-12-30",
+     "fy": "FY2023",
+     "revenue": 815868000.0,
+     "yoy": -0.1883
+    },
+    {
+     "end": "2024-12-28",
+     "fy": "FY2024",
+     "revenue": 987321000.0,
+     "yoy": 0.2101
+    },
+    {
+     "end": "2026-01-03",
+     "fy": "FY2025",
+     "revenue": 1005263000.0,
+     "yoy": 0.0182
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-30",
+     "revenue": 218856000.0,
+     "yoy": -0.1359
+    },
+    {
+     "end": "2024-03-30",
+     "revenue": 228846000.0,
+     "yoy": 0.149
+    },
+    {
+     "end": "2024-06-29",
+     "revenue": 242327000.0,
+     "yoy": 0.271
+    },
+    {
+     "end": "2024-09-28",
+     "revenue": 252210000.0,
+     "yoy": 0.2173
+    },
+    {
+     "end": "2024-12-28",
+     "revenue": 263939000.0,
+     "yoy": 0.206
+    },
+    {
+     "end": "2025-03-29",
+     "revenue": 266607000.0,
+     "yoy": 0.165
+    },
+    {
+     "end": "2025-06-28",
+     "revenue": 253597000.0,
+     "yoy": 0.0465
+    },
+    {
+     "end": "2025-09-27",
+     "revenue": 218193000.0,
+     "yoy": -0.1349
+    },
+    {
+     "end": "2026-01-03",
+     "revenue": 266866000.0,
+     "yoy": 0.0111
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 291949000.0,
+     "yoy": 0.0951
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 343129000.0,
+     "yoy": 0.353
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 409748000.0,
+     "yoy": 0.8779
+    }
+   ],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "TTM growth 30.9% is >1.5x the 3-yr CAGR (0.0%): possible one-year spike."
+    }
+   ],
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -18313,40 +19299,40 @@
    "notes": "Sentronics acquisition (~$60M, closed 2025-02-03) is small vs ~$1B revenue. Q4-26 guidance $305-315M vs Q3-26 $287.8M. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 292.07,
-   "price_date": "2026-12-10",
-   "market_cap": 9289625600.0,
+   "price": 304.67,
+   "price_date": "2026-12-11",
+   "market_cap": 9690383360.0,
    "ttm_revenue": 1000731000.0,
    "ttm_revenue_prior": 852719000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1000731008.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": null,
-   "ps": 9.283,
-   "ps_yahoo": 9.283,
-   "ps_forward": 6.686,
-   "pe_trailing": 33.5,
-   "pe_forward": 21.0,
+   "revenue_concept": "Revenues",
+   "ps": 9.683,
+   "ps_yahoo": 9.683,
+   "ps_forward": 6.975,
+   "pe_trailing": 34.9,
+   "pe_forward": 22.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 298917000.0,
-   "operating_income_ttm": 253468000.0,
+   "operating_income_ttm": 300587000.0,
    "ttm_growth": 0.1736,
    "growth_label": "Fast",
    "growth_source": "TTM vs prior TTM (Manual research (2026-11-29))",
    "est_growth_cy": 0.2335,
    "est_growth_ny": 0.2791,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": 0.5348,
+   "cagr3": 0.1555,
+   "cagr5": 0.2673,
+   "garp_q": 0.5579,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 9.28,
-    "tier2_below": 18.57,
-    "tier3_below": 30.94
+    "tier1_below": 9.68,
+    "tier2_below": 19.37,
+    "tier3_below": 32.28
    },
    "latest_q_yoy": 0.2815,
    "fx_rate": null,
@@ -29428,61 +30414,225 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (32M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 969.70).",
     "rows": [
+     {
+      "end": "2016-12-31",
+      "fy": "FY2016",
+      "eps": 0.35,
+      "ocf": -4160000.0,
+      "fcf": -7293000.0,
+      "fcf_ps": -0.0003,
+      "bvps": 0.0066,
+      "roe": 0.0552,
+      "dps": 0
+     },
+     {
+      "end": "2017-12-31",
+      "fy": "FY2017",
+      "eps": 1.63,
+      "ocf": 61811000.0,
+      "fcf": 55516000.0,
+      "fcf_ps": 0.002,
+      "bvps": 0.0082,
+      "roe": 0.2315,
+      "dps": 0
+     },
+     {
+      "end": "2018-12-31",
+      "fy": "FY2018",
+      "eps": 1.89,
+      "ocf": 37124000.0,
+      "fcf": 33446000.0,
+      "fcf_ps": 0.0012,
+      "bvps": 0.0101,
+      "roe": 0.2143,
+      "dps": 0
+     },
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": 1.23,
+      "ocf": 40692000.0,
+      "fcf": 19423000.0,
+      "fcf_ps": 0.0007,
+      "bvps": 0.0114,
+      "roe": 0.1182,
+      "dps": 0
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": 1.65,
+      "ocf": 60253000.0,
+      "fcf": 53810000.0,
+      "fcf_ps": 0.0019,
+      "bvps": 0.0132,
+      "roe": 0.1397,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": 3.12,
+      "ocf": 132262000.0,
+      "fcf": 127446000.0,
+      "fcf_ps": 4.408,
+      "bvps": 16.3857,
+      "roe": 0.2203,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 119539000.0,
       "fcf": 98225000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 4.43,
+      "fcf_ps": 3.1784,
+      "bvps": 20.467,
+      "roe": 0.2644,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 123531000.0,
       "fcf": 106343000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 4.28,
+      "fcf_ps": 3.4176,
+      "bvps": 25.8757,
+      "roe": 0.2038,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 235266000.0,
       "fcf": 218051000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 5.75,
+      "fcf_ps": 6.9968,
+      "bvps": 31.6887,
+      "roe": 0.219,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 245613000.0,
       "fcf": 217915000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 7.96,
+      "fcf_ps": 6.8513,
+      "bvps": 41.4803,
+      "roe": 0.2308,
+      "dps": 0
      }
     ],
     "ttm": {
      "eps": null,
-     "ocf": null,
+     "ocf": 279205000.0,
      "fcf": 254539000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 8.0028
+     "fcf_ps": 8.0028,
+     "bvps": 47.5276,
+     "roe": 0.2229,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.5446
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.3716
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": -0.0925
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.2983
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.3096
+    }
+   ],
+   "annual": [
+    {
+     "end": "2016-12-31",
+     "fy": "FY2016",
+     "revenue": 163903000.0,
+     "yoy": 0.1036
+    },
+    {
+     "end": "2017-12-31",
+     "fy": "FY2017",
+     "revenue": 221992000.0,
+     "yoy": 0.3544
+    },
+    {
+     "end": "2018-12-31",
+     "fy": "FY2018",
+     "revenue": 251134000.0,
+     "yoy": 0.1313
+    },
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 224909000.0,
+     "yoy": -0.1044
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 269396000.0,
+     "yoy": 0.1978
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 416113000.0,
+     "yoy": 0.5446
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 570729000.0,
+     "yoy": 0.3716
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 517922000.0,
+     "yoy": -0.0925
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 672396000.0,
+     "yoy": 0.2983
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 880577000.0,
+     "yoy": 0.3096
+    }
+   ],
    "quarterly": [
     {
      "end": "2024-12-31",
@@ -29526,7 +30676,7 @@
     }
    ],
    "flags": [],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -29539,20 +30689,20 @@
    "notes": "Organic: Visual Layer acquisition (2026) immaterial. Guidance: Q4-26 ~$180M, FY26 ~$595M, 2027 >$800M (35%+). Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 83.3,
-   "price_date": "2026-12-10",
-   "market_cap": 3891978752.0,
+   "price": 84.89,
+   "price_date": "2026-12-11",
+   "market_cap": 3966505472.0,
    "ttm_revenue": 544320000.0,
    "ttm_revenue_prior": 485241000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 544320000.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": null,
-   "ps": 7.15,
-   "ps_yahoo": 7.15,
-   "ps_forward": 4.82,
-   "pe_trailing": 31.3,
-   "pe_forward": 16.2,
+   "revenue_concept": "Revenues",
+   "ps": 7.287,
+   "ps_yahoo": 7.287,
+   "ps_forward": 4.921,
+   "pe_trailing": 31.9,
+   "pe_forward": 16.5,
    "pe_note": "Elevated.",
    "net_income_ttm": 133682000.0,
    "operating_income_ttm": 126013000.0,
@@ -29560,19 +30710,19 @@
    "growth_label": "Slow",
    "growth_source": "TTM vs prior TTM (Manual research (2026-11-29))",
    "est_growth_cy": 0.2024,
-   "est_growth_ny": 0.3537,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": 0.5873,
+   "est_growth_ny": 0.3513,
+   "cagr3": 0.1563,
+   "cagr5": 0.2606,
+   "garp_q": 0.5985,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 7.15,
-    "tier2_below": 14.3,
-    "tier3_below": 23.83
+    "tier1_below": 7.29,
+    "tier2_below": 14.57,
+    "tier3_below": 24.29
    },
    "latest_q_yoy": 0.2802,
    "fx_rate": null,
@@ -40550,7 +41700,7 @@
       ],
       [
        "2000-09-15",
-       8.92
+       8.91999
       ],
       [
        "2000-09-22",
@@ -40590,7 +41740,7 @@
       ],
       [
        "2000-11-24",
-       6.95064
+       6.95065
       ],
       [
        "2000-12-01",
@@ -40626,7 +41776,7 @@
       ],
       [
        "2001-01-26",
-       6.95064
+       6.95065
       ],
       [
        "2001-02-02",
@@ -40670,7 +41820,7 @@
       ],
       [
        "2001-04-13",
-       4.21673
+       4.21672
       ],
       [
        "2001-04-20",
@@ -40770,7 +41920,7 @@
       ],
       [
        "2001-10-05",
-       1.77936
+       1.77937
       ],
       [
        "2001-10-12",
@@ -41270,7 +42420,7 @@
       ],
       [
        "2004-02-27",
-       5.37517
+       5.37516
       ],
       [
        "2004-03-05",
@@ -41366,7 +42516,7 @@
       ],
       [
        "2004-08-13",
-       3.54019
+       3.5402
       ],
       [
        "2004-08-20",
@@ -41766,7 +42916,7 @@
       ],
       [
        "2006-07-14",
-       5.37517
+       5.37516
       ],
       [
        "2006-07-21",
@@ -41914,7 +43064,7 @@
       ],
       [
        "2007-03-30",
-       3.54019
+       3.5402
       ],
       [
        "2007-04-06",
@@ -42414,7 +43564,7 @@
       ],
       [
        "2009-08-21",
-       0.889682
+       0.889683
       ],
       [
        "2009-08-28",
@@ -44006,7 +45156,7 @@
       ],
       [
        "2017-04-07",
-       3.54019
+       3.5402
       ],
       [
        "2017-04-14",
@@ -44078,7 +45228,7 @@
       ],
       [
        "2017-08-11",
-       4.21673
+       4.21672
       ],
       [
        "2017-08-18",
@@ -44122,7 +45272,7 @@
       ],
       [
        "2017-10-27",
-       5.3381
+       5.33809
       ],
       [
        "2017-11-03",
@@ -48412,7 +49562,7 @@
       ],
       [
        "2012-10-12",
-       2.02254
+       2.02255
       ],
       [
        "2012-10-19",
@@ -51470,45 +52620,119 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": true,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (47M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 935.07).",
     "rows": [
+     {
+      "end": "2016-12-31",
+      "fy": "FY2016",
+      "eps": 0.13,
+      "ocf": -17348000.0,
+      "fcf": -18641000.0,
+      "fcf_ps": -0.0006,
+      "bvps": 0.0022,
+      "roe": 0.0645,
+      "dps": 0
+     },
+     {
+      "end": "2017-12-31",
+      "fy": "FY2017",
+      "eps": 0.39,
+      "ocf": 1635000.0,
+      "fcf": -1503000.0,
+      "fcf_ps": -0.0,
+      "bvps": 0.0025,
+      "roe": 0.1771,
+      "dps": 0.14
+     },
+     {
+      "end": "2018-12-31",
+      "fy": "FY2018",
+      "eps": 0.51,
+      "ocf": 16791000.0,
+      "fcf": 14548000.0,
+      "fcf_ps": 0.0004,
+      "bvps": 0.003,
+      "roe": 0.2017,
+      "dps": 0.14
+     },
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": 0.57,
+      "ocf": 24626000.0,
+      "fcf": 23370000.0,
+      "fcf_ps": 0.6503,
+      "bvps": 3.7929,
+      "roe": 0.185,
+      "dps": 0.17
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": 0.54,
+      "ocf": 25752000.0,
+      "fcf": 23342000.0,
+      "fcf_ps": 0.6183,
+      "bvps": 6.0202,
+      "roe": 0.1198,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": 1.34,
+      "ocf": 60957000.0,
+      "fcf": 56892000.0,
+      "fcf_ps": 1.351,
+      "bvps": 6.9727,
+      "roe": 0.2314,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 57799000.0,
       "fcf": 49505000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 1.68,
+      "fcf_ps": 1.0977,
+      "bvps": 8.6484,
+      "roe": 0.2359,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 79324000.0,
       "fcf": 71054000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 1.63,
+      "fcf_ps": 1.5551,
+      "bvps": 10.6042,
+      "roe": 0.1828,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 122239000.0,
       "fcf": 111876000.0,
-      "fcf_ps": null,
-      "dps": 1.33,
-      "eps": null
+      "eps": 2.42,
+      "fcf_ps": 2.4235,
+      "bvps": 12.0846,
+      "roe": 0.2312,
+      "dps": 1.33
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 141871000.0,
       "fcf": 127072000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 1.04,
+      "fcf_ps": 2.7196,
+      "bvps": 13.4634,
+      "roe": 0.087,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -51517,14 +52741,104 @@
      "fcf": null,
      "dps": 0,
      "end": null,
-     "fcf_ps": null
+     "fcf_ps": null,
+     "bvps": 16.1472,
+     "roe": 0.2006,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.7301
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.1901
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": -0.0172
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.361
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.1557
+    }
+   ],
+   "annual": [
+    {
+     "end": "2016-12-31",
+     "fy": "FY2016",
+     "revenue": 79228000.0,
+     "yoy": 0.1418
+    },
+    {
+     "end": "2017-12-31",
+     "fy": "FY2017",
+     "revenue": 93485000.0,
+     "yoy": 0.1799
+    },
+    {
+     "end": "2018-12-31",
+     "fy": "FY2018",
+     "revenue": 123174000.0,
+     "yoy": 0.3176
+    },
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 134019000.0,
+     "yoy": 0.088
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 155859000.0,
+     "yoy": 0.163
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 269659000.0,
+     "yoy": 0.7301
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 320909000.0,
+     "yoy": 0.1901
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 315375000.0,
+     "yoy": -0.0172
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 429234000.0,
+     "yoy": 0.361
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 496072000.0,
+     "yoy": 0.1557
+    }
+   ],
    "quarterly": [
     {
      "end": "2024-12-31",
@@ -51568,7 +52882,7 @@
     }
    ],
    "flags": [],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -51581,19 +52895,19 @@
    "notes": "Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "EUR",
-   "price": 141.86,
-   "price_date": "2026-12-10",
-   "market_cap": 11214090240.0,
+   "price": 146.75,
+   "price_date": "2026-12-11",
+   "market_cap": 11600646144.0,
    "ttm_revenue": 884600000.0,
    "ttm_revenue_prior": 578300000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 884499008.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 11.703,
-   "ps_yahoo": 12.678,
-   "ps_forward": 7.783,
-   "pe_trailing": 33.6,
+   "ps": 12.186,
+   "ps_yahoo": 13.115,
+   "ps_forward": 8.104,
+   "pe_trailing": 34.8,
    "pe_forward": null,
    "pe_note": "Elevated.",
    "net_income_ttm": 290579000.0,
@@ -51605,19 +52919,19 @@
    "est_growth_ny": 0.3278,
    "cagr3": -0.0648,
    "cagr5": 0.064,
-   "garp_q": 0.221,
+   "garp_q": 0.2301,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 11.7,
-    "tier2_below": 23.41,
-    "tier3_below": 39.01
+    "tier1_below": 12.19,
+    "tier2_below": 24.37,
+    "tier3_below": 40.62
    },
    "latest_q_yoy": 1.1356,
-   "fx_rate": 1.083189,
+   "fx_rate": 1.076195,
    "price_trend": {
     "weekly": [
      [
@@ -58093,8 +59407,8 @@
       153.26
      ],
      [
-      "2026-12-10",
-      141.86
+      "2026-12-11",
+      146.75
      ]
     ],
     "ma200": [
@@ -64408,93 +65722,93 @@
      ],
      [
       "2026-12-11",
-      240.948
+      240.564
      ]
     ],
     "fits": {
      "max": {
       "start": "1995-12-05",
-      "end": "2026-12-10",
-      "years": 31.01,
-      "n_days": 7805,
-      "a": 0.300556,
-      "b": 0.129649,
-      "sigma": 0.887424,
+      "end": "2026-12-11",
+      "years": 31.02,
+      "n_days": 7806,
+      "a": 0.300385,
+      "b": 0.129666,
+      "sigma": 0.887399,
       "trend_cagr": 0.1384,
-      "sigma_pct": 1.4289,
-      "z": 0.714,
+      "sigma_pct": 1.4288,
+      "z": 0.751,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 12.7648,
-       "-1": 31.0039,
-       "0": 75.3044,
-       "1": 182.9041,
-       "2": 444.2493
+       "-2": 12.7743,
+       "-1": 31.0263,
+       "0": 75.3568,
+       "1": 183.027,
+       "2": 444.5369
       },
-      "last_close": 141.86
+      "last_close": 146.75
      },
      "10y": {
       "start": "2016-12-12",
-      "end": "2026-12-10",
-      "years": 9.99,
-      "n_days": 2513,
-      "a": 3.010356,
-      "b": 0.23973,
-      "sigma": 0.285835,
-      "trend_cagr": 0.2709,
-      "sigma_pct": 0.3309,
-      "z": -1.578,
+      "end": "2026-12-11",
+      "years": 10.0,
+      "n_days": 2514,
+      "a": 3.010688,
+      "b": 0.23963,
+      "sigma": 0.2859,
+      "trend_cagr": 0.2708,
+      "sigma_pct": 0.331,
+      "z": -1.46,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 125.7559,
-       "-1": 167.3652,
-       "0": 222.7418,
-       "1": 296.4411,
-       "2": 394.5254
+       "-2": 125.7387,
+       "-1": 167.353,
+       "0": 222.74,
+       "1": 296.4578,
+       "2": 394.5731
       },
-      "last_close": 141.86
+      "last_close": 146.75
      },
      "5y": {
-      "start": "2021-12-10",
-      "end": "2026-12-10",
-      "years": 5.0,
+      "start": "2021-12-13",
+      "end": "2026-12-11",
+      "years": 4.99,
       "n_days": 1255,
-      "a": 4.091142,
-      "b": 0.278685,
-      "sigma": 0.251897,
-      "trend_cagr": 0.3214,
-      "sigma_pct": 0.2865,
-      "z": -2.102,
-      "zone": "Far below trend (beyond -2σ)",
+      "a": 4.092946,
+      "b": 0.278594,
+      "sigma": 0.252035,
+      "trend_cagr": 0.3213,
+      "sigma_pct": 0.2866,
+      "z": -1.966,
+      "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 145.5594,
-       "-1": 187.2568,
-       "0": 240.8991,
-       "1": 309.9079,
-       "2": 398.6853
+       "-2": 145.4934,
+       "-1": 187.1977,
+       "0": 240.8562,
+       "1": 309.8955,
+       "2": 398.7241
       },
-      "last_close": 141.86
+      "last_close": 146.75
      },
      "3y": {
       "start": "2023-12-11",
-      "end": "2026-12-10",
+      "end": "2026-12-11",
       "years": 3.0,
-      "n_days": 753,
-      "a": 4.795581,
-      "b": 0.195896,
-      "sigma": 0.23639,
-      "trend_cagr": 0.2164,
-      "sigma_pct": 0.2667,
-      "z": -1.811,
+      "n_days": 754,
+      "a": 4.796619,
+      "b": 0.194859,
+      "sigma": 0.236668,
+      "trend_cagr": 0.2151,
+      "sigma_pct": 0.267,
+      "z": -1.659,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 135.6514,
-       "-1": 171.8253,
-       "0": 217.6456,
-       "1": 275.6846,
-       "2": 349.2009
+       "-2": 135.3675,
+       "-1": 171.5134,
+       "0": 217.311,
+       "1": 275.3375,
+       "2": 348.8584
       },
-      "last_close": 141.86
+      "last_close": 146.75
      }
     },
     "history_years": 31.0,
@@ -64620,7 +65934,7 @@
       ],
       [
        "1996-06-28",
-       4.10838
+       4.10837
       ],
       [
        "1996-07-05",
@@ -64664,7 +65978,7 @@
       ],
       [
        "1996-09-13",
-       3.12029
+       3.12028
       ],
       [
        "1996-09-20",
@@ -64896,7 +66210,7 @@
       ],
       [
        "1997-10-24",
-       5.06179
+       5.0618
       ],
       [
        "1997-10-31",
@@ -64924,7 +66238,7 @@
       ],
       [
        "1997-12-12",
-       3.01628
+       3.01627
       ],
       [
        "1997-12-19",
@@ -64948,11 +66262,11 @@
       ],
       [
        "1998-01-23",
-       3.01628
+       3.01627
       ],
       [
        "1998-01-30",
-       3.01628
+       3.01627
       ],
       [
        "1998-02-06",
@@ -65232,7 +66546,7 @@
       ],
       [
        "1999-06-04",
-       2.06285
+       2.06286
       ],
       [
        "1999-06-11",
@@ -65248,7 +66562,7 @@
       ],
       [
        "1999-07-02",
-       3.12029
+       3.12028
       ],
       [
        "1999-07-09",
@@ -65476,7 +66790,7 @@
       ],
       [
        "2000-08-04",
-       3.12029
+       3.12028
       ],
       [
        "2000-08-11",
@@ -65576,7 +66890,7 @@
       ],
       [
        "2001-01-26",
-       3.12029
+       3.12028
       ],
       [
        "2001-02-02",
@@ -65604,7 +66918,7 @@
       ],
       [
        "2001-03-16",
-       2.09752
+       2.09753
       ],
       [
        "2001-03-23",
@@ -65964,7 +67278,7 @@
       ],
       [
        "2002-12-06",
-       1.33409
+       1.3341
       ],
       [
        "2002-12-13",
@@ -66012,7 +67326,7 @@
       ],
       [
        "2003-02-28",
-       0.99017
+       0.990171
       ],
       [
        "2003-03-07",
@@ -66028,7 +67342,7 @@
       ],
       [
        "2003-03-28",
-       0.99017
+       0.990171
       ],
       [
        "2003-04-04",
@@ -66400,7 +67714,7 @@
       ],
       [
        "2005-01-07",
-       1.4811
+       1.48109
       ],
       [
        "2005-01-14",
@@ -66692,7 +68006,7 @@
       ],
       [
        "2006-06-02",
-       1.58926
+       1.58927
       ],
       [
        "2006-06-09",
@@ -66712,7 +68026,7 @@
       ],
       [
        "2006-07-07",
-       1.58926
+       1.58927
       ],
       [
        "2006-07-14",
@@ -67036,11 +68350,11 @@
       ],
       [
        "2008-01-25",
-       1.44227
+       1.44226
       ],
       [
        "2008-02-01",
-       1.44227
+       1.44226
       ],
       [
        "2008-02-08",
@@ -67080,7 +68394,7 @@
       ],
       [
        "2008-04-11",
-       1.44227
+       1.44226
       ],
       [
        "2008-04-18",
@@ -67096,7 +68410,7 @@
       ],
       [
        "2008-05-09",
-       1.4811
+       1.48109
       ],
       [
        "2008-05-16",
@@ -67420,7 +68734,7 @@
       ],
       [
        "2009-11-27",
-       1.04009
+       1.0401
       ],
       [
        "2009-12-04",
@@ -67572,11 +68886,11 @@
       ],
       [
        "2010-08-20",
-       1.44227
+       1.44226
       ],
       [
        "2010-08-27",
-       1.44227
+       1.44226
       ],
       [
        "2010-09-03",
@@ -67692,7 +69006,7 @@
       ],
       [
        "2011-03-18",
-       2.35478
+       2.35477
       ],
       [
        "2011-03-25",
@@ -68316,7 +69630,7 @@
       ],
       [
        "2014-03-14",
-       4.67536
+       4.67537
       ],
       [
        "2014-03-21",
@@ -68608,11 +69922,11 @@
       ],
       [
        "2015-08-07",
-       7.66519
+       7.66518
       ],
       [
        "2015-08-14",
-       7.66519
+       7.66518
       ],
       [
        "2015-08-21",
@@ -69260,7 +70574,7 @@
       ],
       [
        "2018-09-21",
-       16.8147
+       16.8146
       ],
       [
        "2018-09-28",
@@ -69440,7 +70754,7 @@
       ],
       [
        "2019-08-02",
-       24.3479
+       24.3478
       ],
       [
        "2019-08-09",
@@ -69780,7 +71094,7 @@
       ],
       [
        "2021-03-19",
-       63.4773
+       63.4774
       ],
       [
        "2021-03-26",
@@ -69924,7 +71238,7 @@
       ],
       [
        "2021-11-26",
-       79.7163
+       79.7162
       ],
       [
        "2021-12-03",
@@ -70360,7 +71674,7 @@
       ],
       [
        "2023-12-29",
-       144.407
+       144.408
       ],
       [
        "2024-01-05",
@@ -70975,8 +72289,8 @@
        153.26
       ],
       [
-       "2026-12-10",
-       141.86
+       "2026-12-11",
+       146.75
       ]
      ],
      "ma200": [
@@ -71262,7 +72576,7 @@
       ],
       [
        "1998-01-23",
-       4.05253
+       4.05254
       ],
       [
        "1998-01-30",
@@ -71418,7 +72732,7 @@
       ],
       [
        "1998-10-23",
-       2.51853
+       2.51852
       ],
       [
        "1998-10-30",
@@ -74618,7 +75932,7 @@
       ],
       [
        "2014-02-21",
-       3.49828
+       3.49827
       ],
       [
        "2014-02-28",
@@ -75178,7 +76492,7 @@
       ],
       [
        "2016-10-28",
-       9.55473
+       9.55474
       ],
       [
        "2016-11-04",
@@ -75386,7 +76700,7 @@
       ],
       [
        "2017-10-27",
-       19.1025
+       19.1024
       ],
       [
        "2017-11-03",
@@ -76294,7 +77608,7 @@
       ],
       [
        "2022-03-04",
-       74.2947
+       74.2948
       ],
       [
        "2022-03-11",
@@ -76570,7 +77884,7 @@
       ],
       [
        "2023-06-30",
-       69.105
+       69.1051
       ],
       [
        "2023-07-07",
@@ -77290,93 +78604,93 @@
       ],
       [
        "2026-12-11",
-       240.64
+       240.264
       ]
      ],
      "fits": {
       "max": {
        "start": "1995-12-05",
-       "end": "2026-12-10",
-       "years": 31.01,
-       "n_days": 7805,
-       "a": -0.4484,
-       "b": 0.151117,
-       "sigma": 0.967343,
-       "trend_cagr": 0.1631,
+       "end": "2026-12-11",
+       "years": 31.02,
+       "n_days": 7806,
+       "a": -0.448592,
+       "b": 0.151135,
+       "sigma": 0.967318,
+       "trend_cagr": 0.1632,
        "sigma_pct": 1.6309,
-       "z": 0.741,
+       "z": 0.775,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 10.0112,
-        "-1": 26.339,
-        "0": 69.2964,
-        "1": 182.3151,
-        "2": 479.6609
+        "-2": 10.0197,
+        "-1": 26.3607,
+        "0": 69.3518,
+        "1": 182.4562,
+        "2": 480.0201
        },
-       "last_close": 141.86
+       "last_close": 146.75
       },
       "10y": {
        "start": "2016-12-12",
-       "end": "2026-12-10",
-       "years": 9.99,
-       "n_days": 2513,
-       "a": 2.682346,
-       "b": 0.27766,
-       "sigma": 0.278739,
-       "trend_cagr": 0.32,
-       "sigma_pct": 0.3215,
-       "z": -1.802,
+       "end": "2026-12-11",
+       "years": 10.0,
+       "n_days": 2514,
+       "a": 2.682718,
+       "b": 0.277549,
+       "sigma": 0.278841,
+       "trend_cagr": 0.3199,
+       "sigma_pct": 0.3216,
+       "z": -1.68,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 134.2322,
-        "-1": 177.3828,
-        "0": 234.4049,
-        "1": 309.7573,
-        "2": 409.3329
+        "-2": 134.2069,
+        "-1": 177.3674,
+        "0": 234.4082,
+        "1": 309.7932,
+        "2": 409.4217
        },
-       "last_close": 141.86
+       "last_close": 146.75
       },
       "5y": {
-       "start": "2021-12-10",
-       "end": "2026-12-10",
-       "years": 5.0,
+       "start": "2021-12-13",
+       "end": "2026-12-11",
+       "years": 4.99,
        "n_days": 1255,
-       "a": 3.985316,
-       "b": 0.303857,
-       "sigma": 0.250196,
-       "trend_cagr": 0.3551,
-       "sigma_pct": 0.2843,
-       "z": -2.196,
+       "a": 3.987468,
+       "b": 0.303713,
+       "sigma": 0.250409,
+       "trend_cagr": 0.3549,
+       "sigma_pct": 0.2846,
+       "z": -2.058,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 149.0079,
-        "-1": 191.3674,
-        "0": 245.7688,
-        "1": 315.6353,
-        "2": 405.3633
+        "-2": 148.9106,
+        "-1": 191.2832,
+        "0": 245.713,
+        "1": 315.6307,
+        "2": 405.4436
        },
-       "last_close": 141.86
+       "last_close": 146.75
       },
       "3y": {
        "start": "2023-12-11",
-       "end": "2026-12-10",
+       "end": "2026-12-11",
        "years": 3.0,
-       "n_days": 753,
-       "a": 4.752876,
-       "b": 0.212746,
-       "sigma": 0.235982,
-       "trend_cagr": 0.2371,
-       "sigma_pct": 0.2662,
-       "z": -1.847,
+       "n_days": 754,
+       "a": 4.753934,
+       "b": 0.211689,
+       "sigma": 0.236279,
+       "trend_cagr": 0.2358,
+       "sigma_pct": 0.2665,
+       "z": -1.695,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 136.8265,
-        "-1": 173.2431,
-        "0": 219.3521,
-        "1": 277.7331,
-        "2": 351.6523
+        "-2": 136.5357,
+        "-1": 172.9263,
+        "0": 219.016,
+        "1": 277.3899,
+        "2": 351.3221
        },
-       "last_close": 141.86
+       "last_close": 146.75
       }
      }
     }
@@ -77402,6 +78716,8 @@
       "ocf": 271871000.0,
       "fcf": 243478000.0,
       "fcf_ps": null,
+      "bvps": 8.008,
+      "roe": 0.3829,
       "dps": 3.51,
       "eps": null
      },
@@ -77411,6 +78727,8 @@
       "ocf": 208572000.0,
       "fcf": 180552000.0,
       "fcf_ps": null,
+      "bvps": 5.4718,
+      "roe": 0.3373,
       "dps": 3.116,
       "eps": null
      },
@@ -77420,6 +78738,8 @@
       "ocf": 201083000.0,
       "fcf": 169607000.0,
       "fcf_ps": null,
+      "bvps": 6.3201,
+      "roe": 0.3945,
       "dps": 2.286,
       "eps": null
      },
@@ -77429,6 +78749,8 @@
       "ocf": 178141000.0,
       "fcf": 136352000.0,
       "fcf_ps": null,
+      "bvps": 5.2521,
+      "roe": 0.2869,
       "dps": 2.488,
       "eps": null
      }
@@ -77439,7 +78761,10 @@
      "fcf": 264670000.0,
      "dps": 1.866,
      "end": null,
-     "fcf_ps": 3.3481
+     "fcf_ps": 3.3481,
+     "bvps": 8.368,
+     "roe": 0.4389,
+     "bvps_end": "2026-09-30"
     }
    },
    "annual_source": "Yahoo + ESEF annual reports (6) + researched years (2026-11-30)",
@@ -77566,14 +78891,14 @@
    "flags": [
     {
      "level": "info",
-     "text": "Quote in USD, reports in EUR: revenue converted at 1.0832 USD/EUR."
+     "text": "Quote in USD, reports in EUR: revenue converted at 1.0762 USD/EUR."
     },
     {
      "level": "warn",
      "text": "Consensus implies deceleration: next-FY growth 32.8% vs TTM 53.0%."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -77586,42 +78911,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 23.35,
-   "price_date": "2026-12-10",
-   "market_cap": 1131425536.0,
-   "ttm_revenue": 349046016.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 23.98,
+   "price_date": "2026-12-11",
+   "market_cap": 1161709952.0,
+   "ttm_revenue": 349046000.0,
+   "ttm_revenue_prior": 266278000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 349046016.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 3.241,
-   "ps_yahoo": 3.241,
-   "ps_forward": 2.648,
-   "pe_trailing": 8.0,
-   "pe_forward": 17.8,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "ps": 3.328,
+   "ps_yahoo": 3.328,
+   "ps_forward": 2.719,
+   "pe_trailing": 8.2,
+   "pe_forward": 18.2,
    "pe_note": "Possibly distorted: net income well above operating income (one-offs, tax, fair-value?).",
    "net_income_ttm": 134824000.0,
    "operating_income_ttm": 12754000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.3108,
+   "growth_label": "Fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.2294,
    "est_growth_ny": 0.1619,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.4132,
+   "cagr5": 0.2798,
+   "garp_q": 0.1071,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 3.24,
-    "tier2_below": 6.48,
-    "tier3_below": 10.8
+    "tier1_below": 3.33,
+    "tier2_below": 6.66,
+    "tier3_below": 11.09
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.4278,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -92181,45 +93506,119 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2017-03-31",
+      "fy": "FY2017",
+      "eps": -1.98,
+      "ocf": -11215000.0,
+      "fcf": -11871000.0,
+      "fcf_ps": -0.86,
+      "bvps": 4.3629,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2018-03-31",
+      "fy": "FY2018",
+      "eps": -1.73,
+      "ocf": -24827000.0,
+      "fcf": -27361000.0,
+      "fcf_ps": -1.4426,
+      "bvps": 2.7537,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2019-03-31",
+      "fy": "FY2019",
+      "eps": 1.29,
+      "ocf": 42714000.0,
+      "fcf": 41762000.0,
+      "fcf_ps": 2.015,
+      "bvps": 3.9174,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2020-03-31",
+      "fy": "FY2020",
+      "eps": -1.03,
+      "ocf": -16497000.0,
+      "fcf": -20127000.0,
+      "fcf_ps": -0.9553,
+      "bvps": 3.4277,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2021-03-31",
+      "fy": "FY2021",
+      "eps": -0.95,
+      "ocf": -8681000.0,
+      "fcf": -10445000.0,
+      "fcf_ps": -437.4136,
+      "bvps": 4882.6165,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2022-03-31",
+      "fy": "FY2022",
+      "eps": -0.71,
+      "ocf": -18977000.0,
+      "fcf": -19915000.0,
+      "fcf_ps": -0.7321,
+      "bvps": 4.0212,
+      "roe": null,
+      "dps": 0
+     },
      {
       "end": "2023-03-31",
       "fy": "FY2023",
       "ocf": -22485000.0,
       "fcf": -23721000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.26,
+      "fcf_ps": -0.8518,
+      "bvps": 2.7691,
+      "roe": -0.3666,
+      "dps": 0
      },
      {
       "end": "2024-03-31",
       "fy": "FY2024",
       "ocf": 2138000.0,
       "fcf": 1204000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.37,
+      "fcf_ps": 0.0404,
+      "bvps": 3.913,
+      "roe": -0.0982,
+      "dps": 0
      },
      {
       "end": "2025-03-31",
       "fy": "FY2025",
       "ocf": 28285000.0,
       "fcf": 25870000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 0.16,
+      "fcf_ps": 0.6859,
+      "bvps": 4.9922,
+      "roe": 0.0353,
+      "dps": 0
      },
      {
       "end": "2026-03-31",
       "fy": "FY2026",
       "ocf": 23148000.0,
       "fcf": 18260000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 3.05,
+      "fcf_ps": 0.4159,
+      "bvps": 11.6611,
+      "roe": 0.3556,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -92228,22 +93627,177 @@
      "fcf": 44209000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 0.9124
+     "fcf_ps": 0.9124,
+     "bvps": 12.0113,
+     "roe": 0.2917,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2022",
+     "end": "2022-03-31",
+     "yoy": 0.2446
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-03-31",
+     "yoy": -0.0226
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-03-31",
+     "yoy": 0.3742
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-03-31",
+     "yoy": 0.5299
+    },
+    {
+     "fy": "FY2026",
+     "end": "2026-03-31",
+     "yoy": 0.3426
+    }
+   ],
+   "annual": [
+    {
+     "end": "2017-03-31",
+     "fy": "FY2017",
+     "revenue": 900000.0,
+     "yoy": null
+    },
+    {
+     "end": "2018-03-31",
+     "fy": "FY2018",
+     "revenue": 48403000.0,
+     "yoy": 52.7811
+    },
+    {
+     "end": "2019-03-31",
+     "fy": "FY2019",
+     "revenue": 56207000.0,
+     "yoy": 0.1612
+    },
+    {
+     "end": "2020-03-31",
+     "fy": "FY2020",
+     "revenue": 63838000.0,
+     "yoy": 0.1358
+    },
+    {
+     "end": "2021-03-31",
+     "fy": "FY2021",
+     "revenue": 87125000.0,
+     "yoy": 0.3648
+    },
+    {
+     "end": "2022-03-31",
+     "fy": "FY2022",
+     "revenue": 108435000.0,
+     "yoy": 0.2446
+    },
+    {
+     "end": "2023-03-31",
+     "fy": "FY2023",
+     "revenue": 105984000.0,
+     "yoy": -0.0226
+    },
+    {
+     "end": "2024-03-31",
+     "fy": "FY2024",
+     "revenue": 145639000.0,
+     "yoy": 0.3742
+    },
+    {
+     "end": "2025-03-31",
+     "fy": "FY2025",
+     "revenue": 222818000.0,
+     "yoy": 0.5299
+    },
+    {
+     "end": "2026-03-31",
+     "fy": "FY2026",
+     "revenue": 299155000.0,
+     "yoy": 0.3426
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 39353000.0,
+     "yoy": 0.6479
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 42028000.0,
+     "yoy": 0.324
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 40290000.0,
+     "yoy": 0.3317
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 54471000.0,
+     "yoy": 0.6019
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 61403000.0,
+     "yoy": 0.5603
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 66655000.0,
+     "yoy": 0.586
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 72358000.0,
+     "yoy": 0.7959
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 65862000.0,
+     "yoy": 0.2091
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 74529000.0,
+     "yoy": 0.2138
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 86406000.0,
+     "yoy": 0.2963
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 94073000.0,
+     "yoy": 0.3001
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 94038000.0,
+     "yoy": 0.4278
+    }
+   ],
    "flags": [
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 16.2% vs TTM 31.1%."
+    },
     {
      "level": "warn",
      "text": "Net income diverges from operating income: check P/E for one-time items."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -92256,42 +93810,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 21.24,
-   "price_date": "2026-12-10",
-   "market_cap": 1318969600.0,
+   "price": 21.35,
+   "price_date": "2026-12-11",
+   "market_cap": 1325800576.0,
    "ttm_revenue": 223358000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 157480000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 223358000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 5.905,
-   "ps_yahoo": 5.905,
-   "ps_forward": 2.53,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 5.936,
+   "ps_yahoo": 5.936,
+   "ps_forward": 2.543,
    "pe_trailing": null,
    "pe_forward": -13.3,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -176374000.0,
    "operating_income_ttm": -191987000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.4183,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.7812,
    "est_growth_ny": 0.759,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "garp_q": 0.1419,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 5.91,
-    "tier2_below": 11.81,
-    "tier3_below": 19.68
+    "tier1_below": 5.94,
+    "tier2_below": 11.87,
+    "tier3_below": 19.79
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 1.241,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -92804,36 +94358,42 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (40M) differs from the listed units implied by market cap ÷ price (62M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1.54).",
     "rows": [
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -15381000.0,
       "fcf": -32591000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -3.65,
+      "fcf_ps": -1.6549,
+      "bvps": -0.2206,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -25502000.0,
       "fcf": -108205000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -7.01,
+      "fcf_ps": -5.4972,
+      "bvps": 0.4208,
+      "roe": -3.5259,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -60943000.0,
       "fcf": -205616000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.89,
+      "fcf_ps": -3.3111,
+      "bvps": 6.4881,
+      "roe": -0.5697,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -92842,22 +94402,106 @@
      "fcf": -291660000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -4.6967
+     "fcf_ps": -4.6967,
+     "bvps": 5.1488,
+     "roe": -0.3874,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.0597
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.1542
+    }
+   ],
+   "annual": [
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 136062000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 144180000.0,
+     "yoy": 0.0597
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 166419000.0,
+     "yoy": 0.1542
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2024-06-30",
+     "revenue": 36653000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 39599000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 37712000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 34507000.0,
+     "yoy": null
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 45674000.0,
+     "yoy": 0.2461
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 39587000.0,
+     "yoy": -0.0003
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 46651000.0,
+     "yoy": 0.237
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 35246000.0,
+     "yoy": 0.0214
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 52746000.0,
+     "yoy": 0.1548
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 88715000.0,
+     "yoy": 1.241
+    }
+   ],
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 2.53 far below trailing 5.91: consensus assumes a lot."
+     "text": "Forward P/S 2.54 far below trailing 5.94: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -92870,42 +94514,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 5.07,
-   "price_date": "2026-12-10",
-   "market_cap": 919624320.0,
+   "price": 5.5,
+   "price_date": "2026-12-11",
+   "market_cap": 997620032.0,
    "ttm_revenue": 175930000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 136501000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 175930000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 5.227,
-   "ps_yahoo": 5.227,
-   "ps_forward": 4.177,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "Revenues",
+   "ps": 5.671,
+   "ps_yahoo": 5.671,
+   "ps_forward": 4.531,
    "pe_trailing": null,
-   "pe_forward": -138.3,
+   "pe_forward": -150.0,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -18989000.0,
    "operating_income_ttm": -44678000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.2889,
+   "growth_label": "Fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.2567,
    "est_growth_ny": 0.2008,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.404,
+   "cagr5": 0.9348,
+   "garp_q": 0.1963,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 5.23,
-    "tier2_below": 10.45,
-    "tier3_below": 17.42
+    "tier1_below": 5.67,
+    "tier2_below": 11.34,
+    "tier3_below": 18.9
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.1049,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -95428,45 +97072,75 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": -3.18,
+      "ocf": -23602000.0,
+      "fcf": -29863000.0,
+      "fcf_ps": -3.3432,
+      "bvps": -9.4941,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -0.15,
+      "ocf": -56781000.0,
+      "fcf": -73338000.0,
+      "fcf_ps": -1.0234,
+      "bvps": 4.0506,
+      "roe": -0.0375,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -74740000.0,
       "fcf": -98921000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.6,
+      "fcf_ps": -0.6876,
+      "bvps": 1.5632,
+      "roe": -0.3356,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -9801000.0,
       "fcf": -82470000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.72,
+      "fcf_ps": -0.5529,
+      "bvps": 0.9526,
+      "roe": -0.5823,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -30853000.0,
       "fcf": -68167000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.34,
+      "fcf_ps": -0.4354,
+      "bvps": 0.7372,
+      "roe": -0.4127,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 18669000.0,
       "fcf": -18325000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.2,
+      "fcf_ps": -0.1088,
+      "bvps": 0.6809,
+      "roe": -0.2796,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -95475,17 +97149,144 @@
      "fcf": 9190000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 0.0507
+     "fcf_ps": 0.0507,
+     "bvps": 0.5947,
+     "roe": -0.1808,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 3.3473
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 1.2536
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.5092
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.3054
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.4048
+    }
+   ],
+   "annual": [
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 5381000.0,
+     "yoy": null
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 23393000.0,
+     "yoy": 3.3473
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 52719000.0,
+     "yoy": 1.2536
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 79565000.0,
+     "yoy": 0.5092
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 103865000.0,
+     "yoy": 0.3054
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 145905000.0,
+     "yoy": 0.4048
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 20580000.0,
+     "yoy": -0.0146
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 22181000.0,
+     "yoy": 0.1023
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 25224000.0,
+     "yoy": 0.3345
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 27360000.0,
+     "yoy": 0.3707
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 29100000.0,
+     "yoy": 0.414
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 32007000.0,
+     "yoy": 0.443
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 32544000.0,
+     "yoy": 0.2902
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 42850000.0,
+     "yoy": 0.5662
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 38504000.0,
+     "yoy": 0.3232
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 46328000.0,
+     "yoy": 0.4474
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 43753000.0,
+     "yoy": 0.3444
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 47345000.0,
+     "yoy": 0.1049
+    }
+   ],
    "flags": [],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -95498,42 +97299,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 54.55,
-   "price_date": "2026-12-10",
-   "market_cap": 10907873280.0,
-   "ttm_revenue": 1509350016.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 55.05,
+   "price_date": "2026-12-11",
+   "market_cap": 11007854592.0,
+   "ttm_revenue": 1509350000.0,
+   "ttm_revenue_prior": 1105258000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1509350016.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 7.227,
-   "ps_yahoo": 7.227,
-   "ps_forward": 5.477,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 7.293,
+   "ps_yahoo": 7.293,
+   "ps_forward": 5.527,
    "pe_trailing": null,
-   "pe_forward": -10064.6,
+   "pe_forward": -10156.8,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -189294000.0,
    "operating_income_ttm": -278901000.0,
-   "ttm_growth": 0.3715,
+   "ttm_growth": 0.3656,
    "growth_label": "Fast",
-   "growth_source": "Fiscal year ending 2021-12-31 (fallback: not true TTM)",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.2592,
    "est_growth_ny": 0.2437,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": 0.1945,
+   "cagr3": 0.5829,
+   "cagr5": 0.4657,
+   "garp_q": 0.1995,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 7.23,
-    "tier2_below": 14.45,
-    "tier3_below": 24.09
+    "tier1_below": 7.29,
+    "tier2_below": 14.59,
+    "tier3_below": 24.31
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.2314,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -96458,45 +98259,62 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (0M) differs from the listed units implied by market cap ÷ price (200M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 1147.46).",
     "rows": [
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "fcf_ps": null,
+      "bvps": null,
+      "roe": null,
+      "dps": 0,
+      "eps": null
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -168204000.0,
       "fcf": -186581000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -5.3,
+      "fcf_ps": -2.5797,
+      "bvps": -6.8495,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -214339000.0,
       "fcf": -248947000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -4.2,
+      "fcf_ps": -3.4271,
+      "bvps": -8.3853,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -189045000.0,
       "fcf": -211166000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -6.23,
+      "fcf_ps": -1.5355,
+      "bvps": 0.3478,
+      "roe": -13.2471,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -218090000.0,
       "fcf": -245355000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.41,
+      "fcf_ps": -1.227,
+      "bvps": 2.7559,
+      "roe": -0.8948,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -96505,7 +98323,10 @@
      "fcf": -150627000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.7533
+     "fcf_ps": -0.7533,
+     "bvps": 2.7461,
+     "roe": -0.3755,
+     "bvps_end": "2026-09-30"
     }
    },
    "annual_source": "Yahoo + researched years (2026-11-30)",
@@ -96516,6 +98337,26 @@
      "fy": "FY2021",
      "end": "2021-12-31",
      "yoy": 0.3715
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.2436
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.6585
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.3038
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.8341
     }
    ],
    "annual": [
@@ -96530,20 +98371,101 @@
      "fy": "FY2021",
      "revenue": 257853000.0,
      "yoy": 0.3715
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 320668000.0,
+     "yoy": 0.2436
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 531822000.0,
+     "yoy": 0.6585
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 693398000.0,
+     "yoy": 0.3038
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 1271789000.0,
+     "yoy": 0.8341
     }
    ],
-   "quarterly": [],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 147724000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 145820000.0,
+     "yoy": null
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 165969000.0,
+     "yoy": 0.2534
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 180929000.0,
+     "yoy": 0.3298
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 200680000.0,
+     "yoy": 0.3585
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 255737000.0,
+     "yoy": 0.7538
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 314635000.0,
+     "yoy": 0.8957
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 334206000.0,
+     "yoy": 0.8472
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 367211000.0,
+     "yoy": 0.8298
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 348116000.0,
+     "yoy": 0.3612
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 382486000.0,
+     "yoy": 0.2156
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 411537000.0,
+     "yoy": 0.2314
+    }
+   ],
    "flags": [
     {
      "level": "warn",
-     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Check the latest filings and set growth_override."
-    },
-    {
-     "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 24.4% vs TTM 37.2%."
+     "text": "Consensus implies deceleration: next-FY growth 24.4% vs TTM 36.6%."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -96556,42 +98478,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 135.91,
-   "price_date": "2026-12-10",
-   "market_cap": 12317413376.0,
-   "ttm_revenue": 682955008.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 147.71,
+   "price_date": "2026-12-11",
+   "market_cap": 13386839040.0,
+   "ttm_revenue": 682955000.0,
+   "ttm_revenue_prior": 281486000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 682955008.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 18.035,
-   "ps_yahoo": 18.035,
-   "ps_forward": 8.573,
-   "pe_trailing": 411.8,
-   "pe_forward": 22.5,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 19.601,
+   "ps_yahoo": 19.601,
+   "ps_forward": 9.318,
+   "pe_trailing": 447.6,
+   "pe_forward": 24.4,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 26459000.0,
    "operating_income_ttm": 46396000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 1.4262,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 1.7749,
    "est_growth_ny": 0.585,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.0482,
+   "cagr5": 0.2297,
+   "garp_q": 0.1374,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 18.04,
-    "tier2_below": 36.07,
-    "tier3_below": 60.12
+    "tier1_below": 19.6,
+    "tier2_below": 39.2,
+    "tier3_below": 65.34
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 2.574,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -99466,45 +101388,97 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2018-12-31",
+      "fy": "FY2018",
+      "ocf": -1046000.0,
+      "fcf": -3360000.0,
+      "fcf_ps": null,
+      "bvps": null,
+      "roe": -0.8481,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": -0.21,
+      "ocf": 7378000.0,
+      "fcf": 5952000.0,
+      "fcf_ps": 0.1879,
+      "bvps": 1.9619,
+      "roe": -0.1806,
+      "dps": 0
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": -0.1933,
+      "ocf": 16604000.0,
+      "fcf": 10506000.0,
+      "fcf_ps": 0.218,
+      "bvps": 2.28,
+      "roe": -0.109,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": 0.51,
+      "ocf": 59078000.0,
+      "fcf": 28200000.0,
+      "fcf_ps": 0.4446,
+      "bvps": 9.9713,
+      "roe": 0.087,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 39752000.0,
       "fcf": 4103000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 0.3433,
+      "fcf_ps": 0.0603,
+      "bvps": 9.55,
+      "roe": 0.0347,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 8056000.0,
       "fcf": -4193000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.21,
+      "fcf_ps": -0.063,
+      "bvps": 9.1277,
+      "roe": -0.1137,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 23190000.0,
       "fcf": -13480000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -1.35,
+      "fcf_ps": -0.1944,
+      "bvps": 8.6741,
+      "roe": -0.133,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 87154000.0,
       "fcf": 34698000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.5733,
+      "fcf_ps": 0.4633,
+      "bvps": 12.8606,
+      "roe": -0.0462,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -99513,22 +101487,169 @@
      "fcf": 39605000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 0.437
+     "fcf_ps": 0.437,
+     "bvps": 38.5451,
+     "roe": 0.0115,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.8837
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.2961
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": -0.4923
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.4077
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.6116
+    }
+   ],
+   "annual": [
+    {
+     "end": "2018-12-31",
+     "fy": "FY2018",
+     "revenue": 85214000.0,
+     "yoy": null
+    },
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 84074000.0,
+     "yoy": -0.0134
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 116156000.0,
+     "yoy": 0.3816
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 218808000.0,
+     "yoy": 0.8837
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 283605000.0,
+     "yoy": 0.2961
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 143993000.0,
+     "yoy": -0.4923
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 202697000.0,
+     "yoy": 0.4077
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 326660000.0,
+     "yoy": 0.6116
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 42403000.0,
+     "yoy": -0.303
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 33022000.0,
+     "yoy": -0.1388
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 43866000.0,
+     "yoy": 0.582
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 57698000.0,
+     "yoy": 0.6244
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 68111000.0,
+     "yoy": 0.6063
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 60314000.0,
+     "yoy": 0.8265
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 69494000.0,
+     "yoy": 0.5842
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 83567000.0,
+     "yoy": 0.4484
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 113285000.0,
+     "yoy": 0.6632
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 113567000.0,
+     "yoy": 0.8829
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 157432000.0,
+     "yoy": 1.2654
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 298671000.0,
+     "yoy": 2.574
+    }
+   ],
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 8.57 far below trailing 18.04: consensus assumes a lot."
+     "text": "TTM growth 142.6% is >1.5x the 3-yr CAGR (4.8%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 58.5% vs TTM 142.6%."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 9.32 far below trailing 19.60: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -99541,18 +101662,18 @@
    "notes": "Business-model shift, not like-for-like growth: legacy bitcoin mining/colocation winding down, new AI/GPU revenue (Q3-26 AI-related $5.7M of $12.25M). Q3-26 missed consensus ($14.6M). Q3-26 net income helped by crypto revaluation and warrant gains: P/E unreliable. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 2.05,
-   "price_date": "2026-12-10",
-   "market_cap": 207870048.0,
+   "price": 1.93,
+   "price_date": "2026-12-11",
+   "market_cap": 195702048.0,
    "ttm_revenue": 34330000.0,
    "ttm_revenue_prior": 31178277.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 35496840.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": null,
-   "ps": 6.055,
-   "ps_yahoo": 5.856,
-   "ps_forward": 0.965,
+   "revenue_concept": "Revenues",
+   "ps": 5.701,
+   "ps_yahoo": 5.513,
+   "ps_forward": 0.908,
    "pe_trailing": null,
    "pe_forward": null,
    "pe_note": "Not meaningful (net loss).",
@@ -99563,18 +101684,18 @@
    "growth_source": "TTM vs prior TTM (Manual research (2026-11-29))",
    "est_growth_cy": 0.049,
    "est_growth_ny": 3.3039,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": 0.599,
+   "cagr3": 0.1222,
+   "cagr5": 0.5727,
+   "garp_q": 0.5639,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.06,
-    "tier2_below": 12.11,
-    "tier3_below": 20.18
+    "tier1_below": 5.7,
+    "tier2_below": 11.4,
+    "tier3_below": 19.0
    },
    "latest_q_yoy": 0.5031,
    "fx_rate": null,
@@ -101979,9 +104100,9 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (44M) differs from the listed units implied by market cap ÷ price (101M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 2.28).",
     "rows": [
      {
       "end": "2022-12-31",
@@ -101989,6 +104110,8 @@
       "ocf": -15495179.0,
       "fcf": -30180217.0,
       "fcf_ps": null,
+      "bvps": 1.6944,
+      "roe": 0.0918,
       "dps": 0,
       "eps": null
      },
@@ -101998,6 +104121,8 @@
       "ocf": -13572958.0,
       "fcf": -16580724.0,
       "fcf_ps": null,
+      "bvps": 1.0126,
+      "roe": -0.5728,
       "dps": 0,
       "eps": null
      },
@@ -102006,18 +104131,22 @@
       "fy": "FY2024",
       "ocf": -17532344.0,
       "fcf": -21323121.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.4,
+      "fcf_ps": -0.3045,
+      "bvps": 0.6667,
+      "roe": -0.4835,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -25535126.0,
       "fcf": -42832702.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.64,
+      "fcf_ps": -0.4224,
+      "bvps": 1.7753,
+      "roe": -0.3904,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -102026,19 +104155,78 @@
      "fcf": -159650539.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -1.5745
+     "fcf_ps": -1.5745,
+     "bvps": 2.7608,
+     "roe": -0.2132,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo + researched years (2026-11-30)",
+   "annual_source": "SEC EDGAR + researched years (2026-11-30)",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 6.0229
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": -0.0305
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.0795
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.417
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": -0.0761
+    }
+   ],
    "annual": [
     {
      "end": "2020-12-31",
      "fy": "FY2020",
      "revenue": 3553000.0,
      "yoy": null
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 24952344.0,
+     "yoy": 6.0229
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 24190060.0,
+     "yoy": -0.0305
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 26112908.0,
+     "yoy": 0.0795
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 37002263.0,
+     "yoy": 0.417
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 34188226.0,
+     "yoy": -0.0761
     }
    ],
    "quarterly": [
@@ -102086,10 +104274,10 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 0.96 far below trailing 6.06: consensus assumes a lot."
+     "text": "Forward P/S 0.91 far below trailing 5.70: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -102102,42 +104290,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 29.34,
-   "price_date": "2026-12-10",
-   "market_cap": 1009668416.0,
+   "price": 29.3,
+   "price_date": "2026-12-11",
+   "market_cap": 1008291840.0,
    "ttm_revenue": 350232000.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "ttm_revenue_prior": 238467000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 350232000.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 2.883,
-   "ps_yahoo": 2.883,
-   "ps_forward": 2.231,
-   "pe_trailing": 21.3,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 2.879,
+   "ps_yahoo": 2.879,
+   "ps_forward": 2.228,
+   "pe_trailing": 21.2,
    "pe_forward": 15.6,
    "pe_note": "Moderate.",
    "net_income_ttm": 48472000.0,
    "operating_income_ttm": 52346000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.4687,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.4245,
    "est_growth_ny": 0.2622,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.4714,
+   "cagr5": 0.34,
+   "garp_q": 0.0614,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
     "tier1_below": 2.88,
-    "tier2_below": 5.77,
-    "tier3_below": 9.61
+    "tier2_below": 5.76,
+    "tier3_below": 9.6
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.5287,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -116001,45 +118189,119 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2016-12-31",
+      "fy": "FY2016",
+      "ocf": -2735000.0,
+      "fcf": -5475000.0,
+      "fcf_ps": -0.2144,
+      "bvps": 1.3227,
+      "roe": -0.1635,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2017-12-31",
+      "fy": "FY2017",
+      "ocf": 639000.0,
+      "fcf": -2771000.0,
+      "fcf_ps": -0.1073,
+      "bvps": 1.1862,
+      "roe": -0.157,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2018-12-31",
+      "fy": "FY2018",
+      "ocf": 3567000.0,
+      "fcf": 1534000.0,
+      "fcf_ps": 0.0593,
+      "bvps": 1.1429,
+      "roe": -0.0084,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2019-12-31",
+      "fy": "FY2019",
+      "eps": -0.08,
+      "ocf": 4280000.0,
+      "fcf": 2613000.0,
+      "fcf_ps": 0.1014,
+      "bvps": 0.9906,
+      "roe": 0.0224,
+      "dps": 0
+     },
+     {
+      "end": "2020-12-31",
+      "fy": "FY2020",
+      "eps": 0.02,
+      "ocf": 5660000.0,
+      "fcf": 4246000.0,
+      "fcf_ps": 0.166,
+      "bvps": 1.159,
+      "roe": 0.0224,
+      "dps": 0
+     },
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -0.06,
+      "ocf": 5151000.0,
+      "fcf": 783000.0,
+      "fcf_ps": 0.0294,
+      "bvps": 1.1238,
+      "roe": -0.0562,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -1216000.0,
       "fcf": -7742000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.44,
+      "fcf_ps": -283.8185,
+      "bvps": 0.685,
+      "roe": -0.4901,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 5903000.0,
       "fcf": 339000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.03,
+      "fcf_ps": 0.0121,
+      "bvps": 0.8939,
+      "roe": -0.0408,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 34864000.0,
       "fcf": 27123000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 0.89,
+      "fcf_ps": 0.8429,
+      "bvps": 2.0279,
+      "roe": 0.6428,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 46752000.0,
       "fcf": 35648000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 0.92,
+      "fcf_ps": 1.0178,
+      "bvps": 3.3134,
+      "roe": 0.3772,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -116048,17 +118310,173 @@
      "fcf": 82833000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 2.407
+     "fcf_ps": 2.407,
+     "bvps": 5.1354,
+     "roe": 0.354,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
-   "flags": [],
-   "as_of": "2026-12-11",
+   "yoy_5y": [
+    {
+     "fy": "FY2021",
+     "end": "2021-12-31",
+     "yoy": 0.1977
+    },
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.1325
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.0984
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.9644
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.4764
+    }
+   ],
+   "annual": [
+    {
+     "end": "2016-12-31",
+     "fy": "FY2016",
+     "revenue": 63074000.0,
+     "yoy": 0.0778
+    },
+    {
+     "end": "2017-12-31",
+     "fy": "FY2017",
+     "revenue": 60929000.0,
+     "yoy": -0.034
+    },
+    {
+     "end": "2018-12-31",
+     "fy": "FY2018",
+     "revenue": 57418000.0,
+     "yoy": -0.0576
+    },
+    {
+     "end": "2019-12-31",
+     "fy": "FY2019",
+     "revenue": 55858000.0,
+     "yoy": -0.0272
+    },
+    {
+     "end": "2020-12-31",
+     "fy": "FY2020",
+     "revenue": 58240000.0,
+     "yoy": 0.0426
+    },
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 69755000.0,
+     "yoy": 0.1977
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 79001000.0,
+     "yoy": 0.1325
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 86775000.0,
+     "yoy": 0.0984
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 170461000.0,
+     "yoy": 0.9644
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 251663000.0,
+     "yoy": 0.4764
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 26112000.0,
+     "yoy": 0.3477
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 26504000.0,
+     "yoy": 0.4069
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 32553000.0,
+     "yoy": 0.6562
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 52224000.0,
+     "yoy": 1.3557
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 59180000.0,
+     "yoy": 1.2664
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 58344000.0,
+     "yoy": 1.2013
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 58393000.0,
+     "yoy": 0.7938
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 62550000.0,
+     "yoy": 0.1977
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 72376000.0,
+     "yoy": 0.223
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 90096000.0,
+     "yoy": 0.5442
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 92142000.0,
+     "yoy": 0.578
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 95618000.0,
+     "yoy": 0.5287
+    }
+   ],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 26.2% vs TTM 46.9%."
+    }
+   ],
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -116071,42 +118489,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 31.97,
-   "price_date": "2026-12-10",
-   "market_cap": 19382851584.0,
-   "ttm_revenue": 2804909056.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 31.48,
+   "price_date": "2026-12-11",
+   "market_cap": 19085772800.0,
+   "ttm_revenue": 2804909000.0,
+   "ttm_revenue_prior": 2246922000.0,
+   "ttm_end": "2026-09-26",
    "ttm_revenue_yahoo": 2804909056.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 6.91,
-   "ps_yahoo": 6.91,
-   "ps_forward": 4.24,
-   "pe_trailing": 145.3,
-   "pe_forward": 29.4,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 6.804,
+   "ps_yahoo": 6.804,
+   "ps_forward": 4.175,
+   "pe_trailing": 149.9,
+   "pe_forward": 29.0,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 12621000.0,
    "operating_income_ttm": 32946000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.2483,
+   "growth_label": "Fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.3187,
    "est_growth_ny": 0.2358,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "cagr3": 0.3358,
+   "cagr5": 0.6193,
+   "garp_q": 0.274,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.91,
-    "tier2_below": 13.82,
-    "tier3_below": 23.03
+    "tier1_below": 6.8,
+    "tier2_below": 13.61,
+    "tier3_below": 22.68
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.2573,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -118437,45 +120855,85 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (132M) differs from the listed units implied by market cap ÷ price (606M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 4.61).",
     "rows": [
+     {
+      "end": "2020-09-26",
+      "fy": "FY2020",
+      "ocf": -124307000.0,
+      "fcf": -129378000.0,
+      "fcf_ps": null,
+      "bvps": null,
+      "roe": null,
+      "dps": 0,
+      "eps": null
+     },
+     {
+      "end": "2021-09-25",
+      "fy": "FY2021",
+      "ocf": 109567000.0,
+      "fcf": 97399000.0,
+      "fcf_ps": null,
+      "bvps": null,
+      "roe": null,
+      "dps": 0,
+      "eps": null
+     },
      {
       "end": "2022-09-30",
       "fy": "FY2022",
       "ocf": -148247000.0,
       "fcf": -166197000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.13,
+      "fcf_ps": -0.6672,
+      "bvps": 0.0265,
+      "roe": -0.9553,
+      "dps": 0
      },
      {
       "end": "2023-09-30",
       "fy": "FY2023",
       "ocf": 230794000.0,
       "fcf": 209468000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.37,
+      "fcf_ps": 0.707,
+      "bvps": 0.0002,
+      "roe": -6.5692,
+      "dps": 0
      },
      {
       "end": "2024-09-30",
       "fy": "FY2024",
       "ocf": -58077000.0,
       "fcf": -102451000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.13,
+      "fcf_ps": -0.2325,
+      "bvps": 0.4006,
+      "roe": -0.1367,
+      "dps": 0
      },
      {
       "end": "2025-09-30",
       "fy": "FY2025",
       "ocf": 866939000.0,
       "fcf": 787909000.0,
+      "eps": -0.1,
+      "fcf_ps": 1.5744,
+      "bvps": 0.4179,
+      "roe": -0.0809,
+      "dps": 0
+     },
+     {
+      "end": "2026-09-26",
+      "fy": "FY2026",
+      "eps": 0.21,
+      "ocf": 680166000.0,
       "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "bvps": 1.2091,
+      "roe": null,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -118484,17 +120942,150 @@
      "fcf": 737265000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 1.216
+     "fcf_ps": 1.216,
+     "bvps": 1.169,
+     "roe": 0.0275,
+     "bvps_end": "2026-06-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2022",
+     "end": "2022-09-24",
+     "yoy": 1.3552
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-09-30",
+     "yoy": 0.9836
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-09-28",
+     "yoy": 0.5194
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-09-27",
+     "yoy": 0.2565
+    },
+    {
+     "fy": "FY2026",
+     "end": "2026-09-26",
+     "yoy": 0.2483
+    }
+   ],
+   "annual": [
+    {
+     "end": "2020-09-26",
+     "fy": "FY2020",
+     "revenue": 92086000.0,
+     "yoy": null
+    },
+    {
+     "end": "2021-09-25",
+     "fy": "FY2021",
+     "revenue": 251913000.0,
+     "yoy": 1.7356
+    },
+    {
+     "end": "2022-09-24",
+     "fy": "FY2022",
+     "revenue": 593312000.0,
+     "yoy": 1.3552
+    },
+    {
+     "end": "2023-09-30",
+     "fy": "FY2023",
+     "revenue": 1176891000.0,
+     "yoy": 0.9836
+    },
+    {
+     "end": "2024-09-28",
+     "fy": "FY2024",
+     "revenue": 1788179000.0,
+     "yoy": 0.5194
+    },
+    {
+     "end": "2025-09-27",
+     "fy": "FY2025",
+     "revenue": 2246922000.0,
+     "yoy": 0.2565
+    },
+    {
+     "end": "2026-09-26",
+     "fy": "FY2026",
+     "revenue": 2804909000.0,
+     "yoy": 0.2483
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-30",
+     "revenue": 359943000.0,
+     "yoy": 0.7447
+    },
+    {
+     "end": "2024-03-30",
+     "revenue": 393332000.0,
+     "yoy": 0.474
+    },
+    {
+     "end": "2024-06-29",
+     "revenue": 470338000.0,
+     "yoy": 0.5083
+    },
+    {
+     "end": "2024-09-28",
+     "revenue": 564566000.0,
+     "yoy": 0.4406
+    },
+    {
+     "end": "2024-12-28",
+     "revenue": 486693000.0,
+     "yoy": 0.3521
+    },
+    {
+     "end": "2025-03-29",
+     "revenue": 549651000.0,
+     "yoy": 0.3974
+    },
+    {
+     "end": "2025-06-28",
+     "revenue": 592121000.0,
+     "yoy": 0.2589
+    },
+    {
+     "end": "2025-09-27",
+     "revenue": 618457000.0,
+     "yoy": 0.0955
+    },
+    {
+     "end": "2025-12-27",
+     "revenue": 629985000.0,
+     "yoy": 0.2944
+    },
+    {
+     "end": "2026-03-28",
+     "revenue": 676480000.0,
+     "yoy": 0.2307
+    },
+    {
+     "end": "2026-06-27",
+     "revenue": 720838000.0,
+     "yoy": 0.2174
+    },
+    {
+     "end": "2026-09-26",
+     "revenue": 777606000.0,
+     "yoy": 0.2573
+    }
+   ],
    "flags": [],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -118507,42 +121098,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 6.77,
-   "price_date": "2026-12-10",
-   "market_cap": 1693984768.0,
-   "ttm_revenue": 431875008.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 6.69,
+   "price_date": "2026-12-11",
+   "market_cap": 1673967232.0,
+   "ttm_revenue": 431875000.0,
+   "ttm_revenue_prior": 296147000.0,
+   "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 431875008.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 3.922,
-   "ps_yahoo": 3.922,
-   "ps_forward": 3.054,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 3.876,
+   "ps_yahoo": 3.876,
+   "ps_forward": 3.023,
    "pe_trailing": null,
-   "pe_forward": -24.5,
+   "pe_forward": -24.2,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -226124000.0,
    "operating_income_ttm": -163897000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
+   "ttm_growth": 0.4583,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
    "est_growth_cy": 0.3809,
-   "est_growth_ny": 0.1975,
-   "cagr3": null,
+   "est_growth_ny": 0.1957,
+   "cagr3": 0.2783,
    "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "garp_q": 0.0846,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 3.92,
-    "tier2_below": 7.84,
-    "tier3_below": 13.07
+    "tier1_below": 3.88,
+    "tier2_below": 7.75,
+    "tier3_below": 12.92
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 0.0542,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -120937,45 +123528,64 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
-    "share_note": null,
+    "share_note": "The statements' diluted share count (120M) differs from the listed units implied by market cap ÷ price (250M), e.g. several share classes: FCF/share uses the market-cap basis (share counts × 2.09).",
     "rows": [
+     {
+      "end": "2021-12-31",
+      "fy": "FY2021",
+      "eps": -1.36,
+      "ocf": -37358000.0,
+      "fcf": -39452000.0,
+      "fcf_ps": -0.4181,
+      "bvps": null,
+      "roe": null,
+      "dps": 0
+     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -31657000.0,
       "fcf": -35809000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.09,
+      "fcf_ps": -0.2702,
+      "bvps": 1.0837,
+      "roe": -1.9002,
+      "dps": 0
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 1231000.0,
       "fcf": -7096000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.73,
+      "fcf_ps": -0.0524,
+      "bvps": 0.8068,
+      "roe": -0.7735,
+      "dps": 0
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -17348000.0,
       "fcf": -28264000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.35,
+      "fcf_ps": -0.2041,
+      "bvps": -0.7833,
+      "roe": null,
+      "dps": 0
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -177331000.0,
       "fcf": -200611000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -2.28,
+      "fcf_ps": -0.8017,
+      "bvps": 5.9247,
+      "roe": -0.2395,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -120984,17 +123594,142 @@
      "fcf": -144512000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.5775
+     "fcf_ps": -0.5775,
+     "bvps": 6.4319,
+     "roe": -0.181,
+     "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
-   "flags": [],
-   "as_of": "2026-12-11",
+   "yoy_5y": [
+    {
+     "fy": "FY2022",
+     "end": "2022-12-31",
+     "yoy": 0.1668
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-12-31",
+     "yoy": 0.5185
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-12-31",
+     "yoy": 0.2473
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-12-31",
+     "yoy": 0.1029
+    }
+   ],
+   "annual": [
+    {
+     "end": "2021-12-31",
+     "fy": "FY2021",
+     "revenue": 137601000.0,
+     "yoy": null
+    },
+    {
+     "end": "2022-12-31",
+     "fy": "FY2022",
+     "revenue": 160549000.0,
+     "yoy": 0.1668
+    },
+    {
+     "end": "2023-12-31",
+     "fy": "FY2023",
+     "revenue": 243800000.0,
+     "yoy": 0.5185
+    },
+    {
+     "end": "2024-12-31",
+     "fy": "FY2024",
+     "revenue": 304101000.0,
+     "yoy": 0.2473
+    },
+    {
+     "end": "2025-12-31",
+     "fy": "FY2025",
+     "revenue": 335381000.0,
+     "yoy": 0.1029
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2023-12-31",
+     "revenue": 63485000.0,
+     "yoy": 0.1821
+    },
+    {
+     "end": "2024-03-31",
+     "revenue": 87792000.0,
+     "yoy": 0.524
+    },
+    {
+     "end": "2024-06-30",
+     "revenue": 78111000.0,
+     "yoy": 0.2997
+    },
+    {
+     "end": "2024-09-30",
+     "revenue": 68638000.0,
+     "yoy": 0.0962
+    },
+    {
+     "end": "2024-12-31",
+     "revenue": 69560000.0,
+     "yoy": 0.0957
+    },
+    {
+     "end": "2025-03-31",
+     "revenue": 61395000.0,
+     "yoy": -0.3007
+    },
+    {
+     "end": "2025-06-30",
+     "revenue": 61760000.0,
+     "yoy": -0.2093
+    },
+    {
+     "end": "2025-09-30",
+     "revenue": 103432000.0,
+     "yoy": 0.5069
+    },
+    {
+     "end": "2025-12-31",
+     "revenue": 108794000.0,
+     "yoy": 0.564
+    },
+    {
+     "end": "2026-03-31",
+     "revenue": 96972000.0,
+     "yoy": 0.5795
+    },
+    {
+     "end": "2026-06-30",
+     "revenue": 117074000.0,
+     "yoy": 0.8956
+    },
+    {
+     "end": "2026-09-30",
+     "revenue": 109035000.0,
+     "yoy": 0.0542
+    }
+   ],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "TTM growth 45.8% is >1.5x the 3-yr CAGR (27.8%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 19.6% vs TTM 45.8%."
+    }
+   ],
+   "as_of": "2026-12-12",
    "stale": false
   },
   {
@@ -121007,42 +123742,42 @@
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 86.78,
-   "price_date": "2026-12-10",
-   "market_cap": 16409400320.0,
-   "ttm_revenue": 1863207040.0,
-   "ttm_revenue_prior": null,
-   "ttm_end": null,
+   "price": 88.39,
+   "price_date": "2026-12-11",
+   "market_cap": 16713838592.0,
+   "ttm_revenue": 1863207000.0,
+   "ttm_revenue_prior": 796128000.0,
+   "ttm_end": "2026-10-31",
    "ttm_revenue_yahoo": 1863207040.0,
-   "revenue_source": "Yahoo",
-   "revenue_concept": null,
-   "ps": 8.807,
-   "ps_yahoo": 8.807,
-   "ps_forward": 4.106,
-   "pe_trailing": 27.3,
-   "pe_forward": 8.8,
+   "revenue_source": "SEC EDGAR",
+   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "ps": 8.97,
+   "ps_yahoo": 8.97,
+   "ps_forward": 4.21,
+   "pe_trailing": 27.8,
+   "pe_forward": 9.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 538305000.0,
    "operating_income_ttm": 504963000.0,
-   "ttm_growth": null,
-   "growth_label": null,
-   "growth_source": null,
-   "est_growth_cy": 0.8881,
-   "est_growth_ny": 0.5856,
-   "cagr3": null,
-   "cagr5": null,
-   "garp_q": null,
-   "tier": null,
-   "tier_name": null,
-   "tier_verdict": null,
-   "scorable": false,
-   "unscorable_reason": "Revenue growth unavailable.",
+   "ttm_growth": 1.3403,
+   "growth_label": "Very fast",
+   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "est_growth_cy": 0.8867,
+   "est_growth_ny": 0.5759,
+   "cagr3": 0.9353,
+   "cagr5": 0.868,
+   "garp_q": 0.0669,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
+   "scorable": true,
+   "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 8.81,
-    "tier2_below": 17.61,
-    "tier3_below": 29.36
+    "tier1_below": 8.97,
+    "tier2_below": 17.94,
+    "tier3_below": 29.9
    },
-   "latest_q_yoy": null,
+   "latest_q_yoy": 1.0154,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -123005,45 +125740,86 @@
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "Yahoo",
+    "source": "SEC + Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
+     {
+      "end": "2020-04-30",
+      "fy": "FY2020",
+      "eps": 0.0,
+      "ocf": -10253000.0,
+      "fcf": -19085000.0,
+      "fcf_ps": -0.2661,
+      "bvps": -0.1312,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2021-04-30",
+      "fy": "FY2021",
+      "eps": -0.4,
+      "ocf": -42361000.0,
+      "fcf": -48417000.0,
+      "fcf_ps": -0.7007,
+      "bvps": -0.8022,
+      "roe": null,
+      "dps": 0
+     },
+     {
+      "end": "2022-04-30",
+      "fy": "FY2022",
+      "eps": -0.25,
+      "ocf": -30832000.0,
+      "fcf": -48412000.0,
+      "fcf_ps": -0.5477,
+      "bvps": 3.7802,
+      "roe": -0.0664,
+      "dps": 0
+     },
      {
       "end": "2023-04-30",
       "fy": "FY2023",
       "ocf": -24615000.0,
       "fcf": -46328000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.11,
+      "fcf_ps": -0.3161,
+      "bvps": 2.3386,
+      "roe": -0.0485,
+      "dps": 0
      },
      {
       "end": "2024-04-30",
       "fy": "FY2024",
       "ocf": 32737000.0,
       "fcf": 17085000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": -0.18,
+      "fcf_ps": 0.1102,
+      "bvps": 3.2878,
+      "roe": -0.0639,
+      "dps": 0
      },
      {
       "end": "2025-04-30",
       "fy": "FY2025",
       "ocf": 65083000.0,
       "fcf": 29022000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 0.29,
+      "fcf_ps": 0.1602,
+      "bvps": 3.9819,
+      "roe": 0.0854,
+      "dps": 0
      },
      {
       "end": "2026-04-30",
       "fy": "FY2026",
       "ocf": 464292000.0,
       "fcf": 406996000.0,
-      "fcf_ps": null,
-      "dps": 0,
-      "eps": null
+      "eps": 2.51,
+      "fcf_ps": 2.1622,
+      "bvps": 11.1295,
+      "roe": 0.3441,
+      "dps": 0
      }
     ],
     "ttm": {
@@ -123052,22 +125828,159 @@
      "fcf": 438598000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 2.3195
+     "fcf_ps": 2.3195,
+     "bvps": 14.5234,
+     "roe": 0.3067,
+     "bvps_end": "2026-07-31"
     }
    },
-   "annual_source": "Yahoo",
+   "annual_source": "SEC EDGAR",
    "esef": null,
    "monthly_revenue": null,
-   "yoy_5y": [],
-   "annual": [],
-   "quarterly": [],
+   "yoy_5y": [
+    {
+     "fy": "FY2022",
+     "end": "2022-04-30",
+     "yoy": 0.814
+    },
+    {
+     "fy": "FY2023",
+     "end": "2023-04-29",
+     "yoy": 0.7299
+    },
+    {
+     "fy": "FY2024",
+     "end": "2024-04-27",
+     "yoy": 0.0476
+    },
+    {
+     "fy": "FY2025",
+     "end": "2025-05-03",
+     "yoy": 1.2634
+    },
+    {
+     "fy": "FY2026",
+     "end": "2026-05-02",
+     "yoy": 2.0568
+    }
+   ],
+   "annual": [
+    {
+     "end": "2020-04-30",
+     "fy": "FY2020",
+     "revenue": 53835000.0,
+     "yoy": null
+    },
+    {
+     "end": "2021-04-30",
+     "fy": "FY2021",
+     "revenue": 58697000.0,
+     "yoy": 0.0903
+    },
+    {
+     "end": "2022-04-30",
+     "fy": "FY2022",
+     "revenue": 106477000.0,
+     "yoy": 0.814
+    },
+    {
+     "end": "2023-04-29",
+     "fy": "FY2023",
+     "revenue": 184194000.0,
+     "yoy": 0.7299
+    },
+    {
+     "end": "2024-04-27",
+     "fy": "FY2024",
+     "revenue": 192970000.0,
+     "yoy": 0.0476
+    },
+    {
+     "end": "2025-05-03",
+     "fy": "FY2025",
+     "revenue": 436775000.0,
+     "yoy": 1.2634
+    },
+    {
+     "end": "2026-05-02",
+     "fy": "FY2026",
+     "revenue": 1335116000.0,
+     "yoy": 2.0568
+    }
+   ],
+   "quarterly": [
+    {
+     "end": "2024-01-27",
+     "revenue": 53058000.0,
+     "yoy": -0.0223
+    },
+    {
+     "end": "2024-04-27",
+     "revenue": 60782000.0,
+     "yoy": 0.8942
+    },
+    {
+     "end": "2024-08-03",
+     "revenue": 59714000.0,
+     "yoy": 0.7015
+    },
+    {
+     "end": "2024-11-02",
+     "revenue": 72034000.0,
+     "yoy": 0.6358
+    },
+    {
+     "end": "2025-02-01",
+     "revenue": 135002000.0,
+     "yoy": 1.5444
+    },
+    {
+     "end": "2025-05-03",
+     "revenue": 170025000.0,
+     "yoy": 1.7973
+    },
+    {
+     "end": "2025-08-02",
+     "revenue": 223074000.0,
+     "yoy": 2.7357
+    },
+    {
+     "end": "2025-11-01",
+     "revenue": 268027000.0,
+     "yoy": 2.7208
+    },
+    {
+     "end": "2026-01-31",
+     "revenue": 407012000.0,
+     "yoy": 2.0149
+    },
+    {
+     "end": "2026-05-02",
+     "revenue": 437003000.0,
+     "yoy": 1.5702
+    },
+    {
+     "end": "2026-08-01",
+     "revenue": 479003000.0,
+     "yoy": 1.1473
+    },
+    {
+     "end": "2026-10-31",
+     "revenue": 540189000.0,
+     "yoy": 1.0154
+    }
+   ],
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 4.11 far below trailing 8.81: consensus assumes a lot."
+     "text": "Consensus implies deceleration: next-FY growth 57.6% vs TTM 134.0%."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 4.21 far below trailing 8.97: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-11",
+   "as_of": "2026-12-12",
    "stale": false
   }
  ]
