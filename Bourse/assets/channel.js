@@ -80,6 +80,7 @@ window.GARP.Channel = (function () {
   const SUFFIX_MKT = { PA: "FCHI", DE: "GDAXI", F: "GDAXI", BE: "GDAXI", MU: "GDAXI", SG: "GDAXI", DU: "GDAXI", HM: "GDAXI", T: "N225", HK: "HSI" };
   function homeMarket(sym, exch) {
     const s = String(sym || "").toUpperCase();
+    if (exch && typeof exch === "object" && exch.code === "CCC") return { key: "WORLD", where: "crypto", other: "crypto" };
     if (exch && typeof exch === "object" && exch.code) {
       const where = exch.name || exch.code, k = YAHOO_MKT[String(exch.code).toUpperCase()];
       return k ? { key: k, where } : { key: "WORLD", where, other: where };

@@ -1,6 +1,6 @@
 # GARP Quotient watchlist
 
-_Generated 2026-12-12 01:35 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
+_Generated 2026-12-12 05:00 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
 
 ## DX Watchlist
 
@@ -18,7 +18,7 @@ _Generated 2026-12-12 01:35 UTC by `scripts/update_data.py`. Do not edit by hand
 | EVLV | Evolv Technologies Holdings, Inc. | 5.67 | 28.9% | 0.196 | 4 Extremely promising |  | 2026-12-12 |
 | TEM | Tempus AI, Inc. | 7.29 | 36.6% | 0.200 | 4 Extremely promising | Consensus implies deceleration: next-FY growth 24.4% vs TTM 36.6%. | 2026-12-12 |
 | ONTO | Onto Innovation Inc. | 6.45 | 30.9% | 0.209 | 4 Extremely promising | TTM growth 30.9% is >1.5x the 3-yr CAGR (0.0%): possible one-year spike. | 2026-12-12 |
-| BESIY | BE Semiconductor Industries N.V. | 12.19 | 53.0% | 0.230 | 4 Extremely promising | Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29. Consensus implies deceleration: next-FY growth 32.8% vs TTM 53.0%. | 2026-12-12 |
+| BESIY | BE Semiconductor Industries N.V. | 12.18 | 53.0% | 0.230 | 4 Extremely promising | Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29. Consensus implies deceleration: next-FY growth 32.8% vs TTM 53.0%. | 2026-12-12 |
 | AIP | Arteris, Inc. | 9.65 | 41.0% | 0.235 | 4 Extremely promising | TTM growth 41.0% is >1.5x the 3-yr CAGR (11.9%): possible one-year spike. Consensus implies deceleration: next-FY growth 18.3% vs TTM 41.0%. | 2026-12-12 |
 | SYM | Symbotic Inc. | 6.80 | 24.8% | 0.274 | 4 Extremely promising |  | 2026-12-12 |
 | AEVA | Aeva Technologies, Inc. | 26.95 | 62.9% | 0.428 | 3 Great | Forward P/S 9.55 far below trailing 26.95: consensus assumes a lot. | 2026-12-12 |
@@ -41,7 +41,7 @@ _Generated 2026-12-12 01:35 UTC by `scripts/update_data.py`. Do not edit by hand
 
 | Ticker | Company | P/S | TTM growth | GARP Q | Tier | Sustainability notes | As of |
 |---|---|---|---|---|---|---|---|
-| MU | Micron Technology, Inc. | 6.45 | 256.3% | 0.025 | 4 Extremely promising | TTM growth 256.3% is >1.5x the 3-yr CAGR (104.6%): possible one-year spike. Consensus implies deceleration: next-FY growth 13.8% vs TTM 256.3%. Forward P/S 2.73 far below trailing 6.45: consensus assumes a lot. Quotient is >5x below the portfolio median (0.295): check inputs. | 2026-12-12 |
+| MU | Micron Technology, Inc. | 6.45 | 256.3% | 0.025 | 4 Extremely promising | TTM growth 256.3% is >1.5x the 3-yr CAGR (104.6%): possible one-year spike. Consensus implies deceleration: next-FY growth 13.8% vs TTM 256.3%. Forward P/S 2.73 far below trailing 6.45: consensus assumes a lot. Quotient is >5x below the portfolio median (0.294): check inputs. | 2026-12-12 |
 | TER | Teradyne, Inc. | 7.05 | 74.9% | 0.094 | 4 Extremely promising | TTM growth 74.9% is >1.5x the 3-yr CAGR (0.4%): possible one-year spike. Consensus implies deceleration: next-FY growth 25.0% vs TTM 74.9%. | 2026-12-12 |
 | LITE | Lumentum Holdings Inc. | 13.93 | 103.2% | 0.135 | 4 Extremely promising | TTM growth 103.2% is >1.5x the 3-yr CAGR (19.5%): possible one-year spike. Consensus implies deceleration: next-FY growth 58.9% vs TTM 103.2%. Forward P/S 4.94 far below trailing 13.93: consensus assumes a lot. | 2026-12-12 |
 | VRT | Vertiv Holdings Co | 5.06 | 35.3% | 0.143 | 4 Extremely promising | TTM growth 35.3% is >1.5x the 3-yr CAGR (21.6%): possible one-year spike. | 2026-12-12 |
@@ -49,7 +49,7 @@ _Generated 2026-12-12 01:35 UTC by `scripts/update_data.py`. Do not edit by hand
 | FORM | FormFactor, Inc. | 6.12 | 29.1% | 0.210 | 4 Extremely promising | TTM growth 29.1% is >1.5x the 3-yr CAGR (1.6%): possible one-year spike. | 2026-12-12 |
 | MIR | Mirion Technologies, Inc. | 4.37 | 19.7% | 0.222 | 4 Extremely promising | TTM growth 19.6% is >1.5x the 3-yr CAGR (8.8%): possible one-year spike. Consensus implies deceleration: next-FY growth 8.0% vs TTM 19.6%. | 2026-12-12 |
 | TSM | Taiwan Semiconductor Manufacturing Company Limited | 10.54 | 43.5% | 0.242 | 4 Extremely promising | Computed P/S 10.54 vs Yahoo 0.35 (>15% apart). TTM growth 43.4% is >1.5x the 3-yr CAGR (18.9%): possible one-year spike. | 2026-12-12 |
-| ATEYY | Advantest Corporation | 13.22 | 44.8% | 0.295 | 4 Extremely promising | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 81.7%. Check the latest filings and set growth_override. TTM growth 44.7% is >1.5x the 3-yr CAGR (26.3%): possible one-year spike. Forward P/S 7.37 far below trailing 13.22: consensus assumes a lot. | 2026-12-12 |
+| ATEYY | Advantest Corporation | 13.16 | 44.8% | 0.294 | 4 Extremely promising | True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 81.7%. Check the latest filings and set growth_override. TTM growth 44.7% is >1.5x the 3-yr CAGR (26.3%): possible one-year spike. Forward P/S 7.33 far below trailing 13.16: consensus assumes a lot. | 2026-12-12 |
 | AVGO | Broadcom Inc. | 18.79 | 48.7% | 0.386 | 3 Great | TTM revenue from SEC (89,104.0M) differs from Yahoo's TTM figure (106,531.0M) by 16%: check which is right. Computed P/S 18.79 vs Yahoo 15.72 (>15% apart). TTM growth 48.7% is >1.5x the 3-yr CAGR (24.4%): possible one-year spike. Forward P/S 5.98 far below trailing 18.79: consensus assumes a lot. | 2026-12-12 |
 | ANET | Arista Networks, Inc. | 20.14 | 40.7% | 0.494 | 3 Great | TTM growth 40.7% is >1.5x the 3-yr CAGR (27.1%): possible one-year spike. | 2026-12-12 |
 | ZS | Zscaler, Inc. | 12.05 | 24.0% | 0.502 | 2 Good |  | 2026-12-12 |
