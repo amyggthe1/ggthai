@@ -207,7 +207,7 @@
 
   function mountYahoo(rec, onRefresh) {
     const old = ageDays(rec) > STALE_DAYS;
-    chart = Channel.mount($("#channel-host"), rec.price_trend, { currency: rec.currency, ticker: rec.symbol,
+    chart = Channel.mount($("#channel-host"), rec.price_trend, { currency: rec.currency, ticker: rec.symbol, exchange: rec.exchange,
       side: Channel.fundamentalsPanel(rec.fundamentals),
       about: rec.business || null, aboutName: rec.company,
       title: `${rec.symbol} · ${rec.company}`,
@@ -319,7 +319,7 @@
     const w = !exch && all.find((r) => r.ticker === tk);
     if (w && w.price_trend) {
       status("");
-      chart = Channel.mount(host, w.price_trend, { currency: w.currency, ticker: w.ticker,
+      chart = Channel.mount(host, w.price_trend, { currency: w.currency, ticker: w.ticker, exchange: w.exchange,
         side: Channel.fundamentalsPanel(w.fundamentals),
         about: w.kind === "option" ? undefined : (w.business || null), aboutName: w.company,
         title: `${w.ticker} · ${w.company}`,

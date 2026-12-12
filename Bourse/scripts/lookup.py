@@ -63,6 +63,7 @@ def look_up(symbol: str, edgar) -> dict:
         "price_trend": y["price_trend"],
         "fundamentals": U.fundamentals(y, sec, revenue_years),
         "business": y.get("business"),
+        "exchange": y.get("exchange"),
         "source": "Yahoo Finance",
         "generated_at": now_iso(),
     }

@@ -70,23 +70,34 @@ window.GARP.Channel = (function () {
   }
 
   // ---------- market seasonality (index paths from data/mtt.js, built by scripts/build_mtt.py) ----------
-  // The home market's index, from the Yahoo suffix (MC.PA) or the Twelve Data exchange name.
-  // US listings (no suffix) default to the S&P 500; markets without an index in the data get MSCI World.
+  // The index of the market where the listing trades. In order: the Yahoo exchange code saved by
+  // update_data.py / lookup.py ({code, name}), the Twelve Data exchange name (a string), then the
+  // Yahoo suffix (MC.PA). Nasdaq → Nasdaq Composite; NYSE and other US venues (OTC included) → S&P 500;
+  // markets without an index in the data → MSCI World. Returns {key, where, other?}.
+  const YAHOO_MKT = { NMS: "IXIC", NGM: "IXIC", NCM: "IXIC", NAS: "IXIC", NYQ: "GSPC", NYS: "GSPC", ASE: "GSPC", PCX: "GSPC", BTS: "GSPC",
+                      PNK: "GSPC", OQB: "GSPC", OQX: "GSPC", OEM: "GSPC", PAR: "FCHI", GER: "GDAXI", FRA: "GDAXI", STU: "GDAXI", MUN: "GDAXI",
+                      BER: "GDAXI", DUS: "GDAXI", HAM: "GDAXI", JPX: "N225", TYO: "N225", OSA: "N225", HKG: "HSI" };
   const SUFFIX_MKT = { PA: "FCHI", DE: "GDAXI", F: "GDAXI", BE: "GDAXI", MU: "GDAXI", SG: "GDAXI", DU: "GDAXI", HM: "GDAXI", T: "N225", HK: "HSI" };
   function homeMarket(sym, exch) {
-    const x = String(exch || "").toUpperCase(), s = String(sym || "").toUpperCase();
-    if (x) {
-      if (/NASDAQ|NYSE|AMEX|OTC|CBOE|BATS|ARCA|XNAS|XNYS/.test(x)) return { key: "GSPC" };
-      if (/EURONEXT|XPAR|PARIS/.test(x)) return { key: "FCHI" };
-      if (/XETR|XETRA|FSX|XFRA|FRANKFURT|GER/.test(x)) return { key: "GDAXI" };
-      if (/^TSE$|XTKS|TOKYO|JPX/.test(x)) return { key: "N225" };
-      if (/HKEX|XHKG|HONG KONG/.test(x)) return { key: "HSI" };
-      return { key: "WORLD", other: x };
+    const s = String(sym || "").toUpperCase();
+    if (exch && typeof exch === "object" && exch.code) {
+      const where = exch.name || exch.code, k = YAHOO_MKT[String(exch.code).toUpperCase()];
+      return k ? { key: k, where } : { key: "WORLD", where, other: where };
     }
-    if (/-USD$/.test(s)) return { key: "WORLD", other: "crypto" };
+    const x = String(exch || "").toUpperCase();
+    if (x) {
+      if (/NASDAQ|XNAS/.test(x)) return { key: "IXIC", where: exch };
+      if (/NYSE|AMEX|OTC|CBOE|BATS|ARCA|XNYS/.test(x)) return { key: "GSPC", where: exch };
+      if (/EURONEXT|XPAR|PARIS/.test(x)) return { key: "FCHI", where: exch };
+      if (/XETR|XETRA|FSX|XFRA|FRANKFURT|GER/.test(x)) return { key: "GDAXI", where: exch };
+      if (/^TSE$|XTKS|TOKYO|JPX/.test(x)) return { key: "N225", where: exch };
+      if (/HKEX|XHKG|HONG KONG/.test(x)) return { key: "HSI", where: exch };
+      return { key: "WORLD", where: exch, other: exch };
+    }
+    if (/-USD$/.test(s)) return { key: "WORLD", where: "crypto", other: "crypto" };
     const m = s.match(/\.([A-Z]{1,3})$/);
-    if (!m) return { key: "GSPC" };
-    return SUFFIX_MKT[m[1]] ? { key: SUFFIX_MKT[m[1]] } : { key: "WORLD", other: m[1] };
+    if (!m) return { key: "GSPC", where: "a US exchange" };
+    return SUFFIX_MKT[m[1]] ? { key: SUFFIX_MKT[m[1]], where: "." + m[1] } : { key: "WORLD", where: "." + m[1], other: "." + m[1] };
   }
   let mttLoad = null;
   function loadMTT() {
@@ -236,7 +247,7 @@ window.GARP.Channel = (function () {
 
     // Market seasonality: the home market's average calendar path over the 12 months after the
     // period end, applied to that close as a dashed line. Remembered between visits (on/off, years).
-    const home = homeMarket(PT.symbol || opts.ticker, opts.exchange);
+    const home = homeMarket(PT.symbol || opts.ticker, opts.exchange || PT.exchange);
     const seas = { on: false, key: home.key, years: 0 };
     try { seas.on = localStorage.getItem("garpSeas") === "1"; seas.years = +(localStorage.getItem("garpSeasYears") || 0); } catch (e) {}
     const seasCb = host.querySelector(".seas-cb"), seasOpts = host.querySelector(".seas-opts"), seasCap = host.querySelector(".seas-cap");
@@ -255,7 +266,7 @@ window.GARP.Channel = (function () {
       if (seasMkt.options.length) return;
       const S = window.MTT.seasonality || {};
       if (!S[seas.key]) seas.key = S.GSPC ? "GSPC" : Object.keys(S)[0];
-      seasMkt.innerHTML = Object.keys(S).map((k) => `<option value="${esc(k)}"${k === seas.key ? " selected" : ""}>${esc(S[k].label || k)}${k === home.key && !home.other ? " (home market)" : ""}</option>`).join("");
+      seasMkt.innerHTML = Object.keys(S).map((k) => `<option value="${esc(k)}"${k === seas.key ? " selected" : ""}>${esc(S[k].label || k)}${k === home.key && !home.other ? " (where it trades)" : ""}</option>`).join("");
     }
     seasCb.addEventListener("change", () => { seas.on = seasCb.checked; try { localStorage.setItem("garpSeas", seas.on ? "1" : "0"); } catch (e) {} seasOn(); });
     seasMkt.addEventListener("change", () => { seas.key = seasMkt.value; draw(); });
@@ -373,7 +384,8 @@ window.GARP.Channel = (function () {
       if (proj) {
         const at = (days) => spct(proj.avg[SEAS_K.indexOf(days)] - 1, 1);
         const other = home.other && seas.key === "WORLD" ? ` No index for this market (${esc(home.other)}) in the data, so MSCI World is shown.` : "";
-        seasCap.innerHTML = `<b>${esc(proj.label)}</b>, average of ${proj.n} years (${proj.y0}–${proj.y1 + (dayOfYear(tEnd) ? 1 : 0)}), from ${esc(dfmt(pts[pts.length - 1][0]))}: ` +
+        const picked = seas.key === home.key && !home.other ? `Trades on ${esc(home.where)}: ` : "";
+        seasCap.innerHTML = `${picked}<b>${esc(proj.label)}</b>, average of ${proj.n} years (${proj.y0}–${proj.y1 + (dayOfYear(tEnd) ? 1 : 0)}), from ${esc(dfmt(pts[pts.length - 1][0]))}: ` +
           `next 3 months <b>${at(90)}</b>, 6 months <b>${at(180)}</b>, 12 months <b>${at(365)}</b>.${other} ` +
           `The dashed line applies the index's typical calendar path to the ${atLatest ? "last" : "period-end"} close: a market pattern, not a forecast for this stock.`;
       }

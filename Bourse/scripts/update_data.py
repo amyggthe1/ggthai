@@ -481,6 +481,10 @@ def fetch_yahoo(ticker: str, chart_symbol: str | None = None) -> dict:
             "country": info.get("country"),
             "source": "Yahoo Finance",
         },
+        # Where this listing trades (Yahoo code, e.g. NMS = Nasdaq, NYQ = NYSE, PAR = Paris): the
+        # regression channel picks the matching index for its market seasonality option.
+        "exchange": ({"code": info.get("exchange"), "name": info.get("fullExchangeName")}
+                     if info.get("exchange") else None),
         "currency": info.get("currency"),
         "financial_currency": info.get("financialCurrency") or info.get("currency"),
         "price": price,
@@ -1306,6 +1310,7 @@ def analyse(entry: dict, y: dict, ed: dict | None, manual: dict | None = None,
         "fx_rate": rnd(fx, 6) if quote_ccy != fin_ccy else None,
         "price_trend": y.get("price_trend"),
         "business": y.get("business"),
+        "exchange": y.get("exchange"),
         "fundamentals": fundamentals(y, ed.get("fundamentals") if use_edgar else None, annual),
         "annual_source": annual_source,
         "esef": esef_info,
