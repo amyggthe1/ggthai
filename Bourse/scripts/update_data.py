@@ -42,6 +42,10 @@ MANUAL_DATE = ""
 MANUAL_ANNUAL_FILE = ROOT / "config" / "manual_annual.json"
 MANUAL_ANNUAL: dict = {}
 MANUAL_ANNUAL_DATE = ""
+# Revenue history kept between runs (Yahoo quarters and fiscal years). Yahoo returns only the last
+# ~5 quarters and 4 years, and sometimes nothing at all (it stopped serving statements in Dec 2026):
+# each run merges what Yahoo sends into this file, and uses the file when Yahoo sends nothing.
+REV_HISTORY_FILE = DATA_DIR / "revenue_history.json"
 
 
 # --------------------------------------------------------------------------- #
@@ -336,6 +340,34 @@ def _row(df, name):
     s = df.loc[name]
     out = [(c.date().isoformat(), num(v)) for c, v in s.items()]
     return sorted((e, v) for e, v in out if v is not None)
+
+
+def merge_saved_revenue(y: dict, saved: dict | None, today: str) -> dict | None:
+    """Merge Yahoo's revenue rows with the saved history (Yahoo wins on the same period end).
+    Fills y["q_revenue"] / y["a_revenue"] in place, notes in y["revenue_kept"] what came from the
+    file, and returns the entry to save (None when there is nothing to save)."""
+    saved = saved or {}
+    fin = y.get("financial_currency")
+    if saved.get("currency") and fin and saved["currency"] != fin:
+        saved = {}                                    # reporting currency changed: start again
+    kept = {}
+    yahoo_had = bool(y.get("q_revenue") or y.get("a_revenue"))
+    for key, ykey in (("quarters", "q_revenue"), ("annual", "a_revenue")):
+        fresh = {e: v for e, v in y.get(ykey) or []}
+        old = {e: v for e, v in saved.get(key) or [] if v is not None}
+        # A saved period within 3 weeks of a fresh one is the same period (fiscal calendars shift a few days).
+        extra = {e: v for e, v in old.items() if all(abs((_d(e) - _d(f)).days) > 21 for f in fresh)}
+        if extra:
+            kept[key] = len(extra)
+        y[ykey] = sorted({**extra, **fresh}.items())
+    if kept:
+        y["revenue_kept"] = {"saved": saved.get("updated"), "yahoo_empty": not yahoo_had, **kept}
+    if not (y["q_revenue"] or y["a_revenue"]):
+        return None
+    changed = (y["q_revenue"] != [tuple(p) for p in saved.get("quarters") or []]
+               or y["a_revenue"] != [tuple(p) for p in saved.get("annual") or []])
+    return {"currency": fin or saved.get("currency"), "updated": today if changed else (saved.get("updated") or today),
+            "quarters": y["q_revenue"][-24:], "annual": y["a_revenue"][-15:]}
 
 
 def fetch_yahoo(ticker: str, chart_symbol: str | None = None) -> dict:
@@ -920,6 +952,10 @@ def analyse(entry: dict, y: dict, ed: dict | None, manual: dict | None = None,
         flags.append({"level": level, "text": text})
 
     # ---- revenue history --------------------------------------------------
+    kept = y.get("revenue_kept")
+    if kept and kept["yahoo_empty"]:
+        flag("warn", f"Yahoo sent no revenue history this run: using the history saved on {kept['saved']} "
+                     f"(data/revenue_history.json). Price and market value are current.")
     # Use SEC data only when it is in the reporting currency AND as recent as Yahoo's
     # (some foreign filers stopped tagging quarters years ago).
     def fresh(ed_series, y_series):
@@ -1281,6 +1317,13 @@ def main():
 
     # Download each instrument once, even if several portfolios hold it.
     fetched = {}   # yahoo symbol (+ chart symbol) -> (y, ed) or Exception
+    rev_history = {}   # yahoo symbol -> saved revenue history (see REV_HISTORY_FILE)
+    if REV_HISTORY_FILE.exists():
+        try:
+            rev_history = {k: v for k, v in json.loads(REV_HISTORY_FILE.read_text(encoding="utf-8")).items()
+                           if not k.startswith("_")}
+        except Exception as exc:
+            print(f"[warn] {REV_HISTORY_FILE.name} unreadable, starting a new one: {exc}")
 
     def fetch(entry):
         tk = entry["ticker"].upper()
@@ -1295,6 +1338,12 @@ def main():
                 if not y["info_ok"]:
                     # Keep the last good figures (marked stale) rather than overwrite them with a half-empty record.
                     raise RuntimeError("Yahoo refused the company data (rate-limited?)")
+                if entry.get("kind") not in ("crypto", "option"):
+                    upd = merge_saved_revenue(y, rev_history.get(sym), dt.date.today().isoformat())
+                    if upd:
+                        rev_history[sym] = upd
+                    if (y.get("revenue_kept") or {}).get("yahoo_empty"):
+                        print(f"   [warn] Yahoo sent no revenue history: using the copy saved on {y['revenue_kept']['saved']}")
                 ed = None
                 if edgar and entry.get("kind") != "crypto":
                     try:
@@ -1405,6 +1454,10 @@ def main():
     (DATA_DIR / "portfolios.json").write_text(json.dumps(idx, indent=1, ensure_ascii=False), encoding="utf-8")
     (DATA_DIR / "portfolios.js").write_text("window.GARP_INDEX = " + json.dumps(idx, indent=1, ensure_ascii=False) + ";\n", encoding="utf-8")
     write_markdown(portfolios, generated)
+    hist = {"_about": "Revenue history kept between runs by scripts/update_data.py (Yahoo quarters and fiscal "
+                      "years, in the reporting currency). Used when Yahoo sends fewer periods or none."}
+    hist.update(sorted(rev_history.items()))
+    REV_HISTORY_FILE.write_text(json.dumps(hist, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"Done: {len(portfolios)} portfolios, {total} entries, {len(fetched)} downloads, {len(failures)} failed {failures or ''}")
     return 1 if failures and len(failures) >= len(fetched) else 0
 
