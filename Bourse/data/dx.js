@@ -2,8 +2,8 @@ window.GARP_PORTFOLIOS = window.GARP_PORTFOLIOS || {};
 window.GARP_PORTFOLIOS["dx"] = {
  "id": "dx",
  "name": "DX Watchlist",
- "generated_at": "2026-12-12 05:08 UTC",
- "sec_used": true,
+ "generated_at": "2026-12-12 11:56 UTC",
+ "sec_used": false,
  "tickers": [
   {
    "ticker": "NTSK",
@@ -18,13 +18,13 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price": 33.51,
    "price_date": "2026-12-11",
    "market_cap": 13959550976.0,
-   "ttm_revenue": 851811000.0,
-   "ttm_revenue_prior": 661153000.0,
-   "ttm_end": "2026-10-31",
+   "ttm_revenue": 802636000.0,
+   "ttm_revenue_prior": null,
+   "ttm_end": "2026-07-31",
    "ttm_revenue_yahoo": 851811008.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-   "ps": 16.388,
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
+   "ps": 17.392,
    "ps_yahoo": 16.388,
    "ps_forward": 12.707,
    "pe_trailing": null,
@@ -32,25 +32,25 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -737158000.0,
    "operating_income_ttm": -759792000.0,
-   "ttm_growth": 0.2884,
+   "ttm_growth": 0.3172,
    "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2026-01-31 (fallback: not true TTM)",
    "est_growth_cy": 0.2704,
    "est_growth_ny": 0.2197,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": 0.5683,
+   "garp_q": 0.5483,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 16.39,
-    "tier2_below": 32.78,
-    "tier3_below": 54.63
+    "tier1_below": 17.39,
+    "tier2_below": 34.78,
+    "tier3_below": 57.97
    },
-   "latest_q_yoy": 0.267,
+   "latest_q_yoy": 0.2915,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -451,42 +451,42 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (213.9M) differs from the listed units implied by market cap ÷ price (416.6M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
      {
       "end": "2024-01-31",
       "fy": "FY2024",
       "ocf": -167166000.0,
       "fcf": -208318000.0,
-      "eps": -3.77,
-      "fcf_ps": -1.1703,
+      "fcf_ps": null,
       "bvps": -0.6722,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-01-31",
       "fy": "FY2025",
       "ocf": -110678000.0,
       "fcf": -151100000.0,
-      "eps": -3.64,
-      "fcf_ps": -0.7956,
+      "fcf_ps": null,
       "bvps": -1.2709,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2026-01-31",
       "fy": "FY2026",
       "ocf": 38073000.0,
       "fcf": 12373000.0,
-      "eps": -3.18,
-      "fcf_ps": 0.0297,
+      "fcf_ps": null,
       "bvps": 0.4883,
       "roe": -3.4924,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -501,7 +501,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-07-31"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
@@ -538,21 +538,6 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2024-10-31",
-     "revenue": 138532000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-01-31",
-     "revenue": 148486000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-04-30",
-     "revenue": 157736000.0,
-     "yoy": null
-    },
-    {
      "end": "2025-07-31",
      "revenue": 170758000.0,
      "yoy": null
@@ -560,30 +545,34 @@ window.GARP_PORTFOLIOS["dx"] = {
     {
      "end": "2025-10-31",
      "revenue": 184173000.0,
-     "yoy": 0.3295
+     "yoy": null
     },
     {
      "end": "2026-01-31",
      "revenue": 196330000.0,
-     "yoy": 0.3222
+     "yoy": null
     },
     {
      "end": "2026-04-30",
      "revenue": 201592000.0,
-     "yoy": 0.278
+     "yoy": null
     },
     {
      "end": "2026-07-31",
      "revenue": 220541000.0,
      "yoy": 0.2915
-    },
-    {
-     "end": "2026-10-31",
-     "revenue": 233348000.0,
-     "yoy": 0.267
     }
    ],
-   "flags": [],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 29.1%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "TTM revenue from the last 4 quarters (802.6M) differs from Yahoo's TTM figure (851.8M) by 6%: check which is right."
+    }
+   ],
    "as_of": "2026-12-12",
    "stale": false
   },
@@ -600,13 +589,13 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price": 18.05,
    "price_date": "2026-12-11",
    "market_cap": 897717888.0,
-   "ttm_revenue": 92981000.0,
-   "ttm_revenue_prior": 65931000.0,
+   "ttm_revenue": 91869000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 92981000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-   "ps": 9.655,
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
+   "ps": 9.772,
    "ps_yahoo": 9.655,
    "ps_forward": 7.662,
    "pe_trailing": null,
@@ -614,25 +603,25 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -41682000.0,
    "operating_income_ttm": -40071000.0,
-   "ttm_growth": 0.4103,
-   "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.2227,
+   "growth_label": "Fast",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.4034,
    "est_growth_ny": 0.1829,
    "cagr3": 0.119,
-   "cagr5": 0.1728,
-   "garp_q": 0.2353,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
+   "cagr5": null,
+   "garp_q": 0.4388,
+   "tier": 3,
+   "tier_name": "Great",
+   "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 9.65,
-    "tier2_below": 19.31,
-    "tier3_below": 32.18
+    "tier1_below": 9.77,
+    "tier2_below": 19.54,
+    "tier3_below": 32.57
    },
-   "latest_q_yoy": 0.4806,
+   "latest_q_yoy": 0.4173,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -2703,75 +2692,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": -0.19,
-      "ocf": 2163000.0,
-      "fcf": 1509000.0,
-      "fcf_ps": 0.0858,
-      "bvps": -0.6831,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -1.06,
-      "ocf": -814000.0,
-      "fcf": -1622000.0,
-      "fcf_ps": -0.0738,
-      "bvps": 2.4078,
-      "roe": -0.442,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -6767000.0,
       "fcf": -7818000.0,
-      "eps": -0.84,
-      "fcf_ps": -0.24,
+      "fcf_ps": null,
       "bvps": 1.084,
-      "roe": -0.6056,
-      "dps": 0
+      "roe": -0.7296,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -15729000.0,
       "fcf": -17232000.0,
-      "eps": -1.03,
-      "fcf_ps": -0.483,
+      "fcf_ps": null,
       "bvps": 0.4025,
       "roe": -1.4009,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -720000.0,
       "fcf": -1044000.0,
-      "eps": -0.86,
-      "fcf_ps": -0.0268,
+      "fcf_ps": null,
       "bvps": -0.0292,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 6733000.0,
       "fcf": 5345000.0,
-      "eps": -0.82,
-      "fcf_ps": 0.1264,
+      "fcf_ps": null,
       "bvps": -0.3305,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -2786,20 +2753,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.1902
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.3305
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -2818,22 +2775,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 31812000.0,
-     "yoy": null
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 37864000.0,
-     "yoy": 0.1902
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 50378000.0,
-     "yoy": 0.3305
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -2856,74 +2801,39 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 12504000.0,
-     "yoy": 0.1161
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 12947000.0,
-     "yoy": -0.0157
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 14575000.0,
-     "yoy": -0.0108
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 14713000.0,
-     "yoy": 0.1084
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 15489000.0,
-     "yoy": 0.2387
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 16532000.0,
-     "yoy": 0.2769
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 16502000.0,
-     "yoy": 0.1322
-    },
-    {
      "end": "2025-09-30",
-     "revenue": 17408000.0,
-     "yoy": 0.1832
+     "revenue": 17401000.0,
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 20137000.0,
-     "yoy": 0.3001
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 22936000.0,
-     "yoy": 0.3874
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 24134000.0,
-     "yoy": 0.4625
+     "yoy": null
     },
     {
      "end": "2026-09-30",
-     "revenue": 25774000.0,
-     "yoy": 0.4806
+     "revenue": 24662000.0,
+     "yoy": 0.4173
     }
    ],
    "flags": [
     {
      "level": "warn",
-     "text": "TTM growth 41.0% is >1.5x the 3-yr CAGR (11.9%): possible one-year spike."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 41.7%. Check the latest filings and set growth_override."
     },
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 18.3% vs TTM 41.0%."
+     "text": "TTM growth 22.3% is >1.5x the 3-yr CAGR (11.9%): possible one-year spike."
     }
    ],
    "as_of": "2026-12-12",
@@ -2943,11 +2853,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 665412544.0,
    "ttm_revenue": 24688000.0,
-   "ttm_revenue_prior": 15154000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 24688000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 26.953,
    "ps_yahoo": 26.953,
    "ps_forward": 9.555,
@@ -2956,17 +2866,17 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -135470000.0,
    "operating_income_ttm": -137904000.0,
-   "ttm_growth": 0.6291,
+   "ttm_growth": 0.9944,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.723,
    "est_growth_ny": 1.2357,
    "cagr3": 0.6277,
-   "cagr5": 0.3014,
-   "garp_q": 0.4284,
-   "tier": 3,
-   "tier_name": "Great",
-   "tier_verdict": "Green light; attractively priced relative to growth",
+   "cagr5": null,
+   "garp_q": 0.2711,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
@@ -5741,86 +5651,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "ocf": -16384000.0,
-      "fcf": -16805000.0,
-      "fcf_ps": -0.7309,
-      "bvps": 2.1138,
-      "roe": -0.4031,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": -0.9,
-      "ocf": -21231000.0,
-      "fcf": -22086000.0,
-      "fcf_ps": -0.7791,
-      "bvps": 0.9494,
-      "roe": -0.6772,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -2.55,
-      "ocf": -82105000.0,
-      "fcf": -85955000.0,
-      "fcf_ps": -2.1398,
-      "bvps": 11.3612,
-      "roe": -0.4216,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -109911000.0,
       "fcf": -117350000.0,
-      "eps": -3.39,
-      "fcf_ps": -2.7001,
+      "fcf_ps": null,
       "bvps": 7.5412,
-      "roe": -0.3747,
-      "dps": 0
+      "roe": -0.4465,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -118826000.0,
       "fcf": -124930000.0,
-      "eps": -3.29,
-      "fcf_ps": -2.751,
+      "fcf_ps": null,
       "bvps": 4.3605,
       "roe": -0.5349,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -106913000.0,
       "fcf": -112020000.0,
-      "eps": -2.85,
-      "fcf_ps": -2.0993,
+      "fcf_ps": null,
       "bvps": 1.8351,
       "roe": -0.929,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -115077000.0,
       "fcf": -119686000.0,
-      "eps": -2.55,
-      "fcf_ps": -2.0989,
+      "fcf_ps": null,
       "bvps": 0.2146,
       "roe": -2.5838,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -5835,20 +5712,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.9131
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": -0.5475
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -5867,28 +5734,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 1384000.0,
-     "yoy": null
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 4843000.0,
-     "yoy": 2.4993
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 9265000.0,
-     "yoy": 0.9131
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 4192000.0,
-     "yoy": -0.5475
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -5911,59 +5760,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 1611000.0,
-     "yoy": 7.5691
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 2107000.0,
-     "yoy": 0.8354
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 2012000.0,
-     "yoy": 1.7079
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 2250000.0,
-     "yoy": 1.7778
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 2696000.0,
-     "yoy": 0.6735
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 3368000.0,
-     "yoy": 0.5985
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 5511000.0,
-     "yoy": 1.7391
-    },
-    {
      "end": "2025-09-30",
      "revenue": 3579000.0,
-     "yoy": 0.5907
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 5621000.0,
-     "yoy": 1.0849
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 6262000.0,
-     "yoy": 0.8593
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 6136000.0,
-     "yoy": 0.1134
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -5972,6 +5786,14 @@ window.GARP_PORTFOLIOS["dx"] = {
     }
    ],
    "flags": [
+    {
+     "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 86.3%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "TTM growth 99.4% is >1.5x the 3-yr CAGR (62.8%): possible one-year spike."
+    },
     {
      "level": "warn",
      "text": "Forward P/S 9.55 far below trailing 26.95: consensus assumes a lot."
@@ -5994,11 +5816,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 2032241152.0,
    "ttm_revenue": 224707000.0,
-   "ttm_revenue_prior": 137298000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 224707008.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 9.044,
    "ps_yahoo": 9.044,
    "ps_forward": 6.656,
@@ -6007,14 +5829,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -45750000.0,
    "operating_income_ttm": -57613000.0,
-   "ttm_growth": 0.6366,
+   "ttm_growth": 0.5246,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.33,
    "est_growth_ny": 0.3553,
    "cagr3": 0.6042,
-   "cagr5": 0.5505,
-   "garp_q": 0.1421,
+   "cagr5": null,
+   "garp_q": 0.1724,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -8532,86 +8354,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (56.3M) differs from the listed units implied by market cap ÷ price (73.0M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": -69.9,
-      "ocf": -40187000.0,
-      "fcf": -47681000.0,
-      "fcf_ps": -49.7904,
-      "bvps": -104.7571,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": -59.8,
-      "ocf": -42117000.0,
-      "fcf": -45626000.0,
-      "fcf_ps": -19.7164,
-      "bvps": -32.8017,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -7.0,
-      "ocf": -71061000.0,
-      "fcf": -75344000.0,
-      "fcf_ps": -4.3419,
-      "bvps": 15.0236,
-      "roe": -0.3605,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -110690000.0,
       "fcf": -116112000.0,
-      "eps": -7.79,
-      "fcf_ps": -5.0364,
+      "fcf_ps": null,
       "bvps": 9.1978,
-      "roe": -0.641,
-      "dps": 0
+      "roe": -0.8074,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -137890000.0,
       "fcf": -140896000.0,
-      "eps": -10.1,
-      "fcf_ps": -2.9355,
+      "fcf_ps": null,
       "bvps": 4.1535,
       "roe": -2.1299,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -33694000.0,
       "fcf": -37450000.0,
-      "eps": -2.08,
-      "fcf_ps": -0.6204,
+      "fcf_ps": null,
       "bvps": 3.4419,
       "roe": -0.5383,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -39956000.0,
       "fcf": -64849000.0,
-      "eps": -1.07,
-      "fcf_ps": -0.8884,
+      "fcf_ps": null,
       "bvps": 4.2945,
       "roe": -0.2728,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -8626,20 +8415,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.7762
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.2219
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -8658,28 +8437,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 11413000.0,
-     "yoy": null
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 18904000.0,
-     "yoy": 0.6564
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 33578000.0,
-     "yoy": 0.7762
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 41029000.0,
-     "yoy": 0.2219
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -8702,59 +8463,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 24444000.0,
-     "yoy": 1.2348
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 25944000.0,
-     "yoy": 0.5057
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 26990000.0,
-     "yoy": 0.3915
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 28075000.0,
-     "yoy": 0.2641
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 30092000.0,
-     "yoy": 0.2311
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 32632000.0,
-     "yoy": 0.2578
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 35049000.0,
-     "yoy": 0.2986
-    },
-    {
      "end": "2025-09-30",
      "revenue": 39525000.0,
-     "yoy": 0.4078
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 62178000.0,
-     "yoy": 1.0663
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 48578000.0,
-     "yoy": 0.4887
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 54626000.0,
-     "yoy": 0.5586
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -8765,7 +8491,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 35.5% vs TTM 63.7%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 50.1%. Check the latest filings and set growth_override."
     }
    ],
    "as_of": "2026-12-12",
@@ -8785,11 +8511,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 15443930.0,
    "ttm_revenue": 50366000.0,
-   "ttm_revenue_prior": 3771000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-06-30",
    "ttm_revenue_yahoo": 50366000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 0.307,
    "ps_yahoo": 0.307,
    "ps_forward": 0.136,
@@ -8798,14 +8524,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -81016000.0,
    "operating_income_ttm": -97929000.0,
-   "ttm_growth": 12.3561,
+   "ttm_growth": 23.8597,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.0803,
    "est_growth_ny": 1.7189,
    "cagr3": 1.1586,
    "cagr5": null,
-   "garp_q": 0.0002,
+   "garp_q": 0.0001,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -10775,9 +10501,9 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (104.3M) differs from the listed units implied by market cap ÷ price (144.3M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
      {
       "end": "2022-12-31",
@@ -10806,22 +10532,22 @@ window.GARP_PORTFOLIOS["dx"] = {
       "fy": "FY2024",
       "ocf": -53532000.0,
       "fcf": -54434000.0,
-      "eps": -3.5,
-      "fcf_ps": -2.2503,
+      "fcf_ps": null,
       "bvps": -1.0874,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -73751000.0,
       "fcf": -74539000.0,
-      "eps": -1.98,
-      "fcf_ps": -0.5164,
+      "fcf_ps": null,
       "bvps": 0.3196,
       "roe": -5.3052,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -10884,49 +10610,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2024-03-31",
-     "revenue": 549000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 223000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 781000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 1000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 1007000.0,
-     "yoy": 0.8342
-    },
-    {
      "end": "2025-06-30",
      "revenue": 1982000.0,
-     "yoy": 7.8879
+     "yoy": null
     },
     {
      "end": "2025-09-30",
      "revenue": 11867000.0,
-     "yoy": 14.1946
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 23776000.0,
-     "yoy": 23775.0
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 2738000.0,
-     "yoy": 1.719
+     "yoy": null
     },
     {
      "end": "2026-06-30",
@@ -10941,19 +10642,19 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 504.7%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
      "text": "Prior fiscal year declined (-59.7%): current growth may be a rebound."
     },
     {
      "level": "warn",
-     "text": "Prior-year TTM revenue was tiny (3.8M vs 50.4M now): growth is a base effect, not a sustainable rate."
+     "text": "TTM growth 2386.0% is >1.5x the 3-yr CAGR (115.9%): possible one-year spike."
     },
     {
      "level": "warn",
-     "text": "TTM growth 1235.6% is >1.5x the 3-yr CAGR (115.9%): possible one-year spike."
-    },
-    {
-     "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 171.9% vs TTM 1235.6%."
+     "text": "Consensus implies deceleration: next-FY growth 171.9% vs TTM 2386.0%."
     },
     {
      "level": "warn",
@@ -10961,7 +10662,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Quotient is >5x below the portfolio median (0.198): check inputs."
+     "text": "Quotient is >5x below the portfolio median (0.276): check inputs."
     }
    ],
    "as_of": "2026-12-12",
@@ -16094,30 +15795,30 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 8458702336.0,
    "ttm_revenue": 1311692000.0,
-   "ttm_revenue_prior": 1002336000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1311692032.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 6.449,
    "ps_yahoo": 6.449,
    "ps_forward": 4.187,
-   "pe_trailing": 55.2,
+   "pe_trailing": 56.5,
    "pe_forward": 13.4,
    "pe_note": "Elevated.",
    "net_income_ttm": 151227000.0,
    "operating_income_ttm": 223521000.0,
-   "ttm_growth": 0.3086,
-   "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.0182,
+   "growth_label": "Slow",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.4786,
    "est_growth_ny": 0.3593,
    "cagr3": 0.0,
-   "cagr5": 0.1255,
-   "garp_q": 0.2089,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
+   "cagr5": null,
+   "garp_q": 3.5486,
+   "tier": 1,
+   "tier_name": "Caution warranted",
+   "tier_verdict": "Growth may not justify the valuation",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
@@ -19028,119 +18729,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2016-12-31",
-      "fy": "FY2016",
-      "eps": 1.75,
-      "ocf": 45685000.0,
-      "fcf": 41686000.0,
-      "fcf_ps": 1.6573,
-      "bvps": 11.6779,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2017-12-31",
-      "fy": "FY2017",
-      "eps": 1.27,
-      "ocf": 64171000.0,
-      "fcf": 53961000.0,
-      "fcf_ps": 2.0863,
-      "bvps": 12.8805,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2018-12-31",
-      "fy": "FY2018",
-      "eps": 1.74,
-      "ocf": 35094000.0,
-      "fcf": 27552000.0,
-      "fcf_ps": 1.064,
-      "bvps": 13.9752,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": 0.06,
-      "ocf": 18146000.0,
-      "fcf": 11344000.0,
-      "fcf_ps": 0.228,
-      "bvps": 25.4004,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2020-12-26",
-      "fy": "FY2020",
-      "eps": 0.63,
-      "ocf": 105984000.0,
-      "fcf": 102155000.0,
-      "fcf_ps": 2.0648,
-      "bvps": 25.5633,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2022-01-01",
-      "fy": "FY2021",
-      "eps": 2.86,
-      "ocf": 175281000.0,
-      "fcf": 163242000.0,
-      "fcf_ps": 3.2827,
-      "bvps": 28.6771,
-      "roe": null,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 136703000.0,
       "fcf": 118298000.0,
-      "eps": 4.49,
-      "fcf_ps": 2.3772,
+      "fcf_ps": null,
       "bvps": 32.7916,
-      "roe": 0.1478,
-      "dps": 0
+      "roe": 0.1399,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 171973000.0,
       "fcf": 149400000.0,
-      "eps": 2.46,
-      "fcf_ps": 3.0293,
+      "fcf_ps": null,
       "bvps": 35.3774,
       "roe": 0.0727,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 245676000.0,
       "fcf": 213773000.0,
-      "eps": 4.06,
-      "fcf_ps": 4.3047,
+      "fcf_ps": null,
       "bvps": 39.1137,
       "roe": 0.1101,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 328315000.0,
       "fcf": 299802000.0,
-      "eps": 2.78,
-      "fcf_ps": 6.0845,
+      "fcf_ps": null,
       "bvps": 42.2648,
       "roe": 0.0679,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -19155,93 +18790,47 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
     {
-     "fy": "FY2021",
-     "end": "2022-01-01",
-     "yoy": 0.4176
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.2742
-    },
-    {
      "fy": "FY2023",
-     "end": "2023-12-30",
+     "end": "2023-12-31",
      "yoy": -0.1883
     },
     {
      "fy": "FY2024",
-     "end": "2024-12-28",
+     "end": "2024-12-31",
      "yoy": 0.2101
     },
     {
      "fy": "FY2025",
-     "end": "2026-01-03",
+     "end": "2025-12-31",
      "yoy": 0.0182
     }
    ],
    "annual": [
     {
-     "end": "2016-12-31",
-     "fy": "FY2016",
-     "revenue": 221129000.0,
-     "yoy": 0.1802
-    },
-    {
-     "end": "2017-12-31",
-     "fy": "FY2017",
-     "revenue": 255098000.0,
-     "yoy": 0.1536
-    },
-    {
-     "end": "2018-12-31",
-     "fy": "FY2018",
-     "revenue": 273784000.0,
-     "yoy": 0.0733
-    },
-    {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 305896000.0,
-     "yoy": 0.1173
-    },
-    {
-     "end": "2020-12-26",
-     "fy": "FY2020",
-     "revenue": 556496000.0,
-     "yoy": 0.8192
-    },
-    {
-     "end": "2022-01-01",
-     "fy": "FY2021",
-     "revenue": 788899000.0,
-     "yoy": 0.4176
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 1005183000.0,
-     "yoy": 0.2742
+     "yoy": null
     },
     {
-     "end": "2023-12-30",
+     "end": "2023-12-31",
      "fy": "FY2023",
      "revenue": 815868000.0,
      "yoy": -0.1883
     },
     {
-     "end": "2024-12-28",
+     "end": "2024-12-31",
      "fy": "FY2024",
      "revenue": 987321000.0,
      "yoy": 0.2101
     },
     {
-     "end": "2026-01-03",
+     "end": "2025-12-31",
      "fy": "FY2025",
      "revenue": 1005263000.0,
      "yoy": 0.0182
@@ -19249,59 +18838,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-30",
-     "revenue": 218856000.0,
-     "yoy": -0.1359
-    },
-    {
-     "end": "2024-03-30",
-     "revenue": 228846000.0,
-     "yoy": 0.149
-    },
-    {
-     "end": "2024-06-29",
-     "revenue": 242327000.0,
-     "yoy": 0.271
-    },
-    {
-     "end": "2024-09-28",
-     "revenue": 252210000.0,
-     "yoy": 0.2173
-    },
-    {
-     "end": "2024-12-28",
-     "revenue": 263939000.0,
-     "yoy": 0.206
-    },
-    {
-     "end": "2025-03-29",
-     "revenue": 266607000.0,
-     "yoy": 0.165
-    },
-    {
-     "end": "2025-06-28",
-     "revenue": 253597000.0,
-     "yoy": 0.0465
-    },
-    {
-     "end": "2025-09-27",
+     "end": "2025-09-30",
      "revenue": 218193000.0,
-     "yoy": -0.1349
+     "yoy": null
     },
     {
-     "end": "2026-01-03",
+     "end": "2025-12-31",
      "revenue": 266866000.0,
-     "yoy": 0.0111
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 291949000.0,
-     "yoy": 0.0951
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 343129000.0,
-     "yoy": 0.353
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -19312,7 +18866,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "TTM growth 30.9% is >1.5x the 3-yr CAGR (0.0%): possible one-year spike."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 87.8%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "TTM growth 1.8% is >1.5x the 3-yr CAGR (0.0%): possible one-year spike."
     }
    ],
    "as_of": "2026-12-12",
@@ -19336,22 +18894,22 @@ window.GARP_PORTFOLIOS["dx"] = {
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1000731008.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": "Revenues",
+   "revenue_concept": null,
    "ps": 9.683,
    "ps_yahoo": 9.683,
    "ps_forward": 6.975,
-   "pe_trailing": 33.4,
+   "pe_trailing": 34.9,
    "pe_forward": 22.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 298917000.0,
-   "operating_income_ttm": 300587000.0,
+   "operating_income_ttm": 253468000.0,
    "ttm_growth": 0.1736,
    "growth_label": "Fast",
    "growth_source": "TTM vs prior TTM (Manual research (2026-11-29))",
    "est_growth_cy": 0.2335,
    "est_growth_ny": 0.2791,
    "cagr3": 0.1555,
-   "cagr5": 0.2673,
+   "cagr5": null,
    "garp_q": 0.5579,
    "tier": 2,
    "tier_name": "Good",
@@ -30447,124 +30005,58 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "Some filings report the diluted share count in thousands (32,800 against 32M listed units): those years are scaled to the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2016-12-31",
-      "fy": "FY2016",
-      "eps": 0.35,
-      "ocf": -4160000.0,
-      "fcf": -7293000.0,
-      "fcf_ps": -0.2652,
-      "bvps": 6.3525,
-      "roe": 0.0552,
-      "dps": 0
-     },
-     {
-      "end": "2017-12-31",
-      "fy": "FY2017",
-      "eps": 1.63,
-      "ocf": 61811000.0,
-      "fcf": 55516000.0,
-      "fcf_ps": 1.9463,
-      "bvps": 7.9489,
-      "roe": 0.2315,
-      "dps": 0
-     },
-     {
-      "end": "2018-12-31",
-      "fy": "FY2018",
-      "eps": 1.89,
-      "ocf": 37124000.0,
-      "fcf": 33446000.0,
-      "fcf_ps": 1.1627,
-      "bvps": 9.7597,
-      "roe": 0.2143,
-      "dps": 0
-     },
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": 1.23,
-      "ocf": 40692000.0,
-      "fcf": 19423000.0,
-      "fcf_ps": 0.6797,
-      "bvps": 11.0078,
-      "roe": 0.1182,
-      "dps": 0
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": 1.65,
-      "ocf": 60253000.0,
-      "fcf": 53810000.0,
-      "fcf_ps": 1.8587,
-      "bvps": 12.8339,
-      "roe": 0.1397,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": 3.12,
-      "ocf": 132262000.0,
-      "fcf": 127446000.0,
-      "fcf_ps": 4.408,
-      "bvps": 16.3857,
-      "roe": 0.2203,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 119539000.0,
       "fcf": 98225000.0,
-      "eps": 4.43,
-      "fcf_ps": 3.1784,
+      "fcf_ps": null,
       "bvps": 20.467,
-      "roe": 0.2644,
-      "dps": 0
+      "roe": 0.2389,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 123531000.0,
       "fcf": 106343000.0,
-      "eps": 4.28,
-      "fcf_ps": 3.4176,
+      "fcf_ps": null,
       "bvps": 25.8757,
       "roe": 0.2038,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 235266000.0,
       "fcf": 218051000.0,
-      "eps": 5.75,
-      "fcf_ps": 6.9968,
+      "fcf_ps": null,
       "bvps": 31.6887,
       "roe": 0.219,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 245613000.0,
       "fcf": 217915000.0,
-      "eps": 7.96,
-      "fcf_ps": 6.8513,
+      "fcf_ps": null,
       "bvps": 41.4803,
       "roe": 0.2308,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
      "eps": null,
-     "ocf": 279205000.0,
+     "ocf": null,
      "fcf": 254539000.0,
      "dps": 0,
      "end": null,
@@ -30574,20 +30066,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.5446
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.3716
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -30606,46 +30088,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2016-12-31",
-     "fy": "FY2016",
-     "revenue": 163903000.0,
-     "yoy": 0.1036
-    },
-    {
-     "end": "2017-12-31",
-     "fy": "FY2017",
-     "revenue": 221992000.0,
-     "yoy": 0.3544
-    },
-    {
-     "end": "2018-12-31",
-     "fy": "FY2018",
-     "revenue": 251134000.0,
-     "yoy": 0.1313
-    },
-    {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 224909000.0,
-     "yoy": -0.1044
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 269396000.0,
-     "yoy": 0.1978
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 416113000.0,
-     "yoy": 0.5446
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 570729000.0,
-     "yoy": 0.3716
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -30730,7 +30176,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 544320000.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": "Revenues",
+   "revenue_concept": null,
    "ps": 7.287,
    "ps_yahoo": 7.287,
    "ps_forward": 4.921,
@@ -30745,7 +30191,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_cy": 0.2024,
    "est_growth_ny": 0.3513,
    "cagr3": 0.1563,
-   "cagr5": 0.2606,
+   "cagr5": null,
    "garp_q": 0.5985,
    "tier": 2,
    "tier_name": "Good",
@@ -41733,7 +41179,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-09-15",
-       8.92
+       8.91999
       ],
       [
        "2000-09-22",
@@ -42165,7 +41611,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2002-10-11",
-       0.342899
+       0.342898
       ],
       [
        "2002-10-18",
@@ -42245,7 +41691,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2003-02-28",
-       0.342899
+       0.342898
       ],
       [
        "2003-03-07",
@@ -42261,7 +41707,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2003-03-28",
-       0.342899
+       0.342898
       ],
       [
        "2003-04-04",
@@ -43461,7 +42907,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-12-26",
-       0.342899
+       0.342898
       ],
       [
        "2009-01-02",
@@ -43497,7 +42943,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-02-27",
-       0.342899
+       0.342898
       ],
       [
        "2009-03-06",
@@ -43537,7 +42983,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-05-08",
-       0.537517
+       0.537516
       ],
       [
        "2009-05-15",
@@ -44233,7 +43679,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2012-09-07",
-       1.74229
+       1.7423
       ],
       [
        "2012-09-14",
@@ -44481,7 +43927,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-11-15",
-       1.74229
+       1.7423
       ],
       [
        "2013-11-22",
@@ -44941,7 +44387,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-01-29",
-       1.74229
+       1.7423
       ],
       [
        "2016-02-05",
@@ -45001,7 +44447,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-05-13",
-       1.74229
+       1.7423
       ],
       [
        "2016-05-20",
@@ -45237,7 +44683,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-06-30",
-       4.47622
+       4.47621
       ],
       [
        "2017-07-07",
@@ -45301,7 +44747,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-10-20",
-       5.30103
+       5.30102
       ],
       [
        "2017-10-27",
@@ -49595,7 +49041,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2012-10-12",
-       2.02255
+       2.02254
       ],
       [
        "2012-10-19",
@@ -52657,119 +52103,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": true,
-    "share_note": "Some filings report the diluted share count in thousands (49,970 against 47M listed units): those years are scaled to the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2016-12-31",
-      "fy": "FY2016",
-      "eps": 0.13,
-      "ocf": -17348000.0,
-      "fcf": -18641000.0,
-      "fcf_ps": -0.5269,
-      "bvps": 2.0739,
-      "roe": 0.0645,
-      "dps": 0
-     },
-     {
-      "end": "2017-12-31",
-      "fy": "FY2017",
-      "eps": 0.39,
-      "ocf": 1635000.0,
-      "fcf": -1503000.0,
-      "fcf_ps": -0.0418,
-      "bvps": 2.344,
-      "roe": 0.1771,
-      "dps": 0.14
-     },
-     {
-      "end": "2018-12-31",
-      "fy": "FY2018",
-      "eps": 0.51,
-      "ocf": 16791000.0,
-      "fcf": 14548000.0,
-      "fcf_ps": 0.3959,
-      "bvps": 2.7596,
-      "roe": 0.2017,
-      "dps": 0.14
-     },
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": 0.57,
-      "ocf": 24626000.0,
-      "fcf": 23370000.0,
-      "fcf_ps": 0.6503,
-      "bvps": 3.7929,
-      "roe": 0.185,
-      "dps": 0.17
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": 0.54,
-      "ocf": 25752000.0,
-      "fcf": 23342000.0,
-      "fcf_ps": 0.6183,
-      "bvps": 6.0202,
-      "roe": 0.1198,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": 1.34,
-      "ocf": 60957000.0,
-      "fcf": 56892000.0,
-      "fcf_ps": 1.351,
-      "bvps": 6.9727,
-      "roe": 0.2314,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 57799000.0,
       "fcf": 49505000.0,
-      "eps": 1.68,
-      "fcf_ps": 1.0977,
+      "fcf_ps": null,
       "bvps": 8.6484,
-      "roe": 0.2359,
-      "dps": 0
+      "roe": 0.2081,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 79324000.0,
       "fcf": 71054000.0,
-      "eps": 1.63,
-      "fcf_ps": 1.5551,
+      "fcf_ps": null,
       "bvps": 10.6042,
       "roe": 0.1828,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 122239000.0,
       "fcf": 111876000.0,
-      "eps": 2.42,
-      "fcf_ps": 2.4235,
+      "fcf_ps": null,
       "bvps": 12.0846,
       "roe": 0.2312,
-      "dps": 1.33
+      "dps": 1.33,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 141871000.0,
       "fcf": 127072000.0,
-      "eps": 1.04,
-      "fcf_ps": 2.7196,
+      "fcf_ps": null,
       "bvps": 13.4634,
       "roe": 0.087,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -52784,20 +52164,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.7301
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.1901
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -52816,46 +52186,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2016-12-31",
-     "fy": "FY2016",
-     "revenue": 79228000.0,
-     "yoy": 0.1418
-    },
-    {
-     "end": "2017-12-31",
-     "fy": "FY2017",
-     "revenue": 93485000.0,
-     "yoy": 0.1799
-    },
-    {
-     "end": "2018-12-31",
-     "fy": "FY2018",
-     "revenue": 123174000.0,
-     "yoy": 0.3176
-    },
-    {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 134019000.0,
-     "yoy": 0.088
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 155859000.0,
-     "yoy": 0.163
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 269659000.0,
-     "yoy": 0.7301
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 320909000.0,
-     "yoy": 0.1901
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -52944,7 +52278,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "ps": 12.183,
    "ps_yahoo": 13.113,
    "ps_forward": 8.102,
-   "pe_trailing": 36.0,
+   "pe_trailing": 34.8,
    "pe_forward": null,
    "pe_note": "Elevated.",
    "net_income_ttm": 290579000.0,
@@ -65971,7 +65305,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-06-28",
-       4.10838
+       4.10837
       ],
       [
        "1996-07-05",
@@ -66015,7 +65349,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-09-13",
-       3.12028
+       3.12029
       ],
       [
        "1996-09-20",
@@ -66047,7 +65381,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-11-08",
-       3.22429
+       3.2243
       ],
       [
        "1996-11-15",
@@ -66231,7 +65565,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1997-09-26",
-       5.13114
+       5.13113
       ],
       [
        "1997-10-03",
@@ -66331,11 +65665,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-03-20",
-       3.22429
+       3.2243
       ],
       [
        "1998-03-27",
-       3.22429
+       3.2243
       ],
       [
        "1998-04-03",
@@ -66343,7 +65677,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-04-10",
-       3.08562
+       3.08561
       ],
       [
        "1998-04-17",
@@ -66599,7 +65933,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-07-02",
-       3.12028
+       3.12029
       ],
       [
        "1999-07-09",
@@ -66631,7 +65965,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-08-27",
-       3.22429
+       3.2243
       ],
       [
        "1999-09-03",
@@ -66723,7 +66057,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-02-04",
-       5.13114
+       5.13113
       ],
       [
        "2000-02-11",
@@ -66827,7 +66161,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-08-04",
-       3.12028
+       3.12029
       ],
       [
        "2000-08-11",
@@ -66923,11 +66257,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-01-19",
-       3.08562
+       3.08561
       ],
       [
        "2001-01-26",
-       3.12028
+       3.12029
       ],
       [
        "2001-02-02",
@@ -67631,7 +66965,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-06-11",
-       1.69743
+       1.69744
       ],
       [
        "2004-06-18",
@@ -67751,7 +67085,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2005-01-07",
-       1.48109
+       1.4811
       ],
       [
        "2005-01-14",
@@ -67827,7 +67161,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2005-05-20",
-       1.40343
+       1.40344
       ],
       [
        "2005-05-27",
@@ -68023,7 +67357,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-04-28",
-       1.69743
+       1.69744
       ],
       [
        "2006-05-05",
@@ -68083,7 +67417,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-08-11",
-       1.40343
+       1.40344
       ],
       [
        "2006-08-18",
@@ -68447,7 +67781,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-05-09",
-       1.48109
+       1.4811
       ],
       [
        "2008-05-16",
@@ -68591,11 +67925,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-01-16",
-       0.499246
+       0.499245
       ],
       [
        "2009-01-23",
-       0.499246
+       0.499245
       ],
       [
        "2009-01-30",
@@ -69047,7 +68381,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-03-25",
-       2.43243
+       2.43244
       ],
       [
        "2011-04-01",
@@ -69875,7 +69209,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-03-13",
-       10.2532
+       10.2533
       ],
       [
        "2015-03-20",
@@ -69919,7 +69253,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-05-29",
-       9.40156
+       9.40155
       ],
       [
        "2015-06-05",
@@ -70135,15 +69469,15 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-06-10",
-       9.56226
+       9.56227
       ],
       [
        "2016-06-17",
-       9.56226
+       9.56227
       ],
       [
        "2016-06-24",
-       9.56226
+       9.56227
       ],
       [
        "2016-07-01",
@@ -70407,7 +69741,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-09-29",
-       24.9406
+       24.9405
       ],
       [
        "2017-10-06",
@@ -71083,7 +70417,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2020-12-25",
-       49.7891
+       49.7892
       ],
       [
        "2021-01-01",
@@ -71151,7 +70485,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2021-04-23",
-       74.0738
+       74.0739
       ],
       [
        "2021-04-30",
@@ -71183,7 +70517,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2021-06-18",
-       75.1441
+       75.1442
       ],
       [
        "2021-06-25",
@@ -71275,7 +70609,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2021-11-26",
-       79.7163
+       79.7162
       ],
       [
        "2021-12-03",
@@ -71303,7 +70637,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2022-01-14",
-       83.5234
+       83.5235
       ],
       [
        "2022-01-21",
@@ -72613,7 +71947,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-01-23",
-       4.05253
+       4.05254
       ],
       [
        "1998-01-30",
@@ -72877,7 +72211,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-04-30",
-       1.86132
+       1.86131
       ],
       [
        "1999-05-07",
@@ -73113,7 +72447,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-06-16",
-       4.32601
+       4.32602
       ],
       [
        "2000-06-23",
@@ -74937,7 +74271,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-03-13",
-       0.918654
+       0.918653
       ],
       [
        "2009-03-20",
@@ -74957,7 +74291,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-04-17",
-       0.812703
+       0.812702
       ],
       [
        "2009-04-24",
@@ -75457,7 +74791,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-09-09",
-       2.2038
+       2.20381
       ],
       [
        "2011-09-16",
@@ -75845,7 +75179,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-07-19",
-       2.55071
+       2.55072
       ],
       [
        "2013-07-26",
@@ -76269,7 +75603,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-07-31",
-       8.44675
+       8.44676
       ],
       [
        "2015-08-07",
@@ -76405,7 +75739,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-03-25",
-       7.33153
+       7.33154
       ],
       [
        "2016-04-01",
@@ -76469,7 +75803,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-07-15",
-       7.94305
+       7.94306
       ],
       [
        "2016-07-22",
@@ -76529,7 +75863,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-10-28",
-       9.55473
+       9.55474
       ],
       [
        "2016-11-04",
@@ -78956,27 +78290,27 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 1161709952.0,
    "ttm_revenue": 349046000.0,
-   "ttm_revenue_prior": 266278000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 349046016.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerIncludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 3.328,
    "ps_yahoo": 3.328,
    "ps_forward": 2.719,
-   "pe_trailing": 8.0,
+   "pe_trailing": 8.2,
    "pe_forward": 18.2,
    "pe_note": "Possibly distorted: net income well above operating income (one-offs, tax, fair-value?).",
    "net_income_ttm": 134824000.0,
    "operating_income_ttm": 12754000.0,
-   "ttm_growth": 0.3108,
+   "ttm_growth": 0.3426,
    "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2026-03-31 (fallback: not true TTM)",
    "est_growth_cy": 0.2294,
    "est_growth_ny": 0.1619,
    "cagr3": 0.4132,
-   "cagr5": 0.2798,
-   "garp_q": 0.1071,
+   "cagr5": null,
+   "garp_q": 0.0971,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -93551,119 +92885,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2017-03-31",
-      "fy": "FY2017",
-      "eps": -1.98,
-      "ocf": -11215000.0,
-      "fcf": -11871000.0,
-      "fcf_ps": -0.86,
-      "bvps": 4.3629,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2018-03-31",
-      "fy": "FY2018",
-      "eps": -1.73,
-      "ocf": -24827000.0,
-      "fcf": -27361000.0,
-      "fcf_ps": -1.4426,
-      "bvps": 2.7537,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2019-03-31",
-      "fy": "FY2019",
-      "eps": 1.29,
-      "ocf": 42714000.0,
-      "fcf": 41762000.0,
-      "fcf_ps": 2.015,
-      "bvps": 3.9174,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2020-03-31",
-      "fy": "FY2020",
-      "eps": -1.03,
-      "ocf": -16497000.0,
-      "fcf": -20127000.0,
-      "fcf_ps": -0.9553,
-      "bvps": 3.4277,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2021-03-31",
-      "fy": "FY2021",
-      "eps": -0.95,
-      "ocf": -8681000.0,
-      "fcf": -10445000.0,
-      "fcf_ps": -437.4136,
-      "bvps": 4882.6165,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2022-03-31",
-      "fy": "FY2022",
-      "eps": -0.71,
-      "ocf": -18977000.0,
-      "fcf": -19915000.0,
-      "fcf_ps": -0.7321,
-      "bvps": 4.0212,
-      "roe": null,
-      "dps": 0
-     },
      {
       "end": "2023-03-31",
       "fy": "FY2023",
       "ocf": -22485000.0,
       "fcf": -23721000.0,
-      "eps": -1.26,
-      "fcf_ps": -0.8518,
+      "fcf_ps": null,
       "bvps": 2.7691,
-      "roe": -0.3666,
-      "dps": 0
+      "roe": -0.4284,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-03-31",
       "fy": "FY2024",
       "ocf": 2138000.0,
       "fcf": 1204000.0,
-      "eps": -0.37,
-      "fcf_ps": 0.0404,
+      "fcf_ps": null,
       "bvps": 3.913,
       "roe": -0.0982,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-03-31",
       "fy": "FY2025",
       "ocf": 28285000.0,
       "fcf": 25870000.0,
-      "eps": 0.16,
-      "fcf_ps": 0.6859,
+      "fcf_ps": null,
       "bvps": 4.9922,
       "roe": 0.0353,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2026-03-31",
       "fy": "FY2026",
       "ocf": 23148000.0,
       "fcf": 18260000.0,
-      "eps": 3.05,
-      "fcf_ps": 0.4159,
+      "fcf_ps": null,
       "bvps": 11.6611,
       "roe": 0.3556,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -93678,20 +92946,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2022",
-     "end": "2022-03-31",
-     "yoy": 0.2446
-    },
-    {
-     "fy": "FY2023",
-     "end": "2023-03-31",
-     "yoy": -0.0226
-    },
     {
      "fy": "FY2024",
      "end": "2024-03-31",
@@ -93710,46 +92968,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2017-03-31",
-     "fy": "FY2017",
-     "revenue": 900000.0,
-     "yoy": null
-    },
-    {
-     "end": "2018-03-31",
-     "fy": "FY2018",
-     "revenue": 48403000.0,
-     "yoy": 52.7811
-    },
-    {
-     "end": "2019-03-31",
-     "fy": "FY2019",
-     "revenue": 56207000.0,
-     "yoy": 0.1612
-    },
-    {
-     "end": "2020-03-31",
-     "fy": "FY2020",
-     "revenue": 63838000.0,
-     "yoy": 0.1358
-    },
-    {
-     "end": "2021-03-31",
-     "fy": "FY2021",
-     "revenue": 87125000.0,
-     "yoy": 0.3648
-    },
-    {
-     "end": "2022-03-31",
-     "fy": "FY2022",
-     "revenue": 108435000.0,
-     "yoy": 0.2446
-    },
-    {
      "end": "2023-03-31",
      "fy": "FY2023",
      "revenue": 105984000.0,
-     "yoy": -0.0226
+     "yoy": null
     },
     {
      "end": "2024-03-31",
@@ -93772,59 +92994,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 39353000.0,
-     "yoy": 0.6479
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 42028000.0,
-     "yoy": 0.324
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 40290000.0,
-     "yoy": 0.3317
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 54471000.0,
-     "yoy": 0.6019
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 61403000.0,
-     "yoy": 0.5603
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 66655000.0,
-     "yoy": 0.586
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 72358000.0,
-     "yoy": 0.7959
-    },
-    {
      "end": "2025-09-30",
      "revenue": 65862000.0,
-     "yoy": 0.2091
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 74529000.0,
-     "yoy": 0.2138
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 86406000.0,
-     "yoy": 0.2963
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 94073000.0,
-     "yoy": 0.3001
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -93835,7 +93022,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 16.2% vs TTM 31.1%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 42.8%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 16.2% vs TTM 34.3%."
     },
     {
      "level": "warn",
@@ -93859,11 +93050,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 1325800576.0,
    "ttm_revenue": 223358000.0,
-   "ttm_revenue_prior": 157480000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 223358000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 5.936,
    "ps_yahoo": 5.936,
    "ps_forward": 2.543,
@@ -93872,17 +93063,17 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -176374000.0,
    "operating_income_ttm": -191987000.0,
-   "ttm_growth": 0.4183,
-   "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.1542,
+   "growth_label": "Fast",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.7812,
    "est_growth_ny": 0.759,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": 0.1419,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
+   "garp_q": 0.3848,
+   "tier": 3,
+   "tier_name": "Great",
+   "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
@@ -94407,42 +93598,42 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (40.2M) differs from the listed units implied by market cap ÷ price (62.1M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -15381000.0,
       "fcf": -32591000.0,
-      "eps": -3.65,
-      "fcf_ps": -1.6549,
+      "fcf_ps": null,
       "bvps": -0.2206,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -25502000.0,
       "fcf": -108205000.0,
-      "eps": -7.01,
-      "fcf_ps": -5.4972,
+      "fcf_ps": null,
       "bvps": 0.4208,
       "roe": -3.5259,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -60943000.0,
       "fcf": -205616000.0,
-      "eps": -2.89,
-      "fcf_ps": -3.3111,
+      "fcf_ps": null,
       "bvps": 6.4881,
       "roe": -0.5697,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -94457,7 +93648,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
@@ -94494,49 +93685,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2024-06-30",
-     "revenue": 36653000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 39599000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 37712000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 34507000.0,
-     "yoy": null
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 45674000.0,
-     "yoy": 0.2461
-    },
-    {
      "end": "2025-09-30",
      "revenue": 39587000.0,
-     "yoy": -0.0003
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 46651000.0,
-     "yoy": 0.237
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 35246000.0,
-     "yoy": 0.0214
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 52746000.0,
-     "yoy": 0.1548
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -94545,6 +93711,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     }
    ],
    "flags": [
+    {
+     "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 124.1%. Check the latest filings and set growth_override."
+    },
     {
      "level": "warn",
      "text": "Forward P/S 2.54 far below trailing 5.94: consensus assumes a lot."
@@ -94567,11 +93737,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 997620032.0,
    "ttm_revenue": 175930000.0,
-   "ttm_revenue_prior": 136501000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 175930000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "Revenues",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 5.671,
    "ps_yahoo": 5.671,
    "ps_forward": 4.531,
@@ -94580,14 +93750,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -18989000.0,
    "operating_income_ttm": -44678000.0,
-   "ttm_growth": 0.2889,
-   "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.4048,
+   "growth_label": "Very fast",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.2567,
    "est_growth_ny": 0.2008,
    "cagr3": 0.404,
-   "cagr5": 0.9348,
-   "garp_q": 0.1963,
+   "cagr5": null,
+   "garp_q": 0.1401,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -97125,75 +96295,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": -3.18,
-      "ocf": -23602000.0,
-      "fcf": -29863000.0,
-      "fcf_ps": -3.3432,
-      "bvps": -9.4941,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -0.15,
-      "ocf": -56781000.0,
-      "fcf": -73338000.0,
-      "fcf_ps": -1.0234,
-      "bvps": 4.0506,
-      "roe": -0.0375,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -74740000.0,
       "fcf": -98921000.0,
-      "eps": -0.6,
-      "fcf_ps": -0.6876,
+      "fcf_ps": null,
       "bvps": 1.5632,
-      "roe": -0.3356,
-      "dps": 0
+      "roe": -0.3824,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -9801000.0,
       "fcf": -82470000.0,
-      "eps": -0.72,
-      "fcf_ps": -0.5529,
+      "fcf_ps": null,
       "bvps": 0.9526,
       "roe": -0.5823,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -30853000.0,
       "fcf": -68167000.0,
-      "eps": -0.34,
-      "fcf_ps": -0.4354,
+      "fcf_ps": null,
       "bvps": 0.7372,
       "roe": -0.4127,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 18669000.0,
       "fcf": -18325000.0,
-      "eps": -0.2,
-      "fcf_ps": -0.1088,
+      "fcf_ps": null,
       "bvps": 0.6809,
       "roe": -0.2796,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -97208,20 +96356,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 3.3473
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 1.2536
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -97240,22 +96378,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 5381000.0,
-     "yoy": null
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 23393000.0,
-     "yoy": 3.3473
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 52719000.0,
-     "yoy": 1.2536
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -97278,59 +96404,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 20580000.0,
-     "yoy": -0.0146
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 22181000.0,
-     "yoy": 0.1023
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 25224000.0,
-     "yoy": 0.3345
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 27360000.0,
-     "yoy": 0.3707
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 29100000.0,
-     "yoy": 0.414
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 32007000.0,
-     "yoy": 0.443
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 32544000.0,
-     "yoy": 0.2902
-    },
-    {
      "end": "2025-09-30",
      "revenue": 42850000.0,
-     "yoy": 0.5662
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 38504000.0,
-     "yoy": 0.3232
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 46328000.0,
-     "yoy": 0.4474
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 43753000.0,
-     "yoy": 0.3444
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -97338,7 +96429,16 @@ window.GARP_PORTFOLIOS["dx"] = {
      "yoy": 0.1049
     }
    ],
-   "flags": [],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 10.5%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 20.1% vs TTM 40.5%."
+    }
+   ],
    "as_of": "2026-12-12",
    "stale": false
   },
@@ -97356,11 +96456,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 11007854592.0,
    "ttm_revenue": 1509350000.0,
-   "ttm_revenue_prior": 1105258000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1509350016.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 7.293,
    "ps_yahoo": 7.293,
    "ps_forward": 5.527,
@@ -97369,14 +96469,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -189294000.0,
    "operating_income_ttm": -278901000.0,
-   "ttm_growth": 0.3656,
-   "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.8341,
+   "growth_label": "Very fast",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.2592,
    "est_growth_ny": 0.2437,
    "cagr3": 0.5829,
    "cagr5": 0.4657,
-   "garp_q": 0.1995,
+   "garp_q": 0.0874,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -98316,62 +97416,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "Some filings report the diluted share count in thousands (174,264 against 200M listed units): those years are scaled to the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "fcf_ps": null,
-      "bvps": null,
-      "roe": null,
-      "dps": 0,
-      "eps": null
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -168204000.0,
       "fcf": -186581000.0,
-      "eps": -5.3,
-      "fcf_ps": -2.5797,
+      "fcf_ps": null,
       "bvps": -6.8495,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": -214339000.0,
       "fcf": -248947000.0,
-      "eps": -4.2,
-      "fcf_ps": -3.4271,
+      "fcf_ps": null,
       "bvps": -8.3853,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -189045000.0,
       "fcf": -211166000.0,
-      "eps": -6.23,
-      "fcf_ps": -1.5355,
+      "fcf_ps": null,
       "bvps": 0.3478,
       "roe": -13.2471,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -218090000.0,
       "fcf": -245355000.0,
-      "eps": -1.41,
-      "fcf_ps": -1.227,
+      "fcf_ps": null,
       "bvps": 2.7559,
       "roe": -0.8948,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -98456,59 +97547,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 147724000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 145820000.0,
-     "yoy": null
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 165969000.0,
-     "yoy": 0.2534
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 180929000.0,
-     "yoy": 0.3298
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 200680000.0,
-     "yoy": 0.3585
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 255737000.0,
-     "yoy": 0.7538
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 314635000.0,
-     "yoy": 0.8957
-    },
-    {
      "end": "2025-09-30",
      "revenue": 334206000.0,
-     "yoy": 0.8472
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 367211000.0,
-     "yoy": 0.8298
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 348116000.0,
-     "yoy": 0.3612
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 382486000.0,
-     "yoy": 0.2156
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -98519,7 +97575,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 24.4% vs TTM 36.6%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 23.1%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 24.4% vs TTM 83.4%."
     }
    ],
    "as_of": "2026-12-12",
@@ -98539,30 +97599,30 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 13386839040.0,
    "ttm_revenue": 682955000.0,
-   "ttm_revenue_prior": 281486000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 682955008.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 19.601,
    "ps_yahoo": 19.601,
    "ps_forward": 9.318,
-   "pe_trailing": 410.3,
+   "pe_trailing": 447.6,
    "pe_forward": 24.4,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 26459000.0,
    "operating_income_ttm": 46396000.0,
-   "ttm_growth": 1.4262,
+   "ttm_growth": 0.6116,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 1.7749,
    "est_growth_ny": 0.585,
    "cagr3": 0.0482,
-   "cagr5": 0.2297,
-   "garp_q": 0.1374,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
+   "cagr5": null,
+   "garp_q": 0.3205,
+   "tier": 3,
+   "tier_name": "Great",
+   "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
@@ -101449,97 +100509,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2018-12-31",
-      "fy": "FY2018",
-      "ocf": -1046000.0,
-      "fcf": -3360000.0,
-      "fcf_ps": null,
-      "bvps": null,
-      "roe": -0.8481,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": -0.21,
-      "ocf": 7378000.0,
-      "fcf": 5952000.0,
-      "fcf_ps": 0.1879,
-      "bvps": 1.9619,
-      "roe": -0.1806,
-      "dps": 0
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": -0.1933,
-      "ocf": 16604000.0,
-      "fcf": 10506000.0,
-      "fcf_ps": 0.218,
-      "bvps": 2.28,
-      "roe": -0.109,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": 0.51,
-      "ocf": 59078000.0,
-      "fcf": 28200000.0,
-      "fcf_ps": 0.4446,
-      "bvps": 9.9713,
-      "roe": 0.087,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": 39752000.0,
       "fcf": 4103000.0,
-      "eps": 0.3433,
-      "fcf_ps": 0.0603,
+      "fcf_ps": null,
       "bvps": 9.55,
-      "roe": 0.0347,
-      "dps": 0
+      "roe": 0.0328,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 8056000.0,
       "fcf": -4193000.0,
-      "eps": -1.21,
-      "fcf_ps": -0.063,
+      "fcf_ps": null,
       "bvps": 9.1277,
       "roe": -0.1137,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 23190000.0,
       "fcf": -13480000.0,
-      "eps": -1.35,
-      "fcf_ps": -0.1944,
+      "fcf_ps": null,
       "bvps": 8.6741,
       "roe": -0.133,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 87154000.0,
       "fcf": 34698000.0,
-      "eps": -0.5733,
-      "fcf_ps": 0.4633,
+      "fcf_ps": null,
       "bvps": 12.8606,
       "roe": -0.0462,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -101554,20 +100570,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.8837
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.2961
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -101586,34 +100592,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2018-12-31",
-     "fy": "FY2018",
-     "revenue": 85214000.0,
-     "yoy": null
-    },
-    {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 84074000.0,
-     "yoy": -0.0134
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 116156000.0,
-     "yoy": 0.3816
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 218808000.0,
-     "yoy": 0.8837
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 283605000.0,
-     "yoy": 0.2961
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -101636,59 +100618,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 42403000.0,
-     "yoy": -0.303
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 33022000.0,
-     "yoy": -0.1388
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 43866000.0,
-     "yoy": 0.582
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 57698000.0,
-     "yoy": 0.6244
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 68111000.0,
-     "yoy": 0.6063
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 60314000.0,
-     "yoy": 0.8265
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 69494000.0,
-     "yoy": 0.5842
-    },
-    {
      "end": "2025-09-30",
      "revenue": 83567000.0,
-     "yoy": 0.4484
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 113285000.0,
-     "yoy": 0.6632
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 113567000.0,
-     "yoy": 0.8829
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 157432000.0,
-     "yoy": 1.2654
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -101699,11 +100646,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "TTM growth 142.6% is >1.5x the 3-yr CAGR (4.8%): possible one-year spike."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 257.4%. Check the latest filings and set growth_override."
     },
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 58.5% vs TTM 142.6%."
+     "text": "TTM growth 61.2% is >1.5x the 3-yr CAGR (4.8%): possible one-year spike."
     },
     {
      "level": "warn",
@@ -101731,7 +100678,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 35496840.0,
    "revenue_source": "Manual research (2026-11-29)",
-   "revenue_concept": "Revenues",
+   "revenue_concept": null,
    "ps": 5.701,
    "ps_yahoo": 5.513,
    "ps_forward": 0.908,
@@ -104165,9 +103112,9 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (44.5M) differs from the listed units implied by market cap ÷ price (101.4M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
      {
       "end": "2022-12-31",
@@ -104196,22 +103143,22 @@ window.GARP_PORTFOLIOS["dx"] = {
       "fy": "FY2024",
       "ocf": -17532344.0,
       "fcf": -21323121.0,
-      "eps": -0.4,
-      "fcf_ps": -0.3045,
+      "fcf_ps": null,
       "bvps": 0.6667,
       "roe": -0.4835,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -25535126.0,
       "fcf": -42832702.0,
-      "eps": -0.64,
-      "fcf_ps": -0.4224,
+      "fcf_ps": null,
       "bvps": 1.7753,
       "roe": -0.3904,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -104226,20 +103173,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR + researched years (2026-11-30)",
+   "annual_source": "Yahoo + researched years (2026-11-30)",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 6.0229
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": -0.0305
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -104264,16 +103201,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "yoy": null
     },
     {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 24952344.0,
-     "yoy": 6.0229
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 24190060.0,
-     "yoy": -0.0305
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -104359,11 +103290,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 1008291840.0,
    "ttm_revenue": 350232000.0,
-   "ttm_revenue_prior": 238467000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 350232000.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 2.879,
    "ps_yahoo": 2.879,
    "ps_forward": 2.228,
@@ -104372,14 +103303,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Moderate.",
    "net_income_ttm": 48472000.0,
    "operating_income_ttm": 52346000.0,
-   "ttm_growth": 0.4687,
+   "ttm_growth": 0.4764,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.4245,
    "est_growth_ny": 0.2622,
    "cagr3": 0.4714,
-   "cagr5": 0.34,
-   "garp_q": 0.0614,
+   "cagr5": null,
+   "garp_q": 0.0604,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
@@ -118258,119 +117189,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2016-12-31",
-      "fy": "FY2016",
-      "ocf": -2735000.0,
-      "fcf": -5475000.0,
-      "fcf_ps": -0.2144,
-      "bvps": 1.3227,
-      "roe": -0.1635,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2017-12-31",
-      "fy": "FY2017",
-      "ocf": 639000.0,
-      "fcf": -2771000.0,
-      "fcf_ps": -0.1073,
-      "bvps": 1.1862,
-      "roe": -0.157,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2018-12-31",
-      "fy": "FY2018",
-      "ocf": 3567000.0,
-      "fcf": 1534000.0,
-      "fcf_ps": 0.0593,
-      "bvps": 1.1429,
-      "roe": -0.0084,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2019-12-31",
-      "fy": "FY2019",
-      "eps": -0.08,
-      "ocf": 4280000.0,
-      "fcf": 2613000.0,
-      "fcf_ps": 0.1014,
-      "bvps": 0.9906,
-      "roe": 0.0224,
-      "dps": 0
-     },
-     {
-      "end": "2020-12-31",
-      "fy": "FY2020",
-      "eps": 0.02,
-      "ocf": 5660000.0,
-      "fcf": 4246000.0,
-      "fcf_ps": 0.166,
-      "bvps": 1.159,
-      "roe": 0.0224,
-      "dps": 0
-     },
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -0.06,
-      "ocf": 5151000.0,
-      "fcf": 783000.0,
-      "fcf_ps": 0.0294,
-      "bvps": 1.1238,
-      "roe": -0.0562,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -1216000.0,
       "fcf": -7742000.0,
-      "eps": -0.44,
-      "fcf_ps": -283.8185,
+      "fcf_ps": null,
       "bvps": 0.685,
-      "roe": -0.4901,
-      "dps": 0
+      "roe": -0.6358,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 5903000.0,
       "fcf": 339000.0,
-      "eps": -0.03,
-      "fcf_ps": 0.0121,
+      "fcf_ps": null,
       "bvps": 0.8939,
       "roe": -0.0408,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": 34864000.0,
       "fcf": 27123000.0,
-      "eps": 0.89,
-      "fcf_ps": 0.8429,
+      "fcf_ps": null,
       "bvps": 2.0279,
       "roe": 0.6428,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": 46752000.0,
       "fcf": 35648000.0,
-      "eps": 0.92,
-      "fcf_ps": 1.0178,
+      "fcf_ps": null,
       "bvps": 3.3134,
       "roe": 0.3772,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -118385,20 +117250,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2021",
-     "end": "2021-12-31",
-     "yoy": 0.1977
-    },
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.1325
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -118417,46 +117272,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2016-12-31",
-     "fy": "FY2016",
-     "revenue": 63074000.0,
-     "yoy": 0.0778
-    },
-    {
-     "end": "2017-12-31",
-     "fy": "FY2017",
-     "revenue": 60929000.0,
-     "yoy": -0.034
-    },
-    {
-     "end": "2018-12-31",
-     "fy": "FY2018",
-     "revenue": 57418000.0,
-     "yoy": -0.0576
-    },
-    {
-     "end": "2019-12-31",
-     "fy": "FY2019",
-     "revenue": 55858000.0,
-     "yoy": -0.0272
-    },
-    {
-     "end": "2020-12-31",
-     "fy": "FY2020",
-     "revenue": 58240000.0,
-     "yoy": 0.0426
-    },
-    {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 69755000.0,
-     "yoy": 0.1977
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 79001000.0,
-     "yoy": 0.1325
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -118479,59 +117298,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 26112000.0,
-     "yoy": 0.3477
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 26504000.0,
-     "yoy": 0.4069
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 32553000.0,
-     "yoy": 0.6562
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 52224000.0,
-     "yoy": 1.3557
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 59180000.0,
-     "yoy": 1.2664
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 58344000.0,
-     "yoy": 1.2013
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 58393000.0,
-     "yoy": 0.7938
-    },
-    {
      "end": "2025-09-30",
      "revenue": 62550000.0,
-     "yoy": 0.1977
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 72376000.0,
-     "yoy": 0.223
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 90096000.0,
-     "yoy": 0.5442
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 92142000.0,
-     "yoy": 0.578
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -118542,7 +117326,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 26.2% vs TTM 46.9%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 52.9%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 26.2% vs TTM 47.6%."
     }
    ],
    "as_of": "2026-12-12",
@@ -118561,39 +117349,39 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price": 31.48,
    "price_date": "2026-12-11",
    "market_cap": 19085772800.0,
-   "ttm_revenue": 2804909000.0,
-   "ttm_revenue_prior": 2246922000.0,
-   "ttm_end": "2026-09-26",
+   "ttm_revenue": 2645760000.0,
+   "ttm_revenue_prior": null,
+   "ttm_end": "2026-06-30",
    "ttm_revenue_yahoo": 2804909056.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-   "ps": 6.804,
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
+   "ps": 7.214,
    "ps_yahoo": 6.804,
    "ps_forward": 4.175,
-   "pe_trailing": 149.9,
+   "pe_trailing": 143.1,
    "pe_forward": 29.0,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 12621000.0,
    "operating_income_ttm": 32946000.0,
-   "ttm_growth": 0.2483,
+   "ttm_growth": 0.2565,
    "growth_label": "Fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2025-09-30 (fallback: not true TTM)",
    "est_growth_cy": 0.3187,
    "est_growth_ny": 0.2358,
-   "cagr3": 0.3358,
-   "cagr5": 0.6193,
-   "garp_q": 0.274,
+   "cagr3": 0.5587,
+   "cagr5": null,
+   "garp_q": 0.2812,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.8,
-    "tier2_below": 13.61,
-    "tier3_below": 22.68
+    "tier1_below": 7.21,
+    "tier2_below": 14.43,
+    "tier3_below": 24.05
    },
-   "latest_q_yoy": 0.2573,
+   "latest_q_yoy": 0.2174,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -120914,7 +119702,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     "currency": "USD"
    },
    "business": {
-    "summary": "Symbotic Inc., an automation technology company, develops technologies to enhance operating efficiencies in modern warehouses. The company automates the processing of pallets, cases, and individual items in warehouses. Its systems enhance operations at the front end of the supply chain. It serves food and beverage, retail grocery, healthcare, apparel, retail general merchandise, and consumer packaged goods industries. The company was founded in 2007 and is headquartered in Wilmington, Massachusetts.",
+    "summary": "Symbotic Inc., an automation technology company, develops technologies to enhance operating efficiencies in modern warehouses. The company automates the processing of pallets, cases, and individual items in warehouses. Its systems enhance operations at the front end of the supply chain. It serves food and beverage, retail grocery, healthcare, apparel, retail general merchandise, and consumer packaged goods industries. The company is headquartered in Wilmington, Massachusetts.",
     "website": "https://www.symbotic.com",
     "employees": 2300.0,
     "city": "Wilmington",
@@ -120928,85 +119716,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (131.6M) differs from the listed units implied by market cap ÷ price (606.3M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2020-09-26",
-      "fy": "FY2020",
-      "ocf": -124307000.0,
-      "fcf": -129378000.0,
-      "fcf_ps": null,
-      "bvps": null,
-      "roe": null,
-      "dps": 0,
-      "eps": null
-     },
-     {
-      "end": "2021-09-25",
-      "fy": "FY2021",
-      "ocf": 109567000.0,
-      "fcf": 97399000.0,
-      "fcf_ps": null,
-      "bvps": null,
-      "roe": null,
-      "dps": 0,
-      "eps": null
-     },
      {
       "end": "2022-09-30",
       "fy": "FY2022",
       "ocf": -148247000.0,
       "fcf": -166197000.0,
-      "eps": -0.13,
-      "fcf_ps": -0.6672,
+      "fcf_ps": null,
       "bvps": 0.0265,
       "roe": -0.9553,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-09-30",
       "fy": "FY2023",
       "ocf": 230794000.0,
       "fcf": 209468000.0,
-      "eps": -0.37,
-      "fcf_ps": 0.707,
+      "fcf_ps": null,
       "bvps": 0.0002,
       "roe": -6.5692,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-09-30",
       "fy": "FY2024",
       "ocf": -58077000.0,
       "fcf": -102451000.0,
-      "eps": -0.13,
-      "fcf_ps": -0.2325,
+      "fcf_ps": null,
       "bvps": 0.4006,
       "roe": -0.1367,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-09-30",
       "fy": "FY2025",
       "ocf": 866939000.0,
       "fcf": 787909000.0,
-      "eps": -0.1,
-      "fcf_ps": 1.5744,
+      "fcf_ps": null,
       "bvps": 0.4179,
       "roe": -0.0809,
-      "dps": 0
-     },
-     {
-      "end": "2026-09-26",
-      "fy": "FY2026",
-      "eps": 0.21,
-      "ocf": 680166000.0,
-      "fcf_ps": null,
-      "bvps": 1.2091,
-      "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -121021,15 +119777,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-06-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2022",
-     "end": "2022-09-24",
-     "yoy": 1.3552
-    },
     {
      "fy": "FY2023",
      "end": "2023-09-30",
@@ -121037,38 +119788,21 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "fy": "FY2024",
-     "end": "2024-09-28",
+     "end": "2024-09-30",
      "yoy": 0.5194
     },
     {
      "fy": "FY2025",
-     "end": "2025-09-27",
+     "end": "2025-09-30",
      "yoy": 0.2565
-    },
-    {
-     "fy": "FY2026",
-     "end": "2026-09-26",
-     "yoy": 0.2483
     }
    ],
    "annual": [
     {
-     "end": "2020-09-26",
-     "fy": "FY2020",
-     "revenue": 92086000.0,
-     "yoy": null
-    },
-    {
-     "end": "2021-09-25",
-     "fy": "FY2021",
-     "revenue": 251913000.0,
-     "yoy": 1.7356
-    },
-    {
-     "end": "2022-09-24",
+     "end": "2022-09-30",
      "fy": "FY2022",
      "revenue": 593312000.0,
-     "yoy": 1.3552
+     "yoy": null
     },
     {
      "end": "2023-09-30",
@@ -121077,87 +119811,59 @@ window.GARP_PORTFOLIOS["dx"] = {
      "yoy": 0.9836
     },
     {
-     "end": "2024-09-28",
+     "end": "2024-09-30",
      "fy": "FY2024",
      "revenue": 1788179000.0,
      "yoy": 0.5194
     },
     {
-     "end": "2025-09-27",
+     "end": "2025-09-30",
      "fy": "FY2025",
      "revenue": 2246922000.0,
      "yoy": 0.2565
-    },
-    {
-     "end": "2026-09-26",
-     "fy": "FY2026",
-     "revenue": 2804909000.0,
-     "yoy": 0.2483
     }
    ],
    "quarterly": [
     {
-     "end": "2023-12-30",
-     "revenue": 359943000.0,
-     "yoy": 0.7447
-    },
-    {
-     "end": "2024-03-30",
-     "revenue": 393332000.0,
-     "yoy": 0.474
-    },
-    {
-     "end": "2024-06-29",
-     "revenue": 470338000.0,
-     "yoy": 0.5083
-    },
-    {
-     "end": "2024-09-28",
-     "revenue": 564566000.0,
-     "yoy": 0.4406
-    },
-    {
-     "end": "2024-12-28",
-     "revenue": 486693000.0,
-     "yoy": 0.3521
-    },
-    {
-     "end": "2025-03-29",
-     "revenue": 549651000.0,
-     "yoy": 0.3974
-    },
-    {
-     "end": "2025-06-28",
+     "end": "2025-06-30",
      "revenue": 592121000.0,
-     "yoy": 0.2589
+     "yoy": null
     },
     {
-     "end": "2025-09-27",
+     "end": "2025-09-30",
      "revenue": 618457000.0,
-     "yoy": 0.0955
+     "yoy": null
     },
     {
-     "end": "2025-12-27",
+     "end": "2025-12-31",
      "revenue": 629985000.0,
-     "yoy": 0.2944
+     "yoy": null
     },
     {
-     "end": "2026-03-28",
+     "end": "2026-03-31",
      "revenue": 676480000.0,
-     "yoy": 0.2307
+     "yoy": null
     },
     {
-     "end": "2026-06-27",
+     "end": "2026-06-30",
      "revenue": 720838000.0,
      "yoy": 0.2174
-    },
-    {
-     "end": "2026-09-26",
-     "revenue": 777606000.0,
-     "yoy": 0.2573
     }
    ],
-   "flags": [],
+   "flags": [
+    {
+     "level": "warn",
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 21.7%. Check the latest filings and set growth_override."
+    },
+    {
+     "level": "warn",
+     "text": "TTM revenue from the last 4 quarters (2,645.8M) differs from Yahoo's TTM figure (2,804.9M) by 6%: check which is right."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 4.18 far below trailing 7.21: consensus assumes a lot."
+    }
+   ],
    "as_of": "2026-12-12",
    "stale": false
   },
@@ -121175,11 +119881,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price_date": "2026-12-11",
    "market_cap": 1673967232.0,
    "ttm_revenue": 431875000.0,
-   "ttm_revenue_prior": 296147000.0,
+   "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 431875008.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
    "ps": 3.876,
    "ps_yahoo": 3.876,
    "ps_forward": 3.023,
@@ -121188,17 +119894,17 @@ window.GARP_PORTFOLIOS["dx"] = {
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -226124000.0,
    "operating_income_ttm": -163897000.0,
-   "ttm_growth": 0.4583,
-   "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "ttm_growth": 0.1029,
+   "growth_label": "Slow",
+   "growth_source": "Fiscal year ending 2025-12-31 (fallback: not true TTM)",
    "est_growth_cy": 0.3809,
    "est_growth_ny": 0.1957,
    "cagr3": 0.2783,
    "cagr5": null,
-   "garp_q": 0.0846,
-   "tier": 4,
-   "tier_name": "Extremely promising",
-   "tier_verdict": "Conditional on sustainable growth",
+   "garp_q": 0.3768,
+   "tier": 3,
+   "tier_name": "Great",
+   "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
@@ -123605,64 +122311,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
-    "share_note": "The statements' diluted share count (119.5M) differs from the listed units implied by market cap ÷ price (250.2M), e.g. several share classes or an ADR basis: per-share figures use the market-cap basis.",
+    "share_note": null,
     "rows": [
-     {
-      "end": "2021-12-31",
-      "fy": "FY2021",
-      "eps": -1.36,
-      "ocf": -37358000.0,
-      "fcf": -39452000.0,
-      "fcf_ps": -0.4181,
-      "bvps": null,
-      "roe": null,
-      "dps": 0
-     },
      {
       "end": "2022-12-31",
       "fy": "FY2022",
       "ocf": -31657000.0,
       "fcf": -35809000.0,
-      "eps": -2.09,
-      "fcf_ps": -0.2702,
+      "fcf_ps": null,
       "bvps": 1.0837,
       "roe": -1.9002,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2023-12-31",
       "fy": "FY2023",
       "ocf": 1231000.0,
       "fcf": -7096000.0,
-      "eps": -0.73,
-      "fcf_ps": -0.0524,
+      "fcf_ps": null,
       "bvps": 0.8068,
       "roe": -0.7735,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-12-31",
       "fy": "FY2024",
       "ocf": -17348000.0,
       "fcf": -28264000.0,
-      "eps": -2.35,
-      "fcf_ps": -0.2041,
+      "fcf_ps": null,
       "bvps": -0.7833,
       "roe": null,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-12-31",
       "fy": "FY2025",
       "ocf": -177331000.0,
       "fcf": -200611000.0,
-      "eps": -2.28,
-      "fcf_ps": -0.8017,
+      "fcf_ps": null,
       "bvps": 5.9247,
       "roe": -0.2395,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -123677,15 +122372,10 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
-    {
-     "fy": "FY2022",
-     "end": "2022-12-31",
-     "yoy": 0.1668
-    },
     {
      "fy": "FY2023",
      "end": "2023-12-31",
@@ -123704,16 +122394,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "annual": [
     {
-     "end": "2021-12-31",
-     "fy": "FY2021",
-     "revenue": 137601000.0,
-     "yoy": null
-    },
-    {
      "end": "2022-12-31",
      "fy": "FY2022",
      "revenue": 160549000.0,
-     "yoy": 0.1668
+     "yoy": null
     },
     {
      "end": "2023-12-31",
@@ -123736,59 +122420,24 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2023-12-31",
-     "revenue": 63485000.0,
-     "yoy": 0.1821
-    },
-    {
-     "end": "2024-03-31",
-     "revenue": 87792000.0,
-     "yoy": 0.524
-    },
-    {
-     "end": "2024-06-30",
-     "revenue": 78111000.0,
-     "yoy": 0.2997
-    },
-    {
-     "end": "2024-09-30",
-     "revenue": 68638000.0,
-     "yoy": 0.0962
-    },
-    {
-     "end": "2024-12-31",
-     "revenue": 69560000.0,
-     "yoy": 0.0957
-    },
-    {
-     "end": "2025-03-31",
-     "revenue": 61395000.0,
-     "yoy": -0.3007
-    },
-    {
-     "end": "2025-06-30",
-     "revenue": 61760000.0,
-     "yoy": -0.2093
-    },
-    {
      "end": "2025-09-30",
      "revenue": 103432000.0,
-     "yoy": 0.5069
+     "yoy": null
     },
     {
      "end": "2025-12-31",
      "revenue": 108794000.0,
-     "yoy": 0.564
+     "yoy": null
     },
     {
      "end": "2026-03-31",
      "revenue": 96972000.0,
-     "yoy": 0.5795
+     "yoy": null
     },
     {
      "end": "2026-06-30",
      "revenue": 117074000.0,
-     "yoy": 0.8956
+     "yoy": null
     },
     {
      "end": "2026-09-30",
@@ -123799,11 +122448,7 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "TTM growth 45.8% is >1.5x the 3-yr CAGR (27.8%): possible one-year spike."
-    },
-    {
-     "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 19.6% vs TTM 45.8%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 5.4%. Check the latest filings and set growth_override."
     }
    ],
    "as_of": "2026-12-12",
@@ -123822,39 +122467,39 @@ window.GARP_PORTFOLIOS["dx"] = {
    "price": 88.39,
    "price_date": "2026-12-11",
    "market_cap": 16713838592.0,
-   "ttm_revenue": 1863207000.0,
-   "ttm_revenue_prior": 796128000.0,
-   "ttm_end": "2026-10-31",
+   "ttm_revenue": 1591045000.0,
+   "ttm_revenue_prior": null,
+   "ttm_end": "2026-07-31",
    "ttm_revenue_yahoo": 1863207040.0,
-   "revenue_source": "SEC EDGAR",
-   "revenue_concept": "RevenueFromContractWithCustomerExcludingAssessedTax",
-   "ps": 8.97,
+   "revenue_source": "Yahoo",
+   "revenue_concept": null,
+   "ps": 10.505,
    "ps_yahoo": 8.97,
    "ps_forward": 4.21,
-   "pe_trailing": 27.3,
+   "pe_trailing": 27.8,
    "pe_forward": 9.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 538305000.0,
    "operating_income_ttm": 504963000.0,
-   "ttm_growth": 1.3403,
+   "ttm_growth": 2.0568,
    "growth_label": "Very fast",
-   "growth_source": "TTM vs prior TTM (SEC EDGAR)",
+   "growth_source": "Fiscal year ending 2026-04-30 (fallback: not true TTM)",
    "est_growth_cy": 0.8867,
    "est_growth_ny": 0.5759,
    "cagr3": 0.9353,
-   "cagr5": 0.868,
-   "garp_q": 0.0669,
+   "cagr5": null,
+   "garp_q": 0.0511,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 8.97,
-    "tier2_below": 17.94,
-    "tier3_below": 29.9
+    "tier1_below": 10.5,
+    "tier2_below": 21.01,
+    "tier3_below": 35.02
    },
-   "latest_q_yoy": 1.0154,
+   "latest_q_yoy": 1.1473,
    "fx_rate": null,
    "price_trend": {
     "weekly": [
@@ -125821,86 +124466,53 @@ window.GARP_PORTFOLIOS["dx"] = {
    "fundamentals": {
     "currency": "USD",
     "div_currency": "USD",
-    "source": "SEC + Yahoo",
+    "source": "Yahoo",
     "pays_dividends": false,
     "share_note": null,
     "rows": [
-     {
-      "end": "2020-04-30",
-      "fy": "FY2020",
-      "eps": 0.0,
-      "ocf": -10253000.0,
-      "fcf": -19085000.0,
-      "fcf_ps": -0.2661,
-      "bvps": -0.1312,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2021-04-30",
-      "fy": "FY2021",
-      "eps": -0.4,
-      "ocf": -42361000.0,
-      "fcf": -48417000.0,
-      "fcf_ps": -0.7007,
-      "bvps": -0.8022,
-      "roe": null,
-      "dps": 0
-     },
-     {
-      "end": "2022-04-30",
-      "fy": "FY2022",
-      "eps": -0.25,
-      "ocf": -30832000.0,
-      "fcf": -48412000.0,
-      "fcf_ps": -0.5477,
-      "bvps": 3.7802,
-      "roe": -0.0664,
-      "dps": 0
-     },
      {
       "end": "2023-04-30",
       "fy": "FY2023",
       "ocf": -24615000.0,
       "fcf": -46328000.0,
-      "eps": -0.11,
-      "fcf_ps": -0.3161,
+      "fcf_ps": null,
       "bvps": 2.3386,
-      "roe": -0.0485,
-      "dps": 0
+      "roe": -0.0476,
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2024-04-30",
       "fy": "FY2024",
       "ocf": 32737000.0,
       "fcf": 17085000.0,
-      "eps": -0.18,
-      "fcf_ps": 0.1102,
+      "fcf_ps": null,
       "bvps": 3.2878,
       "roe": -0.0639,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2025-04-30",
       "fy": "FY2025",
       "ocf": 65083000.0,
       "fcf": 29022000.0,
-      "eps": 0.29,
-      "fcf_ps": 0.1602,
+      "fcf_ps": null,
       "bvps": 3.9819,
       "roe": 0.0854,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      },
      {
       "end": "2026-04-30",
       "fy": "FY2026",
       "ocf": 464292000.0,
       "fcf": 406996000.0,
-      "eps": 2.51,
-      "fcf_ps": 2.1622,
+      "fcf_ps": null,
       "bvps": 11.1295,
       "roe": 0.3441,
-      "dps": 0
+      "dps": 0,
+      "eps": null
      }
     ],
     "ttm": {
@@ -125915,75 +124527,47 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-07-31"
     }
    },
-   "annual_source": "SEC EDGAR",
+   "annual_source": "Yahoo",
    "esef": null,
    "monthly_revenue": null,
    "yoy_5y": [
     {
-     "fy": "FY2022",
-     "end": "2022-04-30",
-     "yoy": 0.814
-    },
-    {
-     "fy": "FY2023",
-     "end": "2023-04-29",
-     "yoy": 0.7299
-    },
-    {
      "fy": "FY2024",
-     "end": "2024-04-27",
+     "end": "2024-04-30",
      "yoy": 0.0476
     },
     {
      "fy": "FY2025",
-     "end": "2025-05-03",
+     "end": "2025-04-30",
      "yoy": 1.2634
     },
     {
      "fy": "FY2026",
-     "end": "2026-05-02",
+     "end": "2026-04-30",
      "yoy": 2.0568
     }
    ],
    "annual": [
     {
-     "end": "2020-04-30",
-     "fy": "FY2020",
-     "revenue": 53835000.0,
+     "end": "2023-04-30",
+     "fy": "FY2023",
+     "revenue": 184194000.0,
      "yoy": null
     },
     {
-     "end": "2021-04-30",
-     "fy": "FY2021",
-     "revenue": 58697000.0,
-     "yoy": 0.0903
-    },
-    {
-     "end": "2022-04-30",
-     "fy": "FY2022",
-     "revenue": 106477000.0,
-     "yoy": 0.814
-    },
-    {
-     "end": "2023-04-29",
-     "fy": "FY2023",
-     "revenue": 184194000.0,
-     "yoy": 0.7299
-    },
-    {
-     "end": "2024-04-27",
+     "end": "2024-04-30",
      "fy": "FY2024",
      "revenue": 192970000.0,
      "yoy": 0.0476
     },
     {
-     "end": "2025-05-03",
+     "end": "2025-04-30",
      "fy": "FY2025",
      "revenue": 436775000.0,
      "yoy": 1.2634
     },
     {
-     "end": "2026-05-02",
+     "end": "2026-04-30",
      "fy": "FY2026",
      "revenue": 1335116000.0,
      "yoy": 2.0568
@@ -125991,74 +124575,59 @@ window.GARP_PORTFOLIOS["dx"] = {
    ],
    "quarterly": [
     {
-     "end": "2024-01-27",
-     "revenue": 53058000.0,
-     "yoy": -0.0223
-    },
-    {
-     "end": "2024-04-27",
-     "revenue": 60782000.0,
-     "yoy": 0.8942
-    },
-    {
-     "end": "2024-08-03",
-     "revenue": 59714000.0,
-     "yoy": 0.7015
-    },
-    {
-     "end": "2024-11-02",
-     "revenue": 72034000.0,
-     "yoy": 0.6358
-    },
-    {
-     "end": "2025-02-01",
-     "revenue": 135002000.0,
-     "yoy": 1.5444
-    },
-    {
-     "end": "2025-05-03",
-     "revenue": 170025000.0,
-     "yoy": 1.7973
-    },
-    {
-     "end": "2025-08-02",
+     "end": "2025-07-31",
      "revenue": 223074000.0,
-     "yoy": 2.7357
+     "yoy": null
     },
     {
-     "end": "2025-11-01",
+     "end": "2025-10-31",
      "revenue": 268027000.0,
-     "yoy": 2.7208
+     "yoy": null
     },
     {
      "end": "2026-01-31",
      "revenue": 407012000.0,
-     "yoy": 2.0149
+     "yoy": null
     },
     {
-     "end": "2026-05-02",
+     "end": "2026-04-30",
      "revenue": 437003000.0,
-     "yoy": 1.5702
+     "yoy": null
     },
     {
-     "end": "2026-08-01",
+     "end": "2026-07-31",
      "revenue": 479003000.0,
      "yoy": 1.1473
-    },
-    {
-     "end": "2026-10-31",
-     "revenue": 540189000.0,
-     "yoy": 1.0154
     }
    ],
    "flags": [
     {
      "level": "warn",
-     "text": "Consensus implies deceleration: next-FY growth 57.6% vs TTM 134.0%."
+     "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 114.7%. Check the latest filings and set growth_override."
     },
     {
      "level": "warn",
-     "text": "Forward P/S 4.21 far below trailing 8.97: consensus assumes a lot."
+     "text": "TTM revenue from the last 4 quarters (1,591.0M) differs from Yahoo's TTM figure (1,863.2M) by 15%: check which is right."
+    },
+    {
+     "level": "warn",
+     "text": "Computed P/S 10.50 vs Yahoo 8.97 (>15% apart)."
+    },
+    {
+     "level": "warn",
+     "text": "TTM growth 205.7% is >1.5x the 3-yr CAGR (93.5%): possible one-year spike."
+    },
+    {
+     "level": "warn",
+     "text": "Consensus implies deceleration: next-FY growth 57.6% vs TTM 205.7%."
+    },
+    {
+     "level": "warn",
+     "text": "Forward P/S 4.21 far below trailing 10.50: consensus assumes a lot."
+    },
+    {
+     "level": "warn",
+     "text": "Quotient is >5x below the portfolio median (0.276): check inputs."
     }
    ],
    "as_of": "2026-12-12",
