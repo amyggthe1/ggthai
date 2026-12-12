@@ -141,6 +141,33 @@ window.GARP.Channel = (function () {
     while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (series[mid][0] <= t) lo = mid; else hi = mid; }
     return series[lo][1] + ((series[hi][1] - series[lo][1]) * (t - series[lo][0])) / (series[hi][0] - series[lo][0]);
   }
+  // Seasonal extension: the index's average path over the 365 days after time t0, from the same
+  // calendar day, averaged over every complete year it has (all available history). Each window runs
+  // from that day of year Y into year Y+1. Returns {f:[[days, factor (1 at t0)]], n, y0, y1} or null.
+  function seasonAhead(s, t0) {
+    const dt0 = new Date(t0), y = dt0.getUTCFullYear();
+    let d0 = Math.round((t0 - Date.UTC(y, 0, 1)) / 864e5);
+    if (y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0) && d0 >= 59) d0 -= 1;   // stored paths have no 29 Feb
+    d0 = Math.min(364, d0);
+    const at = (P, d) => {
+      const x = s.x;
+      if (d <= x[0]) return P[0];
+      let lo = 0, hi = x.length - 1;
+      if (d >= x[hi]) return P[hi];
+      while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (x[mid] <= d) lo = mid; else hi = mid; }
+      return P[lo] + ((P[hi] - P[lo]) * (d - x[lo])) / (x[hi] - x[lo]);
+    };
+    const K = []; for (let k = 0; k <= 365; k += 7) K.push(k); if (K[K.length - 1] !== 365) K.push(365);
+    const wins = [];
+    for (let i = 0; i + 1 < s.paths.length; i++) {
+      const P = s.paths[i], Q = s.paths[i + 1];
+      if (!P || !Q) continue;
+      const base = at(P, d0), end = P[P.length - 1];
+      wins.push({ y: s.first_year + i, w: K.map((k) => { const d = d0 + k; return d <= 364 ? at(P, d) / base : (end / base) * (at(Q, d - 365) / 100); }) });
+    }
+    if (!wins.length) return null;
+    return { f: K.map((k, j) => [k, wins.reduce((t, x) => t + x.w[j], 0) / wins.length]), n: wins.length, y0: wins[0].y, y1: wins[wins.length - 1].y + 1 };
+  }
 
   // ---------- rendering ----------
   /** Renders the whole card into `host`. opts: {currency, ticker, note}. Returns {redraw}. */
@@ -169,7 +196,7 @@ window.GARP.Channel = (function () {
           <label class="small divs-lbl" title="${canDivs ? "Total return: dividends reinvested in the stock" : "This stock paid no dividends over its history"}"><input type="checkbox" class="divs-cb" ${canDivs ? "" : "disabled"}> Include dividends</label></div></div>
       <div class="trend-wrap">
         <div><div class="chart plot"></div>
-          <p class="legend-line small muted"><span class="sw price"></span><span class="wlabel">Weekly close</span> <span class="sw ma"></span>${esc(PT.ma_label || "200-day moving average")} <span class="sw trend"></span>Regression line <span class="sw sigma"></span>±1σ / ±2σ<span class="seas-leg" hidden> <span class="sw idx"></span><span class="idx-name">Index</span></span></p>
+          <p class="legend-line small muted"><span class="sw price"></span><span class="wlabel">Weekly close</span> <span class="sw ma"></span>${esc(PT.ma_label || "200-day moving average")} <span class="sw trend"></span>Regression line <span class="sw sigma"></span>±1σ / ±2σ<span class="seas-leg" hidden> <span class="sw idx"></span><span class="idx-name">Index</span> <span class="sw idx-ext"></span>Seasonal extension</span></p>
           <div class="chstrip" ${opts.side ? "" : "hidden"}></div>
           <div class="period">
             <div class="small">Period: <b class="plabel"></b> <span class="muted pyears"></span></div>
@@ -284,8 +311,13 @@ window.GARP.Channel = (function () {
       if (first < 0) return null;
       const base = levelAt(L, toT(pts[first][0])), p0 = pts[first][1];
       const out = pts.slice(first).map(([d]) => { const v = levelAt(L, toT(d)); return v == null ? null : [toT(d), (p0 * v) / base]; }).filter(Boolean);
-      return out.length > 1 ? { pts: out, from: pts[first][0], label: s.label || seas.key,
-        chg: out[out.length - 1][1] / p0 - 1, stock: pts[pts.length - 1][1] / p0 - 1 } : null;
+      if (out.length < 2) return null;
+      // Extension: 12 months past the period end along the index's all-years average seasonal path.
+      const [tl, vl] = out[out.length - 1], sa = seasonAhead(s, tl);
+      const ext = sa ? { pts: sa.f.map(([k, r]) => [tl + k * 864e5, vl * r]), n: sa.n, y0: sa.y0, y1: sa.y1,
+                         at: (k) => (sa.f.find(([x]) => x >= k) || sa.f[sa.f.length - 1])[1] - 1 } : null;
+      return { pts: out, ext, from: pts[first][0], label: s.label || seas.key,
+        chg: out[out.length - 1][1] / p0 - 1, stock: pts[pts.length - 1][1] / p0 - 1 };
     }
 
     // The line in use: the precomputed fit when the period matches one (daily closes for watchlist
@@ -312,13 +344,15 @@ window.GARP.Channel = (function () {
       const zEnd = (Math.log(endClose) - Math.log(lineAt(tEnd, 0))) / f.sigma;
       const levels = {}; [-2, -1, 0, 1, 2].forEach((k) => (levels[k] = lineAt(tEnd, k)));
       const atLatest = state.i1 === N - 1;
-      const idxL = indexLine(pts);
+      const idxL = indexLine(pts), ext = idxL && idxL.ext;
+      const tAxis = ext ? ext.pts[ext.pts.length - 1][0] : tEnd;   // 12 months further when the seasonal extension shows
 
       const W = 760, H = 380, m = { l: 52, r: 64, t: 14, b: 34 };
       const iw = W - m.l - m.r, ih = H - m.t - m.b;
-      const vals = pts.map((p) => p[1]).concat([-2, 2].flatMap((k) => [lineAt(lineFrom, k), lineAt(tEnd, k)]), idxL ? idxL.pts.map((p) => p[1]) : []);
+      const vals = pts.map((p) => p[1]).concat([-2, 2].flatMap((k) => [lineAt(lineFrom, k), lineAt(tEnd, k)]), idxL ? idxL.pts.map((p) => p[1]) : [],
+        ext ? ext.pts.map((p) => p[1]) : []);
       const vMin = Math.min(...vals) * 0.85, vMax = Math.max(...vals) * 1.15;
-      const X = (t) => m.l + ((t - tStart) / (tEnd - tStart)) * iw;
+      const X = (t) => m.l + ((t - tStart) / (tAxis - tStart)) * iw;
       const Y = (v) => m.t + ih - ((Math.log(v) - Math.log(vMin)) / (Math.log(vMax) - Math.log(vMin))) * ih;
       const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Price on a log scale with regression line and ±1σ / ±2σ bands" }, plot);
 
@@ -326,7 +360,7 @@ window.GARP.Channel = (function () {
         el("line", { x1: m.l, x2: m.l + iw, y1: Y(v), y2: Y(v), class: "gridline" }, svg);
         text(svg, m.l - 6, Y(v) + 4, priceFmt(v), { "text-anchor": "end" });
       });
-      const y0 = new Date(tStart).getUTCFullYear(), y1 = new Date(tEnd).getUTCFullYear();
+      const y0 = new Date(tStart).getUTCFullYear(), y1 = new Date(tAxis).getUTCFullYear();
       const every = Math.max(1, Math.ceil((y1 - y0) / 8));
       for (let y = y0 + 1; y <= y1; y++) {
         if ((y - y0 - 1) % every) continue;
@@ -345,7 +379,13 @@ window.GARP.Channel = (function () {
       if (ma.length) el("path", { d: path(ma), class: "ma" }, g);
       el("path", { d: path(pts), class: "price" }, g);
       el("line", { x1: X(lineFrom), y1: Y(lineAt(lineFrom, 0)), x2: X(tEnd), y2: Y(lineAt(tEnd, 0)), class: "trend" }, g);
-      if (idxL) el("path", { d: idxL.pts.map(([t, v], i) => `${i ? "L" : "M"}${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join(""), class: "idx" }, g);
+      const tpath = (arr) => arr.map(([t, v], i) => `${i ? "L" : "M"}${X(t).toFixed(1)},${Y(v).toFixed(1)}`).join("");
+      if (idxL) el("path", { d: tpath(idxL.pts), class: "idx" }, g);
+      if (ext) {
+        el("path", { d: tpath(ext.pts), class: "idx-ext" }, g);
+        const pl = ext.pts[ext.pts.length - 1];
+        text(svg, X(pl[0]) + 4, Y(pl[1]) + 4, spct(ext.at(365), 0), { class: "idx-extlbl" });
+      }
 
       // right-edge level labels, nudged apart so they never overlap
       const labels = [2, 1, 0, -1, -2].map((k) => ({ k, v: lineAt(tEnd, k), y: Y(lineAt(tEnd, k)) }));
@@ -362,7 +402,16 @@ window.GARP.Channel = (function () {
       const hit = el("rect", { x: m.l, y: m.t, width: iw, height: ih, class: "hit", style: "cursor:crosshair" }, svg);
       hit.addEventListener("mousemove", (e) => {
         const bb = svg.getBoundingClientRect();
-        const t = tStart + ((e.clientX - bb.left) * (W / bb.width) - m.l) / iw * (tEnd - tStart);
+        const t = tStart + ((e.clientX - bb.left) * (W / bb.width) - m.l) / iw * (tAxis - tStart);
+        if (ext && t > tEnd) {
+          let j = 0;
+          for (let i = 1; i < ext.pts.length; i++) if (Math.abs(ext.pts[i][0] - t) < Math.abs(ext.pts[j][0] - t)) j = i;
+          const [tp, vp] = ext.pts[j];
+          cross.setAttribute("x1", X(tp)); cross.setAttribute("x2", X(tp)); cross.setAttribute("visibility", "visible");
+          showTip(e, `<b>${esc(dfmt(new Date(tp).toISOString().slice(0, 10)))}</b>${esc(idxL.label)} seasonal extension: ${priceFmt(vp)}` +
+            `<br>${spct(vp / ext.pts[0][1] - 1, 1)} since ${esc(dfmt(pts[pts.length - 1][0]))} (average of ${ext.n} years)`);
+          return;
+        }
         let best = pts[0];
         for (const p of pts) if (Math.abs(toT(p[0]) - t) < Math.abs(toT(best[0]) - t)) best = p;
         const tt = toT(best[0]);
@@ -382,7 +431,9 @@ window.GARP.Channel = (function () {
         const picked = seas.key === home.key && !home.other ? `Trades on ${esc(home.where)}: <b>${name}</b>. ` : `<b>${name}</b>. `;
         const other = home.other && seas.key === "WORLD" ? `No index for this market (${esc(home.other)}) in the data, so MSCI World is shown. ` : "";
         seasCap.innerHTML = picked + other + (idxL
-          ? `From ${esc(dfmt(idxL.from))}, at the stock's price that day: index <b>${spct(idxL.chg, 1)}</b>, stock <b>${spct(idxL.stock, 1)}</b> over the same weeks (prices without dividends).`
+          ? `From ${esc(dfmt(idxL.from))}, at the stock's price that day: index <b>${spct(idxL.chg, 1)}</b>, stock <b>${spct(idxL.stock, 1)}</b> over the same weeks (prices without dividends).` +
+            (ext ? ` Dotted: the index's average seasonal path over the next 12 months, from all ${ext.n} years of its history (${ext.y0}–${ext.y1}): ` +
+              `3 months <b>${spct(ext.at(91), 1)}</b>, 6 months <b>${spct(ext.at(182), 1)}</b>, 12 months <b>${spct(ext.at(365), 1)}</b>. A typical pattern, not a forecast.` : "")
           : `No ${name} history for this period.`);
       }
 
