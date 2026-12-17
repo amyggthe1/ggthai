@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16 09:56 UTC",
+ "generated_at": "2026-12-17 02:40 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -26,8 +26,8 @@
    "count": 19,
    "tiers": {
     "4": 6,
-    "3": 1,
-    "2": 5,
+    "3": 0,
+    "2": 6,
     "1": 4
    },
    "not_scorable": 3,
