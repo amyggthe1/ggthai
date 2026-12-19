@@ -30,7 +30,8 @@ kie/                    the site (~18 MB)
   glyph.html              consonant stroke practice  (generated — see below)
   <lesson>.html           16 lesson pages
   glyph/
-    alphabet.html         script recognition game
+    alphabet.html         script recognition game (consonants and numerals)
+    vowel-game.html       vowel recognition game (?lang=fr for French)
     Sarabun.ttf           font used by glyph.html
     thai_stroke_order/          132 consonant GIFs / posters / outlines
     thai_numeral_stroke_order/  30 numeral GIFs / posters / outlines

@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thai Vowels — Recognition Game</title>
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<!-- Vowels-only game, added 19 Dec 2026. Sister page of alphabet.html (consonants
+     and numerals) and built the same way: one hand-written page serves both
+     languages. No parameter = English (linked from glyph.html), ?lang=fr = French
+     (linked from graphie.html). The vowel list, the romanisations and the 18
+     recordings mirror REF.vowels in glyph.html / graphie.html — keep them in step. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:SarabunLocal;src:url('Sarabun.ttf') format('truetype');font-display:swap}
+
+:root {
+  --ink: #1a120a; --ink2: #4a3828; --ink3: #8a7868;
+  --paper: #f7f3ee; --paper2: #ede8e1; --paper3: #e0d9d0;
+  --gold: #c8882a; --gold-light: #f5e8d0;
+  --red: #c0392b; --red-light: #fde8e6;
+  --green: #2d6a4f; --green-light: #e8f5ee;
+  --radius: 14px;
+  --shadow: 0 2px 16px rgba(26,18,10,0.10);
+  --thai: "SarabunLocal","Sarabun","Noto Sans Thai","Leelawadee UI",sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--paper); color: var(--ink);
+  font-family: 'Crimson Pro', Georgia, serif;
+  min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+  overflow-x: hidden;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+
+.screen { width: 100%; max-width: 520px; min-height: 100vh; display: none; flex-direction: column; padding: 0 1.25rem 2rem; }
+.screen.active { display: flex; }
+
+/* ── home button (same snippet as every page of the site) ── */
+.th-home-btn{
+  position:fixed; top:12px; left:12px; z-index:9999;
+  width:42px; height:42px;
+  display:flex; align-items:center; justify-content:center;
+  background:#fff; border:1px solid #e6dfd5; border-radius:50%;
+  box-shadow:0 2px 8px rgba(0,0,0,.12); text-decoration:none;
+  transition:transform .12s, box-shadow .12s, border-color .12s;
+}
+.th-home-btn:hover{transform:translateY(-1px); border-color:#d4a012; box-shadow:0 4px 14px rgba(212,160,18,.28)}
+.th-home-btn img{width:30px; height:30px; display:block}
+@media print{.th-home-btn{display:none}}
+
+/* ── flag ── */
+.flaglink {
+  display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  padding: 4px 9px; border-radius: 999px; border: 0.5px solid var(--paper3);
+  background: white; transition: all 0.15s; flex-shrink: 0;
+}
+.flaglink:hover { border-color: var(--gold); background: var(--gold-light); }
+.flaglink svg { width: 22px; height: 15px; display: block; border-radius: 2px; box-shadow: 0 0 0 0.5px rgba(26,18,10,0.18); }
+.flaglink .lang { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.08em; color: var(--ink2); }
+
+/* ── start screen ── */
+#startScreen { align-items: center; text-align: center; padding-top: 4rem; }
+.start-char { font-family: var(--thai); font-size: 72px; line-height: 1.3; color: var(--gold); }
+.start-title { font-size: 34px; font-weight: 300; font-style: italic; letter-spacing: -0.5px; margin-top: 0.25rem; }
+.start-title span { color: var(--gold); }
+.start-sub { color: var(--ink3); font-size: 17px; margin: 0.4rem 0 1rem; }
+.start-links { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.textlink { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: var(--ink2); text-decoration: none; padding: 5px 10px; border-radius: 999px; border: 0.5px solid var(--paper3); background: white; }
+.textlink:hover { border-color: var(--gold); background: var(--gold-light); }
+.options { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+.option-card {
+  display: flex; align-items: center; gap: 14px; text-align: left; width: 100%;
+  background: white; border: 1px solid var(--paper3); border-radius: var(--radius);
+  padding: 12px 16px; transition: all 0.15s;
+}
+.option-card:hover { border-color: var(--gold); }
+.option-card.selected { border-color: var(--gold); background: var(--gold-light); box-shadow: var(--shadow); }
+.option-icon { font-family: var(--thai); font-size: 26px; width: 84px; white-space: nowrap; text-align: center; color: var(--ink2); flex-shrink: 0; line-height: 1.5; }
+.option-text strong { display: block; font-size: 19px; font-weight: 400; }
+.option-text span { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--ink3); }
+.start-btn, .next-btn, .btn-primary {
+  background: var(--ink); color: var(--paper); border: none; border-radius: var(--radius);
+  padding: 14px 20px; font-size: 19px; width: 100%; margin-top: 1.25rem; transition: opacity 0.15s;
+}
+.start-btn:hover, .next-btn:hover, .btn-primary:hover { opacity: 0.85; }
+.btn-secondary { background: none; border: 1px solid var(--paper3); border-radius: var(--radius); padding: 12px 20px; font-size: 17px; width: 100%; margin-top: 10px; }
+.btn-secondary:hover { border-color: var(--gold); }
+
+/* ── game screen ── */
+.top-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 1.25rem 0 1rem 46px; border-bottom: 0.5px solid var(--paper3); margin-bottom: 1rem; }
+.logo { font-style: italic; font-weight: 300; font-size: 20px; color: var(--ink2); letter-spacing: -0.3px; background: none; border: none; }
+.logo span { color: var(--gold); }
+.stats-row { display: flex; gap: 14px; align-items: center; }
+.stat { display: flex; flex-direction: column; align-items: center; gap: 1px; }
+.stat-val { font-family: 'DM Mono', monospace; font-size: 15px; font-weight: 500; }
+.stat-val.streak-val { color: var(--gold); }
+.stat-lbl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink3); }
+
+.mode-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 1rem; }
+.mode-pill {
+  font-family: 'DM Mono', monospace; font-size: 11px; text-align: center;
+  padding: 8px 4px; border-radius: 999px; border: 0.5px solid var(--paper3);
+  background: white; color: var(--ink2); transition: all 0.15s;
+}
+.mode-pill:hover { border-color: var(--gold); }
+.mode-pill.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.char-card {
+  position: relative; background: white; border: 1px solid var(--paper3); border-radius: var(--radius);
+  box-shadow: var(--shadow); padding: 2.25rem 1rem 1.25rem; text-align: center; margin-bottom: 1rem;
+  min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.pip { position: absolute; top: 12px; left: 14px; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); background: var(--gold-light); padding: 3px 9px; border-radius: 999px; }
+.sound-toggle { position: absolute; top: 10px; right: 12px; display: inline-flex; align-items: center; gap: 5px; font-family: 'DM Mono', monospace; font-size: 10px; color: var(--ink3); background: none; border: 0.5px solid var(--paper3); border-radius: 999px; padding: 4px 9px; }
+.sound-toggle[aria-pressed="false"] { opacity: 0.6; }
+.char-display { font-family: var(--thai); font-size: 92px; line-height: 1.55; color: var(--ink); }
+.char-display.rom { font-family: 'DM Mono', monospace; font-size: 52px; line-height: 1.6; }
+.char-hint { font-size: 16px; color: var(--ink3); font-style: italic; min-height: 1.4em; }
+.speaker-btn {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 0.6rem;
+  background: var(--paper2); border: none; border-radius: 999px; padding: 7px 16px; font-size: 15px; color: var(--ink2);
+}
+.speaker-btn.big { padding: 22px; border-radius: 50%; background: var(--gold-light); color: var(--gold); margin: 1rem 0; }
+.speaker-btn.big svg { width: 44px; height: 44px; }
+.speaker-btn.big span { display: none; }
+.speaker-btn svg { width: 18px; height: 18px; }
+.speaker-btn.speaking { background: var(--gold); color: white; }
+.no-tts { display: none; font-family: 'DM Mono', monospace; font-size: 10px; color: var(--ink3); margin-top: 6px; }
+
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.choice-btn {
+  position: relative; background: white; border: 1px solid var(--paper3); border-radius: var(--radius);
+  padding: 12px 8px; min-height: 76px; font-family: 'DM Mono', monospace; font-size: 22px; transition: all 0.12s;
+}
+.choice-btn.thai { font-family: var(--thai); font-size: 40px; line-height: 1.5; }
+.choice-btn.word { font-family: 'Crimson Pro', serif; font-size: 24px; }
+.choice-btn:hover:not(:disabled) { border-color: var(--gold); background: var(--gold-light); }
+.choice-btn:disabled { cursor: default; }
+.choice-btn.correct { background: var(--green-light); border-color: var(--green); color: var(--green); }
+.choice-btn.wrong { background: var(--red-light); border-color: var(--red); color: var(--red); }
+.choice-btn .key { position: absolute; top: 5px; left: 8px; font-family: 'DM Mono', monospace; font-size: 10px; color: var(--ink3); display: none; }
+@media (min-width: 900px) and (pointer: fine) { .choice-btn .key { display: block; } }
+
+.feedback { display: none; border-radius: var(--radius); padding: 12px 16px; margin-top: 1rem; text-align: center; }
+.feedback.show { display: block; }
+.feedback.good { background: var(--green-light); color: var(--green); }
+.feedback.bad { background: var(--red-light); color: var(--red); }
+.feedback-main { font-size: 20px; }
+.feedback-main .th { font-family: var(--thai); font-size: 26px; }
+.feedback-sub { font-family: 'DM Mono', monospace; font-size: 12px; margin-top: 3px; opacity: 0.85; }
+.next-btn { display: none; margin-top: 0.75rem; }
+.next-btn.show { display: block; }
+
+/* ── results ── */
+#resultsScreen { align-items: center; text-align: center; padding-top: 4rem; }
+.results-title { font-size: 32px; font-weight: 300; font-style: italic; }
+.results-sub { color: var(--ink3); font-size: 17px; margin-bottom: 1.5rem; }
+.results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; margin-bottom: 1.5rem; }
+.res-stat { background: white; border: 1px solid var(--paper3); border-radius: var(--radius); padding: 14px 6px; }
+.res-stat-val { font-family: 'DM Mono', monospace; font-size: 24px; }
+.res-stat-lbl { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink3); margin-top: 3px; }
+.miss-section { width: 100%; margin-bottom: 0.5rem; }
+.miss-title { font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink3); margin-bottom: 8px; }
+.miss-chars { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.miss-chip { background: white; border: 1px solid var(--paper3); border-radius: 12px; padding: 6px 12px; display: flex; flex-direction: column; align-items: center; }
+.miss-chip:hover { border-color: var(--gold); }
+.miss-chip .th { font-family: var(--thai); font-size: 26px; line-height: 1.5; }
+.miss-chip .ro { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--ink3); }
+</style>
+</head>
+<body>
+<a class="th-home-btn" href="../home.html" title="Home — หน้าแรก" aria-label="Back to the main page">
+  <img src="../home-icon.png" alt="" width="30" height="30">
+</a>
+
+<!-- START SCREEN -->
+<div class="screen active" id="startScreen">
+  <div class="start-char">◌ะ ◌า</div>
+  <div class="start-title" data-i18n-html="logo">Thai <span>Vowels</span></div>
+  <div class="start-sub" data-i18n="startSub">Learn to recognise the 32 vowel forms</div>
+  <div class="start-links">
+    <a class="flaglink" id="startFlag" href="#"></a>
+    <a class="textlink" id="refLink" href="#" data-i18n="refLink">Vowel chart</a>
+    <a class="textlink" id="alphaLink" href="#" data-i18n="alphaLink">Alphabet game</a>
+  </div>
+  <div class="options" id="options"></div>
+  <button class="start-btn" id="startBtn" data-i18n="begin">Begin →</button>
+</div>
+
+<!-- GAME SCREEN -->
+<div class="screen" id="gameScreen">
+  <div class="top-bar">
+    <button class="logo" id="logo" data-i18n-html="logo">Thai <span>Vowels</span></button>
+    <a class="flaglink" id="gameFlag" href="#"></a>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-val streak-val" id="streakVal">0</div><div class="stat-lbl" data-i18n="lblStreak">streak</div></div>
+      <div class="stat"><div class="stat-val" id="scoreVal">0</div><div class="stat-lbl" data-i18n="lblScore">score</div></div>
+      <div class="stat"><div class="stat-val" id="qNumVal">1/20</div><div class="stat-lbl" data-i18n="lblRound">round</div></div>
+    </div>
+  </div>
+
+  <div class="mode-row">
+    <button class="mode-pill active" data-mode="read" data-i18n="modeRead">Thai → Sound</button>
+    <button class="mode-pill" data-mode="find" data-i18n="modeFind">Sound → Thai</button>
+    <button class="mode-pill" data-mode="listen" data-i18n="modeListen">🔊 → Thai</button>
+    <button class="mode-pill" data-mode="length" data-i18n="modeLength">Short / long</button>
+  </div>
+
+  <div class="char-card">
+    <div class="pip" id="pip"></div>
+    <button class="sound-toggle" id="soundToggle" aria-pressed="true"></button>
+    <div class="char-display" id="charDisplay"></div>
+    <div class="char-hint" id="charHint"></div>
+    <button class="speaker-btn" id="speakerBtn" aria-label="Hear it">
+      <svg viewBox="0 0 20 20" fill="none"><path d="M3 7.5h3l4-4v13l-4-4H3v-5z" fill="currentColor" opacity="0.9"/><path d="M13 7a4 4 0 0 1 0 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M15 4.5a7 7 0 0 1 0 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/></svg>
+      <span data-i18n="hearIt">Hear it</span>
+    </button>
+    <div class="no-tts" id="noTts" data-i18n="noVoice">No recording for this vowel, and no Thai voice on this device</div>
+  </div>
+
+  <div class="choices" id="choices"></div>
+
+  <div class="feedback" id="feedback">
+    <div class="feedback-main" id="feedbackMain"></div>
+    <div class="feedback-sub" id="feedbackSub"></div>
+  </div>
+  <button class="next-btn" id="nextBtn"></button>
+</div>
+
+<!-- RESULTS SCREEN -->
+<div class="screen" id="resultsScreen">
+  <div class="start-char" id="resultsEmoji">◌า</div>
+  <div class="results-title" id="resultsTitle"></div>
+  <div class="results-sub" id="resultsSub"></div>
+  <div class="results-grid">
+    <div class="res-stat"><div class="res-stat-val" id="resCorrect">—</div><div class="res-stat-lbl" data-i18n="lblResCorrect">Correct</div></div>
+    <div class="res-stat"><div class="res-stat-val" id="resAccuracy">—</div><div class="res-stat-lbl" data-i18n="lblAccuracy">Accuracy</div></div>
+    <div class="res-stat"><div class="res-stat-val" id="resBest">—</div><div class="res-stat-lbl" data-i18n="lblBest">Best streak</div></div>
+  </div>
+  <div class="miss-section" id="missSection" style="display:none">
+    <div class="miss-title" data-i18n="reviewTitle">Vowels to review — tap to hear</div>
+    <div class="miss-chars" id="missChars"></div>
+  </div>
+  <button class="btn-primary" id="againBtn" data-i18n="playAgain">Play again →</button>
+  <button class="btn-secondary" id="changeBtn" data-i18n="changeMode">Change set</button>
+</div>
+
+<script>
+/* ══════════════ LANGUAGE ══════════════
+   Same scheme as alphabet.html: ?lang=fr = French, anything else = English. */
+const LANG = /^fr/i.test(new URLSearchParams(location.search).get('lang') || '') ? 'fr' : 'en';
+
+const STR = {
+  en: {
+    title: 'Thai Vowels — Recognition Game',
+    logo: 'Thai <span>Vowels</span>',
+    startSub: 'Learn to recognise the 32 vowel forms',
+    refLink: '✍️ Vowel chart', alphaLink: '🎮 Alphabet game',
+    refHref: '../glyph.html#/vowels', alphaHref: 'alphabet.html',
+    flagHref: 'vowel-game.html?lang=fr', flagLabel: 'FR', flagTitle: 'Version française',
+    optSimple: 'Simple vowels', optSimpleSub: '18 forms · 9 short + 9 long · start here',
+    optCompound: 'Diphthongs & special forms', optCompoundSub: '10 forms · ia, ɯa, ua · am, ai, ao',
+    optAll: 'All vowels', optAllSub: '32 forms · including the rare ฤ ฤๅ ฦ ฦๅ',
+    begin: 'Begin →', next: 'Next →', finish: 'See results →',
+    lblStreak: 'streak', lblScore: 'score', lblRound: 'round',
+    modeRead: 'Thai → Sound', modeFind: 'Sound → Thai', modeListen: '🔊 → Thai', modeLength: 'Short / long',
+    hintRead: 'Which sound is this vowel?', hintFind: 'Which vowel makes this sound?',
+    hintListen: 'Listen, then pick the vowel', hintLength: 'Is this vowel short or long?',
+    short: 'Short', long: 'Long',
+    grpSimple: 'simple vowel', grpDiph: 'diphthong', grpSpecial: 'special form', grpRare: 'rare',
+    hearIt: 'Hear it', soundOn: '🔊 Sound on', soundOff: '🔇 Sound off',
+    noVoice: 'No recording for this vowel, and no Thai voice on this device',
+    listenFallback: 'Listening needs a recording or a Thai voice — this set has neither here, so the mode switched to Sound → Thai.',
+    right: 'Correct!', wrong: 'Not quite —',
+    lblResCorrect: 'Correct', lblAccuracy: 'Accuracy', lblBest: 'Best streak',
+    resGreat: 'Excellent!', resGood: 'Round complete!', resKeep: 'Keep practising!',
+    resSub: 'Here’s how you did', reviewTitle: 'Vowels to review — tap to hear',
+    playAgain: 'Play again →', changeMode: 'Change set',
+  },
+  fr: {
+    title: 'Voyelles thaïes — Jeu de reconnaissance',
+    logo: 'Voyelles <span>thaïes</span>',
+    startSub: 'Apprenez à reconnaître les 32 formes de voyelles',
+    refLink: '✍️ Tableau des voyelles', alphaLink: '🎮 Jeu de l’alphabet',
+    refHref: '../graphie.html#/vowels', alphaHref: 'alphabet.html?lang=fr',
+    flagHref: 'vowel-game.html', flagLabel: 'EN', flagTitle: 'English version',
+    optSimple: 'Voyelles simples', optSimpleSub: '18 formes · 9 courtes + 9 longues · commencez ici',
+    optCompound: 'Diphtongues et semi-voyelles', optCompoundSub: '10 formes · ia, ua, oua · am, aï, ao',
+    optAll: 'Toutes les voyelles', optAllSub: '32 formes · y compris les rares ฤ ฤๅ ฦ ฦๅ',
+    begin: 'Commencer →', next: 'Suivant →', finish: 'Voir le résultat →',
+    lblStreak: 'série', lblScore: 'score', lblRound: 'manche',
+    modeRead: 'Thaï → Son', modeFind: 'Son → Thaï', modeListen: '🔊 → Thaï', modeLength: 'Courte / longue',
+    hintRead: 'Quel est le son de cette voyelle ?', hintFind: 'Quelle voyelle produit ce son ?',
+    hintListen: 'Écoutez, puis choisissez la voyelle', hintLength: 'Cette voyelle est-elle courte ou longue ?',
+    short: 'Courte', long: 'Longue',
+    grpSimple: 'voyelle simple', grpDiph: 'diphtongue', grpSpecial: 'semi-voyelle', grpRare: 'rare',
+    hearIt: 'Écouter', soundOn: '🔊 Son activé', soundOff: '🔇 Son coupé',
+    noVoice: 'Pas d’enregistrement pour cette voyelle, et pas de voix thaïe sur cet appareil',
+    listenFallback: 'L’écoute demande un enregistrement ou une voix thaïe — cette série n’a ni l’un ni l’autre ici, le mode est donc passé à Son → Thaï.',
+    right: 'Bonne réponse !', wrong: 'Pas tout à fait —',
+    lblResCorrect: 'Bonnes réponses', lblAccuracy: 'Précision', lblBest: 'Meilleure série',
+    resGreat: 'Excellent !', resGood: 'Manche terminée !', resKeep: 'Continuez à vous entraîner !',
+    resSub: 'Voici votre résultat', reviewTitle: 'Voyelles à revoir — touchez pour écouter',
+    playAgain: 'Rejouer →', changeMode: 'Changer de série',
+  },
+};
+const t = k => (STR[LANG][k] !== undefined ? STR[LANG][k] : STR.en[k]);
+const $ = id => document.getElementById(id);
+
+const FLAG_SVG = {
+  FR: '<svg viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#002395"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#ED2939"/></svg>',
+  EN: '<svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="4"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="8"/></svg>',
+};
+
+function applyLang() {
+  document.documentElement.lang = LANG;
+  document.title = t('title');
+  document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
+  ['startFlag', 'gameFlag'].forEach(id => {
+    const a = $(id), label = t('flagLabel');
+    a.href = t('flagHref'); a.title = a.ariaLabel = t('flagTitle');
+    a.innerHTML = FLAG_SVG[label] + '<span class="lang">' + label + '</span>';
+  });
+  $('refLink').href = t('refHref');
+  $('alphaLink').href = t('alphaHref');
+}
+
+/* ══════════════ DATA ══════════════
+   f     vowel form, ◌ = where the consonant goes
+   say   what the speech engine reads when there is no recording
+   en    English page: IPA, as on glyph.html      fr  French page: as on graphie.html
+   len   's' short, 'l' long, '' neither (semi-vowels)
+   grp   simple | diph | special | rare
+   a     recording under audio/vowels/, paired by sound value (see PROJECT_LOG,
+         session 3: the file numbering does not follow the teaching order)   */
+const A = 'audio/vowels/';
+const VOWELS = [
+  {f:'◌ะ',  say:'อะ',  en:'/a/',  fr:'[a]',   len:'s', grp:'simple', a:'01_a.mp3'},
+  {f:'◌า',  say:'อา',  en:'/aː/', fr:'[aa]',  len:'l', grp:'simple', a:'02_aa.mp3'},
+  {f:'◌ิ',  say:'อิ',  en:'/i/',  fr:'[i]',   len:'s', grp:'simple', a:'03_i.mp3'},
+  {f:'◌ี',  say:'อี',  en:'/iː/', fr:'[ii]',  len:'l', grp:'simple', a:'04_ii.mp3'},
+  {f:'◌ึ',  say:'อึ',  en:'/ɯ/',  fr:'[u]',   len:'s', grp:'simple', a:'05_u.mp3'},
+  {f:'◌ือ', say:'อือ', en:'/ɯː/', fr:'[uu]',  len:'l', grp:'simple', a:'06_uu.mp3'},
+  {f:'◌ุ',  say:'อุ',  en:'/u/',  fr:'[ou]',  len:'s', grp:'simple', a:'07_ou.mp3'},
+  {f:'◌ู',  say:'อู',  en:'/uː/', fr:'[ouu]', len:'l', grp:'simple', a:'08_ouu.mp3'},
+  {f:'เ◌ะ', say:'เอะ', en:'/e/',  fr:'[e]',   len:'s', grp:'simple', a:'09_e.mp3'},
+  {f:'เ◌',  say:'เอ',  en:'/eː/', fr:'[ee]',  len:'l', grp:'simple', a:'10_ee.mp3'},
+  {f:'แ◌ะ', say:'แอะ', en:'/ɛ/',  fr:'[ɛ]',   len:'s', grp:'simple', a:'11_ae.mp3'},
+  {f:'แ◌',  say:'แอ',  en:'/ɛː/', fr:'[ɛɛ]',  len:'l', grp:'simple', a:'12_aeae.mp3'},
+  {f:'เ◌าะ',say:'เอาะ',en:'/ɔ/',  fr:'[ɔ]',   len:'s', grp:'simple', a:'13_aw.mp3'},
+  {f:'◌อ',  say:'ออ',  en:'/ɔː/', fr:'[ɔɔ]',  len:'l', grp:'simple', a:'14_awaw.mp3'},
+  {f:'เ◌อะ',say:'เออะ',en:'/ə/',  fr:'[oe]',  len:'s', grp:'simple', a:'15_oe.mp3'},
+  {f:'เ◌อ', say:'เออ', en:'/əː/', fr:'[oee]', len:'l', grp:'simple', a:'16_oee.mp3'},
+  {f:'โ◌ะ', say:'โอะ', en:'/o/',  fr:'[o]',   len:'s', grp:'simple', a:'17_o.mp3'},
+  {f:'โ◌',  say:'โอ',  en:'/oː/', fr:'[oo]',  len:'l', grp:'simple', a:'18_oo.mp3'},
+
+  {f:'เ◌ียะ',say:'เอียะ',en:'/iaʔ/', fr:'[ia]',   len:'s', grp:'diph'},
+  {f:'เ◌ีย', say:'เอีย', en:'/ia/',  fr:'[iaa]',  len:'l', grp:'diph'},
+  {f:'เ◌ือะ',say:'เอือะ',en:'/ɯaʔ/', fr:'[ua]',   len:'s', grp:'diph'},
+  {f:'เ◌ือ', say:'เอือ', en:'/ɯa/',  fr:'[uua]',  len:'l', grp:'diph'},
+  {f:'◌ัวะ', say:'อัวะ', en:'/uaʔ/', fr:'[oua]',  len:'s', grp:'diph'},
+  {f:'◌ัว',  say:'อัว',  en:'/ua/',  fr:'[ouua]', len:'l', grp:'diph'},
+
+  {f:'◌ำ',  say:'อำ',  en:'/am/', fr:'[aᵐ]', len:'', grp:'special'},
+  {f:'ไ◌',  say:'ไอ',  en:'/ai/', fr:'[aï]', len:'', grp:'special'},
+  {f:'ใ◌',  say:'ใอ',  en:'/ai/', fr:'[aï]', len:'', grp:'special'},
+  {f:'เ◌า', say:'เอา', en:'/ao/', fr:'[ao]', len:'', grp:'special'},
+
+  {f:'ฤ',  say:'รึ',  en:'/rɯ/',  fr:'[ru]',  len:'s', grp:'rare'},
+  {f:'ฤๅ', say:'รือ', en:'/rɯː/', fr:'[ruu]', len:'l', grp:'rare'},
+  {f:'ฦ',  say:'ลึ',  en:'/lɯ/',  fr:'[lu]',  len:'s', grp:'rare'},
+  {f:'ฦๅ', say:'ลือ', en:'/lɯː/', fr:'[luu]', len:'l', grp:'rare'},
+];
+const rom = v => v[LANG];
+const lenWord = v => v.len === 's' ? t('short') : v.len === 'l' ? t('long') : '';
+const grpWord = v => t({simple:'grpSimple', diph:'grpDiph', special:'grpSpecial', rare:'grpRare'}[v.grp]);
+
+const SETS = [
+  {id:'simple',   icon:'◌ะ ◌า', name:'optSimple',   sub:'optSimpleSub',   test: v => v.grp === 'simple'},
+  {id:'compound', icon:'เ◌ีย',   name:'optCompound', sub:'optCompoundSub', test: v => v.grp === 'diph' || v.grp === 'special'},
+  {id:'all',      icon:'ฤ ไ◌',  name:'optAll',      sub:'optAllSub',      test: () => true},
+];
+
+/* ══════════════ SOUND ══════════════ */
+let thaiVoice = null, currentAudio = null, soundOn = true;
+
+function initTTS() {
+  if (!window.speechSynthesis) return;
+  const find = () => {
+    const thai = speechSynthesis.getVoices().filter(v => v.lang && v.lang.toLowerCase().startsWith('th'));
+    thaiVoice = thai[0] || null;
+  };
+  find();
+  speechSynthesis.addEventListener('voiceschanged', find);
+}
+const canHear = v => !!(v.a || thaiVoice);
+
+function stopAudio() {
+  if (currentAudio) { currentAudio.pause(); currentAudio = null; }
+  if (window.speechSynthesis) speechSynthesis.cancel();
+}
+function speak(v, btn) {
+  if (!window.speechSynthesis || !thaiVoice) return;
+  const u = new SpeechSynthesisUtterance(v.say);
+  u.lang = 'th-TH'; u.voice = thaiVoice; u.rate = 0.8;
+  if (btn) { btn.classList.add('speaking'); u.onend = u.onerror = () => btn.classList.remove('speaking'); }
+  // cancel() and speak() in the same tick drops the utterance in Chrome
+  setTimeout(() => speechSynthesis.speak(u), 60);
+}
+function play(v, btn, force) {
+  stopAudio();
+  if (!soundOn && !force) return;
+  if (!v.a) return speak(v, btn);
+  const a = new Audio(A + v.a);
+  currentAudio = a;
+  if (btn) btn.classList.add('speaking');
+  const done = () => { if (btn) btn.classList.remove('speaking'); if (currentAudio === a) currentAudio = null; };
+  a.onended = done;
+  a.onerror = () => { done(); speak(v, btn); };
+  const p = a.play();
+  if (p && p.catch) p.catch(() => { done(); });
+}
+
+/* ══════════════ GAME ══════════════ */
+const TOTAL_Q = 20;
+let setId = 'simple', mode = 'read';
+let queue = [], qIndex = 0, current = null, answered = false;
+let score = 0, streak = 0, best = 0, missed = [];
+
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+// The vowels a mode can ask about, within the chosen set.
+function poolFor(m) {
+  let p = VOWELS.filter(SETS.find(s => s.id === setId).test);
+  if (m === 'length') p = p.filter(v => v.len);
+  if (m === 'listen') p = p.filter(canHear);
+  return p;
+}
+
+function buildQueue() {
+  const pool = poolFor(mode);
+  queue = [];
+  while (queue.length < TOTAL_Q) {
+    const round = shuffle(pool.slice());
+    // no vowel twice in a row across the seam between two passes
+    if (queue.length && round.length > 1 && round[0] === queue[queue.length - 1]) round.push(round.shift());
+    queue.push(...round);
+  }
+  queue.length = TOTAL_Q;
+}
+
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id));
+  window.scrollTo(0, 0);
+}
+
+function startGame() {
+  if (mode === 'listen' && poolFor('listen').length < 2) mode = 'find';
+  score = streak = best = qIndex = 0; missed = [];
+  buildQueue();
+  showScreen('gameScreen');
+  syncModePills();
+  renderQuestion();
+}
+
+function setMode(m) {
+  if (m === mode) return;
+  if (m === 'listen' && poolFor('listen').length < 2) {
+    $('feedback').className = 'feedback show bad';
+    $('feedbackMain').textContent = t('listenFallback');
+    $('feedbackSub').textContent = '';
+    return;
+  }
+  mode = m;
+  startGame();   // a new mode starts a fresh round, as its pool can differ
+}
+function syncModePills() {
+  document.querySelectorAll('.mode-pill').forEach(p => p.classList.toggle('active', p.dataset.mode === mode));
+}
+
+// Three wrong answers. The short/long twin of the target always comes first —
+// it is the confusion worth practising. Never two choices with the same label
+// (ไ◌ and ใ◌ are both "ai").
+function distractors(target) {
+  const out = [];
+  const taken = new Set([rom(target)]);
+  const add = v => { if (out.length < 3 && v !== target && !taken.has(rom(v))) { taken.add(rom(v)); out.push(v); } };
+  const i = VOWELS.indexOf(target);
+  if (target.len) add(VOWELS[target.len === 's' ? i + 1 : i - 1]);
+  const inSet = poolFor(mode === 'listen' ? 'listen' : 'read');
+  shuffle(inSet.slice()).forEach(add);
+  shuffle(VOWELS.filter(v => mode !== 'listen' || canHear(v))).forEach(add);
+  return out;
+}
+
+function renderQuestion() {
+  current = queue[qIndex];
+  answered = false;
+  stopAudio();
+  $('qNumVal').textContent = (qIndex + 1) + '/' + TOTAL_Q;
+  $('scoreVal').textContent = score;
+  $('streakVal').textContent = streak;
+  $('feedback').className = 'feedback';
+  $('nextBtn').className = 'next-btn';
+  $('pip').textContent = grpWord(current);
+
+  const disp = $('charDisplay'), spk = $('speakerBtn');
+  disp.className = 'char-display';
+  disp.style.display = '';
+  spk.className = 'speaker-btn';
+  spk.style.display = 'none';
+  $('noTts').style.display = 'none';
+  $('charHint').textContent = t({read:'hintRead', find:'hintFind', listen:'hintListen', length:'hintLength'}[mode]);
+
+  if (mode === 'read' || mode === 'length') {
+    disp.textContent = current.f;
+  } else if (mode === 'find') {
+    disp.textContent = rom(current);
+    disp.classList.add('rom');
+    spk.style.display = canHear(current) ? '' : 'none';
+  } else {            // listen
+    disp.style.display = 'none';
+    spk.style.display = '';
+    spk.classList.add('big');
+    setTimeout(() => play(current, spk, true), 250);
+  }
+
+  const box = $('choices');
+  box.innerHTML = '';
+  let opts;
+  if (mode === 'length') {
+    opts = [{label: t('short'), ok: current.len === 's', cls: 'word'}, {label: t('long'), ok: current.len === 'l', cls: 'word'}];
+  } else {
+    opts = shuffle([current, ...distractors(current)]).map(v => ({
+      label: mode === 'read' ? rom(v) : v.f,
+      ok: v === current,
+      cls: mode === 'read' ? '' : 'thai',
+    }));
+  }
+  opts.forEach((o, i) => {
+    const b = document.createElement('button');
+    b.className = 'choice-btn ' + o.cls;
+    b.innerHTML = '<span class="key">' + (i + 1) + '</span>';
+    b.appendChild(document.createTextNode(o.label));
+    b.dataset.ok = o.ok ? '1' : '';
+    b.onclick = () => answer(b);
+    box.appendChild(b);
+  });
+}
+
+function answer(btn) {
+  if (answered) return;
+  answered = true;
+  const ok = !!btn.dataset.ok;
+  document.querySelectorAll('.choice-btn').forEach(b => {
+    b.disabled = true;
+    if (b.dataset.ok) b.classList.add('correct');
+  });
+  if (!ok) btn.classList.add('wrong');
+
+  if (ok) { score++; streak++; best = Math.max(best, streak); }
+  else { streak = 0; if (!missed.includes(current)) missed.push(current); }
+  $('scoreVal').textContent = score;
+  $('streakVal').textContent = streak;
+
+  // Reveal everything about the vowel, whatever the mode hid.
+  const disp = $('charDisplay'), spk = $('speakerBtn');
+  disp.style.display = '';
+  disp.className = 'char-display';
+  disp.textContent = current.f;
+  spk.className = 'speaker-btn';
+  spk.style.display = canHear(current) ? '' : 'none';
+  $('noTts').style.display = canHear(current) ? 'none' : 'block';
+  $('charHint').textContent = '';
+
+  const fb = $('feedback');
+  fb.className = 'feedback show ' + (ok ? 'good' : 'bad');
+  $('feedbackMain').innerHTML = (ok ? t('right') : t('wrong')) + ' <span class="th">' + current.f + '</span> = ' + rom(current);
+  $('feedbackSub').textContent = [grpWord(current), lenWord(current)].filter(Boolean).join(' · ');
+
+  const nb = $('nextBtn');
+  nb.textContent = qIndex + 1 >= TOTAL_Q ? t('finish') : t('next');
+  nb.className = 'next-btn show';
+  if (mode !== 'listen' || !ok) play(current, spk);
+}
+
+function nextQuestion() {
+  if (!answered) return;
+  qIndex++;
+  if (qIndex >= TOTAL_Q) return showResults();
+  renderQuestion();
+}
+
+function showResults() {
+  stopAudio();
+  const pct = Math.round(score / TOTAL_Q * 100);
+  $('resultsTitle').textContent = pct >= 90 ? t('resGreat') : pct >= 60 ? t('resGood') : t('resKeep');
+  $('resultsSub').textContent = t('resSub');
+  $('resCorrect').textContent = score + '/' + TOTAL_Q;
+  $('resAccuracy').textContent = pct + '%';
+  $('resBest').textContent = best;
+  const box = $('missChars');
+  box.innerHTML = '';
+  missed.forEach(v => {
+    const b = document.createElement('button');
+    b.className = 'miss-chip';
+    b.innerHTML = '<span class="th">' + v.f + '</span><span class="ro">' + rom(v) + '</span>';
+    b.onclick = () => play(v, null, true);
+    box.appendChild(b);
+  });
+  $('missSection').style.display = missed.length ? '' : 'none';
+  showScreen('resultsScreen');
+}
+
+function setSound(on) {
+  soundOn = on;
+  const b = $('soundToggle');
+  b.setAttribute('aria-pressed', on);
+  b.textContent = t(on ? 'soundOn' : 'soundOff');
+  if (!on) stopAudio();
+}
+
+function init() {
+  applyLang();
+  initTTS();
+
+  const box = $('options');
+  SETS.forEach(s => {
+    const b = document.createElement('button');
+    b.className = 'option-card' + (s.id === setId ? ' selected' : '');
+    b.innerHTML = '<div class="option-icon">' + s.icon + '</div><div class="option-text"><strong>' + t(s.name) + '</strong><span>' + t(s.sub) + '</span></div>';
+    b.onclick = () => {
+      setId = s.id;
+      box.querySelectorAll('.option-card').forEach(c => c.classList.toggle('selected', c === b));
+    };
+    b.ondblclick = startGame;
+    box.appendChild(b);
+  });
+
+  $('startBtn').onclick = startGame;
+  $('againBtn').onclick = startGame;
+  $('changeBtn').onclick = () => showScreen('startScreen');
+  $('logo').onclick = () => { stopAudio(); showScreen('startScreen'); };
+  $('nextBtn').onclick = nextQuestion;
+  $('speakerBtn').onclick = () => play(current, $('speakerBtn'), true);
+  $('soundToggle').onclick = () => setSound(!soundOn);
+  document.querySelectorAll('.mode-pill').forEach(p => { p.onclick = () => setMode(p.dataset.mode); });
+  setSound(true);
+
+  // Keyboard: 1–4 pick an answer, Enter / Space go on, S replays the sound.
+  document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    if ($('startScreen').classList.contains('active')) { if (e.key === 'Enter') startGame(); return; }
+    if (!$('gameScreen').classList.contains('active')) return;
+    if (/^[1-4]$/.test(e.key)) {
+      const b = document.querySelectorAll('.choice-btn')[+e.key - 1];
+      if (b && !answered) b.click();
+    } else if (e.key === 'Enter' || e.key === ' ') {
+      if (answered) { e.preventDefault(); nextQuestion(); }
+    } else if (e.key.toLowerCase() === 's') {
+      if (canHear(current) && (answered || mode !== 'read' && mode !== 'length')) play(current, $('speakerBtn'), true);
+    }
+  });
+}
+init();
+</script>
+</body>
+</html>

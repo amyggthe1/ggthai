@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vowels – Thai · สระในภาษาไทย</title>
+<!-- Source: page 1 of the lesson PDF of 19 Dec 2026 (D:\Cours de Thai\2026-12-19\19_12_26.pdf),
+     the printed chart "สระในภาษาไทย" (handwritten additions on the sheet are left out). -->
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sarabun:wght@400;600&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #d4a012;
+    --gold-light: #fdf2d6;
+    --gold-dark: #7a5e1a;
+    --teal: #1a7a6e;
+    --teal-light: #e6f3f1;
+    --bg: #fdf6ec;
+    --surface: #fff;
+    --text: #1a1a1a;
+    --muted: #6b6b6b;
+    --border: #e6dfd5;
+    --radius: 12px;
+    --ink: #1d3a8a;
+    --short: #8a6a52;
+    --long: #5e4a3a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Source Sans 3', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    padding-bottom: 4rem;
+  }
+  header {
+    background: var(--teal);
+    color: #fff;
+    padding: 2.5rem 2rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    inset: -40px;
+    background: repeating-linear-gradient(45deg, transparent, transparent 20px, rgba(255,255,255,0.03) 20px, rgba(255,255,255,0.03) 40px);
+    pointer-events: none;
+  }
+  .header-badge {
+    display: inline-block;
+    background: var(--gold);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  header h1 {
+    font-family: 'Bebas Neue', serif;
+    font-size: 2.4rem;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+  header .thai-title {
+    font-family: 'Sarabun', sans-serif;
+    font-size: 1.6rem;
+    margin-top: 4px;
+  }
+  header .subtitle {
+    font-size: 1rem;
+    opacity: 0.75;
+    margin-top: 6px;
+    font-weight: 300;
+  }
+
+  .main { max-width: 980px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.2rem;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+  }
+  .legend .item { display: flex; align-items: center; gap: 0.5rem; }
+  .swatch { width: 18px; height: 18px; border-radius: 5px; display: inline-block; }
+  .swatch.short { background: var(--short); }
+  .swatch.long { background: var(--long); }
+  .toggle { margin-left: auto; display: flex; align-items: center; gap: 0.4rem; cursor: pointer; user-select: none; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 1.6rem 0.8rem;
+    padding-top: 0.8rem;
+  }
+  .card {
+    position: relative;
+    background: var(--short);
+    color: #fff;
+    border-radius: 48% 48% 14px 14px / 34% 34% 14px 14px;
+    text-align: center;
+    padding: 1.1rem 0.3rem 0.7rem;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.08);
+  }
+  .card.long { background: var(--long); }
+  .vowel {
+    font-family: 'Sarabun', sans-serif;
+    font-size: 2.6rem;
+    line-height: 1.5;
+  }
+  .roman { font-size: 0.95rem; font-weight: 600; opacity: 0.95; }
+  .example {
+    font-family: 'Sarabun', sans-serif;
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-top: 2px;
+  }
+  body.hide-help .roman, body.hide-help .example { visibility: hidden; }
+
+  .notes {
+    margin-top: 2.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.2rem 1.4rem;
+    line-height: 1.6;
+  }
+  .notes h2 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.6rem;
+  }
+  .notes ul { padding-left: 1.2rem; }
+  .notes .th { font-family: 'Sarabun', sans-serif; }
+
+  @media (max-width: 820px) {
+    .grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (max-width: 420px) {
+    .grid { grid-template-columns: repeat(2, 1fr); }
+    .toggle { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-badge">Lesson · 19 Dec 2026</div>
+  <h1>Thai Vowels</h1>
+  <div class="thai-title">สระในภาษาไทย</div>
+  <div class="subtitle">32 vowel forms · ◌ marks where the consonant goes</div>
+</header>
+
+<div class="main">
+
+  <div class="legend">
+    <span class="item"><span class="swatch short"></span> Short vowel</span>
+    <span class="item"><span class="swatch long"></span> Long vowel</span>
+    <span class="item">🎮 Vowel game: <a href="glyph/vowel-game.html">English</a> · <a href="glyph/vowel-game.html?lang=fr">Français</a></span>
+    <label class="toggle"><input type="checkbox" id="hide"> Hide romanization (quiz)</label>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="notes">
+    <h2>Notes from the chart</h2>
+    <ul>
+      <li>The romanization and example inside each card were added here as a study aid.</li>
+      <li>The last four (<span class="th">ฤ ฤๅ ฦ ฦๅ</span>) are rare; <span class="th">ฦ ฦๅ</span> are obsolete.</li>
+      <li><span class="th">-ำ, ใ-, ไ-, เ-า</span> are "extra" vowels (สระเกิน): they already include a final sound (am, ai, ai, ao).</li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+  // [vowel, romanization, length (s/l), example with ก]
+  const V = [
+    ['◌ะ',  'a',   's', 'กะ'],
+    ['◌า',  'aa',  'l', 'กา'],
+    ['◌ิ',  'i',   's', 'กิ'],
+    ['◌ี',  'ii',  'l', 'กี'],
+    ['◌ึ',  'ue',  's', 'กึ'],
+    ['◌ื',  'uue', 'l', 'กือ'],
+    ['◌ุ',  'u',   's', 'กุ'],
+    ['◌ู',  'uu',  'l', 'กู'],
+
+    ['เ◌ะ',  'e',   's', 'เกะ'],
+    ['เ◌',   'ee',  'l', 'เก'],
+    ['แ◌ะ',  'ae',  's', 'แกะ'],
+    ['แ◌',   'aae', 'l', 'แก'],
+    ['เ◌ียะ', 'ia',  's', 'เกียะ'],
+    ['เ◌ีย',  'iia', 'l', 'เกีย'],
+    ['เ◌ือะ', 'uea', 's', 'เกือะ'],
+    ['เ◌ือ',  'ueea','l', 'เกือ'],
+
+    ['◌ัวะ', 'ua',  's', 'กัวะ'],
+    ['◌ัว',  'uua', 'l', 'กัว'],
+    ['โ◌ะ',  'o',   's', 'โกะ'],
+    ['โ◌',   'oo',  'l', 'โก'],
+    ['เ◌าะ', 'o (ɔ)',  's', 'เกาะ'],
+    ['◌อ',   'oo (ɔɔ)','l', 'กอ'],
+    ['เ◌อะ', 'oe (ə)', 's', 'เกอะ'],
+    ['เ◌อ',  'oee (əə)','l','เกอ'],
+
+    ['◌ำ', 'am', 's', 'กำ'],
+    ['ใ◌', 'ai', 's', 'ใก'],
+    ['ไ◌', 'ai', 's', 'ไก'],
+    ['เ◌า', 'ao', 's', 'เกา'],
+    ['ฤ',  'rue',  's', 'ฤ'],
+    ['ฤๅ', 'ruee', 'l', 'ฤๅ'],
+    ['ฦ',  'lue',  's', 'ฦ'],
+    ['ฦๅ', 'luee', 'l', 'ฦๅ'],
+  ];
+
+  const grid = document.getElementById('grid');
+  for (const [v, r, len, ex] of V) {
+    const c = document.createElement('div');
+    c.className = 'card' + (len === 'l' ? ' long' : '');
+    c.title = (len === 'l' ? 'Long' : 'Short') + ' vowel';
+    c.innerHTML =
+      `<div><span class="vowel">${v}</span></div>` +
+      `<div class="roman">${r}</div>` +
+      `<div class="example">${ex}</div>`;
+    grid.appendChild(c);
+  }
+
+  document.getElementById('hide').addEventListener('change', e =>
+    document.body.classList.toggle('hide-help', e.target.checked));
+</script>
+</body>
+</html>

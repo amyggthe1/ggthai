@@ -92,6 +92,25 @@ breaks it.
 Sessions 4–7 were written up afterwards from the git log and commit messages;
 the commit bodies hold the full detail.
 
+### Session 9 — 19 December 2026
+
+**Vowel game.** New `kie/glyph/vowel-game.html`, hand-written like
+`alphabet.html` and bilingual the same way (`?lang=fr` = French). Three sets
+(18 simple vowels, 10 diphthongs and special forms, all 32) and four modes:
+Thai → Sound, Sound → Thai, 🔊 → Thai, Short / long. It plays the 18 recordings
+in `audio/vowels/`; the other 14 forms use speech synthesis, so the listening
+mode only asks about vowels the device can actually play. Its `VOWELS` array
+mirrors `REF.vowels` in `glyph.html` / `graphie.html` — keep them in step.
+Linked from the top bar of `glyph.html` ("Vowel game") and `graphie.html`
+("Jeu des voyelles"); the glyph link was added in `deploy_to_site.py`
+(`NAV_LINKS`) and mirrored by hand into `kie/glyph.html`. Not yet on
+`home.html` or `lessons.html`.
+
+**Vowel chart page.** New `kie/vowels.html`, from the printed chart on page 1 of
+the 19 Dec lesson sheet (handwritten notes left out on purpose): 32 cards,
+short/long colours, romanisation, example with ก. Not linked from any other
+page yet.
+
 ### Session 8 — 2 December 2026
 
 **Stock dashboard merged in as `Bourse/`.** The "RH Valuation" folder (GARP
