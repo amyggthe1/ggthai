@@ -453,8 +453,9 @@ window.GARP.Channel = (function () {
 
   // ---------- right-hand panel: EPS, dividends, cash flow ----------
   /** f: {currency, div_currency, source, pays_dividends, rows:[{fy,end,eps,dps,ocf,fcf}], ttm:{...}, errors?:{}}.
-      Returns HTML. Newest year first, TTM on top. */
-  function fundamentalsPanel(f) {
+      PT: the graph's price data ({weekly, currency}), for Price ÷ FCF; quoteCcy: the listing's currency
+      when PT doesn't carry one. Returns HTML. Newest year first, TTM on top. */
+  function fundamentalsPanel(f, PT, quoteCcy) {
     if (!f || !(f.rows || []).length) {
       return `<h3 class="side-h">Per share & cash flow</h3><p class="muted small">${esc((f && f.message) || "No EPS, dividend or cash-flow data available.")}</p>`;
     }
@@ -467,19 +468,46 @@ window.GARP.Channel = (function () {
     const rows = f.rows.slice().reverse();
     const t = f.ttm || {};
     const hasTtm = [t.eps, t.bvps, t.roe, t.ocf, t.fcf, t.fcf_ps].some(isNum) || (isNum(t.dps) && t.dps > 0);
-    const cells = (r) => `<td class="num">${eps(r.eps)}</td><td class="num">${eps(r.bvps)}</td><td class="num">${pct(r.roe)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td>`;
+    // Price multiples (P/OCF, P/FCF, P/B): the share price at the fiscal year end (last weekly close on
+    // or before it; the latest close on the TTM line) ÷ the per-share figure. Only when price and
+    // statements share a currency (London's pence are converted to pounds); "neg" when it is negative.
+    const WKS = (PT && PT.weekly) || [];
+    const priceCcy = (PT && PT.currency) || quoteCcy || f.div_currency || f.currency;
+    const pence = priceCcy === "GBp" && f.currency === "GBP";
+    const sameCcy = !priceCcy || !f.currency || priceCcy === f.currency || pence;
+    const priceAt = (end) => {
+      if (!WKS.length || !sameCcy) return null;
+      if (!end) return WKS[WKS.length - 1][1] / (pence ? 100 : 1);
+      let lo = 0, hi = WKS.length - 1;
+      if (end < WKS[0][0]) return null;
+      while (lo < hi) { const mid = (lo + hi + 1) >> 1; if (WKS[mid][0] <= end) lo = mid; else hi = mid - 1; }
+      // A close more than two weeks before the year end isn't that year's price (gap in the history).
+      return toT(end) - toT(WKS[lo][0]) > 14 * 864e5 ? null : WKS[lo][1] / (pence ? 100 : 1);
+    };
+    // Price ÷ a per-share figure (`what` names it in the tooltip; `neg`: what a negative one means).
+    const multiple = (end, ps, what, neg) => {
+      const p = priceAt(end);
+      if (!isNum(ps) || ps === 0 || p == null) return '<span class="muted">n/a</span>';
+      if (ps < 0) return `<span class="muted" title="${neg}">neg</span>`;
+      const v = p / ps;
+      return `<span title="Price ${priceFmt(p)} ÷ ${what} ${ps.toFixed(2)}">${v >= 100 ? v.toFixed(0) : v.toFixed(1)}</span>`;
+    };
+    // Operating cash flow per share, on the same share count as FCF/share (FCF ÷ FCF/share).
+    const ocfPs = (r) => (isNum(r.ocf) && isNum(r.fcf) && isNum(r.fcf_ps) && r.fcf !== 0 && r.fcf_ps !== 0 ? (r.ocf * r.fcf_ps) / r.fcf : null);
+    const cells = (r, end) => `<td class="num">${eps(r.eps)}</td><td class="num">${eps(r.bvps)}</td><td class="num">${pct(r.roe)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td>` +
+      `<td class="num">${multiple(end, ocfPs(r), "op. CF/share", "Negative operating cash flow")}</td><td class="num">${multiple(end, r.fcf_ps, "FCF/share", "Negative free cash flow")}</td><td class="num">${multiple(end, r.bvps, "equity/share", "Negative shareholders' equity")}</td>`;
     const err = f.errors || {};
     const ccyNote = f.div_currency && f.div_currency !== f.currency
       ? `EPS, equity/share, FCF/share and cash flow in ${esc(f.currency)}, dividends in ${esc(f.div_currency)} (as paid on this listing). Per-share figures are per listed unit (per ADR for ADRs).`
       : `In ${esc(f.currency || "USD")}.`;
     return `<h3 class="side-h">Per share & cash flow</h3>
       <div class="table-wrap"><table class="grid fund"><thead><tr>
-        <th>FY</th><th class="num">EPS</th><th class="num" title="Shareholders' equity (book value) per share at the period end">Equity/sh</th><th class="num" title="Return on equity = net income ÷ average shareholders' equity">ROE</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th>
+        <th>FY</th><th class="num">EPS</th><th class="num" title="Shareholders' equity (book value) per share at the period end">Equity/sh</th><th class="num" title="Return on equity = net income ÷ average shareholders' equity">ROE</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th><th class="num" title="Price ÷ operating cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/OCF</th><th class="num" title="Price ÷ free cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/FCF</th><th class="num" title="Price ÷ book value (shareholders' equity) per share: the share price at the fiscal year end (latest price ÷ latest quarter's equity on the TTM line)">P/B</th>
       </tr></thead><tbody>
-        ${hasTtm ? `<tr class="total"><td title="Trailing twelve months${t.bvps_end ? "; equity/share at " + esc(t.bvps_end) : ""}">TTM</td>${cells(t)}</tr>` : ""}
-        ${rows.map((r) => `<tr><td title="Fiscal year ended ${esc(r.end)}">${esc(r.fy.replace("FY20", "FY"))}</td>${cells(r)}</tr>`).join("")}
+        ${hasTtm ? `<tr class="total"><td title="Trailing twelve months${t.bvps_end ? "; equity/share at " + esc(t.bvps_end) : ""}">TTM</td>${cells(t, null)}</tr>` : ""}
+        ${rows.map((r) => `<tr><td title="Fiscal year ended ${esc(r.end)}">${esc(r.fy.replace("FY20", "FY"))}</td>${cells(r, r.end)}</tr>`).join("")}
       </tbody></table></div>
-      <p class="muted small">Diluted EPS · Equity/sh = shareholders' equity per share at the period end (latest quarter on the TTM line) · ROE = net income to common shareholders ÷ average equity over the year (n/a when equity is negative) · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares. ${ccyNote}
+      <p class="muted small">Diluted EPS · Equity/sh = shareholders' equity per share at the period end (latest quarter on the TTM line) · ROE = net income to common shareholders ÷ average equity over the year (n/a when equity is negative) · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares · P/OCF, P/FCF, P/B = share price at the fiscal year end (latest price on the TTM line) ÷ operating cash flow per share, FCF/sh and Equity/sh; "neg" when that figure is negative${sameCcy ? "" : `; n/a here because the price is in ${esc(priceCcy)} and the statements in ${esc(f.currency)}`}. ${ccyNote}
         ${f.pays_dividends === false ? "No dividends paid. " : ""}${f.share_note ? esc(f.share_note) + " " : ""}Source: ${esc(f.source || "n/a")}.${Object.keys(err).length ? " " + Object.values(err).map(esc).join(" ") : ""}</p>`;
   }
 

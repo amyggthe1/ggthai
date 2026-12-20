@@ -188,7 +188,7 @@ GARP Quotient analysis:
 
   $("#channel-link").href = "channel.html?t=" + encodeURIComponent(r.ticker);
   channel = window.GARP.Channel.mount($("#channel-host"), PT, { currency: r.currency, ticker: r.ticker, exchange: r.exchange,
-    side: window.GARP.Channel.fundamentalsPanel(r.fundamentals),
+    side: window.GARP.Channel.fundamentalsPanel(r.fundamentals, PT, r.currency),
     about: r.kind === "option" ? undefined : (r.business || null), aboutName: r.company });
 
   function renderCharts() {

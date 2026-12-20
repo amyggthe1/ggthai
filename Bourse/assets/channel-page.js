@@ -208,7 +208,7 @@
   function mountYahoo(rec, onRefresh) {
     const old = ageDays(rec) > STALE_DAYS;
     chart = Channel.mount($("#channel-host"), rec.price_trend, { currency: rec.currency, ticker: rec.symbol, exchange: rec.exchange,
-      side: Channel.fundamentalsPanel(rec.fundamentals),
+      side: Channel.fundamentalsPanel(rec.fundamentals, rec.price_trend, rec.currency),
       about: rec.business || null, aboutName: rec.company,
       title: `${rec.symbol} · ${rec.company}`,
       note: `Yahoo Finance, updated ${esc(day(rec.generated_at))}${old ? ` (${Math.floor(ageDays(rec))} days ago)` : ""}: computed from daily closes, the same way as the watchlist pages. ` +
@@ -320,7 +320,7 @@
     if (w && w.price_trend) {
       status("");
       chart = Channel.mount(host, w.price_trend, { currency: w.currency, ticker: w.ticker, exchange: w.exchange,
-        side: Channel.fundamentalsPanel(w.fundamentals),
+        side: Channel.fundamentalsPanel(w.fundamentals, w.price_trend, w.currency),
         about: w.kind === "option" ? undefined : (w.business || null), aboutName: w.company,
         title: `${w.ticker} · ${w.company}`,
         note: `Watchlist name: computed from daily closes${w.price_trend.symbol && w.price_trend.symbol !== w.ticker ? " of " + esc(w.price_trend.symbol) : ""} at the last update. <a href="${stockUrl(w.ticker, w._pid)}" target="_blank">Open the full stock page</a> (${esc(portfolioName(w._pid))}).` });
@@ -361,7 +361,7 @@
       if (my !== run) return false;   // another ticker was asked for meanwhile
       status(why ? `Showing Twelve Data.${because}` : "", why ? "warn" : undefined);
       chart = Channel.mount(host, PT, { ticker: meta.symbol || tk, exchange: exch || meta.exchange,
-        side: Channel.fundamentalsPanel(fund || { message: "EPS, dividends and cash flow could not be loaded." }),
+        side: Channel.fundamentalsPanel(fund || { message: "EPS, dividends and cash flow could not be loaded." }, PT, meta.currency),
         // "Include dividends": fetched only when ticked, and only if the company pays dividends.
         loadDividends: fund && fund.pays_dividends === false ? undefined : async () => {
           const tr = await fetchLive(tk, exch, true);
