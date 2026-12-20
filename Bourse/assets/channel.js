@@ -494,7 +494,14 @@ window.GARP.Channel = (function () {
     };
     // Operating cash flow per share, on the same share count as FCF/share (FCF ÷ FCF/share).
     const ocfPs = (r) => (isNum(r.ocf) && isNum(r.fcf) && isNum(r.fcf_ps) && r.fcf !== 0 && r.fcf_ps !== 0 ? (r.ocf * r.fcf_ps) / r.fcf : null);
-    const cells = (r, end) => `<td class="num">${eps(r.eps)}</td><td class="num">${eps(r.bvps)}</td><td class="num">${pct(r.roe)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td>` +
+    // 1 ÷ PER (earnings yield): diluted EPS ÷ the same price; negative when the year made a loss.
+    const eyield = (end, e) => {
+      const p = priceAt(end);
+      if (!isNum(e) || p == null) return '<span class="muted">n/a</span>';
+      const v = e / p;
+      return `<span class="${v < 0 ? "negtext" : ""}" title="EPS ${e.toFixed(2)} ÷ price ${priceFmt(p)}${e > 0 ? " (PER " + (p / e).toFixed(1) + ")" : ""}">${(v * 100).toFixed(1)}%</span>`;
+    };
+    const cells = (r, end) => `<td class="num">${eps(r.eps)}</td><td class="num">${eyield(end, r.eps)}</td><td class="num">${eps(r.bvps)}</td><td class="num">${pct(r.roe)}</td><td class="num">${dps(r.dps)}</td><td class="num">${cf(r.ocf)}</td><td class="num">${cf(r.fcf)}</td><td class="num">${eps(r.fcf_ps)}</td>` +
       `<td class="num">${multiple(end, ocfPs(r), "op. CF/share", "Negative operating cash flow")}</td><td class="num">${multiple(end, r.fcf_ps, "FCF/share", "Negative free cash flow")}</td><td class="num">${multiple(end, r.bvps, "equity/share", "Negative shareholders' equity")}</td>`;
     const err = f.errors || {};
     const ccyNote = f.div_currency && f.div_currency !== f.currency
@@ -502,12 +509,12 @@ window.GARP.Channel = (function () {
       : `In ${esc(f.currency || "USD")}.`;
     return `<h3 class="side-h">Per share & cash flow</h3>
       <div class="table-wrap"><table class="grid fund"><thead><tr>
-        <th>FY</th><th class="num">EPS</th><th class="num" title="Shareholders' equity (book value) per share at the period end">Equity/sh</th><th class="num" title="Return on equity = net income ÷ average shareholders' equity">ROE</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th><th class="num" title="Price ÷ operating cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/OCF</th><th class="num" title="Price ÷ free cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/FCF</th><th class="num" title="Price ÷ book value (shareholders' equity) per share: the share price at the fiscal year end (latest price ÷ latest quarter's equity on the TTM line)">P/B</th>
+        <th>FY</th><th class="num">EPS</th><th class="num" title="1 ÷ PER (earnings yield) = diluted EPS ÷ the share price at the fiscal year end (latest price on the TTM line)">1/PER</th><th class="num" title="Shareholders' equity (book value) per share at the period end">Equity/sh</th><th class="num" title="Return on equity = net income ÷ average shareholders' equity">ROE</th><th class="num">Dividend</th><th class="num" title="Operating cash flow">Op. CF</th><th class="num" title="Free cash flow = operating cash flow − capital expenditure">FCF</th><th class="num" title="Free cash flow per diluted share">FCF/sh</th><th class="num" title="Price ÷ operating cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/OCF</th><th class="num" title="Price ÷ free cash flow per share: the share price at the fiscal year end (latest price on the TTM line)">P/FCF</th><th class="num" title="Price ÷ book value (shareholders' equity) per share: the share price at the fiscal year end (latest price ÷ latest quarter's equity on the TTM line)">P/B</th>
       </tr></thead><tbody>
         ${hasTtm ? `<tr class="total"><td title="Trailing twelve months${t.bvps_end ? "; equity/share at " + esc(t.bvps_end) : ""}">TTM</td>${cells(t, null)}</tr>` : ""}
         ${rows.map((r) => `<tr><td title="Fiscal year ended ${esc(r.end)}">${esc(r.fy.replace("FY20", "FY"))}</td>${cells(r, r.end)}</tr>`).join("")}
       </tbody></table></div>
-      <p class="muted small">Diluted EPS · Equity/sh = shareholders' equity per share at the period end (latest quarter on the TTM line) · ROE = net income to common shareholders ÷ average equity over the year (n/a when equity is negative) · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares · P/OCF, P/FCF, P/B = share price at the fiscal year end (latest price on the TTM line) ÷ operating cash flow per share, FCF/sh and Equity/sh; "neg" when that figure is negative${sameCcy ? "" : `; n/a here because the price is in ${esc(priceCcy)} and the statements in ${esc(f.currency)}`}. ${ccyNote}
+      <p class="muted small">Diluted EPS · 1/PER = earnings yield, EPS ÷ share price at the fiscal year end (latest price on the TTM line) · Equity/sh = shareholders' equity per share at the period end (latest quarter on the TTM line) · ROE = net income to common shareholders ÷ average equity over the year (n/a when equity is negative) · dividends per share by ex-date · Op. CF = operating cash flow · FCF = free cash flow (after capex) · FCF/sh = FCF ÷ diluted average shares · P/OCF, P/FCF, P/B = share price at the fiscal year end (latest price on the TTM line) ÷ operating cash flow per share, FCF/sh and Equity/sh; "neg" when that figure is negative${sameCcy ? "" : `; n/a here because the price is in ${esc(priceCcy)} and the statements in ${esc(f.currency)}`}. ${ccyNote}
         ${f.pays_dividends === false ? "No dividends paid. " : ""}${f.share_note ? esc(f.share_note) + " " : ""}Source: ${esc(f.source || "n/a")}.${Object.keys(err).length ? " " + Object.values(err).map(esc).join(" ") : ""}</p>`;
   }
 
