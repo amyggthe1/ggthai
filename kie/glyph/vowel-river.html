@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Thai vowel river</title>
+<!-- Vowel river, added 26 Dec 2026: Antoine's river game, adapted for the site.
+     Sister page of vowel-game.html (the card game). One page serves both
+     languages: no parameter = English, ?lang=fr = French. English sounds are the
+     IPA of glyph.html#/vowels, French ones the spellings of graphie.html#/vowels. -->
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chonburi&family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Thai+Looped:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--river:light-dark(#0b5a66,#062c36);--deep:light-dark(#084854,#041f27);--card:light-dark(#fffefa,#10424d);--ink:light-dark(#1f1a33,#f6f1e6);--soft:light-dark(#5a5568,#b9d0d2);--line:light-dark(#d9d5e0,#2b6470);--pink:light-dark(#cf1261,#ff6fa5);--onpink:light-dark(#fff,#33061a);--gold:#ffc53a;--good:light-dark(#0d7a4b,#6fe0a8);--sky1:light-dark(#ffc23a,#3c1f52);--sky2:light-dark(#ff9270,#c2506a);--sun:light-dark(#fff3c4,#ffd98a);--far:light-dark(#f0785f,#7d3a68);--mid:light-dark(#b8405f,#4a2457);--near:light-dark(#5c2350,#241236)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--river);color:#fff;font:16px/1.5 'Noto Sans','Noto Sans Thai Looped',sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Chonburi,serif;font-weight:400;line-height:1.1}h2{font-size:clamp(24px,4vw,34px)}
+.th{font-family:'Noto Sans Thai Looped',sans-serif;line-height:1.5}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;min-height:44px;padding:8px 14px;border-radius:10px}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.go{background:var(--pink);color:var(--onpink);font-weight:700;padding:12px 24px;border-radius:999px;font-size:17px}
+.ghost{border:2px solid currentColor;border-radius:999px;font-weight:600}
+main{padding:28px max(5vw,16px) 56px;max-width:1240px;margin:auto}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.th-home-btn{position:fixed;top:12px;left:12px;z-index:9999;width:42px;height:42px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #e6dfd5;border-radius:50%;box-shadow:0 2px 8px rgba(0,0,0,.12);text-decoration:none;transition:transform .12s}
+.th-home-btn:hover{transform:translateY(-1px);border-color:#d4a012}.th-home-btn img{width:30px;height:30px;display:block}
+@media print{.th-home-btn{display:none}}
+#nav{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+#nav a,#nav span{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 16px;border:2px solid #ffffff66;border-radius:999px;color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+#nav a:hover{border-color:var(--gold)}#nav a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}#nav span{background:var(--gold);border-color:var(--gold);color:#2b1a00}
+#nav #flag{margin-left:auto}#flag svg{width:24px;height:16px;border-radius:2px}
+.rec{padding:4px 10px;color:var(--pink);vertical-align:middle}.rec .icon{margin:0;width:20px;height:20px}
+</style></head><body>
+<a class="th-home-btn" href="../home.html" title="Home — หน้าแรก" aria-label="Back to the main page"><img src="../home-icon.png" alt="" width="30" height="30"></a>
+
+<style>
+#scene{position:relative;height:clamp(330px,46vh,440px);overflow:hidden;background:linear-gradient(var(--sky1),var(--sky2))}
+#scene>svg.bg{position:absolute;inset:0;width:100%;height:100%}
+.playing #scene{height:clamp(150px,24vh,210px)}
+#title{position:absolute;left:max(5vw,68px);top:clamp(16px,4vh,36px);max-width:520px;color:light-dark(#3b1238,#fff3dc)}
+#title h1{font-size:clamp(34px,6vw,52px)}#title p{margin:8px 0 14px;font-size:17px;max-width:34ch;font-weight:600}
+.playing #title{display:none}
+#boat{position:absolute;bottom:14px;left:52%;width:clamp(190px,30vw,300px);transition:left .9s cubic-bezier(.3,.8,.3,1)}
+.playing #boat{width:clamp(110px,18vw,170px);bottom:6px}
+#boat svg{display:block;width:100%;overflow:visible;animation:bob 3.2s ease-in-out infinite}
+@media(max-width:600px){#boat{left:44%}#title h1{font-size:28px}#title p{max-width:18ch;font-size:16px}}
+@keyframes bob{50%{transform:translateY(4px) rotate(-.8deg)}}
+#cat{transition:transform .3s;transform-box:fill-box;transform-origin:50% 100%}
+.yes #cat{animation:hop .5s}.no #cat{transform:scaleY(.86)}
+@keyframes hop{40%{transform:translateY(-22px)}}
+#pier{position:absolute;right:0;bottom:0;width:110px;display:none}.playing #pier{display:block}
+</style>
+<header id="scene">
+<svg class="bg" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<symbol id="pr" viewBox="0 0 120 300" overflow="visible"><path d="M58 0h4l3 40c1 10 6 14 7 26l3 30c2 14 9 18 10 32l3 34h6v12h5l3 30h6v14h6l3 34h6v48H0v-48h6l3-34h6v-14h6l3-30h5v-12h6l3-34c1-14 8-18 10-32l3-30c1-12 6-16 7-26z"/></symbol>
+<symbol id="roof" viewBox="0 0 200 130" overflow="visible"><path d="M100 0c6 28 30 52 66 66l10-10c-1 12 2 18 12 22l-6 8h-16v44H34V86H18l-6-8c10-4 13-10 12-22l10 10C70 52 94 28 100 0z"/></symbol>
+<symbol id="palm" viewBox="0 0 100 180" overflow="visible"><path d="M47 60c4 40 2 80-5 120h14c4-42 3-84-3-120z"/><path d="M50 60C30 30 8 36 0 58c18-10 32-8 50 2zM50 60C44 28 24 14 8 20c18 6 30 20 42 40zM50 60c2-32 20-48 38-44-18 8-28 24-38 44zM50 60c22-24 44-18 50 4-18-10-32-10-50-4zM50 60c-20 0-32 14-32 32 10-14 18-24 32-32zM50 60c20 0 32 16 30 34-8-16-16-26-30-34z"/></symbol>
+</defs>
+<circle cx="770" cy="215" r="120" fill="var(--sun)"/>
+<g fill="var(--far)"><use href="#pr" x="560" y="130" width="70" height="180"/><use href="#pr" x="980" y="120" width="76" height="190"/><use href="#roof" x="330" y="215" width="150" height="96"/><path d="M0 300q160-34 320-12t360-4 520 6v30H0z"/></g>
+<g fill="var(--mid)"><use href="#pr" x="690" y="30" width="118" height="292"/><use href="#pr" x="632" y="185" width="52" height="134"/><use href="#pr" x="814" y="185" width="52" height="134"/><use href="#roof" x="880" y="206" width="190" height="116"/><use href="#roof" x="90" y="222" width="160" height="98"/></g>
+<g fill="none" stroke="var(--sky2)" stroke-width="3" opacity=".7"><path d="M724 176h50M718 210h62M711 246h76M704 280h90"/></g>
+<g fill="var(--near)"><path d="M0 316q200-16 420-6t780 0v30H0z"/><use href="#palm" x="1080" y="150" width="105" height="180"/><use href="#palm" x="1020" y="205" width="70" height="120"/><use href="#palm" x="10" y="190" width="80" height="136"/></g>
+<rect y="326" width="1200" height="114" fill="var(--river)"/>
+<g fill="var(--sun)" opacity=".55"><rect x="690" y="336" width="160" height="5" rx="2"/><rect x="718" y="350" width="118" height="5" rx="2"/><rect x="664" y="366" width="190" height="5" rx="2"/><rect x="735" y="384" width="90" height="5" rx="2"/></g>
+<g fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="4" stroke-linecap="round"><path d="M60 360q30-10 60 0t60 0M300 400q30-10 60 0t60 0M960 362q30-10 60 0t60 0M1040 412q30-10 60 0t60 0M120 422q30-10 60 0"/></g>
+</svg>
+<svg id="pier" viewBox="0 0 110 130" aria-hidden="true"><path d="M20 78h90v8H20zM30 86h7v44h-7zM70 86h7v44h-7z" fill="#7a3a1d"/><path d="M34 44h6v34h-6zM92 44h6v34h-6z" fill="#f7e2b0"/><path d="M66 4c4 18 18 32 44 38v8H22v-8C48 36 62 22 66 4z" fill="#d23a2a"/><path d="M22 46h88v5H22z" fill="#ffc53a"/></svg>
+<div id="boat"><svg viewBox="0 0 300 130" role="img" data-aria="A Siamese cat steering a long-tail boat|Un chat siamois aux commandes d’une pirogue à moteur">
+<path d="M4 74l58 14-3 7L0 82z" fill="#6b7280"/><rect x="42" y="64" width="26" height="20" rx="4" fill="#e6531f"/><rect x="47" y="58" width="14" height="8" rx="2" fill="#373a4a"/>
+<path d="M34 84c60 12 130 12 180 2 30-6 52-28 66-62l8 3c-6 44-28 76-62 88H66c-16-4-27-16-32-31z" fill="#8f4320"/>
+<path d="M34 84c60 12 130 12 180 2 30-6 52-28 66-62l3 1c-12 38-34 62-66 70-52 12-122 10-180-3z" fill="#ffc53a"/>
+<path d="M52 102h182l-8 13H66c-6-2-11-7-14-13z" fill="#5e2811"/>
+<g id="cat"><path d="M104 90c-14-2-24-14-18-28" fill="none" stroke="#5a3a2e" stroke-width="7" stroke-linecap="round"/><path d="M100 92c-2-26 8-38 24-38s26 12 24 38z" fill="#f6e6cf"/><path d="M106 40l-3-24 16 11h12l15-11-2 24z" fill="#4a2e26"/><ellipse cx="125" cy="40" rx="24" ry="20" fill="#f6e6cf"/><ellipse cx="126" cy="44" rx="14" ry="13" fill="#5a3a2e"/><circle cx="116" cy="37" r="4.6" fill="#38b6ff"/><circle cx="136" cy="37" r="4.6" fill="#38b6ff"/><circle cx="117" cy="37" r="2" fill="#111"/><circle cx="137" cy="37" r="2" fill="#111"/><path d="M123 45h6l-3 4z" fill="#f29bb0"/><path d="M96 24q30-26 60 0l6 4H90z" fill="#e9c46a"/><path d="M96 24q30-26 60 0l-30-15z" fill="#f7dd94"/><path d="M106 90c0-8 3-12 7-12s6 4 6 12zM132 90c0-8 3-12 7-12s6 4 6 12z" fill="#5a3a2e"/></g>
+<path d="M168 40h4v48h-4zM212 34h4v50h-4z" fill="#f7e2b0"/><path d="M156 42q36-24 74-8v8q-38-12-74 8z" fill="#0d7a8a"/><path d="M174 32q10-4 18-5v9q-9 1-18 4zM208 28q10 1 22 6v8q-12-4-22-5z" fill="#fff"/>
+<path d="M262 58q10 8 20 5l-2 9q-12 2-22-7z" fill="#e6317e"/><path d="M267 48q10 8 18 5l-2 8q-10 3-21-5z" fill="#3aa655"/><path d="M264 66q-8 14-2 28l5-2q-4-12 3-24zM272 70q-3 14 5 24l4-3q-6-10-3-21z" fill="#e6317e"/><circle cx="266" cy="66" r="5" fill="#ff9d1f"/><circle cx="275" cy="68" r="5" fill="#ffc53a"/>
+</svg></div>
+<div id="title"><h1 data-i18n="title">Thai vowel river</h1><p data-i18n="tag"></p><button class="go" id="refresh" data-i18n="refresh">Quick refresh</button></div>
+</header>
+
+<style>
+#stops{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px;margin:18px 0 44px}
+.stop{background:var(--card);color:var(--ink);text-align:left;padding:16px 18px;border-radius:6px 22px 6px 22px;display:grid;gap:4px;align-content:start}
+.stop:last-child{grid-column:1/-1}.stop b{font-size:18px}.stop .th{font-size:30px;color:var(--pink)}.stop small{font-size:14px;color:var(--soft)}
+.stars{color:light-dark(#a86a00,#ffc53a);font-size:18px;letter-spacing:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+#stats{font-size:15px}
+#chart{background:var(--card);color:var(--ink);border-radius:6px 26px 6px 26px;padding:clamp(14px,3vw,28px);margin-top:16px}
+#chart h3{font-size:16px;margin:20px 0 8px}#chart h3:first-child{margin-top:0}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}
+.cell{border:1px solid var(--line);padding:6px 4px 9px;display:grid;justify-items:center;line-height:1.3}
+.cell .th{font-size:27px}.cell span:nth-child(2){font-size:14px;color:var(--soft)}
+.pips{display:flex;gap:3px;margin-top:5px}.pips i{width:9px;height:5px;border-radius:2px;background:var(--line)}.pips i.on{background:var(--pink)}
+#rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:20px 48px;margin-top:18px}#rules b{display:block;color:var(--gold);font-size:17px}
+</style>
+<main id="home">
+<nav id="nav"><a id="toCards" href="vowel-game.html" data-i18n="cards"></a><span aria-current="page" data-i18n="river"></span><a id="toChart" href="../glyph.html#/vowels" data-i18n="chartLink"></a><a id="flag" href="vowel-river.html?lang=fr"></a></nav>
+<div class="row"><h2 data-i18n="choose"></h2><span id="stats"></span></div>
+<div id="stops"></div>
+<p id="vn" hidden style="margin:-28px 0 40px;max-width:70ch" data-i18n="vn"></p>
+<div class="row"><h2 data-i18n="chart"></h2><span data-i18n="tap"></span></div>
+<div id="chart"></div>
+<h2 style="margin-top:44px" data-i18n="rulesT"></h2>
+<div id="rules"></div>
+</main>
+
+<style>
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px;margin:18px 0 24px}
+.vc{background:var(--card);color:var(--ink);border-radius:6px 20px 6px 20px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:center}
+.vc>.th{font-size:50px;color:var(--pink);min-width:84px;text-align:center}.vc b{font-size:22px}.vc p{font-size:15px;color:var(--soft)}
+.vc .ex{grid-column:1/-1;border-top:1px solid var(--line);margin-top:8px;padding-top:4px;display:flex;flex-wrap:wrap;gap:0 6px;align-items:center}
+.say{padding:4px 8px;text-align:left;line-height:1.35}.say .th{font-size:21px}.say small{font-size:14px;color:var(--soft)}
+.say svg,.icon{width:16px;height:16px;fill:currentColor;vertical-align:-2px;margin-right:4px}
+</style>
+<main id="learn" hidden>
+<div class="row"><h2 id="ltitle"></h2><button class="ghost" data-home data-i18n="allStops"></button></div>
+<p id="lnote" style="margin-top:8px;max-width:66ch"></p>
+<div class="row" style="justify-content:flex-start;margin-top:16px"><button class="go" id="start" data-i18n="start"></button></div>
+<div id="cards"></div>
+</main>
+
+<style>
+#play{max-width:820px;padding-top:14px}
+#board{background:var(--card);color:var(--ink);border-radius:8px 32px 8px 32px;padding:18px clamp(14px,4vw,34px) 24px;margin-top:8px}
+#ask{text-align:center;font-size:18px;font-weight:600}
+#big{text-align:center;font-size:clamp(66px,14vw,104px);line-height:1.45;color:var(--pink)}#big.snd{font-size:clamp(48px,10vw,72px);font-weight:700;color:var(--ink);line-height:1.5}
+#sub{text-align:center;color:var(--soft);min-height:24px;margin-bottom:12px}
+#opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opt{border:2px solid var(--line);min-height:70px;font-size:24px;font-weight:600;border-radius:6px 18px 6px 18px;line-height:1.3}.opt.th{font-size:36px;font-weight:400}.opt small{display:block;font-size:14px;font-weight:400;color:var(--soft)}
+.opt:hover:enabled{border-color:var(--pink)}.opt:disabled{cursor:default;opacity:.55}.opt.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 18%,transparent);opacity:1}.opt.wrong{border-color:var(--pink);border-style:dashed;opacity:1}
+#build{display:grid;grid-template-columns:repeat(3,72px);grid-template-rows:54px 84px 54px;gap:6px;justify-content:center;margin:8px 0 14px}
+.slot{border:2px dashed var(--line);border-radius:8px;font-size:32px;display:grid;place-items:center;padding:0;min-height:0;color:var(--pink);line-height:1.2}.slot.full{border-style:solid;border-color:var(--pink)}
+#ko{grid-area:2/2;font-size:60px;display:grid;place-items:center;line-height:1}
+#tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.tile{border:2px solid var(--line);font-size:28px;min-width:58px;min-height:56px;line-height:1.2;padding:4px 8px}
+#fb{margin-top:16px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:4px}#fb strong{font-size:19px}
+#fb .row{margin-top:8px}
+#end{text-align:center;max-width:900px}#end .stars{font-size:54px;color:var(--gold)}#end #cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;margin:18px 0;text-align:left}
+dialog{border:0;padding:0;background:none;width:min(420px,92vw)}dialog::backdrop{background:#0009}dialog .vc{padding:20px}
+</style>
+<main id="play" hidden>
+<div class="row"><span id="pos" aria-live="polite"></span><span class="row"><button id="mute"></button><button class="ghost" data-home data-i18n="leave"></button></span></div>
+<section id="board"><p id="ask"></p><div id="big"></div><p id="sub"></p><div id="opts"></div>
+<div id="bwrap" hidden><div id="build"><button class="slot th" data-s="L" style="grid-area:2/1" data-aria="Before the consonant|Avant la consonne"></button><button class="slot th" data-s="T" style="grid-area:1/2" data-aria="Above|Au-dessus"></button><span id="ko" class="th">ก</span><button class="slot th" data-s="B" style="grid-area:3/2" data-aria="Below|En dessous"></button><button class="slot th" data-s="R" style="grid-area:2/3" data-aria="After|Après"></button></div><div id="tiles"></div><p style="text-align:center;margin:14px 0 0"><button class="go" id="check" data-i18n="check"></button></p></div>
+<div id="fb" hidden aria-live="polite"></div></section>
+</main>
+<main id="end" hidden></main>
+<dialog id="dlg"></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),pick=a=>a[Math.random()*a.length|0],shuf=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ══════════════ LANGUAGE ══════════════
+   Same scheme as vowel-game.html and alphabet.html: ?lang=fr = French, anything
+   else = English. L picks from an [english, french] pair. */
+const LANG=/^fr/i.test(new URLSearchParams(location.search).get('lang')||'')?'fr':'en',FR=LANG=='fr';
+const nb=s=>s.replace(/ ([:;?!»])/g,'\u00a0$1').replace(/« /g,'«\u00a0'); // French spacing before : ; ? !
+const L=(en,fr)=>FR?nb(fr):en;
+const th=s=>`<span class="th">${s}</span>`;
+const T={
+ title:L('Thai vowel river','La rivière des voyelles'),
+ tag:L('Read, build and hear every Thai vowel, one stop at a time.','Lisez, construisez et écoutez chaque voyelle thaïe, une étape à la fois.'),
+ refresh:L('Quick refresh','Révision rapide'),
+ cards:L('🃏 Card game','🃏 Jeu de cartes'),river:L('🛶 River game','🛶 Jeu de la rivière'),
+ chartLink:L('✍️ Vowel sounds','✍️ Tableau des voyelles'),
+ choose:L('Choose a stop','Choisissez une étape'),
+ vn:L('This device has no Thai voice. The 18 simple vowels still play their recordings, but the example words stay silent. iPhone, Android and Mac usually have a Thai voice. On Windows, open this page in Microsoft Edge or add Thai in your language settings.','Cet appareil n’a pas de voix thaïe. Les 18 voyelles simples ont quand même leur enregistrement, mais les mots d’exemple restent muets. iPhone, Android et Mac ont en général une voix thaïe. Sous Windows, ouvrez cette page dans Microsoft Edge ou ajoutez le thaï dans les paramètres de langue.'),
+ chart:L('Vowel chart','Tableau des voyelles'),tap:L('Tap a vowel for details','Touchez une voyelle pour les détails'),
+ rulesT:L('Four rules that explain the rest','Quatre règles qui expliquent le reste'),
+ allStops:L('All stops','Toutes les étapes'),start:L('Start 10 questions','Commencer 10 questions'),
+ leave:L('Leave','Quitter'),check:L('Check','Vérifier'),
+};
+const RULES=[
+ [L('Vowels sit around the consonant','Les voyelles entourent la consonne'),L(`Before, above, below, after, or several at once. You still say the consonant first: ${th('ไป')} is written ai, then p, but said pai.`,`Avant, au-dessus, en dessous, après, ou plusieurs à la fois. On prononce pourtant la consonne en premier : ${th('ไป')} s’écrit aï puis p, mais se dit paï.`)],
+ [L('Length changes the word','La longueur change le mot'),L(`${th('เขา')} khǎo is he or she, ${th('ขาว')} khǎao is white. The sign ː, or a double letter inside a word, means hold it about twice as long.`,`${th('เขา')} kHǎo veut dire il ou elle, ${th('ขาว')} kHǎao veut dire blanc. Une lettre doublée dans la transcription se tient environ deux fois plus longtemps.`)],
+ [L('Final consonants reshape vowels','La consonne finale transforme la voyelle'),L(`Some vowels change form when the syllable is closed. Short o disappears completely: ${th('คน')} is khon.`,`Certaines voyelles changent de forme quand la syllabe est fermée. Le o court disparaît complètement : ${th('คน')} se dit kHon.`)],
+ [L('Short vowels affect the tone','Les voyelles courtes jouent sur le ton'),L('A syllable ending on a short vowel such as ะ is a dead syllable and follows different tone rules from one with a long vowel. Syllables with am, ai and ao count as live.','Une syllabe qui se termine par une voyelle courte comme ะ est une syllabe morte : elle ne suit pas les mêmes règles de ton qu’une syllabe à voyelle longue. Les syllabes en am, aï et ao comptent comme vivantes.')],
+];
+
+/* ══════════════ DATA ══════════════
+   Each vowel: id, stop, [before, above, below, after] (or the closed form written
+   with ก), sound EN, sound FR, length, hint EN, hint FR, words, wrong spellings.
+   Sounds EN = IPA as on glyph.html#/vowels, FR = as on graphie.html#/vowels —
+   keep them in step with those pages and with VOWELS in vowel-game.html.
+   Word = "initial|tone mark|sound EN|meaning EN|sound FR|meaning FR"; a leading
+   "=" marks a complete word that has a final consonant.
+   Consonants and tones in words follow the letter names of the same two pages
+   (EN khɔɔ, cɔɔ, ŋɔɔ… / FR kHɔɔ, djɔɔ, ngɔɔ…). */
+const V=[
+['a',0,['','','','ะ'],'/a/','[a]','short','Like French "patte", cut off at once','Comme dans « patte », coupé net',['จ||cà|will|djà|marque du futur','พร||phrá|monk|pHrá|moine']],
+['aa',0,['','','','า'],'/aː/','[aa]','long','The same a, held, as in "father"','Le même a, tenu deux fois plus longtemps',['ปล||plaa|fish|plaa|poisson','ต||taa|eye|taa|œil','ม||maa|come|maa|venir','ข||khǎa|leg|kHǎa|jambe']],
+['i',0,['','ิ','',''],'/i/','[i]','short','Like French "vite", clipped','Comme dans « vite », très bref',['=กิน||kin|eat|kin|manger','=บิน||bin|fly|bin|voler','=คิด||khít|think|kHít|penser']],
+['ii',0,['','ี','',''],'/iː/','[ii]','long','As in "see"','Le même i, tenu',['ด||dii|good|dii|bien, bon','ป||pii|year|pii|année','ผ||phǐi|ghost|pHǐi|fantôme','ม||mii|have|mii|avoir']],
+['u',0,['','','ุ',''],'/u/','[ou]','short','Like French "coucou", clipped','Comme dans « coucou », très bref',['ด||dù|fierce|dòu|féroce','=คุณ||khun|you|kHoun|vous','=ทุก||thúk|every|tHóuk|chaque']],
+['uu',0,['','','ู',''],'/uː/','[ouu]','long','As in "moon"','Le même ou, tenu, comme dans « rouge »',['หม||mǔu|pig|mǒuu|cochon','ง||ŋuu|snake|ngouu|serpent','ป||puu|crab|pouu|crabe','ร|้|rúu|know|róuu|savoir']],
+['ue',1,['','ึ','',''],'/ɯ/','[u]','short','Say "oo" with a wide smile: lips flat, tongue pulled back','Dites « ou » avec un grand sourire : lèvres étirées, langue en arrière. Ce n’est pas le u de « lune »',['=ลึก||lɯ́k|deep|lúk|profond','=ดึก||dɯ̀k|late at night|dùk|tard dans la nuit','=ฝึก||fɯ̀k|practise|fùk|s’entraîner']],
+['uue',1,['','ื','','อ'],'/ɯː/','[uu]','long','The smiling "oo", held. Needs อ after it when nothing follows','Le « ou » souriant, tenu. Il lui faut un อ quand rien ne suit',['ม||mɯɯ|hand|muu|main','ช|่|chɯ̂ɯ|name|tchûu|nom','ซ|้|sɯ́ɯ|buy|súu|acheter','ถ||thɯ̌ɯ|hold|tHǔu|tenir']],
+['e',1,['เ','','','ะ'],'/e/','[e]','short','Like French "été", clipped','Comme dans « été », très bref',['ต||tè|kick|tè|donner un coup de pied']],
+['ee',1,['เ','','',''],'/eː/','[ee]','long','Like French "été", held','Le é de « été », tenu',['ท||thee|pour|tHee|verser','=เพลง||phleeng|song|pHleeng|chanson','=เลข||lêek|number|lêek|nombre']],
+['ae',1,['แ','','','ะ'],'/ɛ/','[ɛ]','short','Like French "mère" with a wider mouth, clipped','Comme dans « mère », bouche plus ouverte, très bref',['ก||kɛ̀|sheep|kɛ̀|mouton','พ||phɛ́|goat|pHɛ́|chèvre','ล||lɛ́|and|lɛ́|et']],
+['aae',1,['แ','','',''],'/ɛː/','[ɛɛ]','long','Between French "mère" and English "cat", held','Le è de « mère », bouche plus ouverte, tenu',['ม|่|mɛ̂ɛ|mother|mɛ̂ɛ|mère','พ||phɛɛ|raft|pHɛɛ|radeau','=แมว||mɛɛo|cat|mɛɛo|chat','=แดง||dɛɛng|red|dɛɛng|rouge']],
+['o',2,['โ','','','ะ'],'/o/','[o]','short','Like French "mot", clipped','Comme dans « mot », très bref',['ต|๊|tó|table|tó|table']],
+['oo',2,['โ','','',''],'/oː/','[oo]','long','Like French "rôle", held','Comme dans « rôle », tenu',['ต||too|grown up, big|too|grand, adulte','=โลก||lôok|world|lôok|monde','=โรค||rôok|disease|rôok|maladie']],
+['or',2,['เ','','','าะ'],'/ɔ/','[ɔ]','short','Like French "botte", clipped','Comme dans « botte », très bref',['ก||kɔ̀|island|kɔ̀|île','ง||ŋɔ́|rambutan|ngɔ́|ramboutan']],
+['oor',2,['','','','อ'],'/ɔː/','[ɔɔ]','long','As in British "saw", held','Le o ouvert de « botte », tenu',['ร||rɔɔ|wait|rɔɔ|attendre','พ|่|phɔ̂ɔ|father|pHɔ̂ɔ|père','หม||mɔ̌ɔ|doctor|mɔ̌ɔ|médecin','=นอน||nɔɔn|sleep|nɔɔn|dormir','=ร้อน||rɔ́ɔn|hot|rɔ́ɔn|chaud']],
+['oe',2,['เ','','','อะ'],'/ə/','[oe]','short','The "uh" in "about", clipped','Entre « le » et « peur », très bref',['ย||yə́|a lot|yóe|beaucoup','ล||lə́|messy|lóe|sale, barbouillé']],
+['ooe',2,['เ','','','อ'],'/əː/','[oee]','long','Like "fur" without the r, near French "peur"','Proche de « peur » sans le r, tenu',['ธ||thəə|you, she|tHoee|toi, elle','จ||cəə|meet, find|djoee|rencontrer, trouver']],
+['ia',3,['เ','ี','','ยะ'],'/iaʔ/','[ia]','short','ii gliding quickly to a. Rare','Un i qui glisse vite vers a. Rare',['ป|๊|píaʔ|flaky Chinese pastry|pía|gâteau feuilleté chinois']],
+['iia',3,['เ','ี','','ย'],'/ia/','[iaa]','long','ii gliding to a, as in "Mia"','Un i qui glisse vers a, comme dans « Mia »',['ม||mia|wife|miaa|épouse','ส||sǐa|broken|sǐaa|en panne, abîmé','=เรียน||rian|study|riaan|étudier','=เขียน||khǐan|write|kHǐaan|écrire']],
+['uea',3,['เ','ื','','อะ'],'/ɯaʔ/','[ua]','short','ɯɯ gliding quickly to a. Almost never used: learn it to recognise it','Le « ou » souriant qui glisse vite vers a. Presque jamais utilisée : apprenez-la pour la reconnaître',[]],
+['uuea',3,['เ','ื','','อ'],'/ɯa/','[uua]','long','The smiling "oo" gliding to a','Le « ou » souriant qui glisse vers a',['ส||sɯ̌a|tiger|sǔua|tigre','ร||rɯa|boat|ruua|bateau','กล||klɯa|salt|kluua|sel','=เดือน||dɯan|month|duuan|mois']],
+['ua',3,['','ั','','วะ'],'/uaʔ/','[oua]','short','uu gliding quickly to a. Rare','Un ou qui glisse vite vers a. Rare',['ผ||phùaʔ|whack!|pHòua|vlan !']],
+['uua',3,['','ั','','ว'],'/ua/','[ouua]','long','uu gliding to a, as in "Kahlua"','Un ou qui glisse vers a, comme dans « Kahlúa »',['ว||wua|cow|wouua|vache','ห||hǔa|head|Hǒuua|tête','ต||tua|body|touua|corps']],
+['am',4,['','','','ำ'],'/am/','[aᵐ]','special','a closed with m, as in "drum"','Un a court fermé par un m, comme dans « tam-tam » en faisant sonner le m',['ท||tham|do|tHam|faire','ด||dam|black|dam|noir','จ||cam|remember|djam|se souvenir']],
+['ai1',4,['ไ','','',''],'/ai/','[aï]','special','As in "Thai". The usual spelling','Comme dans « thaï ». L’écriture la plus courante',['ป||pai|go|paï|aller','ฟ||fai|fire|faï|feu','ก|่|kài|chicken|kàï|poulet','ม|่|mâi|not|mâï|ne… pas']],
+['ai2',4,['ใ','','',''],'/ai/','[aï]','special','Same sound as ไ, but used in only 20 basic words','Même son que ไ, mais réservée à 20 mots de base',['จ||cai|heart|djaï|cœur','ส|่|sài|put on|sàï|mettre','หญ|่|yài|big|yàï|grand','ห|้|hâi|give|Hâï|donner']],
+['ao',4,['เ','','','า'],'/ao/','[ao]','special','As in "now", clipped','Comme dans « tao », dit d’un seul coup',['ร||rao|we|rao|nous','ม||mao|drunk|mao|ivre','ข|้|khâo|enter|kHâo|entrer','ก|่|kào|old (things)|kào|vieux (objets)']],
+['a_',5,'กัน','/a/','[a]','short','ะ becomes a hook above the consonant','ะ devient un crochet au-dessus de la consonne',['=วัน||wan|day|wan|jour','=รัก||rák|love|rák|aimer','=ฟัน||fan|tooth|fan|dent'],['กะน','กาน','กน']],
+['o_',5,'กน','/o/','[o]','short','Nothing is written. Two bare consonants means short o','Rien ne s’écrit. Deux consonnes seules se lisent avec un o court',['=คน||khon|person|kHon|personne','=นม||nom|milk|nom|lait','=ฝน||fǒn|rain|fǒn|pluie','=รถ||rót|car|rót|voiture'],['โกะน','โกน','กอน']],
+['e_',5,'เก็น','/e/','[e]','short','ะ is replaced by the small ็ above','ะ est remplacé par le petit ็ au-dessus',['=เป็น||pen|be|pen|être','=เจ็ด||cèt|seven|djèt|sept','=เย็น||yen|cool|yen|frais'],['เกะน','เกน','แก็น']],
+['ae_',5,'แก็น','/ɛ/','[ɛ]','short','ะ is replaced by the small ็ above','ะ est remplacé par le petit ็ au-dessus',['=แข็ง||khɛ̌ng|hard|kHɛ̌ng|dur'],['แกะน','แกน','เก็น']],
+['or_',5,'ก็อน','/ɔ/','[ɔ]','short','เ–าะ turns into อ with the small ็ above the consonant','เ–าะ se change en อ, avec le petit ็ au-dessus de la consonne',['=ล็อก||lɔ́k|lock|lɔ́k|verrouiller'],['เกาะน','กอน','กน']],
+['ooe_',5,'เกิน','/əː/','[oee]','long','อ turns into ิ above the consonant','อ se change en ิ au-dessus de la consonne',['=เดิน||dəən|walk|doeen|marcher','=เปิด||pə̀ət|open|pòeet|ouvrir','=เกิด||kə̀ət|be born|kòeet|naître'],['เกอน','เก็น','กีน']],
+['ooey',5,'เกย','/əːi/','[oeey]','long','Before ย, the อ simply drops out','Devant ย, le อ disparaît tout simplement',['=เนย||nəəi|butter|noeey|beurre','=เคย||khəəi|ever, used to|kHoeey|avoir déjà fait'],['เกอย','เกิย','ไกย']],
+['uua_',5,'กวน','/ua/','[ouua]','long','The hook above drops out. Only ว stays, between the consonants','Le crochet du dessus disparaît. Il ne reste que ว, entre les consonnes',['=สวน||sǔan|garden|sǒuuan|jardin','=ขวด||khùat|bottle|kHòuuat|bouteille','=นวด||nûat|massage|nôuuat|masser'],['กัวน','กอน','กูน']],
+['uue_',5,'กืน','/ɯː/','[uu]','long','The อ drops out once there is a final consonant','Le อ disparaît dès qu’il y a une consonne finale',['=ยืน||yɯɯn|stand|yuun|être debout','=คืน||khɯɯn|night|kHuun|nuit'],['กือน','กึน','กีน']],
+].map(([id,stop,p,sEn,sFr,len,hEn,hFr,w,bad])=>{const open=Array.isArray(p),mk=(c,t='')=>p[0]+c+p[1]+p[2]+t+p[3];
+ return{id,stop,p:open?p:null,mk:open?mk:null,g:open?mk('ก'):p,s:FR?sFr:sEn,len,hint:L(hEn,hFr),bad,w:w.map(x=>{const[i,t,pe,me,pf,mf]=x.split('|'),full=i[0]=='=';return{th:full?i.slice(1):mk(i,t),i:full?null:i,t,ph:FR?pf:pe,en:L(me,mf)}})}});
+const by=Object.fromEntries(V.map(v=>[v.id,v])),
+ST=[[L('Market pier','L’embarcadère du marché'),L('Short and long a, i, u. These six sit after, above or below the consonant.','Les a, i, ou, courts et longs. Ces six voyelles se placent après, au-dessus ou en dessous de la consonne.')],
+[L('Temple steps','Les marches du temple'),L('The flat-lipped ɯ, plus e and ɛ, which are written before the consonant but said after it.','Le [u] aux lèvres étirées, puis e et ɛ, qui s’écrivent avant la consonne mais se prononcent après.')],
+[L('Rice barge canal','Le canal des barges à riz'),L('o, ɔ and ə. Several of these wrap around the consonant, front and back.','o, ɔ et oe. Plusieurs entourent la consonne, devant et derrière.')],
+[L('Two rivers','Les deux rivières'),L('Gliding vowels: start on one sound and slide to a. The long ones are common, the short ones are rare.','Les diphtongues : on part d’un son et on glisse vers a. Les longues sont courantes, les courtes sont rares.')],
+[L('Lotus lake','Le lac aux lotus'),L('Four special vowels with a consonant sound already built in: am, ai twice, and ao.','Quatre semi-voyelles, avec un son final déjà inclus : am, aï deux fois, et ao.')],
+[L('Shape-shifter rapids','Les rapides des métamorphoses'),L('What vowels turn into when a consonant closes the syllable. The examples use ก and a final น or ย.','Ce que deviennent les voyelles quand une consonne ferme la syllabe. Les exemples utilisent ก et un น ou un ย final.')],
+[L('Open sea','La pleine mer'),L('Everything mixed, from all six stops.','Tout est mélangé, à partir des six étapes.')]];
+const PAIR={a:'aa',i:'ii',u:'uu',ue:'uue',e:'ee',ae:'aae',o:'oo',or:'oor',oe:'ooe',ia:'iia',uea:'uuea',ua:'uua'};Object.entries(PAIR).forEach(([a,b])=>PAIR[b]=a);
+const inStop=n=>n==6?V:V.filter(v=>v.stop==n);
+const len=v=>({short:L('short','courte'),long:L('long','longue'),special:L('special','semi-voyelle')})[v.len];
+const vowelOf=v=>L(v.len=='special'?'special vowel':v.len+' vowel',v.len=='special'?'semi-voyelle':'voyelle '+len(v));
+
+// The 18 recordings already on the site, paired by sound value (PROJECT_LOG, session 3).
+const REC={a:'01_a',aa:'02_aa',i:'03_i',ii:'04_ii',ue:'05_u',uue:'06_uu',u:'07_ou',uu:'08_ouu',e:'09_e',ee:'10_ee',ae:'11_ae',aae:'12_aeae',or:'13_aw',oor:'14_awaw',oe:'15_oe',ooe:'16_oee',o:'17_o',oo:'18_oo'};
+// a closed form sounds like its open twin: same id without the "_"
+const recOf=id=>REC[id]||REC[id.replace('_','')];
+
+// Progress, saved in this browser and shared by the two languages
+let P={v:{},st:{}};
+const blend=o=>{if(!o||!o.v)return;for(const k in o.v)if(by[k])P.v[k]={...o.v[k]};for(const k in o.st||{})P.st[k]=o.st[k]||0};
+try{blend(JSON.parse(localStorage.getItem('thaiVowels')))}catch{}
+const save=()=>{try{localStorage.setItem('thaiVowels',JSON.stringify(P))}catch{}};
+const lv=id=>P.v[id]?.b||0;
+
+// Sound: recordings for the simple vowels, the device's Thai voice for words
+let voice=null,mute=false,clip=null;const syn=window.speechSynthesis;
+const hush=()=>{try{syn?.cancel()}catch{}if(clip){clip.pause();clip=null}};
+const findV=()=>{try{const all=(syn?.getVoices()||[]).filter(v=>/^th/i.test(v.lang));voice=all.find(v=>/natural|premium|enhanced/i.test(v.name))||all[0]||null}catch{}document.querySelectorAll('.tts svg').forEach(e=>e.style.display=voice?'':'none');label()};
+const say=t=>{hush();if(!voice)return;try{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang='th-TH';u.rate=.75;setTimeout(()=>syn.speak(u),60)}catch{}}; // cancel + speak in one tick is dropped by Chrome
+const playRec=id=>{const f=recOf(id);if(!f)return;hush();clip=new Audio('audio/vowels/'+f+'.mp3');clip.play().catch(()=>{})};
+const label=()=>{$('mute').textContent=mute?L('Sound off','Son coupé'):L('Sound on','Son activé');$('vn').hidden=!!voice};
+const SP='<svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 5h3l4-4v14l-4-4H1zM10 4.5c2 1.500 2 5.500 0 7zM11 1.500c5 2.500 5 10.500 0 13l-.6-1.300c3.500-2.200 3.500-8.200 0-10.400z"/></svg>';
+const word=w=>`<button class="say tts" data-say="${w.th}">${SP}<span class="th">${w.th}</span> ${w.ph} <small>${w.en}</small></button>`;
+const card=v=>`<article class="vc"><span class="th">${v.g}</span><div><b>${v.s}</b> ${len(v)}${recOf(v.id)?` <button class="rec" data-rec="${v.id}" aria-label="${L('Hear the vowel','Écouter la voyelle')}">${SP}</button>`:''}<p>${v.hint}</p></div><div class="ex">${v.w.map(word).join('')||`<p>${L('No everyday word uses it.','Aucun mot courant ne l’utilise.')}</p>`}</div></article>`;
+const star=n=>'★'.repeat(n)+'☆'.repeat(3-n),starL=n=>L(`${n} of 3 stars`,`${n} étoile${n>1?'s':''} sur 3`);
+
+let S={view:'home',stop:0,G:null};
+const show=v=>{S.view=v;for(const i of['home','learn','play','end'])$(i).hidden=i!=v;document.body.className=v=='play'||v=='end'?'playing':'';hush();({home,learn,play:draw,end})[v]();if(v!='play')$('boat').style.left=v=='end'?'62%':'';if(v!='play'&&v!='end')$('scene').className=''};
+const go=v=>{show(v);scrollTo(0,0)};
+function home(){
+ const strong=V.filter(v=>lv(v.id)>=4).length,seen=V.filter(v=>P.v[v.id]).length;
+ $('stats').textContent=seen?L(`${strong} of ${V.length} vowel forms strong, ${seen} practised`,`${strong} forme${strong>1?'s':''} bien acquise${strong>1?'s':''} sur ${V.length}, ${seen} travaillée${seen>1?'s':''}`):L(`${V.length} vowel forms to practise`,`${V.length} formes de voyelles à travailler`);
+ $('stops').innerHTML=ST.map(([n],i)=>`<button class="stop" data-stop="${i}"><b>${n}</b><span class="th">${i==6?'ก ข ค':[inStop(i)[0],inStop(i)[1],inStop(i).at(-1)].map(v=>v.g).join(' ')}</span><small>${i==6?L('All sounds mixed','Tous les sons mélangés'):[...new Set(inStop(i).map(v=>v.s))].join(' ')}</small><span class="stars" aria-label="${starL(P.st[i]||0)}">${star(P.st[i]||0)}</span></button>`).join('');
+ const cell=v=>`<button class="cell" data-v="${v.id}"><span class="th">${v.g}</span><span>${v.s}</span><span class="pips" aria-label="${L(`strength ${lv(v.id)} of 5`,`niveau ${lv(v.id)} sur 5`)}">${[1,2,3,4,5].map(n=>`<i class="${lv(v.id)>=n?'on':''}"></i>`).join('')}</span></button>`;
+ $('chart').innerHTML=[[L('Short vowels','Voyelles courtes'),v=>v.stop<4&&v.len=='short'],[L('Long vowels','Voyelles longues'),v=>v.stop<4&&v.len=='long'],[L('Special vowels','Semi-voyelles'),v=>v.stop==4],[L('Forms before a final consonant','Formes devant une consonne finale'),v=>v.stop==5]].map(([t,f])=>`<h3>${t}</h3><div class="cells">${V.filter(f).map(cell).join('')}</div>`).join('');
+}
+function learn(){const i=S.stop;$('ltitle').textContent=ST[i][0];$('lnote').textContent=ST[i][1];$('cards').innerHTML=(i==6?[]:inStop(i)).map(card).join('');findV()}
+
+// Questions are plain data: {type,id,ask,big,sub,opts:[{t,small,th,id}],ans,...}
+const others=(v,pool,ok,n=3)=>{const out=[],used=new Set([v.s]);const add=x=>{if(x&&out.length<n&&x!=v&&!used.has(x.s)&&ok(x)){used.add(x.s);out.push(x)}};add(by[PAIR[v.id]]);shuf(pool).forEach(add);shuf(V).forEach(add);return out};
+function make(v,last){
+ const op=v.w.filter(w=>w.i),types=['read','write'];if(v.p)types.push('build','build');if(v.w.length)types.push('word');if(op.length)types.push('spell','spell');if(voice&&!mute&&op.length)types.push('hear','hear');if(!mute&&REC[v.id])types.push('listen','listen');
+ const type=pick(types.filter(t=>t!=last)),pool=inStop(v.stop),q={type,id:v.id},snd=x=>({t:x.s,small:len(x),id:x.id});let o;
+ if(type=='read'||type=='word'){const w=type=='word'?pick(v.w):null;q.ask=w?L('Which vowel do you say in this word?','Quelle voyelle entend-on dans ce mot ?'):L('Which vowel sound is this?','Quel est le son de cette voyelle ?');q.big=w?w.th:v.g;q.sub=w?w.en:v.p?'':L('Look at the vowel, not the final consonant','Regardez la voyelle, pas la consonne finale');o=[v,...others(v,pool,()=>true)].map(snd);q.w=w}
+ else if(type=='write'){const f=v.id=='ooey'?'ย':'น';q.ask=v.p?L('Which one writes this vowel?','Laquelle écrit cette voyelle ?'):L(`How is this written between ก and ${f}?`,`Comment ce son s’écrit-il entre ก et ${f} ?`);q.big=v.s;q.snd=1;q.sub=vowelOf(v);o=v.p?[v,...others(v,pool,x=>x.p)].map(x=>({t:x.g,th:1,id:x.id})):[v.g,...v.bad].map((t,i)=>({t,th:1,id:i?'':v.id}))}
+ else if(type=='listen'){q.ask=L('Listen. Which vowel do you hear?','Écoutez. Quelle voyelle entendez-vous ?');q.big='';q.snd=1;q.sub='';o=[v,...others(v,pool,x=>x.p)].map(x=>({t:x.g,th:1,id:x.id}))}
+ else if(type=='spell'||type=='hear'){const w=pick(op),c=others(v,pool,x=>x.p);if(type=='spell'&&/^ai/.test(v.id))c[0]=by[v.id=='ai1'?'ai2':'ai1'];q.w=w;q.ask=type=='spell'?L(`How do you spell "${w.en}"?`,`Comment écrit-on « ${w.en} » ?`):L('Listen. Which word do you hear?','Écoutez. Quel mot entendez-vous ?');q.big=type=='spell'?w.ph:'';q.snd=1;q.sub='';o=[v,...c].map(x=>({t:x.mk(w.i,w.t),th:1,id:x.id}))}
+ else{q.ask=/^ai/.test(v.id)?L('Build a vowel with this sound around ก','Construisez une voyelle qui a ce son autour de ก'):L('Build this vowel around ก','Construisez cette voyelle autour de ก');q.big=v.s;q.snd=1;q.sub=vowelOf(v)+L('. Tap parts to place them, tap a slot to clear it.','. Touchez un élément pour le placer, une case pour la vider.');
+  const need=[['L',v.p[0]],['T',v.p[1]],['B',v.p[2]],...[...v.p[3]].map(c=>['R',c])].filter(x=>x[1]),k=x=>x.join(),h=new Set(need.map(k));
+  const extra=shuf([['L','เ'],['L','แ'],['L','โ'],['L','ไ'],['T','ิ'],['T','ี'],['T','ึ'],['T','ื'],['T','ั'],['B','ุ'],['B','ู'],['R','ะ'],['R','า'],['R','อ'],['R','ย'],['R','ว']]).filter(x=>!h.has(k(x)));
+  q.tiles=shuf([...need,...extra.slice(0,7-need.length)]);q.b={L:'',T:'',B:'',R:''}}
+ if(o){q.opts=shuf(o);q.ans=q.opts.findIndex(x=>x.id==v.id)}
+ return q}
+function begin(stop){
+ let ids;if(stop=='r')ids=shuf(V).sort((a,b)=>lv(a.id)-lv(b.id)+((P.v[b.id]?1:0)-(P.v[a.id]?1:0))*1.5||(P.v[a.id]?.t||0)-(P.v[b.id]?.t||0)).slice(0,12);
+ else{const p=inStop(+stop);ids=shuf(p).slice(0,10);while(ids.length<10)ids.push(...shuf(p).slice(0,10-ids.length))}
+ ids=shuf(ids).map(v=>v.id);S.G={stop,todo:ids,total:ids.length,done:0,first:0,tries:0,run:0,miss:[],q:null,res:null};next();go('play');sound()}
+function next(){const G=S.G;if(!G.todo.length){if(G.stop!='r'){const a=G.first/G.total;P.st[G.stop]=Math.max(P.st[G.stop]||0,a>=.9?3:a>=.7?2:a>=.5?1:0);save()}return false}G.q=make(by[G.todo[0]],G.q?.type);G.res=null;return true}
+function draw(){
+ const G=S.G,q=G.q,r=G.res;label();
+ $('pos').textContent=L(`${G.done} of ${G.total}`,`${G.done} sur ${G.total}`)+(G.run>2?L(`, ${G.run} in a row`,`, ${G.run} d’affilée`):'');$('boat').style.left=`calc(2% + ${G.done/G.total}*(96% - 100px - clamp(110px,18vw,170px)))`;
+ $('scene').className=r?(r.ok?'yes':'no'):'';
+ $('ask').textContent=q.ask;$('big').className=q.snd?'snd':'th';$('sub').textContent=q.sub;
+ if(q.type=='hear'||q.type=='listen')$('big').innerHTML=`<button class="go" ${q.type=='hear'?`data-say="${q.w.th}"`:`data-rec="${q.id}"`}>${SP}${L('Play again','Réécouter')}</button>`;else $('big').textContent=q.big;
+ $('opts').hidden=!q.opts;$('bwrap').hidden=!q.tiles;
+ if(q.opts)$('opts').innerHTML=q.opts.map((o,i)=>`<button class="opt ${o.th?'th':''} ${r?(i==q.ans?'right':i==r.i?'wrong':''):''}" data-o="${i}" ${r?'disabled':''}>${o.t}${o.small?`<small>${o.small}</small>`:''}</button>`).join('');
+ else{document.querySelectorAll('.slot').forEach(e=>{const c=q.b[e.dataset.s];e.textContent=c?(/[TB]/.test(e.dataset.s)?'◌'+c:c):'';e.classList.toggle('full',!!c);e.disabled=!!r});
+  $('tiles').innerHTML=q.tiles.map(([s,c],i)=>`<button class="tile th" data-t="${i}" ${r?'disabled':''}>${s=='T'||s=='B'?'◌'+c:c}</button>`).join('');
+  if(by[q.id].id=='am')$('tiles').querySelectorAll('.tile').forEach((e,i)=>{if(q.tiles[i][1]=='ำ')e.textContent='◌ำ'});$('check').parentNode.hidden=!!r}
+ $('fb').hidden=!r;
+ if(r){const v=by[q.id],w=q.w||v.w[0],p=!r.ok&&q.opts?q.opts[r.i]:null,pv=p&&by[p.id],hint=v.hint[0].toLowerCase()+v.hint.slice(1);
+  const wrong=r.ok?'':q.tiles?L(`You built ${th(r.made)}. `,`Vous avez construit ${th(r.made)}. `):pv?L(`You chose ${th(pv.g)}, which is ${pv.s}. `,`Vous avez choisi ${th(pv.g)}, qui se prononce ${pv.s}. `):L(`${th(p.t)} isn't how this is written. `,`${th(p.t)} n’est pas la bonne écriture. `);
+  $('fb').innerHTML=`<strong>${r.ok?praise(G):L('Not this time','Pas cette fois')}</strong><p>${wrong}<span class="th" style="font-size:22px">${v.g}</span> ${L(`has the vowel ${v.s}: ${hint}.`,`se prononce avec la voyelle ${v.s} : ${hint}.`)}</p><div class="row">${w?word(w):'<span></span>'}<button class="go" id="nx">${G.todo.length?L('Next','Suivant'):L('Finish','Terminer')}</button></div>`;findV();$('nx').focus({preventScroll:true});$('nx').scrollIntoView({block:'nearest'})}
+}
+const praise=G=>G.run>=5?L(`${G.run} in a row!`,`${G.run} d’affilée !`):L('Correct','Bonne réponse');
+function answer(ok,x){const G=S.G,id=G.q.id,e=P.v[id]||{b:0,n:0};if(G.res)return;
+ const retry=G.miss.includes(id)&&G.again?.includes(id);
+ P.v[id]={b:ok?Math.min(5,e.b+(retry?0:1)):Math.max(0,e.b-2),n:e.n+1,t:Date.now()};save();
+ G.todo.shift();G.tries++;if(ok){G.done++;G.run++;if(!retry)G.first++;else G.again.splice(G.again.indexOf(id),1)}else{G.run=0;if(!G.miss.includes(id))G.miss.push(id);if(!retry)(G.again??=[]).push(id);G.todo.splice(Math.min(3,G.todo.length),0,id)}
+ G.res={ok,...x};draw();if(mute)return;const w=G.q.w||by[id].w[0];if(voice&&w&&G.q.type!='listen')say(w.th);else playRec(id)}
+function end(){const G=S.G,a=G.first/G.total,n=a>=.9?3:a>=.7?2:a>=.5?1:0,nx=G.stop!='r'&&+G.stop<6;$('scene').className='yes';
+ $('end').innerHTML=`<div class="stars" aria-label="${starL(n)}">${star(n)}</div><h2>${n==3?L('Smooth sailing','Une traversée parfaite'):n?L('You reached the pier','Vous voilà à quai'):L('A rough crossing','Une traversée agitée')}</h2><p style="margin:10px 0 18px">${L(`${G.first} of ${G.total} right first time.`,`${G.first} sur ${G.total} du premier coup.`)}${G.miss.length?L(' These need another look:',' À revoir :'):L(' No vowel slipped past you.',' Aucune voyelle ne vous a échappé.')}</p><div id="cards2">${G.miss.map(i=>card(by[i])).join('')}</div><div class="row" style="justify-content:center"><button class="go" data-begin="${G.stop}">${L('Play again','Rejouer')}</button>${nx?`<button class="ghost" data-stop="${+G.stop+1}">${L('Next: ','Suite : ')}${ST[+G.stop+1][0]}</button>`:''}<button class="ghost" data-home>${T.allStops}</button></div>`;findV()}
+const sound=()=>{const q=S.G.q;if(q.type=='hear')say(q.w.th);else if(q.type=='listen')playRec(q.id);else hush()};
+const step=()=>{if(next()){draw();$('board').scrollIntoView({block:'nearest'});sound()}else go('end')};
+
+addEventListener('click',e=>{const b=e.target.closest('button');if(e.target==$('dlg'))$('dlg').close();if(!b||b.disabled)return;const d=b.dataset,G=S.G;
+ if(d.say)say(d.say);else if(d.rec)playRec(d.rec);else if('home' in d)go('home');else if(d.stop){S.stop=+d.stop;if(S.stop==6)begin(6);else go('learn')}else if(d.begin)begin(d.begin);
+ else if(d.v){const v=by[d.v];$('dlg').innerHTML=card(v).replace('</article>',`<button class="ghost" style="grid-column:1/-1;margin-top:12px" id="cl">${L('Close','Fermer')}</button></article>`);findV();$('dlg').showModal();if(recOf(v.id))playRec(v.id);else if(v.w[0])say(v.w[0].th)}
+ else if(b.id=='cl')$('dlg').close();else if(b.id=='refresh')begin('r');else if(b.id=='start')begin(S.stop);else if(b.id=='nx')step();
+ else if(b.id=='mute'){mute=!mute;if(mute)hush();label();if(mute&&/hear|listen/.test(G?.q?.type)&&!G.res){G.q=make(by[G.q.id],G.q.type);draw()}}
+ else if(d.o)answer(+d.o==G.q.ans,{i:+d.o});
+ else if(d.t){const[s,c]=G.q.tiles[+d.t],B=G.q.b;B[s]=s=='R'?(B.R.length<2?B.R+c:c):c;draw()}
+ else if(d.s){const B=G.q.b;B[d.s]=d.s=='R'?B.R.slice(0,-1):'';draw()}
+ else if(b.id=='check'){const B=G.q.b,m=B.L+'ก'+B.T+B.B+B.R,g=by[G.q.id].g;if(m=='ก'){$('sub').textContent=L('Tap at least one part first.','Touchez d’abord au moins un élément.');return}answer(m==g||(/^ai/.test(G.q.id)&&/^[ไใ]ก$/.test(m)),{made:m})}});
+addEventListener('keydown',e=>{if(S.view=='play'&&!S.G.res&&S.G.q.opts&&/^[1-4]$/.test(e.key))$('opts').children[e.key-1]?.click()});
+
+// Page text and links in the chosen language
+document.documentElement.lang=LANG;document.title=T.title;
+document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=T[e.dataset.i18n]);
+document.querySelectorAll('[data-aria]').forEach(e=>e.ariaLabel=L(...e.dataset.aria.split('|')));
+$('rules').innerHTML=RULES.map(([b,p])=>`<p><b>${b}</b>${p}</p>`).join('');
+$('toCards').href=L('vowel-game.html','vowel-game.html?lang=fr');
+$('toChart').href=L('../glyph.html#/vowels','../graphie.html#/vowels');
+{const f=$('flag');f.href=L('vowel-river.html?lang=fr','vowel-river.html');f.title=f.ariaLabel=FR?'English version':'Version française';
+f.innerHTML=(FR?'<svg viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0 60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0 60 40M60 0 0 40" stroke="#C8102E" stroke-width="4"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="13"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="8"/></svg>EN':'<svg viewBox="0 0 60 40" aria-hidden="true"><rect width="20" height="40" fill="#002395"/><rect x="20" width="20" height="40" fill="#fff"/><rect x="40" width="20" height="40" fill="#ED2939"/></svg>FR')}
+if(syn)syn.onvoiceschanged=findV;
+findV();show('home');
+}
+</script>
+</body></html>

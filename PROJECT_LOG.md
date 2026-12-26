@@ -92,6 +92,21 @@ breaks it.
 Sessions 4–7 were written up afterwards from the git log and commit messages;
 the commit bodies hold the full detail.
 
+### Session 10 — 26 December 2026
+
+**Vowel river game.** New `kie/glyph/vowel-river.html`, adapted from Antoine's
+`thai-vowel-river.html`: seven stops, 37 vowel forms, questions to read, spell,
+build and listen. Bilingual like the card game (`?lang=fr` = French). A Card game
+/ River game switch links it with `vowel-game.html` both ways.
+- Vowel sounds follow `REF.vowels` of `glyph.html` (EN, IPA) and `graphie.html`
+  (FR); example words follow the letter names of those two pages (EN kh, c, ŋ /
+  FR kH, djò…). Keep the `V` array in step with them.
+- The original relied on the device's Thai voice only. It now plays the 18
+  recordings in `audio/vowels/` for the simple vowels, with a new "which vowel do
+  you hear" question; example words still need a Thai voice.
+- Progress is kept in `localStorage` (`thaiVowels`), shared by both languages. The
+  original's claude.ai cloud save was removed: it does nothing on this site.
+
 ### Session 9 — 19 December 2026
 
 **Vowel game.** New `kie/glyph/vowel-game.html`, hand-written like

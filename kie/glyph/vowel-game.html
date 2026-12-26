@@ -71,6 +71,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .start-links { display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
 .textlink { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.06em; color: var(--ink2); text-decoration: none; padding: 5px 10px; border-radius: 999px; border: 0.5px solid var(--paper3); background: white; }
 .textlink:hover { border-color: var(--gold); background: var(--gold-light); }
+/* Card game | River game — the two ways to practise the vowels (26 Dec 2026) */
+.game-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; padding: 5px; margin-bottom: 1.25rem; background: var(--paper2); border-radius: 999px; }
+.game-tabs > * { padding: 10px 8px; border-radius: 999px; font-size: 18px; color: var(--ink2); text-decoration: none; transition: background 0.15s; }
+.game-tabs > span { background: white; color: var(--ink); box-shadow: var(--shadow); }
+.game-tabs > a:hover { background: var(--gold-light); }
 .options { width: 100%; display: flex; flex-direction: column; gap: 10px; }
 .option-card {
   display: flex; align-items: center; gap: 14px; text-align: left; width: 100%;
@@ -187,6 +192,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
     <a class="textlink" id="refLink" href="#" data-i18n="refLink">Vowel chart</a>
     <a class="textlink" id="alphaLink" href="#" data-i18n="alphaLink">Alphabet game</a>
   </div>
+  <nav class="game-tabs">
+    <span aria-current="page" data-i18n="tabCards">🃏 Card game</span>
+    <a id="riverLink" href="vowel-river.html" data-i18n="tabRiver">🛶 River game</a>
+  </nav>
   <div class="options" id="options"></div>
   <button class="start-btn" id="startBtn" data-i18n="begin">Begin →</button>
 </div>
@@ -260,6 +269,7 @@ const STR = {
     logo: 'Thai <span>Vowels</span>',
     startSub: 'Learn to recognise the 32 vowel forms',
     refLink: '✍️ Vowel chart', alphaLink: '🎮 Alphabet game',
+    tabCards: '🃏 Card game', tabRiver: '🛶 River game', riverHref: 'vowel-river.html',
     refHref: '../glyph.html#/vowels', alphaHref: 'alphabet.html',
     flagHref: 'vowel-game.html?lang=fr', flagLabel: 'FR', flagTitle: 'Version française',
     optSimple: 'Simple vowels', optSimpleSub: '18 forms · 9 short + 9 long · start here',
@@ -286,6 +296,7 @@ const STR = {
     logo: 'Voyelles <span>thaïes</span>',
     startSub: 'Apprenez à reconnaître les 32 formes de voyelles',
     refLink: '✍️ Tableau des voyelles', alphaLink: '🎮 Jeu de l’alphabet',
+    tabCards: '🃏 Jeu de cartes', tabRiver: '🛶 Jeu de la rivière', riverHref: 'vowel-river.html?lang=fr',
     refHref: '../graphie.html#/vowels', alphaHref: 'alphabet.html?lang=fr',
     flagHref: 'vowel-game.html', flagLabel: 'EN', flagTitle: 'English version',
     optSimple: 'Voyelles simples', optSimpleSub: '18 formes · 9 courtes + 9 longues · commencez ici',
@@ -328,6 +339,7 @@ function applyLang() {
   });
   $('refLink').href = t('refHref');
   $('alphaLink').href = t('alphaHref');
+  $('riverLink').href = t('riverHref');
 }
 
 /* ══════════════ DATA ══════════════

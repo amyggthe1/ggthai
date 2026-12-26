@@ -31,7 +31,8 @@ kie/                    the site (~18 MB)
   <lesson>.html           16 lesson pages
   glyph/
     alphabet.html         script recognition game (consonants and numerals)
-    vowel-game.html       vowel recognition game (?lang=fr for French)
+    vowel-game.html       vowel recognition game, cards (?lang=fr for French)
+    vowel-river.html      vowel river game, sister of the above (?lang=fr for French)
     Sarabun.ttf           font used by glyph.html
     thai_stroke_order/          132 consonant GIFs / posters / outlines
     thai_numeral_stroke_order/  30 numeral GIFs / posters / outlines
