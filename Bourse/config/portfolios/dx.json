@@ -15,7 +15,7 @@
     { "ticker": "BESIY", "status": "active", "notes": "Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29.", "growth_override": null },
     { "ticker": "AMSC", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "VOYG", "status": "active", "notes": "", "growth_override": null },
-    { "ticker": "EVLV", "status": "active", "notes": "", "growth_override": null },
+    { "ticker": "EVLV", "status": "removed", "notes": "", "growth_override": null, "removed_reason": "Year-on-year revenue growth is slowing: 10.5% in the latest quarter vs 40.5% in the last fiscal year. Removed 2026-12-27." },
     { "ticker": "TEM", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "SITM", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "DGXX", "status": "active", "notes": "Business-model shift, not like-for-like growth: legacy bitcoin mining/colocation winding down, new AI/GPU revenue (Q3-26 AI-related $5.7M of $12.25M). Q3-26 missed consensus ($14.6M). Q3-26 net income helped by crypto revaluation and warrant gains: P/E unreliable. Quarters researched 2026-11-29.", "growth_override": null },
