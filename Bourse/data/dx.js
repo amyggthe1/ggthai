@@ -8566,8 +8566,8 @@ window.GARP_PORTFOLIOS["dx"] = {
    "company": "Blaize Holdings, Inc.",
    "sector": "Technology",
    "industry": "Software - Application",
-   "status": "active",
-   "removed_reason": null,
+   "status": "removed",
+   "removed_reason": "The company is having a series of issues: revenue miss, guidance cuts and DOJ/SEC subpoenas. Removed 2026-12-27.",
    "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.",
    "currency": "USD",
    "financial_currency": "USD",
@@ -10742,7 +10742,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Quotient is >5x below the portfolio median (0.304): check inputs."
+     "text": "Quotient is >5x below the portfolio median (0.324): check inputs."
     }
    ],
    "as_of": "2026-12-27",
@@ -124974,7 +124974,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Quotient is >5x below the portfolio median (0.304): check inputs."
+     "text": "Quotient is >5x below the portfolio median (0.324): check inputs."
     }
    ],
    "as_of": "2026-12-27",

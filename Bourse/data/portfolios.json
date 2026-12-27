@@ -4,20 +4,20 @@
   {
    "id": "dx",
    "name": "DX Watchlist",
-   "count": 19,
+   "count": 18,
    "tiers": {
-    "4": 9,
+    "4": 8,
     "3": 5,
     "2": 4,
     "1": 1
    },
    "not_scorable": 0,
    "top": [
-    "BZAI",
     "CRDO",
     "INOD",
     "KRKNF",
-    "AMSC"
+    "AMSC",
+    "TEM"
    ]
   },
   {

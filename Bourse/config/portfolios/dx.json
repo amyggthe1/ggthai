@@ -7,7 +7,7 @@
     { "ticker": "AIP", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "AEVA", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "OUST", "status": "active", "notes": "", "growth_override": null },
-    { "ticker": "BZAI", "status": "active", "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.", "growth_override": null },
+    { "ticker": "BZAI", "status": "removed", "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.", "growth_override": null, "removed_reason": "The company is having a series of issues: revenue miss, guidance cuts and DOJ/SEC subpoenas. Removed 2026-12-27." },
     { "ticker": "KRKNF", "status": "active", "notes": "TTM growth is mostly ACQUISITION-driven: Covelya Group consolidated from 2026-07-02 (Q3-26 revenue CAD 102.2M vs 31.3M a year earlier). Q3-26 missed consensus (~115.6M); FY26 guidance cut to CAD 250-260M from 290-320M on 2026-11-24. Quarters researched 2026-11-29.", "growth_override": null, "chart_symbol": "PNG.V" },
     { "ticker": "ONTO", "status": "active", "notes": "", "growth_override": null },
     { "ticker": "NVMI", "status": "active", "notes": "Sentronics acquisition (~$60M, closed 2025-02-03) is small vs ~$1B revenue. Q4-26 guidance $305-315M vs Q3-26 $287.8M. Quarters researched 2026-11-29.", "growth_override": null },
