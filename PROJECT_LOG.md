@@ -106,13 +106,13 @@ build and listen. Bilingual like the card game (`?lang=fr` = French). A Card gam
   you hear" question; example words still need a Thai voice.
 - Progress is kept in `localStorage` (`thaiVowels`), shared by both languages. The
   original's claude.ai cloud save was removed: it does nothing on this site.
-- 27 Dec: on `home.html`, new section *Learn with fun · Apprendre en s'amusant*
+- 27 Dec: on `home.html`, new section *Learn while having fun · Apprendre en s'amusant*
   below Script & Handwriting, with one card per language for the river game.
 
 **Food stall game (27 Dec).** New `kie/food-stall.html`, adapted from Antoine's
 `Thai food stall.html`: six districts, 77 words, typed tickets, full-sentence
 orders, a falling-letter arcade and stall decorations. `?lang=fr` = French, named
-*Au marché*. Two cards added to *Learn with fun* on `home.html`, whose grid now
+*Au marché*. Two cards added to *Learn while having fun* on `home.html`, whose grid now
 has two columns there (English left, French right).
 - English keeps the original's own spellings (j, ae, ʉ), which differ from
   `glyph.html` (c, ɛɛ, ɯ). French follows `graphie.html`; the French data sits in
