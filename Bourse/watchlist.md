@@ -1,6 +1,6 @@
 # GARP Quotient watchlist
 
-_Generated 2026-12-27 10:51 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
+_Generated 2026-12-27 11:00 UTC by `scripts/update_data.py`. Do not edit by hand: edit `config/portfolios/<portfolio>.json`._
 
 ## DX Watchlist
 
