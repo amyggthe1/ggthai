@@ -106,6 +106,8 @@ build and listen. Bilingual like the card game (`?lang=fr` = French). A Card gam
   you hear" question; example words still need a Thai voice.
 - Progress is kept in `localStorage` (`thaiVowels`), shared by both languages. The
   original's claude.ai cloud save was removed: it does nothing on this site.
+- 27 Dec: on `home.html`, new section *Learn with fun · Apprendre en s'amusant*
+  below Script & Handwriting, with one card per language for the river game.
 
 ### Session 9 — 19 December 2026
 
