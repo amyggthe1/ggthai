@@ -52,6 +52,8 @@
     display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
     gap:1rem;margin-top:1.2rem;
   }
+  /* Two columns: English card on the left, its French twin on the right */
+  .grid.pairs{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
   .card{
     background:#fff;border:1px solid var(--border);border-radius:var(--radius);
     padding:1.2rem 1.3rem;text-decoration:none;color:inherit;display:flex;
@@ -133,9 +135,9 @@
 
   </div>
 
-  <!-- Vowel river game (27 Dec 2026): one card per language, same page behind -->
+  <!-- Vowel river and food stall games (27 Dec 2026): one card per language, same page behind -->
   <h2 class="section-title">Learn with fun &nbsp;·&nbsp; <span lang="fr">Apprendre en s’amusant</span></h2>
-  <div class="grid">
+  <div class="grid pairs">
 
     <a class="card" href="glyph/vowel-river.html">
       <span class="icon">🛶</span>
@@ -150,6 +152,22 @@
       <h3>La rivière des voyelles</h3>
       <span class="thai" lang="th">เกมสระ</span>
       <span class="desc">Guidez la pirogue du chat : lisez, construisez et écoutez chaque voyelle thaïe.</span>
+      <span class="arrow">Jouer en français →</span>
+    </a>
+
+    <a class="card" href="food-stall.html">
+      <span class="icon">🍜</span>
+      <h3>Thai Food Stall</h3>
+      <span class="thai">ร้านอาหาร</span>
+      <span class="desc">Run a Bangkok food stall: read each order in Thai, then type the ticket.</span>
+      <span class="arrow">Play in English →</span>
+    </a>
+
+    <a class="card" href="food-stall.html?lang=fr" lang="fr">
+      <span class="icon">🍜</span>
+      <h3>Au marché</h3>
+      <span class="thai" lang="th">ร้านอาหาร</span>
+      <span class="desc">Tenez un stand à Bangkok : lisez chaque commande en thaï, puis écrivez le ticket.</span>
       <span class="arrow">Jouer en français →</span>
     </a>
 

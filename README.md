@@ -28,6 +28,7 @@ kie/                    the site (~18 MB)
   lessons.html            directory of all 16 lesson pages
   index.html              the vocabulary quiz
   glyph.html              consonant stroke practice  (generated — see below)
+  food-stall.html         food stall game: read and type Thai orders (?lang=fr for French, "Au marché")
   <lesson>.html           16 lesson pages
   glyph/
     alphabet.html         script recognition game (consonants and numerals)

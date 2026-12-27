@@ -109,6 +109,17 @@ build and listen. Bilingual like the card game (`?lang=fr` = French). A Card gam
 - 27 Dec: on `home.html`, new section *Learn with fun · Apprendre en s'amusant*
   below Script & Handwriting, with one card per language for the river game.
 
+**Food stall game (27 Dec).** New `kie/food-stall.html`, adapted from Antoine's
+`Thai food stall.html`: six districts, 77 words, typed tickets, full-sentence
+orders, a falling-letter arcade and stall decorations. `?lang=fr` = French, named
+*Au marché*. Two cards added to *Learn with fun* on `home.html`, whose grid now
+has two columns there (English left, French right).
+- English keeps the original's own spellings (j, ae, ʉ), which differ from
+  `glyph.html` (c, ɛɛ, ɯ). French follows `graphie.html`; the French data sits in
+  `FRD`, `FRL`, `FRW` and `FRI`, keyed by the Thai text. A new word needs both.
+- Progress is kept in `localStorage` (`thai-stall`), shared by both languages; the
+  claude.ai cloud save was removed. The game has no sound.
+
 ### Session 9 — 19 December 2026
 
 **Vowel game.** New `kie/glyph/vowel-game.html`, hand-written like
