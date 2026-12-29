@@ -2,7 +2,7 @@ window.GARP_PORTFOLIOS = window.GARP_PORTFOLIOS || {};
 window.GARP_PORTFOLIOS["dx"] = {
  "id": "dx",
  "name": "DX Watchlist",
- "generated_at": "2026-12-27 11:00 UTC",
+ "generated_at": "2026-12-29 04:20 UTC",
  "sec_used": false,
  "tickers": [
   {
@@ -15,20 +15,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 40.01,
-   "price_date": "2026-12-24",
-   "market_cap": 16667312128.0,
+   "price": 40.38,
+   "price_date": "2026-12-28",
+   "market_cap": 16821447680.0,
    "ttm_revenue": 802636000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-07-31",
    "ttm_revenue_yahoo": 851811008.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 20.766,
-   "ps_yahoo": 19.567,
-   "ps_forward": 15.172,
+   "ps": 20.958,
+   "ps_yahoo": 19.748,
+   "ps_forward": 15.313,
    "pe_trailing": null,
-   "pe_forward": 1023.8,
+   "pe_forward": 1033.3,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -737158000.0,
    "operating_income_ttm": -759792000.0,
@@ -39,16 +39,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.2196,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": 0.6547,
+   "garp_q": 0.6607,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 20.77,
-    "tier2_below": 41.53,
-    "tier3_below": 69.22
+    "tier1_below": 20.96,
+    "tier2_below": 41.92,
+    "tier3_below": 69.86
    },
    "latest_q_yoy": 0.2915,
    "fx_rate": null,
@@ -319,8 +319,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       39.29
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       40.01
+     ],
+     [
+      "2026-12-28",
+      40.38
      ]
     ],
     "ma200": [
@@ -423,29 +427,33 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       16.3246
+     ],
+     [
+      "2027-01-01",
+      16.4787
      ]
     ],
     "fits": {
      "max": {
       "start": "2025-09-18",
-      "end": "2026-12-24",
-      "years": 1.26,
-      "n_days": 320,
-      "a": 2.673836,
-      "b": 0.135386,
-      "sigma": 0.379498,
-      "trend_cagr": 0.145,
-      "sigma_pct": 0.4616,
-      "z": 2.224,
+      "end": "2026-12-28",
+      "years": 1.28,
+      "n_days": 321,
+      "a": 2.668567,
+      "b": 0.147817,
+      "sigma": 0.381855,
+      "trend_cagr": 0.1593,
+      "sigma_pct": 0.465,
+      "z": 2.203,
       "zone": "Far above trend (beyond +2σ)",
       "levels": {
-       "-2": 8.0534,
-       "-1": 11.7704,
-       "0": 17.203,
-       "1": 25.1431,
-       "2": 36.7479
+       "-2": 8.1128,
+       "-1": 11.8853,
+       "0": 17.412,
+       "1": 25.5085,
+       "2": 37.37
       },
-      "last_close": 40.01
+      "last_close": 40.38
      }
     },
     "history_years": 1.3,
@@ -589,7 +597,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "TTM revenue from the last 4 quarters (802.6M) differs from Yahoo's TTM figure (851.8M) by 6%: check which is right."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -602,20 +610,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 18.74,
-   "price_date": "2026-12-24",
-   "market_cap": 932035072.0,
+   "price": 18.4,
+   "price_date": "2026-12-28",
+   "market_cap": 915125184.0,
    "ttm_revenue": 91869000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 92981000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 10.145,
-   "ps_yahoo": 10.024,
-   "ps_forward": 7.954,
+   "ps": 9.961,
+   "ps_yahoo": 9.842,
+   "ps_forward": 7.81,
    "pe_trailing": null,
-   "pe_forward": 153.0,
+   "pe_forward": 150.2,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -41682000.0,
    "operating_income_ttm": -40071000.0,
@@ -626,16 +634,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.1829,
    "cagr3": 0.119,
    "cagr5": null,
-   "garp_q": 0.4556,
+   "garp_q": 0.4473,
    "tier": 3,
    "tier_name": "Great",
    "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 10.15,
-    "tier2_below": 20.29,
-    "tier3_below": 33.82
+    "tier1_below": 9.96,
+    "tier2_below": 19.92,
+    "tier3_below": 33.2
    },
    "latest_q_yoy": 0.4173,
    "fx_rate": null,
@@ -1718,8 +1726,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       21.26
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       18.74
+     ],
+     [
+      "2026-12-28",
+      18.4
      ]
     ],
     "ma200": [
@@ -2638,71 +2650,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       25.6435
+     ],
+     [
+      "2027-01-01",
+      25.6621
      ]
     ],
     "fits": {
      "max": {
       "start": "2021-10-27",
-      "end": "2026-12-24",
-      "years": 5.16,
-      "n_days": 1296,
-      "a": 1.8302,
-      "b": 0.177749,
-      "sigma": 0.494073,
-      "trend_cagr": 0.1945,
-      "sigma_pct": 0.639,
-      "z": 0.372,
+      "end": "2026-12-28",
+      "years": 5.17,
+      "n_days": 1297,
+      "a": 1.829949,
+      "b": 0.177895,
+      "sigma": 0.493903,
+      "trend_cagr": 0.1947,
+      "sigma_pct": 0.6387,
+      "z": 0.33,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 5.8061,
-       "-1": 9.516,
-       "0": 15.5965,
-       "1": 25.5624,
-       "2": 41.8962
+       "-2": 5.8223,
+       "-1": 9.541,
+       "0": 15.6348,
+       "1": 25.6207,
+       "2": 41.9847
       },
-      "last_close": 18.74
+      "last_close": 18.4
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 1.688708,
-      "b": 0.229548,
-      "sigma": 0.436622,
-      "trend_cagr": 0.258,
-      "sigma_pct": 0.5475,
-      "z": 0.22,
+      "a": 1.68476,
+      "b": 0.230957,
+      "sigma": 0.434821,
+      "trend_cagr": 0.2598,
+      "sigma_pct": 0.5447,
+      "z": 0.168,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 7.1076,
-       "-1": 10.9988,
-       "0": 17.0203,
-       "1": 26.3384,
-       "2": 40.7579
+       "-2": 7.1689,
+       "-1": 11.0736,
+       "0": 17.1053,
+       "1": 26.4223,
+       "2": 40.8142
       },
-      "last_close": 18.74
+      "last_close": 18.4
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 1.662185,
-      "b": 0.533888,
-      "sigma": 0.268983,
-      "trend_cagr": 0.7055,
-      "sigma_pct": 0.3086,
-      "z": -1.229,
+      "n_days": 752,
+      "a": 1.664865,
+      "b": 0.533539,
+      "sigma": 0.269411,
+      "trend_cagr": 0.705,
+      "sigma_pct": 0.3092,
+      "z": -1.312,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 15.2309,
-       "-1": 19.9316,
-       "0": 26.0832,
-       "1": 34.1333,
-       "2": 44.6679
+       "-2": 15.2873,
+       "-1": 20.0141,
+       "0": 26.2023,
+       "1": 34.3038,
+       "2": 44.9103
       },
-      "last_close": 18.74
+      "last_close": 18.4
      }
     },
     "history_years": 5.2,
@@ -2868,7 +2884,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "TTM growth 22.3% is >1.5x the 3-yr CAGR (11.9%): possible one-year spike."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -2881,18 +2897,18 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 9.64,
-   "price_date": "2026-12-24",
-   "market_cap": 673800064.0,
+   "price": 9.54,
+   "price_date": "2026-12-28",
+   "market_cap": 666810432.0,
    "ttm_revenue": 24688000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 24688000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 27.293,
-   "ps_yahoo": 27.293,
-   "ps_forward": 9.675,
+   "ps": 27.009,
+   "ps_yahoo": 27.009,
+   "ps_forward": 9.575,
    "pe_trailing": null,
    "pe_forward": -6.1,
    "pe_note": "Not meaningful (net loss).",
@@ -2905,16 +2921,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 1.2357,
    "cagr3": 0.6277,
    "cagr5": null,
-   "garp_q": 0.2745,
+   "garp_q": 0.2716,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 27.29,
-    "tier2_below": 54.59,
-    "tier3_below": 90.98
+    "tier1_below": 27.01,
+    "tier2_below": 54.02,
+    "tier3_below": 90.03
    },
    "latest_q_yoy": 0.8634,
    "fx_rate": null,
@@ -4345,8 +4361,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       10.55
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       9.64
+     ],
+     [
+      "2026-12-28",
+      9.54
      ]
     ],
     "ma200": [
@@ -5613,71 +5633,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       16.0738
+     ],
+     [
+      "2027-01-01",
+      16.045
      ]
     ],
     "fits": {
      "max": {
       "start": "2020-02-27",
-      "end": "2026-12-24",
-      "years": 6.82,
-      "n_days": 1717,
-      "a": 3.628308,
-      "b": -0.289986,
-      "sigma": 0.83246,
-      "trend_cagr": -0.2517,
-      "sigma_pct": 1.299,
-      "z": 0.74,
+      "end": "2026-12-28",
+      "years": 6.83,
+      "n_days": 1718,
+      "a": 3.627602,
+      "b": -0.289675,
+      "sigma": 0.832347,
+      "trend_cagr": -0.2515,
+      "sigma_pct": 1.2987,
+      "z": 0.73,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 0.985,
-       "-1": 2.2645,
-       "0": 5.206,
-       "1": 11.9684,
-       "2": 27.515
+       "-2": 0.9835,
+       "-1": 2.2608,
+       "0": 5.1969,
+       "1": 11.9461,
+       "2": 27.4605
       },
-      "last_close": 9.64
+      "last_close": 9.54
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 2.033298,
-      "b": 0.050135,
-      "sigma": 0.717169,
-      "trend_cagr": 0.0514,
-      "sigma_pct": 1.0486,
-      "z": -0.025,
+      "a": 2.028044,
+      "b": 0.051739,
+      "sigma": 0.715535,
+      "trend_cagr": 0.0531,
+      "sigma_pct": 1.0453,
+      "z": -0.044,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 2.3378,
-       "-1": 4.7892,
-       "0": 9.8112,
-       "1": 20.0995,
-       "2": 41.1764
+       "-2": 2.3529,
+       "-1": 4.8123,
+       "0": 9.8424,
+       "1": 20.1306,
+       "2": 41.1726
       },
-      "last_close": 9.64
+      "last_close": 9.54
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 1.129985,
-      "b": 0.664296,
-      "sigma": 0.480818,
-      "trend_cagr": 0.9431,
-      "sigma_pct": 0.6174,
-      "z": -1.776,
+      "n_days": 752,
+      "a": 1.132495,
+      "b": 0.663705,
+      "sigma": 0.481891,
+      "trend_cagr": 0.942,
+      "sigma_pct": 0.6191,
+      "z": -1.802,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 8.6543,
-       "-1": 13.9974,
-       "0": 22.6394,
-       "1": 36.6169,
-       "2": 59.224
+       "-2": 8.6736,
+       "-1": 14.0437,
+       "0": 22.7386,
+       "1": 36.8168,
+       "2": 59.6112
       },
-      "last_close": 9.64
+      "last_close": 9.54
      }
     },
     "history_years": 6.8,
@@ -5844,10 +5868,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 9.68 far below trailing 27.29: consensus assumes a lot."
+     "text": "Forward P/S 9.57 far below trailing 27.01: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -5860,20 +5884,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 28.91,
-   "price_date": "2026-12-24",
-   "market_cap": 2110348160.0,
+   "price": 28.72,
+   "price_date": "2026-12-28",
+   "market_cap": 2096478592.0,
    "ttm_revenue": 224707000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 224707008.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 9.392,
-   "ps_yahoo": 9.392,
-   "ps_forward": 6.912,
+   "ps": 9.33,
+   "ps_yahoo": 9.33,
+   "ps_forward": 6.867,
    "pe_trailing": null,
-   "pe_forward": 304.3,
+   "pe_forward": 302.3,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -45750000.0,
    "operating_income_ttm": -57613000.0,
@@ -5884,16 +5908,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.3553,
    "cagr3": 0.6042,
    "cagr5": null,
-   "garp_q": 0.179,
+   "garp_q": 0.1778,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 9.39,
-    "tier2_below": 18.78,
-    "tier3_below": 31.31
+    "tier1_below": 9.33,
+    "tier2_below": 18.66,
+    "tier3_below": 31.1
    },
    "latest_q_yoy": 0.5009,
    "fx_rate": null,
@@ -7196,8 +7220,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       30.15
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       28.91
+     ],
+     [
+      "2026-12-28",
+      28.72
      ]
     ],
     "ma200": [
@@ -8332,71 +8360,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       34.1294
+     ],
+     [
+      "2027-01-01",
+      34.1602
      ]
     ],
     "fits": {
      "max": {
       "start": "2020-10-09",
-      "end": "2026-12-24",
-      "years": 6.21,
-      "n_days": 1560,
-      "a": 3.660065,
-      "b": -0.207968,
-      "sigma": 0.934516,
-      "trend_cagr": -0.1878,
-      "sigma_pct": 1.546,
-      "z": 1.065,
+      "end": "2026-12-28",
+      "years": 6.22,
+      "n_days": 1561,
+      "a": 3.658798,
+      "b": -0.207356,
+      "sigma": 0.934552,
+      "trend_cagr": -0.1873,
+      "sigma_pct": 1.5461,
+      "z": 1.057,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 1.6491,
-       "-1": 4.1986,
-       "0": 10.6896,
-       "1": 27.2154,
-       "2": 69.2898
+       "-2": 1.6494,
+       "-1": 4.1995,
+       "0": 10.6923,
+       "1": 27.2235,
+       "2": 69.313
       },
-      "last_close": 28.91
+      "last_close": 28.72
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 2.222746,
-      "b": 0.166611,
-      "sigma": 0.68034,
-      "trend_cagr": 0.1813,
-      "sigma_pct": 0.9745,
-      "z": 0.455,
+      "a": 2.217045,
+      "b": 0.168602,
+      "sigma": 0.678512,
+      "trend_cagr": 0.1836,
+      "sigma_pct": 0.9709,
+      "z": 0.439,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 5.4392,
-       "-1": 10.74,
-       "0": 21.2067,
-       "1": 41.8737,
-       "2": 82.6817
+       "-2": 5.4899,
+       "-1": 10.8203,
+       "0": 21.3263,
+       "1": 42.0329,
+       "2": 82.8445
       },
-      "last_close": 28.91
+      "last_close": 28.72
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 1.758537,
-      "b": 0.676098,
-      "sigma": 0.323005,
-      "trend_cagr": 0.9662,
-      "sigma_pct": 0.3813,
-      "z": -1.298,
+      "n_days": 752,
+      "a": 1.759632,
+      "b": 0.676826,
+      "sigma": 0.323093,
+      "trend_cagr": 0.9676,
+      "sigma_pct": 0.3814,
+      "z": -1.34,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 23.048,
-       "-1": 31.8356,
-       "0": 43.9737,
-       "1": 60.7396,
-       "2": 83.898
+       "-2": 23.2055,
+       "-1": 32.0559,
+       "0": 44.2818,
+       "1": 61.1706,
+       "2": 84.5007
       },
-      "last_close": 28.91
+      "last_close": 28.72
      }
     },
     "history_years": 6.2,
@@ -8558,7 +8590,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 50.1%. Check the latest filings and set growth_override."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -8571,20 +8603,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "CLAUDE.md lesson: scored 0.014, then collapsed on a revenue miss, guidance cuts and DOJ/SEC subpoenas.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 0.24,
-   "price_date": "2026-12-24",
-   "market_cap": 35339772.0,
+   "price": 0.21,
+   "price_date": "2026-12-28",
+   "market_cap": 30496322.0,
    "ttm_revenue": 50366000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-06-30",
    "ttm_revenue_yahoo": 50366000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 0.702,
-   "ps_yahoo": 0.702,
-   "ps_forward": 0.311,
+   "ps": 0.605,
+   "ps_yahoo": 0.605,
+   "ps_forward": 0.269,
    "pe_trailing": null,
-   "pe_forward": -0.8,
+   "pe_forward": -0.7,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -81016000.0,
    "operating_income_ttm": -97929000.0,
@@ -8602,9 +8634,9 @@ window.GARP_PORTFOLIOS["dx"] = {
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 0.7,
-    "tier2_below": 1.4,
-    "tier3_below": 2.34
+    "tier1_below": 0.61,
+    "tier2_below": 1.21,
+    "tier3_below": 2.02
    },
    "latest_q_yoy": 5.0469,
    "fx_rate": null,
@@ -9631,8 +9663,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       0.248
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       0.244
+     ],
+     [
+      "2026-12-28",
+      0.21
      ]
     ],
     "ma200": [
@@ -10495,71 +10531,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       0.947325
+     ],
+     [
+      "2027-01-01",
+      0.942825
      ]
     ],
     "fits": {
      "max": {
       "start": "2022-01-31",
-      "end": "2026-12-24",
-      "years": 4.9,
-      "n_days": 1231,
-      "a": 3.157586,
-      "b": -0.63683,
-      "sigma": 0.660735,
-      "trend_cagr": -0.471,
-      "sigma_pct": 0.9362,
-      "z": -2.196,
+      "end": "2026-12-28",
+      "years": 4.91,
+      "n_days": 1232,
+      "a": 3.160159,
+      "b": -0.638408,
+      "sigma": 0.662022,
+      "trend_cagr": -0.4719,
+      "sigma_pct": 0.9387,
+      "z": -2.4,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 0.2777,
-       "-1": 0.5376,
-       "0": 1.0409,
-       "1": 2.0155,
-       "2": 3.9024
+       "-2": 0.2736,
+       "-1": 0.5304,
+       "0": 1.0284,
+       "1": 1.9937,
+       "2": 3.8653
       },
-      "last_close": 0.244
+      "last_close": 0.21
      },
      "5y": {
       "start": "2022-01-31",
-      "end": "2026-12-24",
-      "years": 4.9,
-      "n_days": 1231,
-      "a": 3.157586,
-      "b": -0.63683,
-      "sigma": 0.660735,
-      "trend_cagr": -0.471,
-      "sigma_pct": 0.9362,
-      "z": -2.196,
+      "end": "2026-12-28",
+      "years": 4.91,
+      "n_days": 1232,
+      "a": 3.160159,
+      "b": -0.638408,
+      "sigma": 0.662022,
+      "trend_cagr": -0.4719,
+      "sigma_pct": 0.9387,
+      "z": -2.4,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 0.2777,
-       "-1": 0.5376,
-       "0": 1.0409,
-       "1": 2.0155,
-       "2": 3.9024
+       "-2": 0.2736,
+       "-1": 0.5304,
+       "0": 1.0284,
+       "1": 1.9937,
+       "2": 3.8653
       },
-      "last_close": 0.244
+      "last_close": 0.21
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 3.08373,
-      "b": -1.294519,
-      "sigma": 0.492063,
-      "trend_cagr": -0.726,
-      "sigma_pct": 0.6357,
-      "z": -1.254,
+      "n_days": 752,
+      "a": 3.086152,
+      "b": -1.300271,
+      "sigma": 0.491795,
+      "trend_cagr": -0.7275,
+      "sigma_pct": 0.6352,
+      "z": -1.515,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 0.169,
-       "-1": 0.2765,
-       "0": 0.4522,
-       "1": 0.7397,
-       "2": 1.2099
+       "-2": 0.1654,
+       "-1": 0.2705,
+       "0": 0.4424,
+       "1": 0.7234,
+       "2": 1.183
       },
-      "last_close": 0.244
+      "last_close": 0.21
      }
     },
     "history_years": 4.9,
@@ -10636,7 +10676,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "fcf": -83421000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": -0.576,
+     "fcf_ps": -0.5744,
      "bvps": 0.2997,
      "roe": -1.8933,
      "bvps_end": "2026-06-30"
@@ -10738,14 +10778,14 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 0.31 far below trailing 0.70: consensus assumes a lot."
+     "text": "Forward P/S 0.27 far below trailing 0.61: consensus assumes a lot."
     },
     {
      "level": "warn",
-     "text": "Quotient is >5x below the portfolio median (0.324): check inputs."
+     "text": "Quotient is >5x below the portfolio median (0.320): check inputs."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -10758,18 +10798,18 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "TTM growth is mostly ACQUISITION-driven: Covelya Group consolidated from 2026-07-02 (Q3-26 revenue CAD 102.2M vs 31.3M a year earlier). Q3-26 missed consensus (~115.6M); FY26 guidance cut to CAD 250-260M from 290-320M on 2026-11-24. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "CAD",
-   "price": 2.41,
-   "price_date": "2026-12-24",
-   "market_cap": 897570112.0,
+   "price": 2.37,
+   "price_date": "2026-12-28",
+   "market_cap": 880845184.0,
    "ttm_revenue": 179610000.0,
    "ttm_revenue_prior": 101930000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 179604000.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 7.167,
-   "ps_yahoo": 4.997,
-   "ps_forward": 2.599,
+   "ps": 7.041,
+   "ps_yahoo": 4.904,
+   "ps_forward": 2.553,
    "pe_trailing": null,
    "pe_forward": null,
    "pe_note": "Not meaningful (net loss).",
@@ -10782,19 +10822,19 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.9526,
    "cagr3": 0.3569,
    "cagr5": 0.5273,
-   "garp_q": 0.094,
+   "garp_q": 0.0924,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 7.17,
-    "tier2_below": 14.33,
-    "tier3_below": 23.89
+    "tier1_below": 7.04,
+    "tier2_below": 14.08,
+    "tier3_below": 23.47
    },
    "latest_q_yoy": 2.2649,
-   "fx_rate": 0.697301,
+   "fx_rate": 0.696476,
    "price_trend": {
     "weekly": [
      [
@@ -15859,11 +15899,11 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "info",
-     "text": "Quote in USD, reports in CAD: revenue converted at 0.6973 USD/CAD."
+     "text": "Quote in USD, reports in CAD: revenue converted at 0.6965 USD/CAD."
     },
     {
      "level": "info",
-     "text": "Yahoo's P/S 5.00 divides a USD market cap by CAD revenue (no currency conversion); the converted P/S is 7.17."
+     "text": "Yahoo's P/S 4.90 divides a USD market cap by CAD revenue (no currency conversion); the converted P/S is 7.04."
     },
     {
      "level": "warn",
@@ -15871,10 +15911,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 2.60 far below trailing 7.17: consensus assumes a lot."
+     "text": "Forward P/S 2.55 far below trailing 7.04: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -15887,20 +15927,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 168.72,
-   "price_date": "2026-12-24",
-   "market_cap": 8281507840.0,
+   "price": 175.0,
+   "price_date": "2026-12-28",
+   "market_cap": 8589757440.0,
    "ttm_revenue": 1311692000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1311692032.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 6.314,
-   "ps_yahoo": 6.314,
-   "ps_forward": 4.081,
-   "pe_trailing": 55.5,
-   "pe_forward": 13.1,
+   "ps": 6.549,
+   "ps_yahoo": 6.549,
+   "ps_forward": 4.233,
+   "pe_trailing": 57.6,
+   "pe_forward": 13.6,
    "pe_note": "Elevated.",
    "net_income_ttm": 151227000.0,
    "operating_income_ttm": 223521000.0,
@@ -15911,16 +15951,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.3652,
    "cagr3": 0.0,
    "cagr5": null,
-   "garp_q": 3.4743,
+   "garp_q": 3.6036,
    "tier": 1,
    "tier_name": "Caution warranted",
    "tier_verdict": "Growth may not justify the valuation",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.31,
-    "tier2_below": 12.63,
-    "tier3_below": 21.05
+    "tier1_below": 6.55,
+    "tier2_below": 13.1,
+    "tier3_below": 21.83
    },
    "latest_q_yoy": 0.8779,
    "fx_rate": null,
@@ -17419,8 +17459,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       188.37
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       168.72
+     ],
+     [
+      "2026-12-28",
+      175.0
      ]
     ],
     "ma200": [
@@ -18755,71 +18799,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       256.336
+     ],
+     [
+      "2027-01-01",
+      256.288
      ]
     ],
     "fits": {
      "max": {
       "start": "2019-10-28",
-      "end": "2026-12-24",
-      "years": 7.16,
-      "n_days": 1800,
-      "a": 3.586405,
-      "b": 0.281671,
-      "sigma": 0.274948,
-      "trend_cagr": 0.3253,
-      "sigma_pct": 0.3165,
-      "z": -1.724,
+      "end": "2026-12-28",
+      "years": 7.17,
+      "n_days": 1801,
+      "a": 3.586893,
+      "b": 0.281466,
+      "sigma": 0.275068,
+      "trend_cagr": 0.3251,
+      "sigma_pct": 0.3166,
+      "z": -1.598,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 156.39,
-       "-1": 205.8815,
-       "0": 271.0353,
-       "1": 356.8079,
-       "2": 469.7242
+       "-2": 156.6822,
+       "-1": 206.2908,
+       "0": 271.6066,
+       "1": 357.6026,
+       "2": 470.8266
       },
-      "last_close": 168.72
+      "last_close": 175.0
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 4.309832,
-      "b": 0.240681,
-      "sigma": 0.283283,
+      "a": 4.310034,
+      "b": 0.240651,
+      "sigma": 0.283312,
       "trend_cagr": 0.2721,
       "sigma_pct": 0.3275,
-      "z": -1.351,
+      "z": -1.23,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 140.4049,
-       "-1": 186.3849,
-       "0": 247.4223,
-       "1": 328.4484,
-       "2": 436.009
+       "-2": 140.6821,
+       "-1": 186.7582,
+       "0": 247.9251,
+       "1": 329.1252,
+       "2": 436.92
       },
-      "last_close": 168.72
+      "last_close": 175.0
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 5.033069,
-      "b": 0.104074,
-      "sigma": 0.312072,
-      "trend_cagr": 0.1097,
-      "sigma_pct": 0.3663,
-      "z": -0.694,
+      "n_days": 752,
+      "a": 5.033929,
+      "b": 0.103689,
+      "sigma": 0.312349,
+      "trend_cagr": 0.1093,
+      "sigma_pct": 0.3666,
+      "z": -0.577,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 112.2409,
-       "-1": 153.3496,
-       "0": 209.5144,
-       "1": 286.2498,
-       "2": 391.0898
+       "-2": 112.2096,
+       "-1": 153.3492,
+       "0": 209.5718,
+       "1": 286.4074,
+       "2": 391.4133
       },
-      "last_close": 168.72
+      "last_close": 175.0
      }
     },
     "history_years": 7.2,
@@ -18985,7 +19033,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "TTM growth 1.8% is >1.5x the 3-yr CAGR (0.0%): possible one-year spike."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -18998,20 +19046,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "Sentronics acquisition (~$60M, closed 2025-02-03) is small vs ~$1B revenue. Q4-26 guidance $305-315M vs Q3-26 $287.8M. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 289.33,
-   "price_date": "2026-12-24",
-   "market_cap": 9202476032.0,
+   "price": 291.68,
+   "price_date": "2026-12-28",
+   "market_cap": 9277220864.0,
    "ttm_revenue": 1000731000.0,
    "ttm_revenue_prior": 852719000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1000731008.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 9.196,
-   "ps_yahoo": 9.196,
-   "ps_forward": 6.623,
-   "pe_trailing": 32.8,
-   "pe_forward": 20.8,
+   "ps": 9.27,
+   "ps_yahoo": 9.27,
+   "ps_forward": 6.677,
+   "pe_trailing": 33.8,
+   "pe_forward": 21.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 298917000.0,
    "operating_income_ttm": 253468000.0,
@@ -19022,16 +19070,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.2791,
    "cagr3": 0.1555,
    "cagr5": null,
-   "garp_q": 0.5298,
+   "garp_q": 0.5341,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 9.2,
-    "tier2_below": 18.39,
-    "tier3_below": 30.65
+    "tier1_below": 9.27,
+    "tier2_below": 18.54,
+    "tier3_below": 30.9
    },
    "latest_q_yoy": 0.2815,
    "fx_rate": null,
@@ -24610,8 +24658,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       326.74
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       289.33
+     ],
+     [
+      "2026-12-28",
+      291.68
      ]
     ],
     "ma200": [
@@ -30026,92 +30078,96 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       415.086
+     ],
+     [
+      "2027-01-01",
+      414.444
      ]
     ],
     "fits": {
      "max": {
       "start": "2000-04-11",
-      "end": "2026-12-24",
-      "years": 26.7,
-      "n_days": 6717,
-      "a": 0.109176,
-      "b": 0.187048,
-      "sigma": 0.79024,
+      "end": "2026-12-28",
+      "years": 26.71,
+      "n_days": 6718,
+      "a": 0.109006,
+      "b": 0.187067,
+      "sigma": 0.790211,
       "trend_cagr": 0.2057,
       "sigma_pct": 1.2039,
-      "z": 0.713,
+      "z": 0.721,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 33.8962,
-       "-1": 74.7046,
-       "0": 164.6434,
-       "1": 362.8616,
-       "2": 799.7197
+       "-2": 33.9792,
+       "-1": 74.8854,
+       "0": 165.037,
+       "1": 363.7189,
+       "2": 801.5864
       },
-      "last_close": 289.33
+      "last_close": 291.68
      },
      "10y": {
-      "start": "2016-12-27",
-      "end": "2026-12-24",
-      "years": 9.99,
+      "start": "2016-12-28",
+      "end": "2026-12-28",
+      "years": 10.0,
       "n_days": 2513,
-      "a": 2.782659,
-      "b": 0.326831,
-      "sigma": 0.229052,
-      "trend_cagr": 0.3866,
-      "sigma_pct": 0.2574,
-      "z": -1.66,
+      "a": 2.784156,
+      "b": 0.326696,
+      "sigma": 0.229142,
+      "trend_cagr": 0.3864,
+      "sigma_pct": 0.2575,
+      "z": -1.637,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 267.6652,
-       "-1": 336.5641,
-       "0": 423.198,
-       "1": 532.132,
-       "2": 669.1064
+       "-2": 268.3747,
+       "-1": 337.4868,
+       "0": 424.3967,
+       "1": 533.6879,
+       "2": 671.1237
       },
-      "last_close": 289.33
+      "last_close": 291.68
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 4.311604,
-      "b": 0.358574,
-      "sigma": 0.215374,
-      "trend_cagr": 0.4313,
-      "sigma_pct": 0.2403,
-      "z": -2.014,
-      "zone": "Far below trend (beyond -2σ)",
+      "a": 4.311137,
+      "b": 0.358803,
+      "sigma": 0.214881,
+      "trend_cagr": 0.4316,
+      "sigma_pct": 0.2397,
+      "z": -1.998,
+      "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 290.1897,
-       "-1": 359.9297,
-       "0": 446.4299,
-       "1": 553.7184,
-       "2": 686.7909
+       "-2": 291.5305,
+       "-1": 361.4146,
+       "0": 448.0508,
+       "1": 555.4549,
+       "2": 688.6054
       },
-      "last_close": 289.33
+      "last_close": 291.68
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 5.047969,
-      "b": 0.363039,
-      "sigma": 0.195454,
-      "trend_cagr": 0.4377,
-      "sigma_pct": 0.2159,
-      "z": -2.393,
+      "n_days": 752,
+      "a": 5.052674,
+      "b": 0.361066,
+      "sigma": 0.196177,
+      "trend_cagr": 0.4349,
+      "sigma_pct": 0.2167,
+      "z": -2.347,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 312.4483,
-       "-1": 379.8941,
-       "0": 461.899,
-       "1": 561.6057,
-       "2": 682.8353
+       "-2": 312.2381,
+       "-1": 379.9131,
+       "0": 462.2561,
+       "1": 562.4463,
+       "2": 684.3518
       },
-      "last_close": 289.33
+      "last_close": 291.68
      }
     },
     "history_years": 26.7,
@@ -30283,7 +30339,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     }
    ],
    "flags": [],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -30296,20 +30352,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "Organic: Visual Layer acquisition (2026) immaterial. Guidance: Q4-26 ~$180M, FY26 ~$595M, 2027 >$800M (35%+). Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 81.35,
-   "price_date": "2026-12-24",
-   "market_cap": 3801098240.0,
+   "price": 82.15,
+   "price_date": "2026-12-28",
+   "market_cap": 3838478592.0,
    "ttm_revenue": 544320000.0,
    "ttm_revenue_prior": 485241000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 544320000.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 6.983,
-   "ps_yahoo": 6.983,
-   "ps_forward": 4.718,
-   "pe_trailing": 31.2,
-   "pe_forward": 15.9,
+   "ps": 7.052,
+   "ps_yahoo": 7.052,
+   "ps_forward": 4.764,
+   "pe_trailing": 30.9,
+   "pe_forward": 16.0,
    "pe_note": "Elevated.",
    "net_income_ttm": 133682000.0,
    "operating_income_ttm": 126013000.0,
@@ -30320,16 +30376,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.3507,
    "cagr3": 0.1563,
    "cagr5": null,
-   "garp_q": 0.5736,
+   "garp_q": 0.5792,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.98,
-    "tier2_below": 13.97,
-    "tier3_below": 23.28
+    "tier1_below": 7.05,
+    "tier2_below": 14.1,
+    "tier3_below": 23.51
    },
    "latest_q_yoy": 0.2802,
    "fx_rate": null,
@@ -35848,8 +35904,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       92.51
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       81.35
+     ],
+     [
+      "2026-12-28",
+      82.15
      ]
     ],
     "ma200": [
@@ -41200,92 +41260,96 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       146.596
+     ],
+     [
+      "2027-01-01",
+      146.244
      ]
     ],
     "fits": {
      "max": {
       "start": "2000-07-28",
-      "end": "2026-12-24",
-      "years": 26.41,
-      "n_days": 6642,
-      "a": -0.170426,
-      "b": 0.147232,
-      "sigma": 0.957083,
-      "trend_cagr": 0.1586,
-      "sigma_pct": 1.6041,
-      "z": 0.712,
+      "end": "2026-12-28",
+      "years": 26.42,
+      "n_days": 6643,
+      "a": -0.170634,
+      "b": 0.147256,
+      "sigma": 0.957049,
+      "trend_cagr": 0.1587,
+      "sigma_pct": 1.604,
+      "z": 0.72,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 6.0697,
-       "-1": 15.8059,
-       "0": 41.1601,
-       "1": 107.1845,
-       "2": 279.1181
+       "-2": 6.0824,
+       "-1": 15.8386,
+       "0": 41.2436,
+       "1": 107.3984,
+       "2": 279.6653
       },
-      "last_close": 81.35
+      "last_close": 82.15
      },
      "10y": {
-      "start": "2016-12-27",
-      "end": "2026-12-24",
-      "years": 9.99,
+      "start": "2016-12-28",
+      "end": "2026-12-28",
+      "years": 10.0,
       "n_days": 2513,
-      "a": 1.404476,
-      "b": 0.374764,
-      "sigma": 0.275264,
-      "trend_cagr": 0.4546,
-      "sigma_pct": 0.3169,
-      "z": -2.724,
+      "a": 1.406483,
+      "b": 0.374528,
+      "sigma": 0.27562,
+      "trend_cagr": 0.4543,
+      "sigma_pct": 0.3173,
+      "z": -2.695,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 99.2854,
-       "-1": 130.7468,
-       "0": 172.1776,
-       "1": 226.7369,
-       "2": 298.5849
+       "-2": 99.4853,
+       "-1": 131.0566,
+       "0": 172.6471,
+       "1": 227.4362,
+       "2": 299.6125
       },
-      "last_close": 81.35
+      "last_close": 82.15
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 3.188501,
-      "b": 0.393449,
-      "sigma": 0.290035,
-      "trend_cagr": 0.4821,
-      "sigma_pct": 0.3365,
-      "z": -2.598,
+      "a": 3.188771,
+      "b": 0.393333,
+      "sigma": 0.290261,
+      "trend_cagr": 0.4819,
+      "sigma_pct": 0.3368,
+      "z": -2.572,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 96.7542,
-       "-1": 129.3095,
-       "0": 172.8188,
-       "1": 230.968,
-       "2": 308.6828
+       "-2": 96.9936,
+       "-1": 129.6588,
+       "0": 173.3249,
+       "1": 231.6967,
+       "2": 309.7268
       },
-      "last_close": 81.35
+      "last_close": 82.15
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 4.279288,
-      "b": 0.228664,
-      "sigma": 0.242874,
-      "trend_cagr": 0.2569,
-      "sigma_pct": 0.2749,
-      "z": -2.328,
+      "n_days": 752,
+      "a": 4.28232,
+      "b": 0.227034,
+      "sigma": 0.24388,
+      "trend_cagr": 0.2549,
+      "sigma_pct": 0.2762,
+      "z": -2.276,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 88.0968,
-       "-1": 112.3154,
-       "0": 143.1918,
-       "1": 182.5564,
-       "2": 232.7426
+       "-2": 87.8665,
+       "-1": 112.1345,
+       "0": 143.105,
+       "1": 182.6293,
+       "2": 233.0698
       },
-      "last_close": 81.35
+      "last_close": 82.15
      }
     },
     "history_years": 26.4,
@@ -41323,7 +41387,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-09-15",
-       8.92
+       8.91999
       ],
       [
        "2000-09-22",
@@ -41443,7 +41507,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-04-13",
-       4.21673
+       4.21672
       ],
       [
        "2001-04-20",
@@ -41543,7 +41607,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-10-05",
-       1.77936
+       1.77937
       ],
       [
        "2001-10-12",
@@ -42071,7 +42135,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-04-16",
-       5.15275
+       5.15274
       ],
       [
        "2004-04-23",
@@ -42127,7 +42191,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-07-23",
-       4.40208
+       4.40207
       ],
       [
        "2004-07-30",
@@ -42139,7 +42203,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-08-13",
-       3.54019
+       3.5402
       ],
       [
        "2004-08-20",
@@ -42687,7 +42751,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2007-03-30",
-       3.54019
+       3.5402
       ],
       [
        "2007-04-06",
@@ -43135,7 +43199,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-05-22",
-       0.518981
+       0.518982
       ],
       [
        "2009-05-29",
@@ -43187,7 +43251,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-08-21",
-       0.889682
+       0.889683
       ],
       [
        "2009-08-28",
@@ -43823,7 +43887,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2012-09-07",
-       1.74229
+       1.7423
       ],
       [
        "2012-09-14",
@@ -44071,7 +44135,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-11-15",
-       1.74229
+       1.7423
       ],
       [
        "2013-11-22",
@@ -44531,7 +44595,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-01-29",
-       1.74229
+       1.7423
       ],
       [
        "2016-02-05",
@@ -44591,7 +44655,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-05-13",
-       1.74229
+       1.7423
       ],
       [
        "2016-05-20",
@@ -44779,7 +44843,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-04-07",
-       3.54019
+       3.5402
       ],
       [
        "2017-04-14",
@@ -44851,7 +44915,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2017-08-11",
-       4.21673
+       4.21672
       ],
       [
        "2017-08-18",
@@ -46806,8 +46870,12 @@ window.GARP_PORTFOLIOS["dx"] = {
        92.51
       ],
       [
-       "2026-12-24",
+       "2026-12-25",
        81.35
+      ],
+      [
+       "2026-12-28",
+       82.15
       ]
      ],
      "ma200": [
@@ -47573,7 +47641,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2005-01-07",
-       4.16409
+       4.16408
       ],
       [
        "2005-01-14",
@@ -52158,92 +52226,96 @@ window.GARP_PORTFOLIOS["dx"] = {
       [
        "2026-12-25",
        146.596
+      ],
+      [
+       "2027-01-01",
+       146.244
       ]
      ],
      "fits": {
       "max": {
        "start": "2000-07-28",
-       "end": "2026-12-24",
-       "years": 26.41,
-       "n_days": 6642,
-       "a": -0.269099,
-       "b": 0.150505,
-       "sigma": 0.968585,
+       "end": "2026-12-28",
+       "years": 26.42,
+       "n_days": 6643,
+       "a": -0.269311,
+       "b": 0.150529,
+       "sigma": 0.96855,
        "trend_cagr": 0.1624,
-       "sigma_pct": 1.6342,
-       "z": 0.716,
+       "sigma_pct": 1.6341,
+       "z": 0.724,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 5.8594,
-        "-1": 15.435,
-        "0": 40.659,
-        "1": 107.1046,
-        "2": 282.1364
+        "-2": 5.872,
+        "-1": 15.4675,
+        "0": 40.7433,
+        "1": 107.3229,
+        "2": 282.7018
        },
-       "last_close": 81.35
+       "last_close": 82.15
       },
       "10y": {
-       "start": "2016-12-27",
-       "end": "2026-12-24",
-       "years": 9.99,
+       "start": "2016-12-28",
+       "end": "2026-12-28",
+       "years": 10.0,
        "n_days": 2513,
-       "a": 1.349818,
-       "b": 0.381389,
-       "sigma": 0.276679,
-       "trend_cagr": 0.4643,
-       "sigma_pct": 0.3187,
-       "z": -2.752,
+       "a": 1.351886,
+       "b": 0.381145,
+       "sigma": 0.277038,
+       "trend_cagr": 0.464,
+       "sigma_pct": 0.3192,
+       "z": -2.723,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 100.1524,
-        "-1": 132.0752,
-        "0": 174.1732,
-        "1": 229.6896,
-        "2": 302.9015
+        "-2": 100.3572,
+        "-1": 132.3928,
+        "0": 174.6547,
+        "1": 230.4072,
+        "2": 303.9569
        },
-       "last_close": 81.35
+       "last_close": 82.15
       },
       "5y": {
-       "start": "2021-12-27",
-       "end": "2026-12-24",
-       "years": 4.99,
+       "start": "2021-12-28",
+       "end": "2026-12-28",
+       "years": 5.0,
        "n_days": 1255,
-       "a": 3.169018,
-       "b": 0.398292,
-       "sigma": 0.291028,
-       "trend_cagr": 0.4893,
-       "sigma_pct": 0.3378,
-       "z": -2.605,
+       "a": 3.169298,
+       "b": 0.398175,
+       "sigma": 0.291258,
+       "trend_cagr": 0.4891,
+       "sigma_pct": 0.3381,
+       "z": -2.58,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 97.0161,
-        "-1": 129.7884,
-        "0": 173.6312,
-        "1": 232.2842,
-        "2": 310.7503
+        "-2": 97.2597,
+        "-1": 130.1441,
+        "0": 174.1471,
+        "1": 233.0279,
+        "2": 311.8169
        },
-       "last_close": 81.35
+       "last_close": 82.15
       },
       "3y": {
-       "start": "2023-12-26",
-       "end": "2026-12-24",
+       "start": "2023-12-28",
+       "end": "2026-12-28",
        "years": 3.0,
-       "n_days": 753,
-       "a": 4.273874,
-       "b": 0.231303,
-       "sigma": 0.242624,
-       "trend_cagr": 0.2602,
-       "sigma_pct": 0.2746,
-       "z": -2.341,
+       "n_days": 752,
+       "a": 4.277045,
+       "b": 0.229608,
+       "sigma": 0.243634,
+       "trend_cagr": 0.2581,
+       "sigma_pct": 0.2759,
+       "z": -2.288,
        "zone": "Far below trend (beyond -2σ)",
        "levels": {
-        "-2": 88.3605,
-        "-1": 112.6234,
-        "0": 143.5486,
-        "1": 182.9656,
-        "2": 233.206
+        "-2": 88.125,
+        "-1": 112.4367,
+        "0": 143.4554,
+        "1": 183.0316,
+        "2": 233.5259
        },
-       "last_close": 81.35
+       "last_close": 82.15
       }
      }
     }
@@ -52413,7 +52485,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     }
    ],
    "flags": [],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -52426,19 +52498,19 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "Organic (hybrid bonding, AI/datacenter). Base effect: Q3-25 (EUR 132.7M) was a cyclical trough. Q4-26 guided flat +/-5% vs Q3-26. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "EUR",
-   "price": 149.39,
-   "price_date": "2026-12-24",
-   "market_cap": 11806836736.0,
+   "price": 153.45,
+   "price_date": "2026-12-28",
+   "market_cap": 12127713280.0,
    "ttm_revenue": 884600000.0,
    "ttm_revenue_prior": 578300000.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 884499008.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 12.504,
-   "ps_yahoo": 13.349,
-   "ps_forward": 8.316,
-   "pe_trailing": 35.4,
+   "ps": 12.852,
+   "ps_yahoo": 13.711,
+   "ps_forward": 8.547,
+   "pe_trailing": 37.4,
    "pe_forward": null,
    "pe_note": "Elevated.",
    "net_income_ttm": 290579000.0,
@@ -52450,19 +52522,19 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.3273,
    "cagr3": -0.0648,
    "cagr5": 0.064,
-   "garp_q": 0.2361,
+   "garp_q": 0.2426,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 12.5,
-    "tier2_below": 25.01,
-    "tier3_below": 41.68
+    "tier1_below": 12.85,
+    "tier2_below": 25.7,
+    "tier3_below": 42.84
    },
    "latest_q_yoy": 1.1356,
-   "fx_rate": 1.067464,
+   "fx_rate": 1.06678,
    "price_trend": {
     "weekly": [
      [
@@ -58946,8 +59018,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       157.1
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       149.39
+     ],
+     [
+      "2026-12-28",
+      153.45
      ]
     ],
     "ma200": [
@@ -65270,92 +65346,96 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       237.862
+     ],
+     [
+      "2027-01-01",
+      237.621
      ]
     ],
     "fits": {
      "max": {
       "start": "1995-12-05",
-      "end": "2026-12-24",
-      "years": 31.05,
-      "n_days": 7815,
-      "a": 0.298815,
-      "b": 0.129817,
-      "sigma": 0.88719,
+      "end": "2026-12-28",
+      "years": 31.06,
+      "n_days": 7816,
+      "a": 0.298636,
+      "b": 0.129835,
+      "sigma": 0.887169,
       "trend_cagr": 0.1386,
-      "sigma_pct": 1.4283,
-      "z": 0.763,
+      "sigma_pct": 1.4282,
+      "z": 0.791,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 12.8792,
-       "-1": 31.2745,
-       "0": 75.9439,
-       "1": 184.4142,
-       "2": 447.8123
+       "-2": 12.9027,
+       "-1": 31.331,
+       "0": 76.0792,
+       "1": 184.739,
+       "2": 448.5916
       },
-      "last_close": 149.39
+      "last_close": 153.45
      },
      "10y": {
-      "start": "2016-12-27",
-      "end": "2026-12-24",
-      "years": 9.99,
+      "start": "2016-12-28",
+      "end": "2026-12-28",
+      "years": 10.0,
       "n_days": 2513,
-      "a": 3.027129,
-      "b": 0.238206,
-      "sigma": 0.286567,
-      "trend_cagr": 0.269,
-      "sigma_pct": 0.3318,
-      "z": -1.397,
+      "a": 3.028431,
+      "b": 0.238063,
+      "sigma": 0.286631,
+      "trend_cagr": 0.2688,
+      "sigma_pct": 0.3319,
+      "z": -1.31,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 125.6837,
-       "-1": 167.3915,
-       "0": 222.9399,
-       "1": 296.922,
-       "2": 395.4547
+       "-2": 125.8982,
+       "-1": 167.6879,
+       "0": 223.3491,
+       "1": 297.486,
+       "2": 396.2313
       },
-      "last_close": 149.39
+      "last_close": 153.45
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 4.100035,
-      "b": 0.27761,
-      "sigma": 0.253414,
-      "trend_cagr": 0.32,
-      "sigma_pct": 0.2884,
-      "z": -1.89,
+      "a": 4.100453,
+      "b": 0.277495,
+      "sigma": 0.253563,
+      "trend_cagr": 0.3198,
+      "sigma_pct": 0.2886,
+      "z": -1.792,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 145.2982,
-       "-1": 187.2047,
-       "0": 241.1976,
-       "1": 310.7629,
-       "2": 400.3921
+       "-2": 145.5636,
+       "-1": 187.5745,
+       "0": 241.7101,
+       "1": 311.4697,
+       "2": 401.3625
       },
-      "last_close": 149.39
+      "last_close": 153.45
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 4.802132,
-      "b": 0.191653,
-      "sigma": 0.239061,
-      "trend_cagr": 0.2113,
-      "sigma_pct": 0.2701,
-      "z": -1.546,
+      "n_days": 752,
+      "a": 4.801746,
+      "b": 0.191914,
+      "sigma": 0.239278,
+      "trend_cagr": 0.2116,
+      "sigma_pct": 0.2703,
+      "z": -1.439,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 134.0285,
-       "-1": 170.2236,
-       "0": 216.1935,
-       "1": 274.5777,
-       "2": 348.729
+       "-2": 134.1639,
+       "-1": 170.4327,
+       "0": 216.506,
+       "1": 275.0345,
+       "2": 349.385
       },
-      "last_close": 149.39
+      "last_close": 153.45
      }
     },
     "history_years": 31.1,
@@ -65389,7 +65469,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-01-19",
-       3.18962
+       3.18963
       ],
       [
        "1996-01-26",
@@ -65525,7 +65605,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-09-13",
-       3.12029
+       3.12028
       ],
       [
        "1996-09-20",
@@ -65561,7 +65641,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1996-11-15",
-       3.18962
+       3.18963
       ],
       [
        "1996-11-22",
@@ -65757,7 +65837,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1997-10-24",
-       5.06179
+       5.0618
       ],
       [
        "1997-10-31",
@@ -65781,7 +65861,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1997-12-05",
-       3.18962
+       3.18963
       ],
       [
        "1997-12-12",
@@ -65849,11 +65929,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-04-03",
-       3.15496
+       3.15495
       ],
       [
        "1998-04-10",
-       3.08562
+       3.08561
       ],
       [
        "1998-04-17",
@@ -65861,7 +65941,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-04-24",
-       3.18962
+       3.18963
       ],
       [
        "1998-05-01",
@@ -66093,7 +66173,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-06-04",
-       2.06286
+       2.06285
       ],
       [
        "1999-06-11",
@@ -66109,7 +66189,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-07-02",
-       3.12029
+       3.12028
       ],
       [
        "1999-07-09",
@@ -66121,7 +66201,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-07-23",
-       3.15496
+       3.15495
       ],
       [
        "1999-07-30",
@@ -66193,7 +66273,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1999-11-26",
-       3.18962
+       3.18963
       ],
       [
        "1999-12-03",
@@ -66337,7 +66417,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2000-08-04",
-       3.12029
+       3.12028
       ],
       [
        "2000-08-11",
@@ -66433,11 +66513,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-01-19",
-       3.08562
+       3.08561
       ],
       [
        "2001-01-26",
-       3.12029
+       3.12028
       ],
       [
        "2001-02-02",
@@ -66525,7 +66605,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-06-29",
-       1.84444
+       1.84443
       ],
       [
        "2001-07-06",
@@ -66613,7 +66693,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2001-11-30",
-       2.13844
+       2.13843
       ],
       [
        "2001-12-07",
@@ -66641,7 +66721,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2002-01-18",
-       2.13844
+       2.13843
       ],
       [
        "2002-01-25",
@@ -67141,7 +67221,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-06-11",
-       1.69743
+       1.69744
       ],
       [
        "2004-06-18",
@@ -67177,7 +67257,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-08-13",
-       1.29526
+       1.29527
       ],
       [
        "2004-08-20",
@@ -67233,7 +67313,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2004-11-19",
-       1.55044
+       1.55043
       ],
       [
        "2004-11-26",
@@ -67277,7 +67357,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2005-02-04",
-       1.6586
+       1.65861
       ],
       [
        "2005-02-11",
@@ -67533,7 +67613,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-04-28",
-       1.69743
+       1.69744
       ],
       [
        "2006-05-05",
@@ -67601,7 +67681,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-08-25",
-       1.55044
+       1.55043
       ],
       [
        "2006-09-01",
@@ -67665,7 +67745,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2006-12-15",
-       1.61978
+       1.61977
       ],
       [
        "2006-12-22",
@@ -67729,7 +67809,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2007-04-06",
-       1.84444
+       1.84443
       ],
       [
        "2007-04-13",
@@ -67737,7 +67817,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2007-04-20",
-       1.84444
+       1.84443
       ],
       [
        "2007-04-27",
@@ -67765,7 +67845,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2007-06-08",
-       1.84444
+       1.84443
       ],
       [
        "2007-06-15",
@@ -67897,11 +67977,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-01-25",
-       1.44226
+       1.44227
       ],
       [
        "2008-02-01",
-       1.44226
+       1.44227
       ],
       [
        "2008-02-08",
@@ -67941,7 +68021,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-04-11",
-       1.44226
+       1.44227
       ],
       [
        "2008-04-18",
@@ -68045,15 +68125,15 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2008-10-10",
-       0.901415
+       0.901416
       ],
       [
        "2008-10-17",
-       0.901415
+       0.901416
       ],
       [
        "2008-10-24",
-       0.901415
+       0.901416
       ],
       [
        "2008-10-31",
@@ -68141,11 +68221,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-03-27",
-       0.513114
+       0.513113
       ],
       [
        "2009-04-03",
-       0.513114
+       0.513113
       ],
       [
        "2009-04-10",
@@ -68281,7 +68361,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2009-11-27",
-       1.0401
+       1.04009
       ],
       [
        "2009-12-04",
@@ -68433,11 +68513,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2010-08-20",
-       1.44226
+       1.44227
       ],
       [
        "2010-08-27",
-       1.44226
+       1.44227
       ],
       [
        "2010-09-03",
@@ -69021,19 +69101,19 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-06-14",
-       3.05461
+       3.05462
       ],
       [
        "2013-06-21",
-       3.05461
+       3.05462
       ],
       [
        "2013-06-28",
-       3.05461
+       3.05462
       ],
       [
        "2013-07-05",
-       3.05461
+       3.05462
       ],
       [
        "2013-07-12",
@@ -69065,7 +69145,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-08-30",
-       3.47028
+       3.47027
       ],
       [
        "2013-09-06",
@@ -69337,7 +69417,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2014-12-19",
-       7.14912
+       7.14911
       ],
       [
        "2014-12-26",
@@ -69353,7 +69433,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-01-16",
-       6.64887
+       6.64888
       ],
       [
        "2015-01-23",
@@ -69385,7 +69465,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-03-13",
-       10.2532
+       10.2533
       ],
       [
        "2015-03-20",
@@ -69461,11 +69541,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-07-24",
-       8.41283
+       8.41284
       ],
       [
        "2015-07-31",
-       8.41283
+       8.41284
       ],
       [
        "2015-08-07",
@@ -69485,7 +69565,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-09-04",
-       6.7149
+       6.71489
       ],
       [
        "2015-09-11",
@@ -69581,15 +69661,15 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-02-19",
-       6.91055
+       6.91054
       ],
       [
        "2016-02-26",
-       6.91055
+       6.91054
       ],
       [
        "2016-03-04",
-       6.91055
+       6.91054
       ],
       [
        "2016-03-11",
@@ -69613,11 +69693,11 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2016-04-15",
-       9.55528
+       9.55527
       ],
       [
        "2016-04-22",
-       9.55528
+       9.55527
       ],
       [
        "2016-04-29",
@@ -70153,7 +70233,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2018-11-16",
-       16.0679
+       16.0678
       ],
       [
        "2018-11-23",
@@ -70301,7 +70381,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2019-08-02",
-       24.3478
+       24.3479
       ],
       [
        "2019-08-09",
@@ -70445,7 +70525,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2020-04-10",
-       25.6968
+       25.6969
       ],
       [
        "2020-04-17",
@@ -70469,7 +70549,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2020-05-22",
-       32.2893
+       32.2892
       ],
       [
        "2020-05-29",
@@ -70661,7 +70741,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2021-04-23",
-       74.0738
+       74.0739
       ],
       [
        "2021-04-30",
@@ -70785,7 +70865,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2021-11-26",
-       79.7162
+       79.7163
       ],
       [
        "2021-12-03",
@@ -71844,8 +71924,12 @@ window.GARP_PORTFOLIOS["dx"] = {
        157.1
       ],
       [
-       "2026-12-24",
+       "2026-12-25",
        149.39
+      ],
+      [
+       "2026-12-28",
+       153.45
       ]
      ],
      "ma200": [
@@ -72131,7 +72215,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-01-23",
-       4.05253
+       4.05254
       ],
       [
        "1998-01-30",
@@ -72215,7 +72299,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "1998-06-19",
-       3.46778
+       3.46779
       ],
       [
        "1998-06-26",
@@ -74975,7 +75059,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2011-09-09",
-       2.2038
+       2.20381
       ],
       [
        "2011-09-16",
@@ -75363,7 +75447,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2013-07-19",
-       2.55071
+       2.55072
       ],
       [
        "2013-07-26",
@@ -75487,7 +75571,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2014-02-21",
-       3.49827
+       3.49828
       ],
       [
        "2014-02-28",
@@ -75527,7 +75611,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2014-05-02",
-       3.92822
+       3.92823
       ],
       [
        "2014-05-09",
@@ -75787,7 +75871,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2015-07-31",
-       8.44675
+       8.44676
       ],
       [
        "2015-08-07",
@@ -77439,7 +77523,7 @@ window.GARP_PORTFOLIOS["dx"] = {
       ],
       [
        "2023-06-30",
-       69.1051
+       69.105
       ],
       [
        "2023-07-07",
@@ -78168,92 +78252,96 @@ window.GARP_PORTFOLIOS["dx"] = {
       [
        "2026-12-25",
        237.621
+      ],
+      [
+       "2027-01-01",
+       237.387
       ]
      ],
      "fits": {
       "max": {
        "start": "1995-12-05",
-       "end": "2026-12-24",
-       "years": 31.05,
-       "n_days": 7815,
-       "a": -0.450351,
-       "b": 0.151306,
-       "sigma": 0.967109,
+       "end": "2026-12-28",
+       "years": 31.06,
+       "n_days": 7816,
+       "a": -0.450552,
+       "b": 0.151325,
+       "sigma": 0.967088,
        "trend_cagr": 0.1634,
        "sigma_pct": 1.6303,
-       "z": 0.784,
+       "z": 0.81,
        "zone": "Slightly above trend (0 to +1σ)",
        "levels": {
-        "-2": 10.1136,
-        "-1": 26.602,
-        "0": 69.972,
-        "1": 184.0495,
-        "2": 484.1106
+        "-2": 10.1348,
+        "-1": 26.6574,
+        "0": 70.1162,
+        "1": 184.4248,
+        "2": 485.0875
        },
-       "last_close": 149.39
+       "last_close": 153.45
       },
       "10y": {
-       "start": "2016-12-27",
-       "end": "2026-12-24",
-       "years": 9.99,
+       "start": "2016-12-28",
+       "end": "2026-12-28",
+       "years": 10.0,
        "n_days": 2513,
-       "a": 2.701582,
-       "b": 0.275938,
-       "sigma": 0.279689,
-       "trend_cagr": 0.3178,
-       "sigma_pct": 0.3227,
-       "z": -1.615,
+       "a": 2.703081,
+       "b": 0.275776,
+       "sigma": 0.279773,
+       "trend_cagr": 0.3176,
+       "sigma_pct": 0.3228,
+       "z": -1.527,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 134.148,
-        "-1": 177.44,
-        "0": 234.7031,
-        "1": 310.446,
-        "2": 410.6325
+        "-2": 134.4125,
+        "-1": 177.8048,
+        "0": 235.2054,
+        "1": 311.1366,
+        "2": 411.5807
        },
-       "last_close": 149.39
+       "last_close": 153.45
       },
       "5y": {
-       "start": "2021-12-27",
-       "end": "2026-12-24",
-       "years": 4.99,
+       "start": "2021-12-28",
+       "end": "2026-12-28",
+       "years": 5.0,
        "n_days": 1255,
-       "a": 3.996817,
-       "b": 0.302252,
-       "sigma": 0.252424,
-       "trend_cagr": 0.3529,
-       "sigma_pct": 0.2871,
-       "z": -1.976,
+       "a": 3.997451,
+       "b": 0.302082,
+       "sigma": 0.25264,
+       "trend_cagr": 0.3527,
+       "sigma_pct": 0.2874,
+       "z": -1.877,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 148.493,
-        "-1": 191.1316,
-        "0": 246.0135,
-        "1": 316.6544,
-        "2": 407.5793
+        "-2": 148.7662,
+        "-1": 191.5246,
+        "0": 246.5726,
+        "1": 317.4426,
+        "2": 408.682
        },
-       "last_close": 149.39
+       "last_close": 153.45
       },
       "3y": {
-       "start": "2023-12-26",
-       "end": "2026-12-24",
+       "start": "2023-12-28",
+       "end": "2026-12-28",
        "years": 3.0,
-       "n_days": 753,
-       "a": 4.760474,
-       "b": 0.208218,
-       "sigma": 0.238858,
-       "trend_cagr": 0.2315,
-       "sigma_pct": 0.2698,
-       "z": -1.581,
+       "n_days": 752,
+       "a": 4.760236,
+       "b": 0.208439,
+       "sigma": 0.2391,
+       "trend_cagr": 0.2318,
+       "sigma_pct": 0.2701,
+       "z": -1.474,
        "zone": "Well below trend (-1σ to -2σ)",
        "levels": {
-        "-2": 135.1539,
-        "-1": 171.6183,
-        "0": 217.9207,
-        "1": 276.7154,
-        "2": 351.3728
+        "-2": 135.3001,
+        "-1": 171.8454,
+        "0": 218.2618,
+        "1": 277.2156,
+        "2": 352.093
        },
-       "last_close": 149.39
+       "last_close": 153.45
       }
      }
     }
@@ -78334,11 +78422,11 @@ window.GARP_PORTFOLIOS["dx"] = {
      "bvps_end": "2026-09-30"
     }
    },
-   "annual_source": "Yahoo + ESEF annual reports (2) + researched years (2026-11-30)",
+   "annual_source": "Yahoo + ESEF annual reports (6) + researched years (2026-11-30)",
    "esef": {
     "lei": "7245007A1YFLI2GNYX06",
-    "years": 3,
-    "reports": 2,
+    "years": 7,
+    "reports": 6,
     "url": "https://filings.xbrl.org/entity/7245007A1YFLI2GNYX06"
    },
    "monthly_revenue": null,
@@ -78458,14 +78546,14 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "info",
-     "text": "Quote in USD, reports in EUR: revenue converted at 1.0675 USD/EUR."
+     "text": "Quote in USD, reports in EUR: revenue converted at 1.0668 USD/EUR."
     },
     {
      "level": "warn",
      "text": "Consensus implies deceleration: next-FY growth 32.7% vs TTM 53.0%."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -78478,20 +78566,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 25.34,
-   "price_date": "2026-12-24",
-   "market_cap": 1227851136.0,
+   "price": 25.06,
+   "price_date": "2026-12-28",
+   "market_cap": 1214283648.0,
    "ttm_revenue": 349046000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 349046016.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 3.518,
-   "ps_yahoo": 3.518,
-   "ps_forward": 2.874,
-   "pe_trailing": 8.6,
-   "pe_forward": 19.3,
+   "ps": 3.479,
+   "ps_yahoo": 3.479,
+   "ps_forward": 2.842,
+   "pe_trailing": 8.5,
+   "pe_forward": 19.1,
    "pe_note": "Possibly distorted: net income well above operating income (one-offs, tax, fair-value?).",
    "net_income_ttm": 134824000.0,
    "operating_income_ttm": 12754000.0,
@@ -78502,16 +78590,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.1619,
    "cagr3": 0.4132,
    "cagr5": null,
-   "garp_q": 0.1027,
+   "garp_q": 0.1015,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 3.52,
-    "tier2_below": 7.04,
-    "tier3_below": 11.73
+    "tier1_below": 3.48,
+    "tier2_below": 6.96,
+    "tier3_below": 11.6
    },
    "latest_q_yoy": 0.4278,
    "fx_rate": null,
@@ -85830,8 +85918,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       26.61
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       25.34
+     ],
+     [
+      "2026-12-28",
+      25.06
      ]
     ],
     "ma200": [
@@ -92986,92 +93078,96 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       33.952
+     ],
+     [
+      "2027-01-01",
+      33.931
      ]
     ],
     "fits": {
      "max": {
       "start": "1991-12-12",
-      "end": "2026-12-24",
-      "years": 35.03,
-      "n_days": 8821,
-      "a": 5.635185,
-      "b": -0.099339,
-      "sigma": 0.932448,
-      "trend_cagr": -0.0946,
-      "sigma_pct": 1.5407,
-      "z": 1.155,
+      "end": "2026-12-28",
+      "years": 35.04,
+      "n_days": 8822,
+      "a": 5.634943,
+      "b": -0.099318,
+      "sigma": 0.932465,
+      "trend_cagr": -0.0945,
+      "sigma_pct": 1.5408,
+      "z": 1.144,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 1.3366,
-       "-1": 3.3958,
-       "0": 8.6279,
-       "1": 21.9211,
-       "2": 55.6954
+       "-2": 1.3357,
+       "-1": 3.3937,
+       "0": 8.6227,
+       "1": 21.9082,
+       "2": 55.6636
       },
-      "last_close": 25.34
+      "last_close": 25.06
      },
      "10y": {
-      "start": "2016-12-27",
-      "end": "2026-12-24",
-      "years": 9.99,
+      "start": "2016-12-28",
+      "end": "2026-12-28",
+      "years": 10.0,
       "n_days": 2513,
-      "a": 1.524669,
-      "b": 0.179768,
-      "sigma": 0.540476,
-      "trend_cagr": 0.1969,
-      "sigma_pct": 0.7168,
-      "z": -0.163,
+      "a": 1.524381,
+      "b": 0.179873,
+      "sigma": 0.540372,
+      "trend_cagr": 0.1971,
+      "sigma_pct": 0.7166,
+      "z": -0.188,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 9.3903,
-       "-1": 16.1214,
-       "0": 27.6777,
-       "1": 47.5177,
-       "2": 81.5795
+       "-2": 9.4133,
+       "-1": 16.1592,
+       "0": 27.7397,
+       "1": 47.6192,
+       "2": 81.7452
       },
-      "last_close": 25.34
+      "last_close": 25.06
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 1.430197,
-      "b": 0.506318,
-      "sigma": 0.410474,
-      "trend_cagr": 0.6592,
-      "sigma_pct": 0.5075,
-      "z": -1.766,
+      "a": 1.429626,
+      "b": 0.50655,
+      "sigma": 0.410062,
+      "trend_cagr": 0.6596,
+      "sigma_pct": 0.5069,
+      "z": -1.806,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 23.0193,
-       "-1": 34.7023,
-       "0": 52.3148,
-       "1": 78.8663,
-       "2": 118.8935
+       "-2": 23.148,
+       "-1": 34.8819,
+       "0": 52.5639,
+       "1": 79.2091,
+       "2": 119.3611
       },
-      "last_close": 25.34
+      "last_close": 25.06
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 2.834228,
-      "b": 0.310576,
-      "sigma": 0.337576,
-      "trend_cagr": 0.3642,
-      "sigma_pct": 0.4015,
-      "z": -1.576,
+      "n_days": 752,
+      "a": 2.841546,
+      "b": 0.307044,
+      "sigma": 0.337777,
+      "trend_cagr": 0.3594,
+      "sigma_pct": 0.4018,
+      "z": -1.603,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 21.962,
-       "-1": 30.7808,
-       "0": 43.1408,
-       "1": 60.4638,
-       "2": 84.7429
+       "-2": 21.9185,
+       "-1": 30.726,
+       "0": 43.0726,
+       "1": 60.3804,
+       "2": 84.6429
       },
-      "last_close": 25.34
+      "last_close": 25.06
      }
     },
     "history_years": 35.0,
@@ -93241,7 +93337,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "Net income diverges from operating income: check P/E for one-time items."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -93254,20 +93350,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 23.05,
-   "price_date": "2026-12-24",
-   "market_cap": 1431367680.0,
+   "price": 22.07,
+   "price_date": "2026-12-28",
+   "market_cap": 1370511360.0,
    "ttm_revenue": 223358000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 223358000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 6.408,
-   "ps_yahoo": 6.408,
-   "ps_forward": 2.757,
+   "ps": 6.136,
+   "ps_yahoo": 6.136,
+   "ps_forward": 2.639,
    "pe_trailing": null,
-   "pe_forward": -14.4,
+   "pe_forward": -13.8,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -176374000.0,
    "operating_income_ttm": -191987000.0,
@@ -93278,16 +93374,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.7474,
    "cagr3": null,
    "cagr5": null,
-   "garp_q": 0.4155,
+   "garp_q": 0.3978,
    "tier": 3,
    "tier_name": "Great",
    "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.41,
-    "tier2_below": 12.82,
-    "tier3_below": 21.36
+    "tier1_below": 6.14,
+    "tier2_below": 12.27,
+    "tier3_below": 20.45
    },
    "latest_q_yoy": 1.241,
    "fx_rate": null,
@@ -93614,8 +93710,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       22.92
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       23.05
+     ],
+     [
+      "2026-12-28",
+      22.07
      ]
     ],
     "ma200": [
@@ -93778,29 +93878,33 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       30.3944
+     ],
+     [
+      "2027-01-01",
+      30.3744
      ]
     ],
     "fits": {
      "max": {
       "start": "2025-06-11",
-      "end": "2026-12-24",
-      "years": 1.54,
-      "n_days": 388,
-      "a": 3.540318,
-      "b": -0.170837,
-      "sigma": 0.215576,
-      "trend_cagr": -0.157,
-      "sigma_pct": 0.2406,
-      "z": -0.651,
+      "end": "2026-12-28",
+      "years": 1.55,
+      "n_days": 389,
+      "a": 3.541251,
+      "b": -0.172648,
+      "sigma": 0.215494,
+      "trend_cagr": -0.1586,
+      "sigma_pct": 0.2405,
+      "z": -0.835,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 17.2321,
-       "-1": 21.3777,
-       "0": 26.5207,
-       "1": 32.9009,
-       "2": 40.8161
+       "-2": 17.1706,
+       "-1": 21.2996,
+       "0": 26.4217,
+       "1": 32.7754,
+       "2": 40.657
       },
-      "last_close": 23.05
+      "last_close": 22.07
      }
     },
     "history_years": 1.5,
@@ -93941,10 +94045,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 2.76 far below trailing 6.41: consensus assumes a lot."
+     "text": "Forward P/S 2.64 far below trailing 6.14: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -93957,20 +94061,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 5.79,
-   "price_date": "2026-12-24",
-   "market_cap": 1050221760.0,
+   "price": 5.74,
+   "price_date": "2026-12-28",
+   "market_cap": 1041152448.0,
    "ttm_revenue": 175930000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 175930000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 5.97,
-   "ps_yahoo": 5.97,
-   "ps_forward": 4.77,
+   "ps": 5.918,
+   "ps_yahoo": 5.918,
+   "ps_forward": 4.729,
    "pe_trailing": null,
-   "pe_forward": -157.9,
+   "pe_forward": -156.5,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -18989000.0,
    "operating_income_ttm": -44678000.0,
@@ -93981,16 +94085,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.2008,
    "cagr3": 0.404,
    "cagr5": null,
-   "garp_q": 0.1475,
+   "garp_q": 0.1462,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 5.97,
-    "tier2_below": 11.94,
-    "tier3_below": 19.9
+    "tier1_below": 5.92,
+    "tier2_below": 11.84,
+    "tier3_below": 19.73
    },
    "latest_q_yoy": 0.1049,
    "fx_rate": null,
@@ -95301,8 +95405,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       6.02
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       5.79
+     ],
+     [
+      "2026-12-28",
+      5.74
      ]
     ],
     "ma200": [
@@ -96449,71 +96557,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       5.47858
+     ],
+     [
+      "2027-01-01",
+      5.48193
      ]
     ],
     "fits": {
      "max": {
       "start": "2020-09-22",
-      "end": "2026-12-24",
-      "years": 6.25,
-      "n_days": 1573,
-      "a": 1.691782,
-      "b": -0.037173,
-      "sigma": 0.445204,
-      "trend_cagr": -0.0365,
-      "sigma_pct": 0.5608,
-      "z": 0.667,
+      "end": "2026-12-28",
+      "years": 6.26,
+      "n_days": 1574,
+      "a": 1.691417,
+      "b": -0.036998,
+      "sigma": 0.445121,
+      "trend_cagr": -0.0363,
+      "sigma_pct": 0.5607,
+      "z": 0.647,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 1.7664,
-       "-1": 2.7569,
-       "0": 4.3031,
-       "1": 6.7163,
-       "2": 10.4828
+       "-2": 1.7672,
+       "-1": 2.7581,
+       "0": 4.3045,
+       "1": 6.7179,
+       "2": 10.4845
       },
-      "last_close": 5.79
+      "last_close": 5.74
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 1.038177,
-      "b": 0.156188,
-      "sigma": 0.284616,
-      "trend_cagr": 0.169,
-      "sigma_pct": 0.3293,
-      "z": -0.216,
+      "a": 1.037092,
+      "b": 0.156607,
+      "sigma": 0.284255,
+      "trend_cagr": 0.1695,
+      "sigma_pct": 0.3288,
+      "z": -0.255,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 3.4851,
-       "-1": 4.6326,
-       "0": 6.1578,
-       "1": 8.1853,
-       "2": 10.8803
+       "-2": 3.4956,
+       "-1": 4.6449,
+       "0": 6.172,
+       "1": 8.2012,
+       "2": 10.8975
       },
-      "last_close": 5.79
+      "last_close": 5.74
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 1.237897,
-      "b": 0.208298,
-      "sigma": 0.268131,
-      "trend_cagr": 0.2316,
-      "sigma_pct": 0.3075,
-      "z": -0.394,
+      "n_days": 752,
+      "a": 1.235441,
+      "b": 0.209941,
+      "sigma": 0.267672,
+      "trend_cagr": 0.2336,
+      "sigma_pct": 0.3069,
+      "z": -0.441,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 3.7642,
-       "-1": 4.9217,
-       "0": 6.4353,
-       "1": 8.4142,
-       "2": 11.0018
+       "-2": 3.7813,
+       "-1": 4.9418,
+       "0": 6.4586,
+       "1": 8.4408,
+       "2": 11.0315
       },
-      "last_close": 5.79
+      "last_close": 5.74
      }
     },
     "history_years": 6.3,
@@ -96679,7 +96791,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "Consensus implies deceleration: next-FY growth 20.1% vs TTM 40.5%."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -96692,20 +96804,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 66.57,
-   "price_date": "2026-12-24",
-   "market_cap": 13311405056.0,
+   "price": 65.79,
+   "price_date": "2026-12-28",
+   "market_cap": 13155435520.0,
    "ttm_revenue": 1509350000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 1509350016.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 8.819,
-   "ps_yahoo": 8.819,
-   "ps_forward": 6.682,
+   "ps": 8.716,
+   "ps_yahoo": 8.716,
+   "ps_forward": 6.604,
    "pe_trailing": null,
-   "pe_forward": 7158.1,
+   "pe_forward": 7074.2,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -189294000.0,
    "operating_income_ttm": -278901000.0,
@@ -96716,16 +96828,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.244,
    "cagr3": 0.5829,
    "cagr5": 0.4657,
-   "garp_q": 0.1057,
+   "garp_q": 0.1045,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 8.82,
-    "tier2_below": 17.64,
-    "tier3_below": 29.4
+    "tier1_below": 8.72,
+    "tier2_below": 17.43,
+    "tier3_below": 29.05
    },
    "latest_q_yoy": 0.2314,
    "fx_rate": null,
@@ -97260,8 +97372,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       67.71
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       66.57
+     ],
+     [
+      "2026-12-28",
+      65.79
      ]
     ],
     "ma200": [
@@ -97628,29 +97744,33 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       58.371
+     ],
+     [
+      "2027-01-01",
+      58.4524
      ]
     ],
     "fits": {
      "max": {
       "start": "2024-06-14",
-      "end": "2026-12-24",
-      "years": 2.53,
-      "n_days": 635,
-      "a": 3.870358,
-      "b": 0.134604,
-      "sigma": 0.22676,
-      "trend_cagr": 0.1441,
-      "sigma_pct": 0.2545,
-      "z": -0.054,
+      "end": "2026-12-28",
+      "years": 2.54,
+      "n_days": 636,
+      "a": 3.870438,
+      "b": 0.13451,
+      "sigma": 0.226583,
+      "trend_cagr": 0.144,
+      "sigma_pct": 0.2543,
+      "z": -0.112,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 42.8192,
-       "-1": 53.718,
-       "0": 67.3907,
-       "1": 84.5436,
-       "2": 106.0624
+       "-2": 42.8907,
+       "-1": 53.7981,
+       "0": 67.4793,
+       "1": 84.6398,
+       "2": 106.1643
       },
-      "last_close": 66.57
+      "last_close": 65.79
      }
     },
     "history_years": 2.5,
@@ -97838,7 +97958,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "Consensus implies deceleration: next-FY growth 24.4% vs TTM 83.4%."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -97851,20 +97971,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 158.39,
-   "price_date": "2026-12-24",
-   "market_cap": 14354757632.0,
+   "price": 158.15,
+   "price_date": "2026-12-28",
+   "market_cap": 14333005824.0,
    "ttm_revenue": 682955000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 682955008.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 21.019,
-   "ps_yahoo": 21.019,
-   "ps_forward": 9.991,
-   "pe_trailing": 480.0,
-   "pe_forward": 26.2,
+   "ps": 20.987,
+   "ps_yahoo": 20.987,
+   "ps_forward": 9.976,
+   "pe_trailing": 479.2,
+   "pe_forward": 26.1,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 26459000.0,
    "operating_income_ttm": 46396000.0,
@@ -97875,16 +97995,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.585,
    "cagr3": 0.0482,
    "cagr5": null,
-   "garp_q": 0.3437,
+   "garp_q": 0.3432,
    "tier": 3,
    "tier_name": "Great",
    "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 21.02,
-    "tier2_below": 42.04,
-    "tier3_below": 70.06
+    "tier1_below": 20.99,
+    "tier2_below": 41.97,
+    "tier3_below": 69.96
    },
    "latest_q_yoy": 2.574,
    "fx_rate": null,
@@ -99371,8 +99491,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       175.14
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       158.39
+     ],
+     [
+      "2026-12-28",
+      158.15
      ]
     ],
     "ma200": [
@@ -100695,71 +100819,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       185.752
+     ],
+     [
+      "2027-01-01",
+      186.004
      ]
     ],
     "fits": {
      "max": {
       "start": "2019-11-20",
-      "end": "2026-12-24",
-      "years": 7.09,
-      "n_days": 1783,
-      "a": 2.808554,
-      "b": 0.301706,
-      "sigma": 0.503747,
+      "end": "2026-12-28",
+      "years": 7.1,
+      "n_days": 1784,
+      "a": 2.808429,
+      "b": 0.301759,
+      "sigma": 0.503612,
       "trend_cagr": 0.3522,
-      "sigma_pct": 0.6549,
-      "z": 0.231,
+      "sigma_pct": 0.6547,
+      "z": 0.221,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 51.4851,
-       "-1": 85.2033,
-       "0": 141.0038,
-       "1": 233.3485,
-       "2": 386.1708
+       "-2": 51.6824,
+       "-1": 85.5181,
+       "0": 141.5058,
+       "1": 234.1479,
+       "2": 387.4415
       },
-      "last_close": 158.39
+      "last_close": 158.15
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 3.407748,
-      "b": 0.29889,
-      "sigma": 0.413053,
-      "trend_cagr": 0.3484,
-      "sigma_pct": 0.5114,
-      "z": 0.401,
+      "a": 3.40454,
+      "b": 0.300175,
+      "sigma": 0.411711,
+      "trend_cagr": 0.3501,
+      "sigma_pct": 0.5094,
+      "z": 0.385,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 58.7582,
-       "-1": 88.8087,
-       "0": 134.2276,
-       "1": 202.875,
-       "2": 306.6302
+       "-2": 59.2512,
+       "-1": 89.4336,
+       "0": 134.9909,
+       "1": 203.755,
+       "2": 307.5472
       },
-      "last_close": 158.39
+      "last_close": 158.15
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 3.408337,
-      "b": 0.661002,
-      "sigma": 0.224032,
-      "trend_cagr": 0.9367,
-      "sigma_pct": 0.2511,
-      "z": -1.442,
+      "n_days": 752,
+      "a": 3.409129,
+      "b": 0.661976,
+      "sigma": 0.223785,
+      "trend_cagr": 0.9386,
+      "sigma_pct": 0.2508,
+      "z": -1.483,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 139.7859,
-       "-1": 174.8878,
-       "0": 218.8042,
-       "1": 273.7484,
-       "2": 342.4898
+       "-2": 140.8843,
+       "-1": 176.2184,
+       "0": 220.4145,
+       "1": 275.695,
+       "2": 344.84
       },
-      "last_close": 158.39
+      "last_close": 158.15
      }
     },
     "history_years": 7.1,
@@ -100926,10 +101054,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 9.99 far below trailing 21.02: consensus assumes a lot."
+     "text": "Forward P/S 9.98 far below trailing 20.99: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -100942,18 +101070,18 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "Business-model shift, not like-for-like growth: legacy bitcoin mining/colocation winding down, new AI/GPU revenue (Q3-26 AI-related $5.7M of $12.25M). Q3-26 missed consensus ($14.6M). Q3-26 net income helped by crypto revaluation and warrant gains: P/E unreliable. Quarters researched 2026-11-29.",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 2.2,
-   "price_date": "2026-12-24",
-   "market_cap": 223080064.0,
+   "price": 2.14,
+   "price_date": "2026-12-28",
+   "market_cap": 216996064.0,
    "ttm_revenue": 34330000.0,
    "ttm_revenue_prior": 31178277.0,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 35496840.0,
    "revenue_source": "Manual research (2026-11-29)",
    "revenue_concept": null,
-   "ps": 6.498,
-   "ps_yahoo": 6.285,
-   "ps_forward": 1.035,
+   "ps": 6.321,
+   "ps_yahoo": 6.113,
+   "ps_forward": 1.007,
    "pe_trailing": null,
    "pe_forward": null,
    "pe_note": "Not meaningful (net loss).",
@@ -100966,16 +101094,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 3.3039,
    "cagr3": 0.1222,
    "cagr5": 0.5727,
-   "garp_q": 0.6428,
+   "garp_q": 0.6253,
    "tier": 2,
    "tier_name": "Good",
    "tier_verdict": "Yellow light; candidate if growth holds or accelerates",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 6.5,
-    "tier2_below": 13.0,
-    "tier3_below": 21.66
+    "tier1_below": 6.32,
+    "tier2_below": 12.64,
+    "tier3_below": 21.07
    },
    "latest_q_yoy": 0.5031,
    "fx_rate": null,
@@ -102226,8 +102354,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       2.3
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       2.2
+     ],
+     [
+      "2026-12-28",
+      2.14
      ]
     ],
     "ma200": [
@@ -103314,71 +103446,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       3.8485
+     ],
+     [
+      "2027-01-01",
+      3.84505
      ]
     ],
     "fits": {
      "max": {
       "start": "2021-01-08",
-      "end": "2026-12-24",
-      "years": 5.96,
-      "n_days": 1498,
-      "a": 0.798584,
-      "b": -0.010839,
-      "sigma": 0.635124,
+      "end": "2026-12-28",
+      "years": 5.97,
+      "n_days": 1499,
+      "a": 0.798548,
+      "b": -0.010821,
+      "sigma": 0.634912,
       "trend_cagr": -0.0108,
-      "sigma_pct": 0.8873,
-      "z": 0.086,
+      "sigma_pct": 0.8869,
+      "z": 0.042,
       "zone": "Slightly above trend (0 to +1σ)",
       "levels": {
-       "-2": 0.5849,
-       "-1": 1.1039,
-       "0": 2.0834,
-       "1": 3.932,
-       "2": 7.4206
+       "-2": 0.5852,
+       "-1": 1.1041,
+       "0": 2.0833,
+       "1": 3.9309,
+       "2": 7.4171
       },
-      "last_close": 2.2
+      "last_close": 2.14
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 0.142848,
-      "b": 0.190512,
-      "sigma": 0.492311,
-      "trend_cagr": 0.2099,
-      "sigma_pct": 0.6361,
-      "z": -0.62,
+      "a": 0.138983,
+      "b": 0.191668,
+      "sigma": 0.490453,
+      "trend_cagr": 0.2113,
+      "sigma_pct": 0.6331,
+      "z": -0.686,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 1.1153,
-       "-1": 1.8247,
-       "0": 2.9853,
-       "1": 4.8843,
-       "2": 7.9911
+       "-2": 1.1233,
+       "-1": 1.8344,
+       "0": 2.9957,
+       "1": 4.8922,
+       "2": 7.9892
       },
-      "last_close": 2.2
+      "last_close": 2.14
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 0.205695,
-      "b": 0.3931,
-      "sigma": 0.362042,
-      "trend_cagr": 0.4816,
-      "sigma_pct": 0.4363,
-      "z": -1.643,
+      "n_days": 752,
+      "a": 0.202886,
+      "b": 0.39475,
+      "sigma": 0.361547,
+      "trend_cagr": 0.484,
+      "sigma_pct": 0.4355,
+      "z": -1.733,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 1.9329,
-       "-1": 2.7762,
-       "0": 3.9873,
-       "1": 5.7268,
-       "2": 8.2252
+       "-2": 1.9432,
+       "-1": 2.7895,
+       "0": 4.0044,
+       "1": 5.7486,
+       "2": 8.2524
       },
-      "last_close": 2.2
+      "last_close": 2.14
      }
     },
     "history_years": 6.0,
@@ -103558,10 +103694,10 @@ window.GARP_PORTFOLIOS["dx"] = {
    "flags": [
     {
      "level": "warn",
-     "text": "Forward P/S 1.04 far below trailing 6.50: consensus assumes a lot."
+     "text": "Forward P/S 1.01 far below trailing 6.32: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -103574,20 +103710,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 31.7,
-   "price_date": "2026-12-24",
-   "market_cap": 1090882304.0,
+   "price": 30.62,
+   "price_date": "2026-12-28",
+   "market_cap": 1053544576.0,
    "ttm_revenue": 350232000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 350232000.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 3.115,
-   "ps_yahoo": 3.115,
-   "ps_forward": 2.411,
-   "pe_trailing": 23.0,
-   "pe_forward": 16.8,
+   "ps": 3.008,
+   "ps_yahoo": 3.008,
+   "ps_forward": 2.328,
+   "pe_trailing": 22.2,
+   "pe_forward": 16.3,
    "pe_note": "Moderate.",
    "net_income_ttm": 48472000.0,
    "operating_income_ttm": 52346000.0,
@@ -103598,16 +103734,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.2622,
    "cagr3": 0.4714,
    "cagr5": null,
-   "garp_q": 0.0654,
+   "garp_q": 0.0631,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 3.11,
-    "tier2_below": 6.23,
-    "tier3_below": 10.38
+    "tier1_below": 3.01,
+    "tier2_below": 6.02,
+    "tier3_below": 10.03
    },
    "latest_q_yoy": 0.5287,
    "fx_rate": null,
@@ -110578,8 +110714,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       33.18
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       31.7
+     ],
+     [
+      "2026-12-28",
+      30.62
      ]
     ],
     "ma200": [
@@ -117386,92 +117526,96 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       58.2612
+     ],
+     [
+      "2027-01-01",
+      58.2005
      ]
     ],
     "fits": {
      "max": {
       "start": "1993-08-10",
-      "end": "2026-12-24",
-      "years": 33.37,
-      "n_days": 8402,
-      "a": -0.256712,
-      "b": 0.076114,
-      "sigma": 0.871572,
+      "end": "2026-12-28",
+      "years": 33.38,
+      "n_days": 8403,
+      "a": -0.256982,
+      "b": 0.076139,
+      "sigma": 0.871609,
       "trend_cagr": 0.0791,
-      "sigma_pct": 1.3907,
-      "z": 1.346,
+      "sigma_pct": 1.3908,
+      "z": 1.304,
       "zone": "Well above trend (+1σ to +2σ)",
       "levels": {
-       "-2": 1.7164,
-       "-1": 4.1032,
-       "0": 9.8095,
-       "1": 23.4511,
-       "2": 56.0639
+       "-2": 1.7186,
+       "-1": 4.1087,
+       "0": 9.823,
+       "1": 23.4843,
+       "2": 56.1451
       },
-      "last_close": 31.7
+      "last_close": 30.62
      },
      "10y": {
-      "start": "2016-12-27",
-      "end": "2026-12-24",
-      "years": 9.99,
+      "start": "2016-12-28",
+      "end": "2026-12-28",
+      "years": 10.0,
       "n_days": 2513,
-      "a": -0.459638,
-      "b": 0.442646,
-      "sigma": 0.551901,
-      "trend_cagr": 0.5568,
-      "sigma_pct": 0.7366,
-      "z": -0.917,
+      "a": -0.459977,
+      "b": 0.442814,
+      "sigma": 0.551446,
+      "trend_cagr": 0.5571,
+      "sigma_pct": 0.7358,
+      "z": -0.99,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 17.4402,
-       "-1": 30.2858,
-       "0": 52.5929,
-       "1": 91.3302,
-       "2": 158.5996
+       "-2": 17.5431,
+       "-1": 30.4506,
+       "0": 52.855,
+       "1": 91.7436,
+       "2": 159.245
       },
-      "last_close": 31.7
+      "last_close": 30.62
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 1.191545,
-      "b": 0.652789,
-      "sigma": 0.437397,
-      "trend_cagr": 0.9209,
-      "sigma_pct": 0.5487,
-      "z": -2.271,
+      "a": 1.193191,
+      "b": 0.652336,
+      "sigma": 0.438085,
+      "trend_cagr": 0.92,
+      "sigma_pct": 0.5497,
+      "z": -2.357,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 35.6905,
-       "-1": 55.2729,
-       "0": 85.5996,
-       "1": 132.5656,
-       "2": 205.3004
+       "-2": 35.811,
+       "-1": 55.4976,
+       "0": 86.0067,
+       "1": 133.2876,
+       "2": 206.5606
       },
-      "last_close": 31.7
+      "last_close": 30.62
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 2.467509,
-      "b": 0.68222,
-      "sigma": 0.4498,
-      "trend_cagr": 0.9783,
-      "sigma_pct": 0.568,
-      "z": -2.345,
+      "n_days": 752,
+      "a": 2.477563,
+      "b": 0.677608,
+      "sigma": 0.45156,
+      "trend_cagr": 0.9692,
+      "sigma_pct": 0.5708,
+      "z": -2.412,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 37.0141,
-       "-1": 58.0381,
-       "0": 91.0037,
-       "1": 142.6937,
-       "2": 223.7434
+       "-2": 36.8822,
+       "-1": 57.9331,
+       "0": 90.9991,
+       "1": 142.9379,
+       "2": 224.5212
       },
-      "last_close": 31.7
+      "last_close": 30.62
      }
     },
     "history_years": 33.4,
@@ -117548,7 +117692,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "fcf": 82833000.0,
      "dps": 0,
      "end": null,
-     "fcf_ps": 2.407,
+     "fcf_ps": 2.4074,
      "bvps": 5.1354,
      "roe": 0.354,
      "bvps_end": "2026-09-30"
@@ -117635,9 +117779,13 @@ window.GARP_PORTFOLIOS["dx"] = {
     {
      "level": "warn",
      "text": "Consensus implies deceleration: next-FY growth 26.2% vs TTM 47.6%."
+    },
+    {
+     "level": "warn",
+     "text": "Quotient is >5x below the portfolio median (0.320): check inputs."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -117650,20 +117798,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 34.07,
-   "price_date": "2026-12-24",
-   "market_cap": 20656044032.0,
+   "price": 33.23,
+   "price_date": "2026-12-28",
+   "market_cap": 20146767872.0,
    "ttm_revenue": 2645760000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-06-30",
    "ttm_revenue_yahoo": 2804909056.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 7.807,
-   "ps_yahoo": 7.364,
-   "ps_forward": 4.52,
-   "pe_trailing": 162.2,
-   "pe_forward": 31.4,
+   "ps": 7.615,
+   "ps_yahoo": 7.183,
+   "ps_forward": 4.409,
+   "pe_trailing": 158.2,
+   "pe_forward": 30.6,
    "pe_note": "Very high: earnings small relative to price.",
    "net_income_ttm": 12621000.0,
    "operating_income_ttm": 32946000.0,
@@ -117674,16 +117822,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.2343,
    "cagr3": 0.5587,
    "cagr5": null,
-   "garp_q": 0.3043,
-   "tier": 3,
-   "tier_name": "Great",
-   "tier_verdict": "Green light; attractively priced relative to growth",
+   "garp_q": 0.2968,
+   "tier": 4,
+   "tier_name": "Extremely promising",
+   "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 7.81,
-    "tier2_below": 15.61,
-    "tier3_below": 26.02
+    "tier1_below": 7.61,
+    "tier2_below": 15.23,
+    "tier3_below": 25.38
    },
    "latest_q_yoy": 0.2174,
    "fx_rate": null,
@@ -118898,8 +119046,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       34.06
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       34.07
+     ],
+     [
+      "2026-12-28",
+      33.23
      ]
     ],
     "ma200": [
@@ -119950,71 +120102,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       44.1028
+     ],
+     [
+      "2027-01-01",
+      44.016
      ]
     ],
     "fits": {
      "max": {
       "start": "2021-03-09",
-      "end": "2026-12-24",
-      "years": 5.79,
-      "n_days": 1458,
-      "a": 2.282245,
-      "b": 0.324555,
-      "sigma": 0.368679,
-      "trend_cagr": 0.3834,
-      "sigma_pct": 0.4458,
-      "z": -1.72,
+      "end": "2026-12-28",
+      "years": 5.8,
+      "n_days": 1459,
+      "a": 2.283147,
+      "b": 0.324087,
+      "sigma": 0.36896,
+      "trend_cagr": 0.3828,
+      "sigma_pct": 0.4462,
+      "z": -1.791,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 30.7267,
-       "-1": 44.4253,
-       "0": 64.2312,
-       "1": 92.867,
-       "2": 134.2693
+       "-2": 30.7628,
+       "-1": 44.4901,
+       "0": 64.3429,
+       "1": 93.0547,
+       "2": 134.5785
       },
-      "last_close": 34.07
+      "last_close": 33.23
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 2.619333,
-      "b": 0.301032,
-      "sigma": 0.391505,
-      "trend_cagr": 0.3513,
-      "sigma_pct": 0.4792,
-      "z": -1.516,
+      "a": 2.622153,
+      "b": 0.300136,
+      "sigma": 0.391793,
+      "trend_cagr": 0.35,
+      "sigma_pct": 0.4796,
+      "z": -1.58,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 28.1855,
-       "-1": 41.6921,
-       "0": 61.6711,
-       "1": 91.2242,
-       "2": 134.9393
+       "-2": 28.1921,
+       "-1": 41.7139,
+       "0": 61.7212,
+       "1": 91.3247,
+       "2": 135.1269
       },
-      "last_close": 34.07
+      "last_close": 33.23
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 3.462776,
-      "b": 0.136045,
-      "sigma": 0.32455,
-      "trend_cagr": 0.1457,
-      "sigma_pct": 0.3834,
-      "z": -1.053,
+      "n_days": 752,
+      "a": 3.4587,
+      "b": 0.137967,
+      "sigma": 0.323821,
+      "trend_cagr": 0.1479,
+      "sigma_pct": 0.3824,
+      "z": -1.14,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 25.0572,
-       "-1": 34.6643,
-       "0": 47.9549,
-       "1": 66.3411,
-       "2": 91.7768
+       "-2": 25.1549,
+       "-1": 34.7742,
+       "0": 48.0718,
+       "1": 66.4544,
+       "2": 91.8666
       },
-      "last_close": 34.07
+      "last_close": 33.23
      }
     },
     "history_years": 5.8,
@@ -120181,10 +120337,10 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 4.52 far below trailing 7.81: consensus assumes a lot."
+     "text": "Forward P/S 4.41 far below trailing 7.61: consensus assumes a lot."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -120197,20 +120353,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 6.32,
-   "price_date": "2026-12-24",
-   "market_cap": 1581386112.0,
+   "price": 6.15,
+   "price_date": "2026-12-28",
+   "market_cap": 1538848768.0,
    "ttm_revenue": 431875000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-09-30",
    "ttm_revenue_yahoo": 431875008.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 3.662,
-   "ps_yahoo": 3.662,
-   "ps_forward": 2.876,
+   "ps": 3.563,
+   "ps_yahoo": 3.563,
+   "ps_forward": 2.799,
    "pe_trailing": null,
-   "pe_forward": -22.9,
+   "pe_forward": -22.3,
    "pe_note": "Not meaningful (net loss).",
    "net_income_ttm": -226124000.0,
    "operating_income_ttm": -163897000.0,
@@ -120221,16 +120377,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.1916,
    "cagr3": 0.2783,
    "cagr5": null,
-   "garp_q": 0.356,
+   "garp_q": 0.3464,
    "tier": 3,
    "tier_name": "Great",
    "tier_verdict": "Green light; attractively priced relative to growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 3.66,
-    "tier2_below": 7.32,
-    "tier3_below": 12.21
+    "tier1_below": 3.56,
+    "tier2_below": 7.13,
+    "tier3_below": 11.88
    },
    "latest_q_yoy": 0.0542,
    "fx_rate": null,
@@ -121477,8 +121633,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       6.66
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       6.32
+     ],
+     [
+      "2026-12-28",
+      6.15
      ]
     ],
     "ma200": [
@@ -122561,74 +122721,78 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       10.4968
+     ],
+     [
+      "2027-01-01",
+      10.4802
      ]
     ],
     "fits": {
      "max": {
       "start": "2021-01-14",
-      "end": "2026-12-24",
-      "years": 5.94,
-      "n_days": 1494,
-      "a": 1.534371,
-      "b": 0.107295,
-      "sigma": 0.593538,
-      "trend_cagr": 0.1133,
-      "sigma_pct": 0.8104,
-      "z": -0.553,
+      "end": "2026-12-28",
+      "years": 5.95,
+      "n_days": 1495,
+      "a": 1.534846,
+      "b": 0.107055,
+      "sigma": 0.593411,
+      "trend_cagr": 0.113,
+      "sigma_pct": 0.8102,
+      "z": -0.599,
       "zone": "Slightly below trend (0 to -1σ)",
       "levels": {
-       "-2": 2.6771,
-       "-1": 4.8466,
-       "0": 8.7743,
-       "1": 15.8848,
-       "2": 28.7576
+       "-2": 2.6784,
+       "-1": 4.8483,
+       "0": 8.7762,
+       "1": 15.8863,
+       "2": 28.7566
       },
-      "last_close": 6.32
+      "last_close": 6.15
      },
      "5y": {
-      "start": "2021-12-27",
-      "end": "2026-12-24",
-      "years": 4.99,
+      "start": "2021-12-28",
+      "end": "2026-12-28",
+      "years": 5.0,
       "n_days": 1255,
-      "a": 0.997743,
-      "b": 0.307215,
-      "sigma": 0.459772,
-      "trend_cagr": 0.3596,
-      "sigma_pct": 0.5837,
-      "z": -1.495,
+      "a": 0.996616,
+      "b": 0.307463,
+      "sigma": 0.459387,
+      "trend_cagr": 0.36,
+      "sigma_pct": 0.5831,
+      "z": -1.561,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 5.0105,
-       "-1": 7.9352,
-       "0": 12.5671,
-       "1": 19.9027,
-       "2": 31.5202
+       "-2": 5.0276,
+       "-1": 7.9592,
+       "0": 12.6003,
+       "1": 19.9475,
+       "2": 31.579
       },
-      "last_close": 6.32
+      "last_close": 6.15
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 1.736331,
-      "b": 0.271289,
-      "sigma": 0.435026,
-      "trend_cagr": 0.3117,
-      "sigma_pct": 0.545,
-      "z": -1.621,
+      "n_days": 752,
+      "a": 1.746642,
+      "b": 0.265902,
+      "sigma": 0.434851,
+      "trend_cagr": 0.3046,
+      "sigma_pct": 0.5447,
+      "z": -1.674,
       "zone": "Well below trend (-1σ to -2σ)",
       "levels": {
-       "-2": 5.3594,
-       "-1": 8.2802,
-       "0": 12.793,
-       "1": 19.7652,
-       "2": 30.5373
+       "-2": 5.3379,
+       "-1": 8.2456,
+       "0": 12.7372,
+       "1": 19.6756,
+       "2": 30.3936
       },
-      "last_close": 6.32
+      "last_close": 6.15
      }
     },
-    "history_years": 5.9,
+    "history_years": 6.0,
     "symbol": "RDW",
     "currency": "USD"
    },
@@ -122787,7 +122951,7 @@ window.GARP_PORTFOLIOS["dx"] = {
      "text": "True TTM growth unavailable from free sources for this filer: using the last fiscal year. Latest quarter YoY: 5.4%. Check the latest filings and set growth_override."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   },
   {
@@ -122800,20 +122964,20 @@ window.GARP_PORTFOLIOS["dx"] = {
    "notes": "",
    "currency": "USD",
    "financial_currency": "USD",
-   "price": 94.15,
-   "price_date": "2026-12-24",
-   "market_cap": 17803010048.0,
+   "price": 93.34,
+   "price_date": "2026-12-28",
+   "market_cap": 17649844224.0,
    "ttm_revenue": 1591045000.0,
    "ttm_revenue_prior": null,
    "ttm_end": "2026-07-31",
    "ttm_revenue_yahoo": 1863207040.0,
    "revenue_source": "Yahoo",
    "revenue_concept": null,
-   "ps": 11.19,
-   "ps_yahoo": 9.555,
-   "ps_forward": 4.475,
-   "pe_trailing": 29.6,
-   "pe_forward": 9.5,
+   "ps": 11.093,
+   "ps_yahoo": 9.473,
+   "ps_forward": 4.436,
+   "pe_trailing": 29.4,
+   "pe_forward": 9.4,
    "pe_note": "Elevated.",
    "net_income_ttm": 538305000.0,
    "operating_income_ttm": 504963000.0,
@@ -122824,16 +122988,16 @@ window.GARP_PORTFOLIOS["dx"] = {
    "est_growth_ny": 0.5781,
    "cagr3": 0.9353,
    "cagr5": null,
-   "garp_q": 0.0544,
+   "garp_q": 0.0539,
    "tier": 4,
    "tier_name": "Extremely promising",
    "tier_verdict": "Conditional on sustainable growth",
    "scorable": true,
    "unscorable_reason": null,
    "sensitivity": {
-    "tier1_below": 11.19,
-    "tier2_below": 22.38,
-    "tier3_below": 37.3
+    "tier1_below": 11.09,
+    "tier2_below": 22.19,
+    "tier3_below": 36.98
    },
    "latest_q_yoy": 1.1473,
    "fx_rate": null,
@@ -123864,8 +124028,12 @@ window.GARP_PORTFOLIOS["dx"] = {
       102.41
      ],
      [
-      "2026-12-24",
+      "2026-12-25",
       94.15
+     ],
+     [
+      "2026-12-28",
+      93.34
      ]
     ],
     "ma200": [
@@ -124732,71 +124900,75 @@ window.GARP_PORTFOLIOS["dx"] = {
      [
       "2026-12-25",
       179.038
+     ],
+     [
+      "2027-01-01",
+      178.947
      ]
     ],
     "fits": {
      "max": {
       "start": "2022-01-27",
-      "end": "2026-12-24",
-      "years": 4.91,
-      "n_days": 1233,
-      "a": 1.911821,
-      "b": 0.700179,
-      "sigma": 0.376169,
-      "trend_cagr": 1.0141,
-      "sigma_pct": 0.4567,
-      "z": -2.132,
+      "end": "2026-12-28",
+      "years": 4.92,
+      "n_days": 1234,
+      "a": 1.913143,
+      "b": 0.699371,
+      "sigma": 0.376736,
+      "trend_cagr": 1.0125,
+      "sigma_pct": 0.4575,
+      "z": -2.166,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 98.9606,
-       "-1": 144.1551,
-       "0": 209.9898,
-       "1": 305.8906,
-       "2": 445.5886
+       "-2": 99.3456,
+       "-1": 144.7981,
+       "0": 211.0461,
+       "1": 307.6038,
+       "2": 448.3385
       },
-      "last_close": 94.15
+      "last_close": 93.34
      },
      "5y": {
       "start": "2022-01-27",
-      "end": "2026-12-24",
-      "years": 4.91,
-      "n_days": 1233,
-      "a": 1.911821,
-      "b": 0.700179,
-      "sigma": 0.376169,
-      "trend_cagr": 1.0141,
-      "sigma_pct": 0.4567,
-      "z": -2.132,
+      "end": "2026-12-28",
+      "years": 4.92,
+      "n_days": 1234,
+      "a": 1.913143,
+      "b": 0.699371,
+      "sigma": 0.376736,
+      "trend_cagr": 1.0125,
+      "sigma_pct": 0.4575,
+      "z": -2.166,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 98.9606,
-       "-1": 144.1551,
-       "0": 209.9898,
-       "1": 305.8906,
-       "2": 445.5886
+       "-2": 99.3456,
+       "-1": 144.7981,
+       "0": 211.0461,
+       "1": 307.6038,
+       "2": 448.3385
       },
-      "last_close": 94.15
+      "last_close": 93.34
      },
      "3y": {
-      "start": "2023-12-26",
-      "end": "2026-12-24",
+      "start": "2023-12-28",
+      "end": "2026-12-28",
       "years": 3.0,
-      "n_days": 753,
-      "a": 2.982945,
-      "b": 0.873232,
-      "sigma": 0.335597,
-      "trend_cagr": 1.3946,
-      "sigma_pct": 0.3988,
-      "z": -3.139,
+      "n_days": 752,
+      "a": 2.990542,
+      "b": 0.870404,
+      "sigma": 0.338081,
+      "trend_cagr": 1.3879,
+      "sigma_pct": 0.4023,
+      "z": -3.153,
       "zone": "Far below trend (beyond -2σ)",
       "levels": {
-       "-2": 138.0015,
-       "-1": 193.033,
-       "0": 270.0097,
-       "1": 377.6828,
-       "2": 528.2932
+       "-2": 137.853,
+       "-1": 193.305,
+       "0": 271.0627,
+       "1": 380.0988,
+       "2": 532.9952
       },
-      "last_close": 94.15
+      "last_close": 93.34
      }
     },
     "history_years": 4.9,
@@ -124963,7 +125135,7 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Computed P/S 11.19 vs Yahoo 9.56 (>15% apart)."
+     "text": "Computed P/S 11.09 vs Yahoo 9.47 (>15% apart)."
     },
     {
      "level": "warn",
@@ -124975,14 +125147,14 @@ window.GARP_PORTFOLIOS["dx"] = {
     },
     {
      "level": "warn",
-     "text": "Forward P/S 4.47 far below trailing 11.19: consensus assumes a lot."
+     "text": "Forward P/S 4.44 far below trailing 11.09: consensus assumes a lot."
     },
     {
      "level": "warn",
-     "text": "Quotient is >5x below the portfolio median (0.324): check inputs."
+     "text": "Quotient is >5x below the portfolio median (0.320): check inputs."
     }
    ],
-   "as_of": "2026-12-27",
+   "as_of": "2026-12-29",
    "stale": false
   }
  ]

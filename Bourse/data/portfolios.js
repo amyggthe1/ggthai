@@ -1,13 +1,13 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-27 11:00 UTC",
+ "generated_at": "2026-12-29 04:20 UTC",
  "portfolios": [
   {
    "id": "dx",
    "name": "DX Watchlist",
    "count": 18,
    "tiers": {
-    "4": 8,
-    "3": 5,
+    "4": 9,
+    "3": 4,
     "2": 4,
     "1": 1
    },
@@ -25,8 +25,8 @@ window.GARP_INDEX = {
    "name": "DI Watchlist",
    "count": 19,
    "tiers": {
-    "4": 5,
-    "3": 1,
+    "4": 6,
+    "3": 0,
     "2": 6,
     "1": 4
    },
