@@ -1,5 +1,5 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-30 02:54 UTC",
+ "generated_at": "2026-12-31 02:55 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -16,8 +16,8 @@ window.GARP_INDEX = {
     "CRDO",
     "INOD",
     "KRKNF",
-    "TEM",
-    "AMSC"
+    "AMSC",
+    "TEM"
    ]
   },
   {
