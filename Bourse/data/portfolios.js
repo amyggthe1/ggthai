@@ -1,5 +1,5 @@
 window.GARP_INDEX = {
- "generated_at": "2026-12-31 02:55 UTC",
+ "generated_at": "2027-01-01 03:00 UTC",
  "portfolios": [
   {
    "id": "dx",
@@ -34,8 +34,8 @@ window.GARP_INDEX = {
    "top": [
     "MU",
     "LITE",
-    "ALAB",
     "VRT",
+    "ALAB",
     "TSM"
    ]
   }

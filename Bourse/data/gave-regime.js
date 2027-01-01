@@ -1241,6 +1241,53 @@ window.GAVE_REGIME = {
    "orient": "Aucune",
    "consec": 0,
    "verdict": "Pas de bascule commune : ne rien changer"
+  },
+  {
+   "m": "2026-12",
+   "releve": "2027-01-02",
+   "t2": null,
+   "t10": null,
+   "ism": null,
+   "ez": null,
+   "cn": null,
+   "gold": 3588.9,
+   "tlt": 77.79,
+   "note": null,
+   "s1": {
+    "v": null,
+    "d": null,
+    "avg": null,
+    "trend": null,
+    "lect": null
+   },
+   "s2": {
+    "v": null,
+    "d": null,
+    "avg": null,
+    "trend": null,
+    "lect": null
+   },
+   "s3": {
+    "v": null,
+    "d": null,
+    "avg": null,
+    "trend": null,
+    "lect": null
+   },
+   "s4": {
+    "v": 46.13575,
+    "d": 1.162127,
+    "avg": 51.725261,
+    "trend": "Mixte",
+    "ma7": 25.857816,
+    "lect": "Au-dessus de la MM 7 ans : l'or prime sur les obligations"
+   },
+   "dispo": 1,
+   "up": 0,
+   "down": 0,
+   "orient": null,
+   "consec": null,
+   "verdict": null
   }
  ],
  "ratio_hist": [
@@ -1788,6 +1835,11 @@ window.GAVE_REGIME = {
    "m": "2026-11",
    "ratio": 44.973623,
    "ma7": 25.591001
+  },
+  {
+   "m": "2026-12",
+   "ratio": 46.13575,
+   "ma7": 25.857816
   }
  ],
  "guide": {
