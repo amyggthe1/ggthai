@@ -138,7 +138,7 @@ export default function GlyphPage() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div className="space-y-1.5">
             <h1 className="font-display text-3xl sm:text-5xl font-bold" style={{ color: 'var(--t-hero-text)' }}>
-              {t('Stroke Practice & Script Studio', 'Tracé & Écriture Thaïe')}
+              {t('Stroke Practice & Script Studio', 'Ecriture & Studio Thaï')}
             </h1>
             <p className="font-thai text-lg" style={{ color: 'var(--t-gold)' }}>
               การเขียนพยัญชนะ &nbsp;·&nbsp; 44 {t('consonants', 'consonnes')} &amp; 10 {t('numerals', 'chiffres')}

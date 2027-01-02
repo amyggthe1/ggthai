@@ -11,7 +11,7 @@ export default function ThaiShell({ children }: { children: ReactNode }) {
   const navItems = [
     { to: '/lessons', label: t('Lessons', 'Leçons'), icon: BookOpen },
     { to: '/quiz', label: t('Quiz', 'Quiz'), icon: Target },
-    { to: '/glyph', label: t('Strokes', 'Tracé'), icon: PenTool },
+    { to: '/glyph', label: t('Strokes', 'Ecriture'), icon: PenTool },
     { to: '/vowels', label: t('Vowels', 'Voyelles'), icon: Type },
     { to: '/games/alphabet', label: t('Games', 'Jeux'), icon: Gamepad2, matchPrefix: '/games' },
   ];

@@ -207,7 +207,7 @@ export default function HomePage() {
             <HubCard
               to="/glyph"
               icon={<PenTool className="w-6 h-6" />}
-              title={t('Stroke Practice & Tracing', 'Tracé & Entraînement')}
+              title={t('Stroke Practice & Tracing', 'Ecriture & Entraînement')}
               thai="การเขียนพยัญชนะ"
               desc={t(
                 'Animated stroke order for all 44 consonants & 10 Thai numerals, live tracing canvas, real voice recordings, plus vowel & tone reference tabs.',
