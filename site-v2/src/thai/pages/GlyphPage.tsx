@@ -303,13 +303,11 @@ export default function GlyphPage() {
                       <>
                         <Play className="w-3.5 h-3.5 fill-current" />
                         <span>{t('Play animation', "Lancer l'animation")}</span>
-                        <Pause className="w-3 h-3 opacity-45" />
                       </>
                     ) : (
                       <>
                         <Pause className="w-3.5 h-3.5 fill-current" />
                         <span>{t('Pause animation', 'Pause')}</span>
-                        <Play className="w-3 h-3 opacity-45" />
                       </>
                     )}
                   </button>
