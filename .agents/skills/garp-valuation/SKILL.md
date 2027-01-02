@@ -92,7 +92,6 @@ Follow immediately with:
 - **Summary line under the graph**: Trend growth per year, size of `1σ`, and today's distance from the regression line in `σ`.
 - **Right-hand financial panel** (by fiscal year, up to 10 years plus TTM):
   - Diluted EPS
-  - `1/PER` (earnings yield: `EPS ÷ fiscal-year-end price`)
   - Equity per share
   - Return on equity (ROE)
   - Dividends per share

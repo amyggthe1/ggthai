@@ -1360,20 +1360,6 @@ export function FundamentalsPanelView({
     );
   };
 
-  const renderEarningYield = (end: string | null, e: number | null | undefined) => {
-    const p = priceAt(end);
-    if (!isNum(e) || p == null || p === 0) return <span style={{ color: 'var(--b-muted)' }}>n/a</span>;
-    const v = e / p;
-    return (
-      <span
-        style={v < 0 ? { color: 'var(--b-tier1-text)' } : undefined}
-        title={`EPS ${e.toFixed(2)} ÷ price ${formatPrice(p)}${e > 0 ? ` (PER ${(p / e).toFixed(1)})` : ''}`}
-      >
-        {(v * 100).toFixed(1)}%
-      </span>
-    );
-  };
-
   const renderMultiple = (
     end: string | null,
     perShare: number | null | undefined,
@@ -1402,7 +1388,6 @@ export function FundamentalsPanelView({
   const renderCells = (r: FinancialsRow | FinancialsTtm, end: string | null) => (
     <>
       <td className="py-1.5 px-1.5 text-right font-mono-num">{renderNum(r.eps)}</td>
-      <td className="py-1.5 px-1.5 text-right font-mono-num">{renderEarningYield(end, r.eps)}</td>
       <td className="py-1.5 px-1.5 text-right font-mono-num">{renderNum(r.bvps)}</td>
       <td className="py-1.5 px-1.5 text-right font-mono-num">{renderRoe(r.roe)}</td>
       <td className="py-1.5 px-1.5 text-right font-mono-num">{renderDps(r.dps)}</td>
@@ -1446,12 +1431,6 @@ export function FundamentalsPanelView({
               >
                 <th className="py-1.5 pr-2 text-left font-semibold">FY</th>
                 <th className="py-1.5 px-1.5 text-right font-semibold">EPS</th>
-                <th
-                  className="py-1.5 px-1.5 text-right font-semibold"
-                  title="Earnings yield = diluted EPS ÷ price at fiscal year end"
-                >
-                  1/PER
-                </th>
                 <th
                   className="py-1.5 px-1.5 text-right font-semibold"
                   title="Shareholders' equity (book value) per share"
@@ -1528,7 +1507,7 @@ export function FundamentalsPanelView({
           </p>
         )}
         <p>
-          Diluted EPS · 1/PER = earnings yield · Eq/sh = book value/share · ROE = net income ÷ avg
+          Diluted EPS · Eq/sh = book value/share · ROE = net income ÷ avg
           equity · P/OCF, P/FCF, P/B at FY-end close (latest close for TTM)
           {!sameCcy
             ? `; multiples n/a because price is in ${priceCcy} and statements in ${fundamentals.currency}`
