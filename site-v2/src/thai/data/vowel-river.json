@@ -1,0 +1,805 @@
+{
+  "vowels": [
+    [
+      "a",
+      0,
+      [
+        "",
+        "",
+        "",
+        "ะ"
+      ],
+      "/a/",
+      "[a]",
+      "short",
+      "Like French \"patte\", cut off at once",
+      "Comme dans « patte », coupé net",
+      [
+        "จ||cà|will|djà|marque du futur",
+        "พร||phrá|monk|pHrá|moine"
+      ]
+    ],
+    [
+      "aa",
+      0,
+      [
+        "",
+        "",
+        "",
+        "า"
+      ],
+      "/aː/",
+      "[aa]",
+      "long",
+      "The same a, held, as in \"father\"",
+      "Le même a, tenu deux fois plus longtemps",
+      [
+        "ปล||plaa|fish|plaa|poisson",
+        "ต||taa|eye|taa|œil",
+        "ม||maa|come|maa|venir",
+        "ข||khǎa|leg|kHǎa|jambe"
+      ]
+    ],
+    [
+      "i",
+      0,
+      [
+        "",
+        "ิ",
+        "",
+        ""
+      ],
+      "/i/",
+      "[i]",
+      "short",
+      "Like French \"vite\", clipped",
+      "Comme dans « vite », très bref",
+      [
+        "=กิน||kin|eat|kin|manger",
+        "=บิน||bin|fly|bin|voler",
+        "=คิด||khít|think|kHít|penser"
+      ]
+    ],
+    [
+      "ii",
+      0,
+      [
+        "",
+        "ี",
+        "",
+        ""
+      ],
+      "/iː/",
+      "[ii]",
+      "long",
+      "As in \"see\"",
+      "Le même i, tenu",
+      [
+        "ด||dii|good|dii|bien, bon",
+        "ป||pii|year|pii|année",
+        "ผ||phǐi|ghost|pHǐi|fantôme",
+        "ม||mii|have|mii|avoir"
+      ]
+    ],
+    [
+      "u",
+      0,
+      [
+        "",
+        "",
+        "ุ",
+        ""
+      ],
+      "/u/",
+      "[ou]",
+      "short",
+      "Like French \"coucou\", clipped",
+      "Comme dans « coucou », très bref",
+      [
+        "ด||dù|fierce|dòu|féroce",
+        "=คุณ||khun|you|kHoun|vous",
+        "=ทุก||thúk|every|tHóuk|chaque"
+      ]
+    ],
+    [
+      "uu",
+      0,
+      [
+        "",
+        "",
+        "ู",
+        ""
+      ],
+      "/uː/",
+      "[ouu]",
+      "long",
+      "As in \"moon\"",
+      "Le même ou, tenu, comme dans « rouge »",
+      [
+        "หม||mǔu|pig|mǒuu|cochon",
+        "ง||ŋuu|snake|ngouu|serpent",
+        "ป||puu|crab|pouu|crabe",
+        "ร|้|rúu|know|róuu|savoir"
+      ]
+    ],
+    [
+      "ue",
+      1,
+      [
+        "",
+        "ึ",
+        "",
+        ""
+      ],
+      "/ɯ/",
+      "[u]",
+      "short",
+      "Say \"oo\" with a wide smile: lips flat, tongue pulled back",
+      "Dites « ou » avec un grand sourire : lèvres étirées, langue en arrière. Ce n’est pas le u de « lune »",
+      [
+        "=ลึก||lɯ́k|deep|lúk|profond",
+        "=ดึก||dɯ̀k|late at night|dùk|tard dans la nuit",
+        "=ฝึก||fɯ̀k|practise|fùk|s’entraîner"
+      ]
+    ],
+    [
+      "uue",
+      1,
+      [
+        "",
+        "ื",
+        "",
+        "อ"
+      ],
+      "/ɯː/",
+      "[uu]",
+      "long",
+      "The smiling \"oo\", held. Needs อ after it when nothing follows",
+      "Le « ou » souriant, tenu. Il lui faut un อ quand rien ne suit",
+      [
+        "ม||mɯɯ|hand|muu|main",
+        "ช|่|chɯ̂ɯ|name|tchûu|nom",
+        "ซ|้|sɯ́ɯ|buy|súu|acheter",
+        "ถ||thɯ̌ɯ|hold|tHǔu|tenir"
+      ]
+    ],
+    [
+      "e",
+      1,
+      [
+        "เ",
+        "",
+        "",
+        "ะ"
+      ],
+      "/e/",
+      "[e]",
+      "short",
+      "Like French \"été\", clipped",
+      "Comme dans « été », très bref",
+      [
+        "ต||tè|kick|tè|donner un coup de pied"
+      ]
+    ],
+    [
+      "ee",
+      1,
+      [
+        "เ",
+        "",
+        "",
+        ""
+      ],
+      "/eː/",
+      "[ee]",
+      "long",
+      "Like French \"été\", held",
+      "Le é de « été », tenu",
+      [
+        "ท||thee|pour|tHee|verser",
+        "=เพลง||phleeng|song|pHleeng|chanson",
+        "=เลข||lêek|number|lêek|nombre"
+      ]
+    ],
+    [
+      "ae",
+      1,
+      [
+        "แ",
+        "",
+        "",
+        "ะ"
+      ],
+      "/ɛ/",
+      "[ɛ]",
+      "short",
+      "Like French \"mère\" with a wider mouth, clipped",
+      "Comme dans « mère », bouche plus ouverte, très bref",
+      [
+        "ก||kɛ̀|sheep|kɛ̀|mouton",
+        "พ||phɛ́|goat|pHɛ́|chèvre",
+        "ล||lɛ́|and|lɛ́|et"
+      ]
+    ],
+    [
+      "aae",
+      1,
+      [
+        "แ",
+        "",
+        "",
+        ""
+      ],
+      "/ɛː/",
+      "[ɛɛ]",
+      "long",
+      "Between French \"mère\" and English \"cat\", held",
+      "Le è de « mère », bouche plus ouverte, tenu",
+      [
+        "ม|่|mɛ̂ɛ|mother|mɛ̂ɛ|mère",
+        "พ||phɛɛ|raft|pHɛɛ|radeau",
+        "=แมว||mɛɛo|cat|mɛɛo|chat",
+        "=แดง||dɛɛng|red|dɛɛng|rouge"
+      ]
+    ],
+    [
+      "o",
+      2,
+      [
+        "โ",
+        "",
+        "",
+        "ะ"
+      ],
+      "/o/",
+      "[o]",
+      "short",
+      "Like French \"mot\", clipped",
+      "Comme dans « mot », très bref",
+      [
+        "ต|๊|tó|table|tó|table"
+      ]
+    ],
+    [
+      "oo",
+      2,
+      [
+        "โ",
+        "",
+        "",
+        ""
+      ],
+      "/oː/",
+      "[oo]",
+      "long",
+      "Like French \"rôle\", held",
+      "Comme dans « rôle », tenu",
+      [
+        "ต||too|grown up, big|too|grand, adulte",
+        "=โลก||lôok|world|lôok|monde",
+        "=โรค||rôok|disease|rôok|maladie"
+      ]
+    ],
+    [
+      "or",
+      2,
+      [
+        "เ",
+        "",
+        "",
+        "าะ"
+      ],
+      "/ɔ/",
+      "[ɔ]",
+      "short",
+      "Like French \"botte\", clipped",
+      "Comme dans « botte », très bref",
+      [
+        "ก||kɔ̀|island|kɔ̀|île",
+        "ง||ŋɔ́|rambutan|ngɔ́|ramboutan"
+      ]
+    ],
+    [
+      "oor",
+      2,
+      [
+        "",
+        "",
+        "",
+        "อ"
+      ],
+      "/ɔː/",
+      "[ɔɔ]",
+      "long",
+      "As in British \"saw\", held",
+      "Le o ouvert de « botte », tenu",
+      [
+        "ร||rɔɔ|wait|rɔɔ|attendre",
+        "พ|่|phɔ̂ɔ|father|pHɔ̂ɔ|père",
+        "หม||mɔ̌ɔ|doctor|mɔ̌ɔ|médecin",
+        "=นอน||nɔɔn|sleep|nɔɔn|dormir",
+        "=ร้อน||rɔ́ɔn|hot|rɔ́ɔn|chaud"
+      ]
+    ],
+    [
+      "oe",
+      2,
+      [
+        "เ",
+        "",
+        "",
+        "อะ"
+      ],
+      "/ə/",
+      "[oe]",
+      "short",
+      "The \"uh\" in \"about\", clipped",
+      "Entre « le » et « peur », très bref",
+      [
+        "ย||yə́|a lot|yóe|beaucoup",
+        "ล||lə́|messy|lóe|sale, barbouillé"
+      ]
+    ],
+    [
+      "ooe",
+      2,
+      [
+        "เ",
+        "",
+        "",
+        "อ"
+      ],
+      "/əː/",
+      "[oee]",
+      "long",
+      "Like \"fur\" without the r, near French \"peur\"",
+      "Proche de « peur » sans le r, tenu",
+      [
+        "ธ||thəə|you, she|tHoee|toi, elle",
+        "จ||cəə|meet, find|djoee|rencontrer, trouver"
+      ]
+    ],
+    [
+      "ia",
+      3,
+      [
+        "เ",
+        "ี",
+        "",
+        "ยะ"
+      ],
+      "/iaʔ/",
+      "[ia]",
+      "short",
+      "ii gliding quickly to a. Rare",
+      "Un i qui glisse vite vers a. Rare",
+      [
+        "ป|๊|píaʔ|flaky Chinese pastry|pía|gâteau feuilleté chinois"
+      ]
+    ],
+    [
+      "iia",
+      3,
+      [
+        "เ",
+        "ี",
+        "",
+        "ย"
+      ],
+      "/ia/",
+      "[iaa]",
+      "long",
+      "ii gliding to a, as in \"Mia\"",
+      "Un i qui glisse vers a, comme dans « Mia »",
+      [
+        "ม||mia|wife|miaa|épouse",
+        "ส||sǐa|broken|sǐaa|en panne, abîmé",
+        "=เรียน||rian|study|riaan|étudier",
+        "=เขียน||khǐan|write|kHǐaan|écrire"
+      ]
+    ],
+    [
+      "uea",
+      3,
+      [
+        "เ",
+        "ื",
+        "",
+        "อะ"
+      ],
+      "/ɯaʔ/",
+      "[ua]",
+      "short",
+      "ɯɯ gliding quickly to a. Almost never used: learn it to recognise it",
+      "Le « ou » souriant qui glisse vite vers a. Presque jamais utilisée : apprenez-la pour la reconnaître",
+      []
+    ],
+    [
+      "uuea",
+      3,
+      [
+        "เ",
+        "ื",
+        "",
+        "อ"
+      ],
+      "/ɯa/",
+      "[uua]",
+      "long",
+      "The smiling \"oo\" gliding to a",
+      "Le « ou » souriant qui glisse vers a",
+      [
+        "ส||sɯ̌a|tiger|sǔua|tigre",
+        "ร||rɯa|boat|ruua|bateau",
+        "กล||klɯa|salt|kluua|sel",
+        "=เดือน||dɯan|month|duuan|mois"
+      ]
+    ],
+    [
+      "ua",
+      3,
+      [
+        "",
+        "ั",
+        "",
+        "วะ"
+      ],
+      "/uaʔ/",
+      "[oua]",
+      "short",
+      "uu gliding quickly to a. Rare",
+      "Un ou qui glisse vite vers a. Rare",
+      [
+        "ผ||phùaʔ|whack!|pHòua|vlan !"
+      ]
+    ],
+    [
+      "uua",
+      3,
+      [
+        "",
+        "ั",
+        "",
+        "ว"
+      ],
+      "/ua/",
+      "[ouua]",
+      "long",
+      "uu gliding to a, as in \"Kahlua\"",
+      "Un ou qui glisse vers a, comme dans « Kahlúa »",
+      [
+        "ว||wua|cow|wouua|vache",
+        "ห||hǔa|head|Hǒuua|tête",
+        "ต||tua|body|touua|corps"
+      ]
+    ],
+    [
+      "am",
+      4,
+      [
+        "",
+        "",
+        "",
+        "ำ"
+      ],
+      "/am/",
+      "[aᵐ]",
+      "special",
+      "a closed with m, as in \"drum\"",
+      "Un a court fermé par un m, comme dans « tam-tam » en faisant sonner le m",
+      [
+        "ท||tham|do|tHam|faire",
+        "ด||dam|black|dam|noir",
+        "จ||cam|remember|djam|se souvenir"
+      ]
+    ],
+    [
+      "ai1",
+      4,
+      [
+        "ไ",
+        "",
+        "",
+        ""
+      ],
+      "/ai/",
+      "[aï]",
+      "special",
+      "As in \"Thai\". The usual spelling",
+      "Comme dans « thaï ». L’écriture la plus courante",
+      [
+        "ป||pai|go|paï|aller",
+        "ฟ||fai|fire|faï|feu",
+        "ก|่|kài|chicken|kàï|poulet",
+        "ม|่|mâi|not|mâï|ne… pas"
+      ]
+    ],
+    [
+      "ai2",
+      4,
+      [
+        "ใ",
+        "",
+        "",
+        ""
+      ],
+      "/ai/",
+      "[aï]",
+      "special",
+      "Same sound as ไ, but used in only 20 basic words",
+      "Même son que ไ, mais réservée à 20 mots de base",
+      [
+        "จ||cai|heart|djaï|cœur",
+        "ส|่|sài|put on|sàï|mettre",
+        "หญ|่|yài|big|yàï|grand",
+        "ห|้|hâi|give|Hâï|donner"
+      ]
+    ],
+    [
+      "ao",
+      4,
+      [
+        "เ",
+        "",
+        "",
+        "า"
+      ],
+      "/ao/",
+      "[ao]",
+      "special",
+      "As in \"now\", clipped",
+      "Comme dans « tao », dit d’un seul coup",
+      [
+        "ร||rao|we|rao|nous",
+        "ม||mao|drunk|mao|ivre",
+        "ข|้|khâo|enter|kHâo|entrer",
+        "ก|่|kào|old (things)|kào|vieux (objets)"
+      ]
+    ],
+    [
+      "a_",
+      5,
+      "กัน",
+      "/a/",
+      "[a]",
+      "short",
+      "ะ becomes a hook above the consonant",
+      "ะ devient un crochet au-dessus de la consonne",
+      [
+        "=วัน||wan|day|wan|jour",
+        "=รัก||rák|love|rák|aimer",
+        "=ฟัน||fan|tooth|fan|dent"
+      ],
+      [
+        "กะน",
+        "กาน",
+        "กน"
+      ]
+    ],
+    [
+      "o_",
+      5,
+      "กน",
+      "/o/",
+      "[o]",
+      "short",
+      "Nothing is written. Two bare consonants means short o",
+      "Rien ne s’écrit. Deux consonnes seules se lisent avec un o court",
+      [
+        "=คน||khon|person|kHon|personne",
+        "=นม||nom|milk|nom|lait",
+        "=ฝน||fǒn|rain|fǒn|pluie",
+        "=รถ||rót|car|rót|voiture"
+      ],
+      [
+        "โกะน",
+        "โกน",
+        "กอน"
+      ]
+    ],
+    [
+      "e_",
+      5,
+      "เก็น",
+      "/e/",
+      "[e]",
+      "short",
+      "ะ is replaced by the small ็ above",
+      "ะ est remplacé par le petit ็ au-dessus",
+      [
+        "=เป็น||pen|be|pen|être",
+        "=เจ็ด||cèt|seven|djèt|sept",
+        "=เย็น||yen|cool|yen|frais"
+      ],
+      [
+        "เกะน",
+        "เกน",
+        "แก็น"
+      ]
+    ],
+    [
+      "ae_",
+      5,
+      "แก็น",
+      "/ɛ/",
+      "[ɛ]",
+      "short",
+      "ะ is replaced by the small ็ above",
+      "ะ est remplacé par le petit ็ au-dessus",
+      [
+        "=แข็ง||khɛ̌ng|hard|kHɛ̌ng|dur"
+      ],
+      [
+        "แกะน",
+        "แกน",
+        "เก็น"
+      ]
+    ],
+    [
+      "or_",
+      5,
+      "ก็อน",
+      "/ɔ/",
+      "[ɔ]",
+      "short",
+      "เ–าะ turns into อ with the small ็ above the consonant",
+      "เ–าะ se change en อ, avec le petit ็ au-dessus de la consonne",
+      [
+        "=ล็อก||lɔ́k|lock|lɔ́k|verrouiller"
+      ],
+      [
+        "เกาะน",
+        "กอน",
+        "กน"
+      ]
+    ],
+    [
+      "ooe_",
+      5,
+      "เกิน",
+      "/əː/",
+      "[oee]",
+      "long",
+      "อ turns into ิ above the consonant",
+      "อ se change en ิ au-dessus de la consonne",
+      [
+        "=เดิน||dəən|walk|doeen|marcher",
+        "=เปิด||pə̀ət|open|pòeet|ouvrir",
+        "=เกิด||kə̀ət|be born|kòeet|naître"
+      ],
+      [
+        "เกอน",
+        "เก็น",
+        "กีน"
+      ]
+    ],
+    [
+      "ooey",
+      5,
+      "เกย",
+      "/əːi/",
+      "[oeey]",
+      "long",
+      "Before ย, the อ simply drops out",
+      "Devant ย, le อ disparaît tout simplement",
+      [
+        "=เนย||nəəi|butter|noeey|beurre",
+        "=เคย||khəəi|ever, used to|kHoeey|avoir déjà fait"
+      ],
+      [
+        "เกอย",
+        "เกิย",
+        "ไกย"
+      ]
+    ],
+    [
+      "uua_",
+      5,
+      "กวน",
+      "/ua/",
+      "[ouua]",
+      "long",
+      "The hook above drops out. Only ว stays, between the consonants",
+      "Le crochet du dessus disparaît. Il ne reste que ว, entre les consonnes",
+      [
+        "=สวน||sǔan|garden|sǒuuan|jardin",
+        "=ขวด||khùat|bottle|kHòuuat|bouteille",
+        "=นวด||nûat|massage|nôuuat|masser"
+      ],
+      [
+        "กัวน",
+        "กอน",
+        "กูน"
+      ]
+    ],
+    [
+      "uue_",
+      5,
+      "กืน",
+      "/ɯː/",
+      "[uu]",
+      "long",
+      "The อ drops out once there is a final consonant",
+      "Le อ disparaît dès qu’il y a une consonne finale",
+      [
+        "=ยืน||yɯɯn|stand|yuun|être debout",
+        "=คืน||khɯɯn|night|kHuun|nuit"
+      ],
+      [
+        "กือน",
+        "กึน",
+        "กีน"
+      ]
+    ]
+  ],
+  "pair": {
+    "a": "aa",
+    "i": "ii",
+    "u": "uu",
+    "ue": "uue",
+    "e": "ee",
+    "ae": "aae",
+    "o": "oo",
+    "or": "oor",
+    "oe": "ooe",
+    "ia": "iia",
+    "uea": "uuea",
+    "ua": "uua"
+  },
+  "rec": {
+    "a": "./thai/audio/vowels/01_a",
+    "aa": "./thai/audio/vowels/02_aa",
+    "i": "./thai/audio/vowels/03_i",
+    "ii": "./thai/audio/vowels/04_ii",
+    "ue": "./thai/audio/vowels/05_u",
+    "uue": "./thai/audio/vowels/06_uu",
+    "u": "./thai/audio/vowels/07_ou",
+    "uu": "./thai/audio/vowels/08_ouu",
+    "e": "./thai/audio/vowels/09_e",
+    "ee": "./thai/audio/vowels/10_ee",
+    "ae": "./thai/audio/vowels/11_ae",
+    "aae": "./thai/audio/vowels/12_aeae",
+    "or": "./thai/audio/vowels/13_aw",
+    "oor": "./thai/audio/vowels/14_awaw",
+    "oe": "./thai/audio/vowels/15_oe",
+    "ooe": "./thai/audio/vowels/16_oee",
+    "o": "./thai/audio/vowels/17_o",
+    "oo": "./thai/audio/vowels/18_oo"
+  },
+  "rulesEn": [
+    [
+      "Vowels sit around the consonant",
+      "Before, above, below, after, or several at once. You still say the consonant first: ไป is written ai, then p, but said pai."
+    ],
+    [
+      "Length changes the word",
+      "เขา khǎo is he or she, ขาว khǎao is white. The sign ː, or a double letter inside a word, means hold it about twice as long."
+    ],
+    [
+      "Final consonants reshape vowels",
+      "Some vowels change form when the syllable is closed. Short o disappears completely: คน is khon."
+    ],
+    [
+      "Short vowels affect the tone",
+      "A syllable ending on a short vowel such as ะ is a dead syllable and follows different tone rules from one with a long vowel. Syllables with am, ai and ao count as live."
+    ]
+  ],
+  "rulesFr": [
+    [
+      "Les voyelles entourent la consonne",
+      "Avant, au-dessus, en dessous, après, ou plusieurs à la fois. On prononce pourtant la consonne en premier : ไป s’écrit aï puis p, mais se dit paï."
+    ],
+    [
+      "La longueur change le mot",
+      "เขา kHǎo veut dire il ou elle, ขาว kHǎao veut dire blanc. Une lettre doublée dans la transcription se tient environ deux fois plus longtemps."
+    ],
+    [
+      "La consonne finale transforme la voyelle",
+      "Certaines voyelles changent de forme quand la syllabe est fermée. Le o court disparaît complètement : คน se dit kHon."
+    ],
+    [
+      "Les voyelles courtes jouent sur le ton",
+      "Une syllabe qui se termine par une voyelle courte comme ะ est une syllabe morte : elle ne suit pas les mêmes règles de ton qu’une syllabe à voyelle longue. Les syllabes en am, aï et ao comptent comme vivantes."
+    ]
+  ]
+}

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'SarabunLocal';
+  src: url('/assets/fonts/Sarabun.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* T1 · Siam Editorial Design Tokens (Light + Warm Lacquer Dark) */
+:root {
+  --t-bg: #FBF6EE;
+  --t-surface: #FFFFFF;
+  --t-surface-alt: #F5ECDC;
+  --t-hero-bg: linear-gradient(135deg, #171614 0%, #26221C 100%);
+  --t-hero-text: #FFFDF8;
+  --t-hero-sub: #D6CCBC;
+  --t-text: #1C1917;
+  --t-muted: #696057;
+  --t-border: #E7DEC9;
+  --t-gold: #C89214;
+  --t-gold-soft: rgba(200, 146, 20, 0.13);
+  --t-red: #B83227;
+  --t-red-soft: rgba(184, 50, 39, 0.10);
+  --t-slate: #243547;
+  --t-nav-bg: rgba(251, 246, 238, 0.92);
+  --t-badge-bg: #FDF3D7;
+  --t-badge-text: #8A6106;
+  --t-cta-bg: #B83227;
+  --t-cta-text: #FFFFFF;
+
+  /* Consonant class colors (preserved from original pedagogy) */
+  --cls-mid-bg: #FFF9E6;
+  --cls-mid-fg: #9A6700;
+  --cls-high-bg: #EBF2FC;
+  --cls-high-fg: #1E3A6E;
+  --cls-low-bg: #EAF6EE;
+  --cls-low-fg: #1E6B43;
+}
+
+html.dark {
+  --t-bg: #141210;
+  --t-surface: #1D1A17;
+  --t-surface-alt: #26221D;
+  --t-hero-bg: linear-gradient(135deg, #0D0C0A 0%, #1E1913 100%);
+  --t-hero-text: #FBF6EE;
+  --t-hero-sub: #B8AEA0;
+  --t-text: #F3EDE3;
+  --t-muted: #A69C8E;
+  --t-border: #312B24;
+  --t-gold: #E2B23B;
+  --t-gold-soft: rgba(226, 178, 59, 0.15);
+  --t-red: #F07167;
+  --t-red-soft: rgba(240, 113, 103, 0.15);
+  --t-slate: #93B4D4;
+  --t-nav-bg: rgba(20, 18, 16, 0.92);
+  --t-badge-bg: rgba(226, 178, 59, 0.16);
+  --t-badge-text: #F2C962;
+  --t-cta-bg: #D4A012;
+  --t-cta-text: #141210;
+
+  --cls-mid-bg: rgba(212, 160, 18, 0.16);
+  --cls-mid-fg: #F5CE62;
+  --cls-high-bg: rgba(96, 165, 250, 0.16);
+  --cls-high-fg: #93C5FD;
+  --cls-low-bg: rgba(52, 211, 153, 0.16);
+  --cls-low-fg: #6EE7B7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background: var(--t-bg);
+    color: var(--t-text);
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-thai {
+    font-family: 'SarabunLocal', 'Noto Sans Thai', system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}

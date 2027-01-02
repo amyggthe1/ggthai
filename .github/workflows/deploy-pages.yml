@@ -1,0 +1,131 @@
+name: Deploy site-v2 to GitHub Pages
+
+# Builds and publishes the React + Vite site in site-v2/ to GitHub Pages.
+# Safe to commit while Pages still serves from the main branch: GitHub Pages
+# will only switch over once Settings -> Pages -> Source is set to "GitHub Actions".
+
+on:
+  workflow_dispatch: {}
+
+  push:
+    branches:
+      - main
+    paths:
+      - "site-v2/**"
+      - "Bourse/data/**"
+      - "Bourse/assets/password.js"
+      - "Bourse/assets/github-token.js"
+      - "Bourse/config/lookups.json"
+      - ".github/workflows/deploy-pages.yml"
+
+  # Commits made by GITHUB_TOKEN in update.yml / lookup.yml do not trigger on: push,
+  # so workflow_run ensures every weekday stock refresh and ticker lookup automatically
+  # rebuilds and publishes the updated Bourse data.
+  workflow_run:
+    workflows:
+      - "Update data"
+      - "Lookup"
+    types:
+      - completed
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site-v2/package-lock.json
+
+      - name: Install dependencies
+        working-directory: site-v2
+        run: npm ci
+
+      - name: Sync latest Bourse data
+        working-directory: site-v2
+        run: node scripts/copy-bourse-data.mjs
+
+      - name: Build site-v2
+        working-directory: site-v2
+        run: npm run build
+
+      - name: Add .nojekyll and legacy bookmark redirects
+        run: |
+          touch site-v2/dist/.nojekyll
+
+          mkdir -p site-v2/dist/Bourse site-v2/dist/kie
+
+          cat <<'EOF' > site-v2/dist/Bourse/index.html
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="UTF-8" />
+              <meta name="robots" content="noindex, nofollow" />
+              <meta http-equiv="refresh" content="0; url=../bourse.html" />
+              <title>Redirecting to Bourse Dashboard…</title>
+              <script>
+                window.location.replace('../bourse.html' + window.location.search + window.location.hash);
+              </script>
+            </head>
+            <body>
+              <p>Redirecting to <a href="../bourse.html">Bourse Dashboard</a>…</p>
+            </body>
+          </html>
+          EOF
+
+          cat <<'EOF' > site-v2/dist/kie/home.html
+          <!doctype html>
+          <html lang="en">
+            <head>
+              <meta charset="UTF-8" />
+              <meta http-equiv="refresh" content="0; url=../index.html" />
+              <title>Redirecting to Thai Language…</title>
+              <script>
+                window.location.replace('../index.html' + window.location.search + window.location.hash);
+              </script>
+            </head>
+            <body>
+              <p>Redirecting to <a href="../index.html">Thai Language</a>…</p>
+            </body>
+          </html>
+          EOF
+
+          cp site-v2/dist/kie/home.html site-v2/dist/kie/index.html
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site-v2/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

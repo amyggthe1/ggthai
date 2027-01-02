@@ -1,0 +1,308 @@
+[
+  {
+    "f": "◌ะ",
+    "say": "อะ",
+    "en": "/a/",
+    "fr": "[a]",
+    "len": "s",
+    "grp": "simple",
+    "a": "01_a.mp3",
+    "audio": "./thai/audio/vowels/01_a.mp3"
+  },
+  {
+    "f": "◌า",
+    "say": "อา",
+    "en": "/aː/",
+    "fr": "[aa]",
+    "len": "l",
+    "grp": "simple",
+    "a": "02_aa.mp3",
+    "audio": "./thai/audio/vowels/02_aa.mp3"
+  },
+  {
+    "f": "◌ิ",
+    "say": "อิ",
+    "en": "/i/",
+    "fr": "[i]",
+    "len": "s",
+    "grp": "simple",
+    "a": "03_i.mp3",
+    "audio": "./thai/audio/vowels/03_i.mp3"
+  },
+  {
+    "f": "◌ี",
+    "say": "อี",
+    "en": "/iː/",
+    "fr": "[ii]",
+    "len": "l",
+    "grp": "simple",
+    "a": "04_ii.mp3",
+    "audio": "./thai/audio/vowels/04_ii.mp3"
+  },
+  {
+    "f": "◌ึ",
+    "say": "อึ",
+    "en": "/ɯ/",
+    "fr": "[u]",
+    "len": "s",
+    "grp": "simple",
+    "a": "05_u.mp3",
+    "audio": "./thai/audio/vowels/05_u.mp3"
+  },
+  {
+    "f": "◌ือ",
+    "say": "อือ",
+    "en": "/ɯː/",
+    "fr": "[uu]",
+    "len": "l",
+    "grp": "simple",
+    "a": "06_uu.mp3",
+    "audio": "./thai/audio/vowels/06_uu.mp3"
+  },
+  {
+    "f": "◌ุ",
+    "say": "อุ",
+    "en": "/u/",
+    "fr": "[ou]",
+    "len": "s",
+    "grp": "simple",
+    "a": "07_ou.mp3",
+    "audio": "./thai/audio/vowels/07_ou.mp3"
+  },
+  {
+    "f": "◌ู",
+    "say": "อู",
+    "en": "/uː/",
+    "fr": "[ouu]",
+    "len": "l",
+    "grp": "simple",
+    "a": "08_ouu.mp3",
+    "audio": "./thai/audio/vowels/08_ouu.mp3"
+  },
+  {
+    "f": "เ◌ะ",
+    "say": "เอะ",
+    "en": "/e/",
+    "fr": "[e]",
+    "len": "s",
+    "grp": "simple",
+    "a": "09_e.mp3",
+    "audio": "./thai/audio/vowels/09_e.mp3"
+  },
+  {
+    "f": "เ◌",
+    "say": "เอ",
+    "en": "/eː/",
+    "fr": "[ee]",
+    "len": "l",
+    "grp": "simple",
+    "a": "10_ee.mp3",
+    "audio": "./thai/audio/vowels/10_ee.mp3"
+  },
+  {
+    "f": "แ◌ะ",
+    "say": "แอะ",
+    "en": "/ɛ/",
+    "fr": "[ɛ]",
+    "len": "s",
+    "grp": "simple",
+    "a": "11_ae.mp3",
+    "audio": "./thai/audio/vowels/11_ae.mp3"
+  },
+  {
+    "f": "แ◌",
+    "say": "แอ",
+    "en": "/ɛː/",
+    "fr": "[ɛɛ]",
+    "len": "l",
+    "grp": "simple",
+    "a": "12_aeae.mp3",
+    "audio": "./thai/audio/vowels/12_aeae.mp3"
+  },
+  {
+    "f": "เ◌าะ",
+    "say": "เอาะ",
+    "en": "/ɔ/",
+    "fr": "[ɔ]",
+    "len": "s",
+    "grp": "simple",
+    "a": "13_aw.mp3",
+    "audio": "./thai/audio/vowels/13_aw.mp3"
+  },
+  {
+    "f": "◌อ",
+    "say": "ออ",
+    "en": "/ɔː/",
+    "fr": "[ɔɔ]",
+    "len": "l",
+    "grp": "simple",
+    "a": "14_awaw.mp3",
+    "audio": "./thai/audio/vowels/14_awaw.mp3"
+  },
+  {
+    "f": "เ◌อะ",
+    "say": "เออะ",
+    "en": "/ə/",
+    "fr": "[oe]",
+    "len": "s",
+    "grp": "simple",
+    "a": "15_oe.mp3",
+    "audio": "./thai/audio/vowels/15_oe.mp3"
+  },
+  {
+    "f": "เ◌อ",
+    "say": "เออ",
+    "en": "/əː/",
+    "fr": "[oee]",
+    "len": "l",
+    "grp": "simple",
+    "a": "16_oee.mp3",
+    "audio": "./thai/audio/vowels/16_oee.mp3"
+  },
+  {
+    "f": "โ◌ะ",
+    "say": "โอะ",
+    "en": "/o/",
+    "fr": "[o]",
+    "len": "s",
+    "grp": "simple",
+    "a": "17_o.mp3",
+    "audio": "./thai/audio/vowels/17_o.mp3"
+  },
+  {
+    "f": "โ◌",
+    "say": "โอ",
+    "en": "/oː/",
+    "fr": "[oo]",
+    "len": "l",
+    "grp": "simple",
+    "a": "18_oo.mp3",
+    "audio": "./thai/audio/vowels/18_oo.mp3"
+  },
+  {
+    "f": "เ◌ียะ",
+    "say": "เอียะ",
+    "en": "/iaʔ/",
+    "fr": "[ia]",
+    "len": "s",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "เ◌ีย",
+    "say": "เอีย",
+    "en": "/ia/",
+    "fr": "[iaa]",
+    "len": "l",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "เ◌ือะ",
+    "say": "เอือะ",
+    "en": "/ɯaʔ/",
+    "fr": "[ua]",
+    "len": "s",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "เ◌ือ",
+    "say": "เอือ",
+    "en": "/ɯa/",
+    "fr": "[uua]",
+    "len": "l",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "◌ัวะ",
+    "say": "อัวะ",
+    "en": "/uaʔ/",
+    "fr": "[oua]",
+    "len": "s",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "◌ัว",
+    "say": "อัว",
+    "en": "/ua/",
+    "fr": "[ouua]",
+    "len": "l",
+    "grp": "diph",
+    "audio": ""
+  },
+  {
+    "f": "◌ำ",
+    "say": "อำ",
+    "en": "/am/",
+    "fr": "[aᵐ]",
+    "len": "",
+    "grp": "special",
+    "audio": ""
+  },
+  {
+    "f": "ไ◌",
+    "say": "ไอ",
+    "en": "/ai/",
+    "fr": "[aï]",
+    "len": "",
+    "grp": "special",
+    "audio": ""
+  },
+  {
+    "f": "ใ◌",
+    "say": "ใอ",
+    "en": "/ai/",
+    "fr": "[aï]",
+    "len": "",
+    "grp": "special",
+    "audio": ""
+  },
+  {
+    "f": "เ◌า",
+    "say": "เอา",
+    "en": "/ao/",
+    "fr": "[ao]",
+    "len": "",
+    "grp": "special",
+    "audio": ""
+  },
+  {
+    "f": "ฤ",
+    "say": "รึ",
+    "en": "/rɯ/",
+    "fr": "[ru]",
+    "len": "s",
+    "grp": "rare",
+    "audio": ""
+  },
+  {
+    "f": "ฤๅ",
+    "say": "รือ",
+    "en": "/rɯː/",
+    "fr": "[ruu]",
+    "len": "l",
+    "grp": "rare",
+    "audio": ""
+  },
+  {
+    "f": "ฦ",
+    "say": "ลึ",
+    "en": "/lɯ/",
+    "fr": "[lu]",
+    "len": "s",
+    "grp": "rare",
+    "audio": ""
+  },
+  {
+    "f": "ฦๅ",
+    "say": "ลือ",
+    "en": "/lɯː/",
+    "fr": "[luu]",
+    "len": "l",
+    "grp": "rare",
+    "audio": ""
+  }
+]

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+/* B3 · Nordic Ledger Design Tokens (Light + Dark) */
+:root {
+  --b-bg: #F3F5F8;
+  --b-surface: #FFFFFF;
+  --b-surface-alt: #F8FAFC;
+  --b-header-bg: #FFFFFF;
+  --b-text: #111827;
+  --b-muted: #64748B;
+  --b-border: #E5E7EB;
+  --b-accent: #2563EB;
+  --b-accent-soft: rgba(37, 99, 235, 0.09);
+
+  /* Chart palette */
+  --b-chart-price: #1E293B;
+  --b-chart-trend: #2563EB;
+  --b-chart-band1: rgba(37, 99, 235, 0.45);
+  --b-chart-band2: rgba(139, 92, 246, 0.40);
+  --b-chart-ma: #F59E0B;
+  --b-chart-grid: rgba(17, 24, 39, 0.06);
+
+  /* GARP Tier pills */
+  --b-tier4-bg: #ECFDF5;
+  --b-tier4-text: #047857;
+  --b-tier3-bg: #EFF6FF;
+  --b-tier3-text: #1D4ED8;
+  --b-tier2-bg: #FFFBEB;
+  --b-tier2-text: #B45309;
+  --b-tier1-bg: #FEF2F2;
+  --b-tier1-text: #DC2626;
+}
+
+html.dark {
+  --b-bg: #111318;
+  --b-surface: #181B22;
+  --b-surface-alt: #1F232C;
+  --b-header-bg: #151820;
+  --b-text: #F3F4F6;
+  --b-muted: #9CA3AF;
+  --b-border: #2A2F3A;
+  --b-accent: #60A5FA;
+  --b-accent-soft: rgba(96, 165, 250, 0.14);
+
+  /* Chart palette (dark) */
+  --b-chart-price: #F3F4F6;
+  --b-chart-trend: #60A5FA;
+  --b-chart-band1: rgba(96, 165, 250, 0.50);
+  --b-chart-band2: rgba(167, 139, 250, 0.45);
+  --b-chart-ma: #FBBF24;
+  --b-chart-grid: rgba(243, 244, 246, 0.07);
+
+  /* GARP Tier pills (dark) */
+  --b-tier4-bg: rgba(16, 185, 129, 0.16);
+  --b-tier4-text: #6EE7B7;
+  --b-tier3-bg: rgba(96, 165, 250, 0.16);
+  --b-tier3-text: #93C5FD;
+  --b-tier2-bg: rgba(251, 191, 36, 0.16);
+  --b-tier2-text: #FCD34D;
+  --b-tier1-bg: rgba(248, 113, 113, 0.16);
+  --b-tier1-text: #FCA5A5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--b-bg);
+    color: var(--b-text);
+  }
+
+  body {
+    margin: 0;
+    background: var(--b-bg);
+    color: var(--b-text);
+    min-height: 100vh;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.b-card {
+  background: var(--b-surface);
+  border: 1px solid var(--b-border);
+  border-radius: 14px;
+}
+
+.b-tier-4 {
+  background: var(--b-tier4-bg);
+  color: var(--b-tier4-text);
+}
+
+.b-tier-3 {
+  background: var(--b-tier3-bg);
+  color: var(--b-tier3-text);
+}
+
+.b-tier-2 {
+  background: var(--b-tier2-bg);
+  color: var(--b-tier2-text);
+}
+
+.b-tier-1 {
+  background: var(--b-tier1-bg);
+  color: var(--b-tier1-text);
+}

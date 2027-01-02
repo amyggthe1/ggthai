@@ -1,0 +1,1632 @@
+{
+  "consonants": [
+    {
+      "id": "01",
+      "ch": "ก",
+      "thai": "กอ ไก่",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "kɔɔ kài",
+      "nameFr": "kɔɔ kài",
+      "meanEn": "chicken",
+      "meanFr": "chicken",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/01_kɔɔ_kài.gif",
+      "png": "./thai/thai_stroke_order/01_kɔɔ_kài.png",
+      "out": "./thai/thai_stroke_order/01_kɔɔ_kài_outline.png",
+      "audio": "./thai/audio/consonants/01_kor-kai.mp3"
+    },
+    {
+      "id": "02",
+      "ch": "ข",
+      "thai": "ขอ ไข่",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "khɔɔ khài",
+      "nameFr": "khɔɔ khài",
+      "meanEn": "egg",
+      "meanFr": "egg",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/02_khɔɔ_khài.gif",
+      "png": "./thai/thai_stroke_order/02_khɔɔ_khài.png",
+      "out": "./thai/thai_stroke_order/02_khɔɔ_khài_outline.png",
+      "audio": "./thai/audio/consonants/02_khor-khai.mp3"
+    },
+    {
+      "id": "03",
+      "ch": "ฃ",
+      "thai": "ฃอ ขวด",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "khɔɔ khùat",
+      "nameFr": "khɔɔ khùat",
+      "meanEn": "bottle (obsolete)",
+      "meanFr": "bottle (obsolete)",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/03_khɔɔ_khùat.gif",
+      "png": "./thai/thai_stroke_order/03_khɔɔ_khùat.png",
+      "out": "./thai/thai_stroke_order/03_khɔɔ_khùat_outline.png",
+      "audio": "./thai/audio/consonants/03_khor-khuat.mp3"
+    },
+    {
+      "id": "04",
+      "ch": "ค",
+      "thai": "คอ ควาย",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "khɔɔ khwaai",
+      "nameFr": "khɔɔ khwaai",
+      "meanEn": "buffalo",
+      "meanFr": "buffalo",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/04_khɔɔ_khwaai.gif",
+      "png": "./thai/thai_stroke_order/04_khɔɔ_khwaai.png",
+      "out": "./thai/thai_stroke_order/04_khɔɔ_khwaai_outline.png",
+      "audio": "./thai/audio/consonants/04_khor-khwaay.mp3"
+    },
+    {
+      "id": "05",
+      "ch": "ฅ",
+      "thai": "ฅอ คน",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "khɔɔ khon",
+      "nameFr": "khɔɔ khon",
+      "meanEn": "person (obsolete)",
+      "meanFr": "person (obsolete)",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/05_khɔɔ_khon.gif",
+      "png": "./thai/thai_stroke_order/05_khɔɔ_khon.png",
+      "out": "./thai/thai_stroke_order/05_khɔɔ_khon_outline.png",
+      "audio": "./thai/audio/consonants/05_khor-khon.mp3"
+    },
+    {
+      "id": "06",
+      "ch": "ฆ",
+      "thai": "ฆอ ระฆัง",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "khɔɔ rá-khang",
+      "nameFr": "khɔɔ rá-khang",
+      "meanEn": "bell",
+      "meanFr": "bell",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/06_khɔɔ_rá_khang.gif",
+      "png": "./thai/thai_stroke_order/06_khɔɔ_rá_khang.png",
+      "out": "./thai/thai_stroke_order/06_khɔɔ_rá_khang_outline.png",
+      "audio": "./thai/audio/consonants/06_khor-rakhang.mp3"
+    },
+    {
+      "id": "07",
+      "ch": "ง",
+      "thai": "งอ งู",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "ŋɔɔ ŋuu",
+      "nameFr": "ŋɔɔ ŋuu",
+      "meanEn": "snake",
+      "meanFr": "snake",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/07_ŋɔɔ_ŋuu.gif",
+      "png": "./thai/thai_stroke_order/07_ŋɔɔ_ŋuu.png",
+      "out": "./thai/thai_stroke_order/07_ŋɔɔ_ŋuu_outline.png",
+      "audio": "./thai/audio/consonants/07_ngor-ngu.mp3"
+    },
+    {
+      "id": "08",
+      "ch": "จ",
+      "thai": "จอ จาน",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "cɔɔ caan",
+      "nameFr": "cɔɔ caan",
+      "meanEn": "plate",
+      "meanFr": "plate",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/08_cɔɔ_caan.gif",
+      "png": "./thai/thai_stroke_order/08_cɔɔ_caan.png",
+      "out": "./thai/thai_stroke_order/08_cɔɔ_caan_outline.png",
+      "audio": "./thai/audio/consonants/08_djor-djaan.mp3"
+    },
+    {
+      "id": "09",
+      "ch": "ฉ",
+      "thai": "ฉอ ฉิ่ง",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "chɔɔ chìng",
+      "nameFr": "chɔɔ chìng",
+      "meanEn": "cymbals",
+      "meanFr": "cymbals",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/09_chɔɔ_chìng.gif",
+      "png": "./thai/thai_stroke_order/09_chɔɔ_chìng.png",
+      "out": "./thai/thai_stroke_order/09_chɔɔ_chìng_outline.png",
+      "audio": "./thai/audio/consonants/09_tchor-tching.mp3"
+    },
+    {
+      "id": "10",
+      "ch": "ช",
+      "thai": "ชอ ช้าง",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "chɔɔ cháang",
+      "nameFr": "chɔɔ cháang",
+      "meanEn": "elephant",
+      "meanFr": "elephant",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/10_chɔɔ_cháang.gif",
+      "png": "./thai/thai_stroke_order/10_chɔɔ_cháang.png",
+      "out": "./thai/thai_stroke_order/10_chɔɔ_cháang_outline.png",
+      "audio": "./thai/audio/consonants/10_tchor-tchaang.mp3"
+    },
+    {
+      "id": "11",
+      "ch": "ซ",
+      "thai": "ซอ โซ่",
+      "cls": "low",
+      "ms": 4180,
+      "derived": true,
+      "nameEn": "sɔɔ sôo",
+      "nameFr": "sɔɔ sôo",
+      "meanEn": "chain",
+      "meanFr": "chain",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/11_sɔɔ_sôo.gif",
+      "png": "./thai/thai_stroke_order/11_sɔɔ_sôo.png",
+      "out": "./thai/thai_stroke_order/11_sɔɔ_sôo_outline.png",
+      "audio": "./thai/audio/consonants/11_sor-so.mp3"
+    },
+    {
+      "id": "12",
+      "ch": "ฌ",
+      "thai": "ฌอ เฌอ",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "chɔɔ chəə",
+      "nameFr": "chɔɔ chəə",
+      "meanEn": "tree",
+      "meanFr": "tree",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/12_chɔɔ_chəə.gif",
+      "png": "./thai/thai_stroke_order/12_chɔɔ_chəə.png",
+      "out": "./thai/thai_stroke_order/12_chɔɔ_chəə_outline.png",
+      "audio": "./thai/audio/consonants/12_tchor-tchoe.mp3"
+    },
+    {
+      "id": "13",
+      "ch": "ญ",
+      "thai": "ญอ หญิง",
+      "cls": "low",
+      "ms": 6460,
+      "derived": false,
+      "nameEn": "yɔɔ yǐng",
+      "nameFr": "yɔɔ yǐng",
+      "meanEn": "woman",
+      "meanFr": "woman",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/13_yɔɔ_yǐng.gif",
+      "png": "./thai/thai_stroke_order/13_yɔɔ_yǐng.png",
+      "out": "./thai/thai_stroke_order/13_yɔɔ_yǐng_outline.png",
+      "audio": "./thai/audio/consonants/13_yor-ying.mp3"
+    },
+    {
+      "id": "14",
+      "ch": "ฎ",
+      "thai": "ฎอ ชฎา",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "dɔɔ chá-daa",
+      "nameFr": "dɔɔ chá-daa",
+      "meanEn": "headdress",
+      "meanFr": "headdress",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/14_dɔɔ_chá_daa.gif",
+      "png": "./thai/thai_stroke_order/14_dɔɔ_chá_daa.png",
+      "out": "./thai/thai_stroke_order/14_dɔɔ_chá_daa_outline.png",
+      "audio": "./thai/audio/consonants/14_dor-tchada.mp3"
+    },
+    {
+      "id": "15",
+      "ch": "ฏ",
+      "thai": "ฏอ ปฏัก",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "tɔɔ pà-tàk",
+      "nameFr": "tɔɔ pà-tàk",
+      "meanEn": "goad",
+      "meanFr": "goad",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/15_tɔɔ_pà_tàk.gif",
+      "png": "./thai/thai_stroke_order/15_tɔɔ_pà_tàk.png",
+      "out": "./thai/thai_stroke_order/15_tɔɔ_pà_tàk_outline.png",
+      "audio": "./thai/audio/consonants/15_tor-patak.mp3"
+    },
+    {
+      "id": "16",
+      "ch": "ฐ",
+      "thai": "ฐอ ฐาน",
+      "cls": "high",
+      "ms": 6460,
+      "derived": false,
+      "nameEn": "thɔɔ thǎan",
+      "nameFr": "thɔɔ thǎan",
+      "meanEn": "pedestal",
+      "meanFr": "pedestal",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/16_thɔɔ_thǎan.gif",
+      "png": "./thai/thai_stroke_order/16_thɔɔ_thǎan.png",
+      "out": "./thai/thai_stroke_order/16_thɔɔ_thǎan_outline.png",
+      "audio": "./thai/audio/consonants/16_thor-santhaan.mp3"
+    },
+    {
+      "id": "17",
+      "ch": "ฑ",
+      "thai": "ฑอ มณโฑ",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "thɔɔ mon-thoo",
+      "nameFr": "thɔɔ mon-thoo",
+      "meanEn": "Montho",
+      "meanFr": "Montho",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/17_thɔɔ_mon_thoo.gif",
+      "png": "./thai/thai_stroke_order/17_thɔɔ_mon_thoo.png",
+      "out": "./thai/thai_stroke_order/17_thɔɔ_mon_thoo_outline.png",
+      "audio": "./thai/audio/consonants/17_thor-nangmonthoo.mp3"
+    },
+    {
+      "id": "18",
+      "ch": "ฒ",
+      "thai": "ฒอ ผู้เฒ่า",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "thɔɔ phûu thâo",
+      "nameFr": "thɔɔ phûu thâo",
+      "meanEn": "elder",
+      "meanFr": "elder",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/18_thɔɔ_phûu_thâo.gif",
+      "png": "./thai/thai_stroke_order/18_thɔɔ_phûu_thâo.png",
+      "out": "./thai/thai_stroke_order/18_thɔɔ_phûu_thâo_outline.png",
+      "audio": "./thai/audio/consonants/18_thor-phuuthao.mp3"
+    },
+    {
+      "id": "19",
+      "ch": "ณ",
+      "thai": "ณอ เณร",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "nɔɔ neen",
+      "nameFr": "nɔɔ neen",
+      "meanEn": "novice monk",
+      "meanFr": "novice monk",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/19_nɔɔ_neen.gif",
+      "png": "./thai/thai_stroke_order/19_nɔɔ_neen.png",
+      "out": "./thai/thai_stroke_order/19_nɔɔ_neen_outline.png",
+      "audio": "./thai/audio/consonants/19_nor-neen.mp3"
+    },
+    {
+      "id": "20",
+      "ch": "ด",
+      "thai": "ดอ เด็ก",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "dɔɔ dèk",
+      "nameFr": "dɔɔ dèk",
+      "meanEn": "child",
+      "meanFr": "child",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/20_dɔɔ_dèk.gif",
+      "png": "./thai/thai_stroke_order/20_dɔɔ_dèk.png",
+      "out": "./thai/thai_stroke_order/20_dɔɔ_dèk_outline.png",
+      "audio": "./thai/audio/consonants/20_dor-dek.mp3"
+    },
+    {
+      "id": "21",
+      "ch": "ต",
+      "thai": "ตอ เต่า",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "tɔɔ tào",
+      "nameFr": "tɔɔ tào",
+      "meanEn": "turtle",
+      "meanFr": "turtle",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/21_tɔɔ_tào.gif",
+      "png": "./thai/thai_stroke_order/21_tɔɔ_tào.png",
+      "out": "./thai/thai_stroke_order/21_tɔɔ_tào_outline.png",
+      "audio": "./thai/audio/consonants/21_tor-tao.mp3"
+    },
+    {
+      "id": "22",
+      "ch": "ถ",
+      "thai": "ถอ ถุง",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "thɔɔ thǔng",
+      "nameFr": "thɔɔ thǔng",
+      "meanEn": "sack",
+      "meanFr": "sack",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/22_thɔɔ_thǔng.gif",
+      "png": "./thai/thai_stroke_order/22_thɔɔ_thǔng.png",
+      "out": "./thai/thai_stroke_order/22_thɔɔ_thǔng_outline.png",
+      "audio": "./thai/audio/consonants/22_thor-thung.mp3"
+    },
+    {
+      "id": "23",
+      "ch": "ท",
+      "thai": "ทอ ทหาร",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "thɔɔ thá-hǎan",
+      "nameFr": "thɔɔ thá-hǎan",
+      "meanEn": "soldier",
+      "meanFr": "soldier",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/23_thɔɔ_thá_hǎan.gif",
+      "png": "./thai/thai_stroke_order/23_thɔɔ_thá_hǎan.png",
+      "out": "./thai/thai_stroke_order/23_thɔɔ_thá_hǎan_outline.png",
+      "audio": "./thai/audio/consonants/23_thor-thahaan.mp3"
+    },
+    {
+      "id": "24",
+      "ch": "ธ",
+      "thai": "ธอ ธง",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "thɔɔ thong",
+      "nameFr": "thɔɔ thong",
+      "meanEn": "flag",
+      "meanFr": "flag",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/24_thɔɔ_thong.gif",
+      "png": "./thai/thai_stroke_order/24_thɔɔ_thong.png",
+      "out": "./thai/thai_stroke_order/24_thɔɔ_thong_outline.png",
+      "audio": "./thai/audio/consonants/24_thor-thong.mp3"
+    },
+    {
+      "id": "25",
+      "ch": "น",
+      "thai": "นอ หนู",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "nɔɔ nǔu",
+      "nameFr": "nɔɔ nǔu",
+      "meanEn": "mouse",
+      "meanFr": "mouse",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/25_nɔɔ_nǔu.gif",
+      "png": "./thai/thai_stroke_order/25_nɔɔ_nǔu.png",
+      "out": "./thai/thai_stroke_order/25_nɔɔ_nǔu_outline.png",
+      "audio": "./thai/audio/consonants/25_nor-nuu.mp3"
+    },
+    {
+      "id": "26",
+      "ch": "บ",
+      "thai": "บอ ใบไม้",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "bɔɔ bai-máai",
+      "nameFr": "bɔɔ bai-máai",
+      "meanEn": "leaf",
+      "meanFr": "leaf",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/26_bɔɔ_bai_máai.gif",
+      "png": "./thai/thai_stroke_order/26_bɔɔ_bai_máai.png",
+      "out": "./thai/thai_stroke_order/26_bɔɔ_bai_máai_outline.png",
+      "audio": "./thai/audio/consonants/26_bor-baimaai.mp3"
+    },
+    {
+      "id": "27",
+      "ch": "ป",
+      "thai": "ปอ ปลา",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "pɔɔ plaa",
+      "nameFr": "pɔɔ plaa",
+      "meanEn": "fish",
+      "meanFr": "fish",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/27_pɔɔ_plaa.gif",
+      "png": "./thai/thai_stroke_order/27_pɔɔ_plaa.png",
+      "out": "./thai/thai_stroke_order/27_pɔɔ_plaa_outline.png",
+      "audio": "./thai/audio/consonants/27_por-plaa.mp3"
+    },
+    {
+      "id": "28",
+      "ch": "ผ",
+      "thai": "ผอ ผึ้ง",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "phɔɔ phɯ̂ng",
+      "nameFr": "phɔɔ phɯ̂ng",
+      "meanEn": "bee",
+      "meanFr": "bee",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/28_phɔɔ_phɯ̂ng.gif",
+      "png": "./thai/thai_stroke_order/28_phɔɔ_phɯ̂ng.png",
+      "out": "./thai/thai_stroke_order/28_phɔɔ_phɯ̂ng_outline.png",
+      "audio": "./thai/audio/consonants/28_phor-phung.mp3"
+    },
+    {
+      "id": "29",
+      "ch": "ฝ",
+      "thai": "ฝอ ฝา",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "fɔɔ fǎa",
+      "nameFr": "fɔɔ fǎa",
+      "meanEn": "lid",
+      "meanFr": "lid",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/29_fɔɔ_fǎa.gif",
+      "png": "./thai/thai_stroke_order/29_fɔɔ_fǎa.png",
+      "out": "./thai/thai_stroke_order/29_fɔɔ_fǎa_outline.png",
+      "audio": "./thai/audio/consonants/29_for-faa.mp3"
+    },
+    {
+      "id": "30",
+      "ch": "พ",
+      "thai": "พอ พาน",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "phɔɔ phaan",
+      "nameFr": "phɔɔ phaan",
+      "meanEn": "tray",
+      "meanFr": "tray",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/30_phɔɔ_phaan.gif",
+      "png": "./thai/thai_stroke_order/30_phɔɔ_phaan.png",
+      "out": "./thai/thai_stroke_order/30_phɔɔ_phaan_outline.png",
+      "audio": "./thai/audio/consonants/30_phor-phaan.mp3"
+    },
+    {
+      "id": "31",
+      "ch": "ฟ",
+      "thai": "ฟอ ฟัน",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "fɔɔ fan",
+      "nameFr": "fɔɔ fan",
+      "meanEn": "teeth",
+      "meanFr": "teeth",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/31_fɔɔ_fan.gif",
+      "png": "./thai/thai_stroke_order/31_fɔɔ_fan.png",
+      "out": "./thai/thai_stroke_order/31_fɔɔ_fan_outline.png",
+      "audio": "./thai/audio/consonants/31_for-fan.mp3"
+    },
+    {
+      "id": "32",
+      "ch": "ภ",
+      "thai": "ภอ สำเภา",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "phɔɔ sǎm-phao",
+      "nameFr": "phɔɔ sǎm-phao",
+      "meanEn": "sailing ship",
+      "meanFr": "sailing ship",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/32_phɔɔ_sǎm_phao.gif",
+      "png": "./thai/thai_stroke_order/32_phɔɔ_sǎm_phao.png",
+      "out": "./thai/thai_stroke_order/32_phɔɔ_sǎm_phao_outline.png",
+      "audio": "./thai/audio/consonants/32_phor-samphao.mp3"
+    },
+    {
+      "id": "33",
+      "ch": "ม",
+      "thai": "มอ ม้า",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "mɔɔ máa",
+      "nameFr": "mɔɔ máa",
+      "meanEn": "horse",
+      "meanFr": "horse",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/33_mɔɔ_máa.gif",
+      "png": "./thai/thai_stroke_order/33_mɔɔ_máa.png",
+      "out": "./thai/thai_stroke_order/33_mɔɔ_máa_outline.png",
+      "audio": "./thai/audio/consonants/33_mor-maa.mp3"
+    },
+    {
+      "id": "34",
+      "ch": "ย",
+      "thai": "ยอ ยักษ์",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "yɔɔ yák",
+      "nameFr": "yɔɔ yák",
+      "meanEn": "giant",
+      "meanFr": "giant",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/34_yɔɔ_yák.gif",
+      "png": "./thai/thai_stroke_order/34_yɔɔ_yák.png",
+      "out": "./thai/thai_stroke_order/34_yɔɔ_yák_outline.png",
+      "audio": "./thai/audio/consonants/34_yor-yak.mp3"
+    },
+    {
+      "id": "35",
+      "ch": "ร",
+      "thai": "รอ เรือ",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "rɔɔ rɯɯa",
+      "nameFr": "rɔɔ rɯɯa",
+      "meanEn": "boat",
+      "meanFr": "boat",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/35_rɔɔ_rɯɯa.gif",
+      "png": "./thai/thai_stroke_order/35_rɔɔ_rɯɯa.png",
+      "out": "./thai/thai_stroke_order/35_rɔɔ_rɯɯa_outline.png",
+      "audio": "./thai/audio/consonants/35_ror-ruua.mp3"
+    },
+    {
+      "id": "36",
+      "ch": "ล",
+      "thai": "ลอ ลิง",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "lɔɔ ling",
+      "nameFr": "lɔɔ ling",
+      "meanEn": "monkey",
+      "meanFr": "monkey",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/36_lɔɔ_ling.gif",
+      "png": "./thai/thai_stroke_order/36_lɔɔ_ling.png",
+      "out": "./thai/thai_stroke_order/36_lɔɔ_ling_outline.png",
+      "audio": "./thai/audio/consonants/36_lor-ling.mp3"
+    },
+    {
+      "id": "37",
+      "ch": "ว",
+      "thai": "วอ แหวน",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "wɔɔ wɛ̌ɛn",
+      "nameFr": "wɔɔ wɛ̌ɛn",
+      "meanEn": "ring",
+      "meanFr": "ring",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/37_wɔɔ_wɛ̌ɛn.gif",
+      "png": "./thai/thai_stroke_order/37_wɔɔ_wɛ̌ɛn.png",
+      "out": "./thai/thai_stroke_order/37_wɔɔ_wɛ̌ɛn_outline.png",
+      "audio": "./thai/audio/consonants/37_wor-ween.mp3"
+    },
+    {
+      "id": "38",
+      "ch": "ศ",
+      "thai": "ศอ ศาลา",
+      "cls": "high",
+      "ms": 6460,
+      "derived": false,
+      "nameEn": "sɔɔ sǎa-laa",
+      "nameFr": "sɔɔ sǎa-laa",
+      "meanEn": "pavilion",
+      "meanFr": "pavilion",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/38_sɔɔ_sǎa_laa.gif",
+      "png": "./thai/thai_stroke_order/38_sɔɔ_sǎa_laa.png",
+      "out": "./thai/thai_stroke_order/38_sɔɔ_sǎa_laa_outline.png",
+      "audio": "./thai/audio/consonants/38_sor-saalaa.mp3"
+    },
+    {
+      "id": "39",
+      "ch": "ษ",
+      "thai": "ษอ ฤๅษี",
+      "cls": "high",
+      "ms": 6460,
+      "derived": false,
+      "nameEn": "sɔɔ rɯɯ-sǐi",
+      "nameFr": "sɔɔ rɯɯ-sǐi",
+      "meanEn": "hermit",
+      "meanFr": "hermit",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/39_sɔɔ_rɯɯ_sǐi.gif",
+      "png": "./thai/thai_stroke_order/39_sɔɔ_rɯɯ_sǐi.png",
+      "out": "./thai/thai_stroke_order/39_sɔɔ_rɯɯ_sǐi_outline.png",
+      "audio": "./thai/audio/consonants/39_sor-ruusii.mp3"
+    },
+    {
+      "id": "40",
+      "ch": "ส",
+      "thai": "สอ เสือ",
+      "cls": "high",
+      "ms": 6460,
+      "derived": false,
+      "nameEn": "sɔɔ sɯ̌a",
+      "nameFr": "sɔɔ sɯ̌a",
+      "meanEn": "tiger",
+      "meanFr": "tiger",
+      "strokeNoteEn": "Written in 2 strokes, lifting the pen between them.",
+      "strokeNoteFr": "Tracé en 2 traits, en levant le stylo entre les deux.",
+      "gif": "./thai/thai_stroke_order/40_sɔɔ_sɯ̌a.gif",
+      "png": "./thai/thai_stroke_order/40_sɔɔ_sɯ̌a.png",
+      "out": "./thai/thai_stroke_order/40_sɔɔ_sɯ̌a_outline.png",
+      "audio": "./thai/audio/consonants/40_sor-sua.mp3"
+    },
+    {
+      "id": "41",
+      "ch": "ห",
+      "thai": "หอ หีบ",
+      "cls": "high",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "hɔɔ hìip",
+      "nameFr": "hɔɔ hìip",
+      "meanEn": "chest",
+      "meanFr": "chest",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/41_hɔɔ_hìip.gif",
+      "png": "./thai/thai_stroke_order/41_hɔɔ_hìip.png",
+      "out": "./thai/thai_stroke_order/41_hɔɔ_hìip_outline.png",
+      "audio": "./thai/audio/consonants/41_hor-hiip.mp3"
+    },
+    {
+      "id": "42",
+      "ch": "ฬ",
+      "thai": "ฬอ จุฬา",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "lɔɔ cù-laa",
+      "nameFr": "lɔɔ cù-laa",
+      "meanEn": "kite",
+      "meanFr": "kite",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/42_lɔɔ_cù_laa.gif",
+      "png": "./thai/thai_stroke_order/42_lɔɔ_cù_laa.png",
+      "out": "./thai/thai_stroke_order/42_lɔɔ_cù_laa_outline.png",
+      "audio": "./thai/audio/consonants/42_lor-djulaa.mp3"
+    },
+    {
+      "id": "43",
+      "ch": "อ",
+      "thai": "ออ อ่าง",
+      "cls": "mid",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "ʔɔɔ àang",
+      "nameFr": "ʔɔɔ àang",
+      "meanEn": "basin",
+      "meanFr": "basin",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/43_ʔɔɔ_àang.gif",
+      "png": "./thai/thai_stroke_order/43_ʔɔɔ_àang.png",
+      "out": "./thai/thai_stroke_order/43_ʔɔɔ_àang_outline.png",
+      "audio": "./thai/audio/consonants/43_or-aang.mp3"
+    },
+    {
+      "id": "44",
+      "ch": "ฮ",
+      "thai": "ฮอ นกฮูก",
+      "cls": "low",
+      "ms": 4180,
+      "derived": false,
+      "nameEn": "hɔɔ nók-hûuk",
+      "nameFr": "hɔɔ nók-hûuk",
+      "meanEn": "owl",
+      "meanFr": "owl",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_stroke_order/44_hɔɔ_nók_hûuk.gif",
+      "png": "./thai/thai_stroke_order/44_hɔɔ_nók_hûuk.png",
+      "out": "./thai/thai_stroke_order/44_hɔɔ_nók_hûuk_outline.png",
+      "audio": "./thai/audio/consonants/44_hor-nokhuuk.mp3"
+    }
+  ],
+  "numerals": [
+    {
+      "id": "n01",
+      "ch": "๐",
+      "thai": "ศูนย์",
+      "ms": 5680,
+      "nameEn": "sǔun",
+      "nameFr": "sǔun",
+      "meanEn": "Arabic 0",
+      "meanFr": "Arabic 0",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/01_sǔun.gif",
+      "png": "./thai/thai_numeral_stroke_order/01_sǔun.png",
+      "out": "./thai/thai_numeral_stroke_order/01_sǔun_outline.png"
+    },
+    {
+      "id": "n02",
+      "ch": "๑",
+      "thai": "หนึ่ง",
+      "ms": 5680,
+      "nameEn": "nɯ̀ng",
+      "nameFr": "nɯ̀ng",
+      "meanEn": "Arabic 1",
+      "meanFr": "Arabic 1",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/02_nɯ̀ng.gif",
+      "png": "./thai/thai_numeral_stroke_order/02_nɯ̀ng.png",
+      "out": "./thai/thai_numeral_stroke_order/02_nɯ̀ng_outline.png"
+    },
+    {
+      "id": "n03",
+      "ch": "๒",
+      "thai": "สอง",
+      "ms": 5680,
+      "nameEn": "sɔ̌ɔng",
+      "nameFr": "sɔ̌ɔng",
+      "meanEn": "Arabic 2",
+      "meanFr": "Arabic 2",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/03_sɔ̌ɔng.gif",
+      "png": "./thai/thai_numeral_stroke_order/03_sɔ̌ɔng.png",
+      "out": "./thai/thai_numeral_stroke_order/03_sɔ̌ɔng_outline.png"
+    },
+    {
+      "id": "n04",
+      "ch": "๓",
+      "thai": "สาม",
+      "ms": 5680,
+      "nameEn": "sǎam",
+      "nameFr": "sǎam",
+      "meanEn": "Arabic 3",
+      "meanFr": "Arabic 3",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/04_sǎam.gif",
+      "png": "./thai/thai_numeral_stroke_order/04_sǎam.png",
+      "out": "./thai/thai_numeral_stroke_order/04_sǎam_outline.png"
+    },
+    {
+      "id": "n05",
+      "ch": "๔",
+      "thai": "สี่",
+      "ms": 5680,
+      "nameEn": "sìi",
+      "nameFr": "sìi",
+      "meanEn": "Arabic 4",
+      "meanFr": "Arabic 4",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/05_sìi.gif",
+      "png": "./thai/thai_numeral_stroke_order/05_sìi.png",
+      "out": "./thai/thai_numeral_stroke_order/05_sìi_outline.png"
+    },
+    {
+      "id": "n06",
+      "ch": "๕",
+      "thai": "ห้า",
+      "ms": 5680,
+      "nameEn": "hâa",
+      "nameFr": "hâa",
+      "meanEn": "Arabic 5",
+      "meanFr": "Arabic 5",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/06_hâa.gif",
+      "png": "./thai/thai_numeral_stroke_order/06_hâa.png",
+      "out": "./thai/thai_numeral_stroke_order/06_hâa_outline.png"
+    },
+    {
+      "id": "n07",
+      "ch": "๖",
+      "thai": "หก",
+      "ms": 5680,
+      "nameEn": "hòk",
+      "nameFr": "hòk",
+      "meanEn": "Arabic 6",
+      "meanFr": "Arabic 6",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/07_hòk.gif",
+      "png": "./thai/thai_numeral_stroke_order/07_hòk.png",
+      "out": "./thai/thai_numeral_stroke_order/07_hòk_outline.png"
+    },
+    {
+      "id": "n08",
+      "ch": "๗",
+      "thai": "เจ็ด",
+      "ms": 5680,
+      "nameEn": "cèt",
+      "nameFr": "cèt",
+      "meanEn": "Arabic 7",
+      "meanFr": "Arabic 7",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/08_cèt.gif",
+      "png": "./thai/thai_numeral_stroke_order/08_cèt.png",
+      "out": "./thai/thai_numeral_stroke_order/08_cèt_outline.png"
+    },
+    {
+      "id": "n09",
+      "ch": "๘",
+      "thai": "แปด",
+      "ms": 5680,
+      "nameEn": "pɛ̀ɛt",
+      "nameFr": "pɛ̀ɛt",
+      "meanEn": "Arabic 8",
+      "meanFr": "Arabic 8",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/09_pɛ̀ɛt.gif",
+      "png": "./thai/thai_numeral_stroke_order/09_pɛ̀ɛt.png",
+      "out": "./thai/thai_numeral_stroke_order/09_pɛ̀ɛt_outline.png"
+    },
+    {
+      "id": "n10",
+      "ch": "๙",
+      "thai": "เก้า",
+      "ms": 5680,
+      "nameEn": "kâao",
+      "nameFr": "kâao",
+      "meanEn": "Arabic 9",
+      "meanFr": "Arabic 9",
+      "strokeNoteEn": "Written in one continuous stroke — the pen does not leave the paper.",
+      "strokeNoteFr": "Tracé en un seul trait continu — le stylo ne quitte pas le papier.",
+      "gif": "./thai/thai_numeral_stroke_order/10_kâao.gif",
+      "png": "./thai/thai_numeral_stroke_order/10_kâao.png",
+      "out": "./thai/thai_numeral_stroke_order/10_kâao_outline.png"
+    }
+  ],
+  "ref": {
+    "en": {
+      "vowels": [
+        [
+          "Short vowels",
+          [
+            [
+              "◌ะ",
+              "สระ อะ",
+              "sarà à",
+              "/a/",
+              "after",
+              "./thai/audio/vowels/01_a.mp3"
+            ],
+            [
+              "◌ิ",
+              "สระ อิ",
+              "sarà ì",
+              "/i/",
+              "above",
+              "./thai/audio/vowels/03_i.mp3"
+            ],
+            [
+              "◌ึ",
+              "สระ อึ",
+              "sarà ɯ̀",
+              "/ɯ/",
+              "above",
+              "./thai/audio/vowels/05_u.mp3"
+            ],
+            [
+              "◌ุ",
+              "สระ อุ",
+              "sarà ù",
+              "/u/",
+              "below",
+              "./thai/audio/vowels/07_ou.mp3"
+            ],
+            [
+              "เ◌ะ",
+              "สระ เอะ",
+              "sarà è",
+              "/e/",
+              "around",
+              "./thai/audio/vowels/09_e.mp3"
+            ],
+            [
+              "แ◌ะ",
+              "สระ แอะ",
+              "sarà ɛ̀",
+              "/ɛ/",
+              "around",
+              "./thai/audio/vowels/11_ae.mp3"
+            ],
+            [
+              "โ◌ะ",
+              "สระ โอะ",
+              "sarà ò",
+              "/o/",
+              "around",
+              "./thai/audio/vowels/17_o.mp3"
+            ],
+            [
+              "เ◌าะ",
+              "สระ เอาะ",
+              "sarà ɔ̀",
+              "/ɔ/",
+              "around",
+              "./thai/audio/vowels/13_aw.mp3"
+            ],
+            [
+              "เ◌อะ",
+              "สระ เออะ",
+              "sarà ə̀",
+              "/ə/",
+              "around",
+              "./thai/audio/vowels/15_oe.mp3"
+            ]
+          ]
+        ],
+        [
+          "Long vowels",
+          [
+            [
+              "◌า",
+              "สระ อา",
+              "sarà aa",
+              "/aː/",
+              "after",
+              "./thai/audio/vowels/02_aa.mp3"
+            ],
+            [
+              "◌ี",
+              "สระ อี",
+              "sarà ii",
+              "/iː/",
+              "above",
+              "./thai/audio/vowels/04_ii.mp3"
+            ],
+            [
+              "◌ือ",
+              "สระ อือ",
+              "sarà ɯɯ",
+              "/ɯː/",
+              "above",
+              "./thai/audio/vowels/06_uu.mp3"
+            ],
+            [
+              "◌ู",
+              "สระ อู",
+              "sarà uu",
+              "/uː/",
+              "below",
+              "./thai/audio/vowels/08_ouu.mp3"
+            ],
+            [
+              "เ◌",
+              "สระ เอ",
+              "sarà ee",
+              "/eː/",
+              "before",
+              "./thai/audio/vowels/10_ee.mp3"
+            ],
+            [
+              "แ◌",
+              "สระ แอ",
+              "sarà ɛɛ",
+              "/ɛː/",
+              "before",
+              "./thai/audio/vowels/12_aeae.mp3"
+            ],
+            [
+              "โ◌",
+              "สระ โอ",
+              "sarà oo",
+              "/oː/",
+              "before",
+              "./thai/audio/vowels/18_oo.mp3"
+            ],
+            [
+              "◌อ",
+              "สระ ออ",
+              "sarà ɔɔ",
+              "/ɔː/",
+              "after",
+              "./thai/audio/vowels/14_awaw.mp3"
+            ],
+            [
+              "เ◌อ",
+              "สระ เออ",
+              "sarà əə",
+              "/əː/",
+              "around",
+              "./thai/audio/vowels/16_oee.mp3"
+            ]
+          ]
+        ],
+        [
+          "Diphthongs",
+          [
+            [
+              "เ◌ีย",
+              "สระ เอีย",
+              "sarà ia",
+              "/ia/",
+              "around",
+              ""
+            ],
+            [
+              "เ◌ือ",
+              "สระ เอือ",
+              "sarà ɯa",
+              "/ɯa/",
+              "around",
+              ""
+            ],
+            [
+              "◌ัว",
+              "สระ อัว",
+              "sarà ua",
+              "/ua/",
+              "around",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Special forms",
+          [
+            [
+              "◌ำ",
+              "สระ อำ",
+              "sarà am",
+              "/am/",
+              "after",
+              ""
+            ],
+            [
+              "ไ◌",
+              "สระ ไอ",
+              "sarà ai",
+              "/ai/",
+              "before",
+              ""
+            ],
+            [
+              "ใ◌",
+              "สระ ใอ",
+              "sarà ai",
+              "/ai/",
+              "before",
+              ""
+            ],
+            [
+              "เ◌า",
+              "สระ เอา",
+              "sarà ao",
+              "/ao/",
+              "around",
+              ""
+            ]
+          ]
+        ]
+      ],
+      "tones": [
+        [
+          "◌่",
+          "ไม้เอก",
+          "máai èek",
+          "low tone"
+        ],
+        [
+          "◌้",
+          "ไม้โท",
+          "máai thoo",
+          "falling tone"
+        ],
+        [
+          "◌๊",
+          "ไม้ตรี",
+          "máai trii",
+          "high tone"
+        ],
+        [
+          "◌๋",
+          "ไม้จัตวา",
+          "máai càt-ta-waa",
+          "rising tone"
+        ]
+      ],
+      "numerals": [
+        [
+          "๐",
+          "0",
+          "ศูนย์",
+          "sǔun"
+        ],
+        [
+          "๑",
+          "1",
+          "หนึ่ง",
+          "nɯ̀ng"
+        ],
+        [
+          "๒",
+          "2",
+          "สอง",
+          "sɔ̌ɔng"
+        ],
+        [
+          "๓",
+          "3",
+          "สาม",
+          "sǎam"
+        ],
+        [
+          "๔",
+          "4",
+          "สี่",
+          "sìi"
+        ],
+        [
+          "๕",
+          "5",
+          "ห้า",
+          "hâa"
+        ],
+        [
+          "๖",
+          "6",
+          "หก",
+          "hòk"
+        ],
+        [
+          "๗",
+          "7",
+          "เจ็ด",
+          "cèt"
+        ],
+        [
+          "๘",
+          "8",
+          "แปด",
+          "pɛ̀ɛt"
+        ],
+        [
+          "๙",
+          "9",
+          "เก้า",
+          "kâao"
+        ]
+      ],
+      "vowelCount": 25
+    },
+    "fr": {
+      "vowels": [
+        [
+          "Voyelles courtes & longues",
+          [
+            [
+              "◌ะ",
+              "สระ อะ",
+              "[a]",
+              "Courte",
+              "après la consonne",
+              "./thai/audio/vowels/01_a.mp3"
+            ],
+            [
+              "◌า",
+              "สระ อา",
+              "[aa]",
+              "Longue",
+              "après la consonne",
+              "./thai/audio/vowels/02_aa.mp3"
+            ],
+            [
+              "◌ิ",
+              "สระ อิ",
+              "[i]",
+              "Courte",
+              "au-dessus de la consonne",
+              "./thai/audio/vowels/03_i.mp3"
+            ],
+            [
+              "◌ี",
+              "สระ อี",
+              "[ii]",
+              "Longue",
+              "au-dessus de la consonne",
+              "./thai/audio/vowels/04_ii.mp3"
+            ],
+            [
+              "◌ึ",
+              "สระ อึ",
+              "[u]",
+              "Courte",
+              "au-dessus de la consonne",
+              "./thai/audio/vowels/05_u.mp3"
+            ],
+            [
+              "◌ือ",
+              "สระ อือ",
+              "[uu]",
+              "Longue",
+              "au-dessus de la consonne",
+              "./thai/audio/vowels/06_uu.mp3"
+            ],
+            [
+              "◌ุ",
+              "สระ อุ",
+              "[ou]",
+              "Courte",
+              "en dessous de la consonne",
+              "./thai/audio/vowels/07_ou.mp3"
+            ],
+            [
+              "◌ู",
+              "สระ อู",
+              "[ouu]",
+              "Longue",
+              "en dessous de la consonne",
+              "./thai/audio/vowels/08_ouu.mp3"
+            ],
+            [
+              "เ◌ะ",
+              "สระ เอะ",
+              "[e]",
+              "Courte",
+              "autour de la consonne",
+              "./thai/audio/vowels/09_e.mp3"
+            ],
+            [
+              "เ◌",
+              "สระ เอ",
+              "[ee]",
+              "Longue",
+              "avant la consonne",
+              "./thai/audio/vowels/10_ee.mp3"
+            ],
+            [
+              "แ◌ะ",
+              "สระ แอะ",
+              "[ɛ]",
+              "Courte",
+              "autour de la consonne",
+              "./thai/audio/vowels/11_ae.mp3"
+            ],
+            [
+              "แ◌",
+              "สระ แอ",
+              "[ɛɛ]",
+              "Longue",
+              "avant la consonne",
+              "./thai/audio/vowels/12_aeae.mp3"
+            ],
+            [
+              "เ◌าะ",
+              "สระ เอาะ",
+              "[ɔ]",
+              "Courte",
+              "autour de la consonne",
+              "./thai/audio/vowels/13_aw.mp3"
+            ],
+            [
+              "◌อ",
+              "สระ ออ",
+              "[ɔɔ]",
+              "Longue",
+              "après la consonne",
+              "./thai/audio/vowels/14_awaw.mp3"
+            ],
+            [
+              "เ◌อะ",
+              "สระ เออะ",
+              "[oe]",
+              "Courte",
+              "autour de la consonne",
+              "./thai/audio/vowels/15_oe.mp3"
+            ],
+            [
+              "เ◌อ",
+              "สระ เออ",
+              "[oee]",
+              "Longue",
+              "autour de la consonne",
+              "./thai/audio/vowels/16_oee.mp3"
+            ],
+            [
+              "โ◌ะ",
+              "สระ โอะ",
+              "[o]",
+              "Courte",
+              "autour de la consonne",
+              "./thai/audio/vowels/17_o.mp3"
+            ],
+            [
+              "โ◌",
+              "สระ โอ",
+              "[oo]",
+              "Longue",
+              "avant la consonne",
+              "./thai/audio/vowels/18_oo.mp3"
+            ]
+          ]
+        ],
+        [
+          "Diphtongues (voyelles composées)",
+          [
+            [
+              "◌ัวะ",
+              "สระ อัวะ",
+              "[oua]",
+              "Courte",
+              "autour de la consonne",
+              ""
+            ],
+            [
+              "◌ัว",
+              "สระ อัว",
+              "[ouua]",
+              "Longue",
+              "autour de la consonne",
+              ""
+            ],
+            [
+              "เ◌ียะ",
+              "สระ เอียะ",
+              "[ia]",
+              "Courte",
+              "autour de la consonne",
+              ""
+            ],
+            [
+              "เ◌ีย",
+              "สระ เอีย",
+              "[iaa]",
+              "Longue",
+              "autour de la consonne",
+              ""
+            ],
+            [
+              "เ◌ือะ",
+              "สระ เอือะ",
+              "[ua]",
+              "Courte",
+              "autour de la consonne",
+              ""
+            ],
+            [
+              "เ◌ือ",
+              "สระ เอือ",
+              "[uua]",
+              "Longue",
+              "autour de la consonne",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Semi-voyelles",
+          [
+            [
+              "◌ำ",
+              "สระ อำ",
+              "[aᵐ]",
+              "Semi-voyelle",
+              "après la consonne",
+              ""
+            ],
+            [
+              "ไ◌",
+              "สระ ไอ",
+              "[aï]",
+              "Semi-voyelle",
+              "avant la consonne",
+              ""
+            ],
+            [
+              "ใ◌",
+              "สระ ใอ",
+              "[aï]",
+              "Semi-voyelle",
+              "avant la consonne",
+              ""
+            ],
+            [
+              "เ◌า",
+              "สระ เอา",
+              "[ao]",
+              "Semi-voyelle",
+              "autour de la consonne",
+              ""
+            ]
+          ]
+        ],
+        [
+          "Voyelles rares",
+          [
+            [
+              "ฤ",
+              "ฤ",
+              "[ru] [ri] [roe]",
+              "Vocalique",
+              "s’écrit seule",
+              ""
+            ],
+            [
+              "ฦ",
+              "ฦ",
+              "[lu]",
+              "Vocalique",
+              "s’écrit seule",
+              ""
+            ],
+            [
+              "ฤๅ",
+              "ฤๅ",
+              "[ruu]",
+              "Vocalique",
+              "s’écrit seule",
+              ""
+            ],
+            [
+              "ฦๅ",
+              "ฦๅ",
+              "[luu]",
+              "Vocalique",
+              "s’écrit seule",
+              ""
+            ]
+          ]
+        ]
+      ],
+      "tones": [
+        [
+          "◌่",
+          "ไม้เอก",
+          "máï èek",
+          "ton bas"
+        ],
+        [
+          "◌้",
+          "ไม้โท",
+          "máï tHoo",
+          "ton descendant"
+        ],
+        [
+          "◌๊",
+          "ไม้ตรี",
+          "máï trii",
+          "ton haut"
+        ],
+        [
+          "◌๋",
+          "ไม้จัตวา",
+          "máï djàt-ta-waa",
+          "ton montant"
+        ]
+      ],
+      "numerals": [
+        [
+          "๐",
+          "0",
+          "ศูนย์",
+          "sǒun"
+        ],
+        [
+          "๑",
+          "1",
+          "หนึ่ง",
+          "nùng"
+        ],
+        [
+          "๒",
+          "2",
+          "สอง",
+          "sɔ̌ɔng"
+        ],
+        [
+          "๓",
+          "3",
+          "สาม",
+          "sǎam"
+        ],
+        [
+          "๔",
+          "4",
+          "สี่",
+          "sìi"
+        ],
+        [
+          "๕",
+          "5",
+          "ห้า",
+          "Hâa"
+        ],
+        [
+          "๖",
+          "6",
+          "หก",
+          "Hòk"
+        ],
+        [
+          "๗",
+          "7",
+          "เจ็ด",
+          "djèt"
+        ],
+        [
+          "๘",
+          "8",
+          "แปด",
+          "pɛ̀ɛt"
+        ],
+        [
+          "๙",
+          "9",
+          "เก้า",
+          "kâo"
+        ]
+      ],
+      "vowelCount": 32
+    }
+  }
+}
