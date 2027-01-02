@@ -6,6 +6,7 @@ import {
   Eye,
   EyeOff,
   Gamepad2,
+  Pause,
   Play,
   RotateCcw,
   Undo2,
@@ -30,7 +31,7 @@ export default function GlyphPage() {
   const [classFilter, setClassFilter] = useState<ClassFilter>('all');
   const [selectedId, setSelectedId] = useState<string>(CONSONANTS[0].id);
   const [gifTick, setGifTick] = useState(0);
-  const [showPoster, setShowPoster] = useState(false);
+  const [showPoster, setShowPoster] = useState(true);
 
   // Tracing Canvas State
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -110,7 +111,7 @@ export default function GlyphPage() {
   const selectGlyph = (item: ConsonantData | NumeralData) => {
     setSelectedId(item.id);
     setStrokes([]);
-    setShowPoster(false);
+    setShowPoster(true);
     setGifTick((n) => n + 1);
   };
 
@@ -285,26 +286,33 @@ export default function GlyphPage() {
                     alt={`${selected.ch} stroke order`}
                     className="w-48 h-48 sm:w-56 sm:h-56 object-contain"
                   />
-                  <div className="flex items-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => {
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (showPoster) {
                         setShowPoster(false);
                         setGifTick((n) => n + 1);
-                      }}
-                      className="px-3 py-1.5 rounded-lg text-xs font-semibold inline-flex items-center gap-1.5 cursor-pointer bg-neutral-900 text-white"
-                    >
-                      <Play className="w-3.5 h-3.5" />
-                      {t('Replay stroke', 'Rejouer le tracé')}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => setShowPoster((p) => !p)}
-                      className="px-3 py-1.5 rounded-lg text-xs font-semibold border border-neutral-300 text-neutral-700 cursor-pointer"
-                    >
-                      {showPoster ? t('Animate', 'Animer') : t('Still', 'Fixe')}
-                    </button>
-                  </div>
+                      } else {
+                        setShowPoster(true);
+                      }
+                    }}
+                    className="px-4 py-2 rounded-lg text-xs font-semibold inline-flex items-center gap-2 cursor-pointer bg-neutral-900 text-white hover:bg-neutral-800 transition-colors"
+                    aria-pressed={!showPoster}
+                  >
+                    {showPoster ? (
+                      <>
+                        <Play className="w-3.5 h-3.5 fill-current" />
+                        <span>{t('Play animation', "Lancer l'animation")}</span>
+                        <Pause className="w-3 h-3 opacity-45" />
+                      </>
+                    ) : (
+                      <>
+                        <Pause className="w-3.5 h-3.5 fill-current" />
+                        <span>{t('Pause animation', 'Pause')}</span>
+                        <Play className="w-3 h-3 opacity-45" />
+                      </>
+                    )}
+                  </button>
                 </div>
 
                 {(lang === 'fr' ? selected.strokeNoteFr : selected.strokeNoteEn) && (
