@@ -297,7 +297,7 @@ export default function VowelGamePage() {
       {
         id: 'all' as const,
         icon: 'ฤ ไ◌',
-        name: t('All 32 vowels', 'Toutes les 32 voyelles'),
+        name: t('All 32 vowels', 'Toutes les voyelles'),
         sub: t(
           '32 forms · including the rare ฤ ฤๅ ฦ ฦๅ',
           '32 formes · y compris les rares ฤ ฤๅ ฦ ฦๅ'
@@ -311,7 +311,7 @@ export default function VowelGamePage() {
     { id: 'read', label: t('Thai → Sound', 'Thaï → Son') },
     { id: 'find', label: t('Sound → Thai', 'Son → Thaï') },
     { id: 'listen', label: t('🔊 → Thai', '🔊 → Thaï') },
-    { id: 'length', label: t('Short / Long', 'Courte / Longue') },
+    { id: 'length', label: t('Short / Long', 'Courte / longue') },
   ];
 
   const hintText = useMemo(() => {
@@ -343,7 +343,7 @@ export default function VowelGamePage() {
               {t('Vowel Games', 'Jeux des Voyelles')}
             </div>
             <h1 className="font-display text-3xl sm:text-4xl font-bold" style={{ color: 'var(--t-hero-text)' }}>
-              {t('Vowel Card Game', 'Jeu des Voyelles (Cartes)')}
+              {t('Vowel Card Game', 'Voyelles thaïes — Jeu de reconnaissance')}
             </h1>
             <p className="font-thai text-lg" style={{ color: 'var(--t-gold)' }}>
               การ์ดสระ &nbsp;·&nbsp; {t('32 Thai vowel forms', '32 formes de voyelles thaïes')}
@@ -357,7 +357,7 @@ export default function VowelGamePage() {
               style={{ background: 'var(--t-cta-bg)', color: 'var(--t-cta-text)' }}
             >
               <Waves className="w-3.5 h-3.5" />
-              {t('River Game', 'Rivière des Voyelles')}
+              {t('River Game', 'Jeu de la rivière')}
             </Link>
             <Link
               to="/vowels"
@@ -365,7 +365,7 @@ export default function VowelGamePage() {
               style={{ background: 'rgba(255,255,255,0.08)', color: 'var(--t-hero-text)' }}
             >
               <Type className="w-3.5 h-3.5" />
-              {t('32-Vowel Chart', 'Tableau des 32 voyelles')}
+              {t('32-Vowel Chart', 'Tableau des voyelles')}
             </Link>
             <Link
               to="/games/alphabet"
@@ -373,7 +373,7 @@ export default function VowelGamePage() {
               style={{ background: 'rgba(255,255,255,0.08)', color: 'var(--t-hero-text)' }}
             >
               <Gamepad2 className="w-3.5 h-3.5" />
-              {t('Alphabet Game', 'Jeu Alphabet')}
+              {t('Alphabet Game', 'Jeu de l’alphabet')}
             </Link>
           </div>
         </div>

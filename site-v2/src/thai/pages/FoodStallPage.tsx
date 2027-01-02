@@ -796,7 +796,7 @@ export default function FoodStallPage() {
             <UtensilsCrossed className="w-4 h-4 text-amber-300" />
             <span>
               {mode === 'home'
-                ? t('Thai Food Stall', 'Au marché · Stand Thaï')
+                ? t('Thai Food Stall', 'Au marché')
                 : step === 'end'
                   ? t('Stall closed', 'Stand fermé')
                   : `${mode === 'letters' ? t('Letter', 'Lettre') : t('Customer', 'Client')} ${qIdx + 1} ${t('of', 'sur')} ${queue.length}`}
@@ -1298,7 +1298,7 @@ export default function FoodStallPage() {
                         {owned
                           ? t('On your stall ✓', 'Sur votre stand ✓')
                           : canBuy
-                            ? t(`Buy for ${fmtBaht(it.price)}`, `Acheter (${fmtBaht(it.price)})`)
+                            ? t(`Buy for ${fmtBaht(it.price)}`, `Acheter pour ${fmtBaht(it.price)}`)
                             : t(
                                 `${fmtBaht(it.price)} (${(it.price - cash).toLocaleString(lang)} to go)`,
                                 `${fmtBaht(it.price)} (manque ${(it.price - cash).toLocaleString(lang)})`
@@ -2084,7 +2084,7 @@ export default function FoodStallPage() {
                       className="px-4 py-2.5 rounded-xl font-semibold text-sm border cursor-pointer"
                       style={{ background: 'var(--t-surface)', borderColor: 'var(--t-border)' }}
                     >
-                      {t('Back to districts & shop', 'Retour aux quartiers & boutique')}
+                      {t('Back to districts & shop', 'Retour aux quartiers')}
                     </button>
                   </div>
                 </div>

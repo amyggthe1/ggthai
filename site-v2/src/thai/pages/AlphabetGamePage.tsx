@@ -254,45 +254,45 @@ export default function AlphabetGamePage() {
     {
       id: 'consonants',
       icon: 'ก ข ค',
-      title: t('All 44 Consonants', 'Les 44 Consonnes'),
-      sub: t('Full Thai alphabet · high, mid & low classes', 'Alphabet complet · classes haute, moyenne et basse'),
+      title: t('All 44 Consonants', 'Toutes les consonnes'),
+      sub: t('Full Thai alphabet · high, mid & low classes', 'Les 44 caractères · difficulté adaptative'),
     },
     {
       id: 'mid',
       icon: 'ก จ ด',
-      title: t('Middle Class (9)', 'Classe moyenne (9)'),
-      sub: t('Start here · ก จ ด ต ฎ ฏ บ ป อ', 'Commencez ici · ก จ ด ต ฎ ฏ บ ป อ'),
+      title: t('Middle Class (9)', 'Consonnes moyennes'),
+      sub: t('Start here · ก จ ด ต ฎ ฏ บ ป อ', '9 caractères · commencer ici'),
     },
     {
       id: 'high',
       icon: 'ข ฉ ถ',
-      title: t('High Class (11)', 'Classe haute (11)'),
-      sub: t('Aspirated & sibilant letters', 'Consonnes aspirées et sifflantes'),
+      title: t('High Class (11)', 'Consonnes hautes'),
+      sub: t('Aspirated & sibilant letters', '11 caractères'),
     },
     {
       id: 'low',
       icon: 'ค ง ช',
-      title: t('Low Class (24)', 'Classe basse (24)'),
-      sub: t('The largest consonant class', 'La classe la plus nombreuse'),
+      title: t('Low Class (24)', 'Consonnes basses'),
+      sub: t('The largest consonant class', '24 caractères'),
     },
     {
       id: 'numerals',
       icon: '๑ ๒ ๓',
-      title: t('Thai Numerals (10)', 'Chiffres thaïs (10)'),
-      sub: t('Digits ๐ (0) through ๙ (9)', 'Chiffres ๐ (0) à ๙ (9)'),
+      title: t('Thai Numerals (10)', 'Chiffres ๐–๙'),
+      sub: t('Digits ๐ (0) through ๙ (9)', '10 caractères · les chiffres et leurs noms'),
     },
     {
       id: 'all',
       icon: 'ก ๕',
-      title: t('Everything (54)', 'Tout mélanger (54)'),
-      sub: t('All 44 consonants + 10 Thai numerals', 'Les 44 consonnes + les 10 chiffres thaïs'),
+      title: t('Everything (54)', 'Tout'),
+      sub: t('All 44 consonants + 10 Thai numerals', 'Les 54 caractères · consonnes et chiffres'),
     },
   ];
 
   const modeOptions: { id: GameMode; label: string }[] = [
-    { id: 'script-to-name', label: t('Script → Name', 'Lettre → Nom') },
-    { id: 'name-to-script', label: t('Name → Script', 'Nom → Lettre') },
-    { id: 'listen', label: t('Listening 🔊', 'Écoute 🔊') },
+    { id: 'script-to-name', label: t('Script → Name', 'Thaï → Phonème') },
+    { id: 'name-to-script', label: t('Name → Script', 'Son → Thaï') },
+    { id: 'listen', label: t('Listening 🔊', '🔊 Son') },
   ];
 
   const pct = Math.round((score / TOTAL_Q) * 100);
@@ -311,7 +311,7 @@ export default function AlphabetGamePage() {
               {t('Interactive Games', 'Jeux interactifs')}
             </div>
             <h1 className="font-display text-3xl sm:text-4xl font-bold" style={{ color: 'var(--t-hero-text)' }}>
-              {t('Script Recognition Game', 'Jeu des Consonnes & Chiffres')}
+              {t('Script Recognition Game', 'Écriture thaïe — Jeu de reconnaissance')}
             </h1>
             <p className="font-thai text-lg" style={{ color: 'var(--t-gold)' }}>
               เกมพยัญชนะ &nbsp;·&nbsp; {t('44 Consonants & 10 Numerals', '44 Consonnes & 10 Chiffres')}
@@ -325,14 +325,14 @@ export default function AlphabetGamePage() {
               style={{ background: 'rgba(255,255,255,0.08)', color: 'var(--t-hero-text)' }}
             >
               <PenTool className="w-3.5 h-3.5" />
-              {t('Stroke Studio', 'Studio de tracé')}
+              {t('Stroke Studio', 'Entraînement au tracé')}
             </Link>
             <Link
               to="/games/vowels"
               className="px-3.5 py-2 rounded-xl text-xs font-semibold border border-white/20 inline-flex items-center gap-1.5 hover:bg-white/15 transition-colors"
               style={{ background: 'rgba(255,255,255,0.08)', color: 'var(--t-hero-text)' }}
             >
-              {t('Vowel Cards →', 'Cartes Voyelles →')}
+              {t('Vowel Cards →', 'Jeu des voyelles →')}
             </Link>
           </div>
         </div>
@@ -420,7 +420,7 @@ export default function AlphabetGamePage() {
               className="w-full py-3.5 px-6 rounded-xl font-semibold text-base shadow-md inline-flex items-center justify-center gap-2 cursor-pointer transition-transform hover:-translate-y-0.5"
               style={{ background: 'var(--t-cta-bg)', color: 'var(--t-cta-text)' }}
             >
-              <span>{t(`Begin ${TOTAL_Q}-Question Round`, `Commencer (${TOTAL_Q} questions)`)}</span>
+              <span>{t(`Begin ${TOTAL_Q}-Question Round`, 'Commencer')}</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
@@ -677,8 +677,8 @@ export default function AlphabetGamePage() {
                 >
                   <span>
                     {qIndex + 1 >= TOTAL_Q
-                      ? t('See results', 'Voir le résultat')
-                      : t('Next question', 'Question suivante')}
+                      ? t('See results', 'Voir les résultats')
+                      : t('Next question', 'Suivant')}
                   </span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
@@ -766,7 +766,7 @@ export default function AlphabetGamePage() {
               <div className="p-4 rounded-xl border" style={{ background: 'var(--t-surface-alt)', borderColor: 'var(--t-border)' }}>
                 <div className="text-2xl font-bold tabular-nums">{score}/{TOTAL_Q}</div>
                 <div className="text-[11px] uppercase tracking-wider mt-1" style={{ color: 'var(--t-muted)' }}>
-                  {t('Correct', 'Justes')}
+                  {t('Correct', 'Bonnes réponses')}
                 </div>
               </div>
               <div className="p-4 rounded-xl border" style={{ background: 'var(--t-surface-alt)', borderColor: 'var(--t-border)' }}>

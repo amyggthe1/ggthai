@@ -151,7 +151,7 @@ export default function GlyphPage() {
               style={{ background: 'var(--t-cta-bg)', color: 'var(--t-cta-text)' }}
             >
               <Gamepad2 className="w-4 h-4" />
-              {t('Alphabet Game', 'Jeu Alphabet')}
+              {t('Alphabet Game', "Jeu de l'alphabet")}
             </Link>
             <Link
               to="/games/vowels"
@@ -159,7 +159,7 @@ export default function GlyphPage() {
               style={{ background: 'rgba(255,255,255,0.1)', color: 'var(--t-hero-text)' }}
             >
               <Gamepad2 className="w-4 h-4" />
-              {t('Vowel Game', 'Jeu des Voyelles')}
+              {t('Vowel Game', 'Jeu des voyelles')}
             </Link>
           </div>
         </div>
@@ -176,8 +176,8 @@ export default function GlyphPage() {
               [
                 ['consonants', t('Consonants (44)', 'Consonnes (44)')],
                 ['numerals', t('Numerals (๐–๙)', 'Chiffres (๐–๙)')],
-                ['vowels', t('Vowels Reference', 'Voyelles (réf.)')],
-                ['tones', t('Tone Marks', 'Marques de ton')],
+                ['vowels', t('Vowels Reference', 'Voyelles')],
+                ['tones', t('Tone Marks', 'Tons')],
               ] as const
             ).map(([id, label]) => (
               <button
@@ -204,10 +204,10 @@ export default function GlyphPage() {
             <div className="flex items-center gap-1.5 text-xs">
               {(
                 [
-                  ['all', t('All', 'Toutes')],
-                  ['mid', t('Mid', 'Moy.')],
-                  ['high', t('High', 'Haute')],
-                  ['low', t('Low', 'Basse')],
+                  ['all', t('All', 'Les 44')],
+                  ['mid', t('Mid', 'Consonnes Moyennes')],
+                  ['high', t('High', 'Consonnes Hautes')],
+                  ['low', t('Low', 'Consonnes Basses')],
                 ] as const
               ).map(([c, label]) => (
                 <button
@@ -271,7 +271,7 @@ export default function GlyphPage() {
                     }
                     className="w-11 h-11 rounded-full flex items-center justify-center shrink-0 cursor-pointer shadow-xs transition-transform active:scale-95"
                     style={{ background: 'var(--t-cta-bg)', color: 'var(--t-cta-text)' }}
-                    title={t('Play recorded pronunciation', 'Écouter la prononciation')}
+                    title={t('Play recorded pronunciation', 'Prononciation')}
                   >
                     <Volume2 className="w-5 h-5" />
                   </button>

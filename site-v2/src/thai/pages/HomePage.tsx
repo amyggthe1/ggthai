@@ -189,7 +189,7 @@ export default function HomePage() {
             <HubCard
               to="/vowels"
               icon={<Type className="w-6 h-6" />}
-              title={t('32-Vowel Chart', 'Tableau des 32 Voyelles')}
+              title={t('32-Vowel Chart', 'Tableau des voyelles')}
               thai="สระในภาษาไทย"
               desc={t(
                 'Short vs. long vowels side-by-side with ก examples, romanisation, and click-to-hear audio.',
@@ -213,16 +213,16 @@ export default function HomePage() {
                 'Animated stroke order for all 44 consonants & 10 Thai numerals, live tracing canvas, real voice recordings, plus vowel & tone reference tabs.',
                 'Ordre des traits animé pour les 44 consonnes et 10 chiffres thaïs, canevas de tracé, enregistrements vocaux réels, plus onglets voyelles et tons.'
               )}
-              cta={t('Open stroke studio', 'Ouvrir le studio de tracé')}
+              cta={t('Open stroke studio', "Ouvrir l'entraînement")}
             />
             <HubCard
               to="/games/alphabet"
               icon={<Gamepad2 className="w-6 h-6" />}
-              title={t('Script Recognition Game', 'Jeu des Consonnes & Chiffres')}
+              title={t('Script Recognition Game', "Jeu de l'alphabet")}
               thai="เกมพยัญชนะ"
               desc={t(
                 'Drill all 44 consonants and 10 Thai numerals across 3 fast-paced question modes with audio and stroke hints.',
-                'Entraînez-vous sur les 44 consonnes et 10 chiffres thaïs avec 3 modes de questions, audio et aides de tracé.'
+                'Reconnaître les 44 consonnes et les 10 chiffres — ou les dessiner de mémoire.'
               )}
               cta={t('Play game', 'Jouer')}
             />
@@ -234,7 +234,7 @@ export default function HomePage() {
           <SectionHeading
             title={
               lang === 'fr'
-                ? "Apprendre en s'amusant · Jeux interactifs"
+                ? 'Apprendre en s’amusant'
                 : 'Learn while having fun · Interactive Games'
             }
           />
@@ -242,35 +242,35 @@ export default function HomePage() {
             <HubCard
               to="/games/vowels"
               icon={<Sparkles className="w-6 h-6" />}
-              title={t('Vowel Card Game', 'Jeu des Voyelles (Cartes)')}
+              title={t('Vowel Card Game', 'Jeu des voyelles')}
               thai="การ์ดสระ"
               desc={t(
                 'Three sets (18 simple, 10 diphthongs & special, all 32) and four modes including real-audio listening.',
-                'Trois ensembles (18 simples, 10 diphtongues, toutes les 32) et quatre modes dont écoute réelle.'
+                'Apprenez à reconnaître les 32 formes de voyelles : 18 simples, 10 diphtongues et semi-voyelles, ou toutes les 32.'
               )}
-              cta={t('Play cards', 'Jouer aux cartes')}
+              cta={t('Play cards', 'Jeu de cartes')}
             />
             <HubCard
               to="/games/vowel-river"
               icon={<Waves className="w-6 h-6" />}
-              title={t('Thai Vowel River', 'La Rivière des Voyelles')}
+              title={t('Thai Vowel River', 'La rivière des voyelles')}
               thai="เกมสระ"
               desc={t(
                 'Steer the cat’s boat across 7 stops and 37 vowel forms: read, spell, build, and listen.',
-                'Guidez la pirogue du chat sur 7 escales et 37 voyelles : lisez, épelez, construisez et écoutez.'
+                'Guidez la pirogue du chat : lisez, construisez et écoutez chaque voyelle thaïe.'
               )}
-              cta={t('Sail the river', 'Naviguer')}
+              cta={t('Sail the river', 'Jouer en français')}
             />
             <HubCard
               to="/games/food-stall"
               icon={<UtensilsCrossed className="w-6 h-6" />}
-              title={t('Thai Food Stall', 'Au Marché (Stand Thaï)')}
+              title={t('Thai Food Stall', 'Au marché')}
               thai="ร้านอาหาร"
               desc={t(
                 'Run a Bangkok street stall across 6 districts & 77 words: read Thai orders, type tickets with a Thai keyboard, and earn stall upgrades.',
-                'Tenez un stand à Bangkok sur 6 quartiers et 77 mots : lisez les commandes en thaï, tapez les tickets et décorez votre stand.'
+                'Tenez un stand à Bangkok : lisez chaque commande en thaï, puis écrivez le ticket.'
               )}
-              cta={t('Open stall', 'Ouvrir le stand')}
+              cta={t('Open stall', 'Jouer en français')}
             />
           </div>
         </section>

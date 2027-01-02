@@ -776,12 +776,12 @@ export default function VowelRiverPage() {
                 {t('7 River Stops · 37 Vowel Forms', '7 Escales · 37 Formes de Voyelles')}
               </div>
               <h1 className="font-display text-3xl sm:text-5xl font-bold text-amber-50">
-                {t('Thai Vowel River', 'La Rivière des Voyelles')}
+                {t('Thai Vowel River', 'La rivière des voyelles')}
               </h1>
               <p className="text-sm sm:text-base text-amber-100/90 max-w-md">
                 {t(
                   'Read, build, spell, and hear every Thai vowel, one river stop at a time.',
-                  'Lisez, construisez, épelez et écoutez chaque voyelle thaïe, une étape à la fois.'
+                  'Lisez, construisez et écoutez chaque voyelle thaïe, une étape à la fois.'
                 )}
               </p>
               <div className="flex flex-wrap gap-2.5 pt-2">
